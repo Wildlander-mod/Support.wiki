@@ -1,3 +1,16 @@
+### Absorb Essence
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 200 |
+|**Cast type**  | Concentration |
+|**Effect**| Absorbs < mag > points of a living target's health+stamina+magicka per second. The spell has a short distance and requires a momentary focus on the target before applying. |
+|**Magnitude**| 15 |
+|**Learnable By Players?** | Yes |
+
 ### Absorbing Grasp
 
 | Type | Value  |
@@ -187,6 +200,19 @@
 |**Duration**|  60s|
 |**Learnable By Players?** | Yes |
 
+### Mage Armor on Self IV
+
+| Type | Value  |
+|--|--|
+|**Source**  | Vendor, Spell Research |
+|**Archtypes**  |  |
+|**Level**  | Expert |
+|**Base cost** | 200 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| Improves the caster's armor rating. |
+|**Magnitude**| 50 |
+|**Duration**| 60s |
+|**Learnable By Players?** | Yes |
 
 ### Mage Armor on Target I
 
@@ -202,6 +228,19 @@
 |**Duration**| 60s |
 |**Learnable By Players?** | Yes |
 
+### Mage Armor on Target II
+
+| Type | Value  |
+|--|--|
+|**Source**  | Vendor, Spell Research |
+|**Archtypes**  |  |
+|**Level**  | Expert |
+|**Base cost** | 200 |
+|**Cast type**  | Fire and Forget |
+|**Effect**|  Improves the targets armor rating. |
+|**Magnitude**| 120 |
+|**Duration**| 60s |
+|**Learnable By Players?** | Yes |
 
 ### Magelight
 
@@ -216,6 +255,44 @@
 |**Duration**| 300s|
 |**Learnable By Players?** | Yes|
 
+### Paralyze I
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Expert |
+|**Base cost** | 200 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster tries to telekinetically imprison the target for < dur > seconds. |
+|**Duration**| 1s |
+|**Learnable By Players?** | Yes |
+
+### Polymorph
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Expert |
+|**Base cost** | 600 |
+|**Cast type**  | Fire and Forget |
+|**Effect**|  The caster attempts to turn the target into a harmless animal for < dur > seconds. Although potent, the spell is rumored to be very unstable, and various side-effects have been reknown to be the consequence of its casting...|
+|**Duration**||
+|**Learnable By Players?** | Yes |
+
+### Telekinetic Disarray
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Expert |
+|**Base cost** | 500 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster magically removes all worn equipment from the target, though one should beware. Unpredictable side-effects like cloth-phobia might occur. |
+|**Learnable By Players?** | Yes |
+
 ### Telekinetic Hand
 
 | Type | Value  |
@@ -227,6 +304,21 @@
 |**Cast type**  |Concentration  |
 |**Effect**| The caster grabs the target item from afar. It then can be either taken or thrown. |
 |**Learnable By Players?** | Yes |
+
+### Telekinetic Nova
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Expert |
+|**Base cost** | 500 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster evokes an explosion of telekinetic forces, maiming all nearby targets and sending them flying through the air. |
+|**Magnitude**| 75 |
+|**Area**| 25ft |
+|**Learnable By Players?** | Yes |
+
 
 ### Transmute Muscle on Self
 
