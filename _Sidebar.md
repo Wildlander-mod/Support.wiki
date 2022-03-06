@@ -61,7 +61,7 @@
 * Vampire Lord 
    
 ## Other Resources
-* Keybindings
+* Keybindings(https://github.com/Wildlander-mod/Support/wiki/Keybindings)
 * Change Log
 * Thank yous
-* Requiem Resources
+* Useful Resources(https://github.com/Wildlander-mod/Support/wiki/Useful-Resources)
