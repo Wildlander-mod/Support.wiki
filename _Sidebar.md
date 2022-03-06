@@ -14,6 +14,7 @@
 * [Basic Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#basic-combat-mechanics)
 * [Tempering your Equipment](https://github.com/Wildlander-mod/Support/wiki/Tempering)
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
+* [Essential Travel Gear](https://github.com/Wildlander-mod/Support/wiki/Essential-adventuring-and-travel-gear)
 
 ## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
  
