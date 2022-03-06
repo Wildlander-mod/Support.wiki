@@ -122,6 +122,20 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Duartion**| 300s|
 |**Learnable By Players?** | Yes |
 
+### Detect Aura
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 250 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| For a limited time, the caster is able to detect all beings and the recently deceased in the vicinity. |
+|**Magnitude**| 100 |
+|**Duration**| 60s |
+|**Area**| 2000ft|
+|**Learnable By Players?** | Yes |
 
 ### Detect Death
 
@@ -189,7 +203,28 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 ### Knock Rank III
 
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 600 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster projects a rip in reality that flips the tumblers on any adept or lesser lock. If empowered, the spell can also unlock master locks. |
+|**Learnable By Players?** | Yes |
 
+### Lightning Speed
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 1200 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster moves with meteoric speed, making everything slow down almost to motionlessness for < dur > seconds. |
+|**Duration**| 3s |
+|**Learnable By Players?** | Yes |
 
 ### Mage Armor on Self I
 
@@ -247,6 +282,20 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Duration**| 60s |
 |**Learnable By Players?** | Yes |
 
+### Mage Armor on Self V
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 1000 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster creates an almost unpenetrable force field that negates nearly all physical damage taken for < dur > seconds. |
+|**Duration**| 7s |
+|**Learnable By Players?** | Yes |
+
+
 ### Mage Armor on Target I
 
 | Type | Value  |
@@ -275,6 +324,19 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Duration**| 60s |
 |**Learnable By Players?** | Yes |
 
+### Mage Armor on Target III
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 1000 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster surrounds the target with an almost unpenetrable force field that negates nearly all physical damage for < dur > seconds. |
+|**Duration**|4s|
+|**Learnable By Players?** | Yes |
+
 ### Magelight
 
 | Type | Value  |
@@ -301,6 +363,21 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Duration**| 1s |
 |**Learnable By Players?** | Yes |
 
+
+### Paralyze Rank II
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 937 |
+|**Cast type**  |Fire and Forget  |
+|**Effect**| The caster tries to paralyze all nearby beings for < dur > seconds. |
+|**Area**|40ft|
+|**Duration**|1s|
+|**Learnable By Players?** | Yes |
+
 ### Polymorph
 
 | Type | Value  |
@@ -314,6 +391,19 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Duration**||
 |**Learnable By Players?** | Yes |
 
+### Telekinetic Blast
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 1000 |
+|**Cast type**  | Concentration |
+|**Effect**| The caster unleashes a wave of telekinetic force that will maim every single bone of the targets while sending them flying through the air. |
+|**Magnitude**|50|
+|**Learnable By Players?** | Yes |
+
 ### Telekinetic Disarray
 
 | Type | Value  |
@@ -324,6 +414,29 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Base cost** | 500 |
 |**Cast type**  | Fire and Forget |
 |**Effect**| The caster magically removes all worn equipment from the target, though one should beware. Unpredictable side-effects like cloth-phobia might occur. |
+|**Learnable By Players?** | Yes |
+
+### Telekinetic Execution
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 1600 |
+|**Cast type**  |Fire and Forget  |
+|**Effect**| The caster attempts to break every single bone of the target while casting it miles into the air, ensuring that it's maimed for good. |
+|**Learnable By Players?** | Yes |
+
+### Telekinetic Grab
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 500 |
+|**Cast type**  | Concentration |
+|**Effect**| The caster grabs the target from afar. It then can be either taken or thrown. |
 |**Learnable By Players?** | Yes |
 
 ### Telekinetic Hand
@@ -352,6 +465,43 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Area**| 25ft |
 |**Learnable By Players?** | Yes |
 
+### Transcendance on Self
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 1200 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster's body is dematerialized, becoming practically invulnerable for as long as the caster doesn't interact with the environment. |
+|**Duration**| 86400s |
+|**Learnable By Players?** | Yes |
+
+### Transcendance on Target
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 1200 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The target's body is dematerialized, becoming practically invulnerable for as long as the caster doesn't interact with the environment. |
+|**Duration**| 86400s |
+|**Learnable By Players?** | Yes |
+
+### Transmute Corpus
+
+| Type | Value  |
+|--|--|
+|**Source**  | |
+|**Archtypes**  |  |
+|**Level**  | Master |
+|**Base cost** | 1000 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| The caster tries to transmute the target into slimy ectoplasm, thereby killing it instantly and generating useful alchemy ingredients. |
+|**Learnable By Players?** | Yes |
 
 ### Transmute Muscle on Self
 
