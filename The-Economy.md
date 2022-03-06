@@ -23,7 +23,7 @@ Having higher skills is also useful:-
 
 	* Blacksmiths will respect your skill at the forge and give you better prices the higher your Smithing skill.
 
-	* Apothecaries recognize your knowledge of alchemical properties and will give you better prices the higher your Alchemy skill.
+	* Apothecaries recognize your knowledge of alchemical properties and will give you better  prices the higher your Alchemy skill.
 
 	* Spell merchants respect your knowledge of the arcane and will give you better prices the higher your Enchanting skill.
 
