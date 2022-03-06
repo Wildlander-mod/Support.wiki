@@ -20,7 +20,7 @@ In general, any Requiem resources you find will be applicable to Wildlander. Som
 To report a bug – First query with support, as it might have already been reported. They will advise you if you need to fill out a bug report form.
 
 ## Getting Started
-* [Mod List]
+* [Mod List](https://github.com/Wildlander-mod/Support/wiki/The-Mods)
 * [The UI]
 * [New Abilities]
 * [Changes From Vanilla]
