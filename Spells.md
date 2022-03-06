@@ -24,7 +24,7 @@
 |**Base cost** | 150 |
 |**Cast type**  | Fire and Forget |
 |**Effect**| Creates a hovering light, recast to dispel before timeout (uses magicka). |
-|**Duartion **| 300s|
+|**Duartion**| 300s|
 |**Learnable By Players?** | Yes |
 
 ### Featherfalling
