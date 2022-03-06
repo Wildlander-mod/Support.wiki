@@ -11,21 +11,23 @@
 To report a bug – First query with support, as it might have already been reported. They will advise you if you need to fill out a bug report form.
 
 ## Getting Started
-    * Mod List
-    * The UI
-    * New Abilities
-    * Changes From Vanilla
-    * Before you Begin
+* Mod List
+* The UI
+* New Abilities
+* Changes From Vanilla
+* Before you Begin
 
 ## Your First Character
-    * [Choosing Race / Class/ Stones] (https://github.com/Wildlander-mod/Support/wiki/Choosing-Race---Class--Stones#standing-stones)
-    * Starting your first day
-    * Leveling Your Character
-    * Combat Mechanics
-    * Tempering your Equipment
-    * The Economy
+* [Choosing Race / Class/ Stones](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-skills-and-attributes)
+* [Starting your first day](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-your-first-day)
+* [Leveling Your Character](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#leveling-your-character)
+* [I’ve finished training - Now what?](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character##ive-finished-training---now-what)
+* Basic Combat Mechanics(https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#basic-combat-mechanics)
+* Tempering your Equipment
+* The Economy
 
 ## Mechanic Analysis 
+   * Advanced Combat Mechanics
    * [Enemies & Creatures](https://github.com/Wildlander-mod/Support/blob/master/Docs/Enemy.md)
    * Lycanthropy
    * Vampirism
