@@ -1,6 +1,6 @@
 
 
-## As the List contains twice as many mods as the original Legendary Edition list, I will only be summarizing the gameplay and functionality mods in this section. A full list containing both the summarized mods below, plus of all of the audio, graphical, utility and bug related fixes are located [here](https://docs.google.com/document/d/1WM0hRqwouuURlzfIiT6QdfOgK2RAZiEWVHYBcNmlOPg/Preview).
+**As the List contains twice as many mods as the original Legendary Edition list, I will only be summarizing the gameplay and functionality mods in this section. A full list containing both the summarized mods below, plus of all of the audio, graphical, utility and bug related fixes are located [here](https://docs.google.com/document/d/1WM0hRqwouuURlzfIiT6QdfOgK2RAZiEWVHYBcNmlOPg/Preview).**
 
 
 ## Core Mods
