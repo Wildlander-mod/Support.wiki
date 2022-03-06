@@ -1,7 +1,6 @@
-# Armor Enchants
-
 # Honed Metal - Starting Enchants
 
+# Armor Enchants
 <table>
   <tr>
    <td><strong>Armor Ench</strong>
