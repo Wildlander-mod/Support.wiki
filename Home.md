@@ -20,3 +20,5 @@ In general, any Requiem resources you find will be applicable to Wildlander. Som
 To report a bug – First query with support, as it might have already been reported. They will advise you if you need to fill out a bug report form.
 
 
+## Thank yous
+We would like to thank Terrorforge, Skjolbir, Goldymires, Semkiry and the whole Requiem Team for the guides used to produce this Wiki.
