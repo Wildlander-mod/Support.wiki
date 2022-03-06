@@ -18,7 +18,7 @@ To report a bug – First query with support, as it might have already been repo
     * Before you Begin
 
 ## Your First Character
-    * Choosing Race / Class/ Stones
+    * [Choosing Race / Class/ Stones] (https://github.com/Wildlander-mod/Support/wiki/Choosing-Race---Class--Stones#standing-stones)
     * Starting your first day
     * Leveling Your Character
     * Combat Mechanics
