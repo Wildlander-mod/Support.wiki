@@ -32,7 +32,6 @@
     * [Enemies & Creatures](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#about-these-guides)
 * Lycanthropy
 * Vampirism
-* Spells
 * [Shouts](https://github.com/Wildlander-mod/Support/wiki/Shouts)
 * Enchantements
 * [Weapons](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit?usp=sharing)
@@ -41,7 +40,7 @@
 
 ##  Skill Analysis
 * Alchemy 
-* Alteration
+* [Alteration](https://github.com/Wildlander-mod/Support/wiki/Alteration)
 * [Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
 * Block
 * Conjuration
