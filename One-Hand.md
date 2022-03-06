@@ -24,10 +24,10 @@ If you have 14 Armor Penetration for your sword and 30 Armor Penetration for you
 
 ## [ Abbreviations ]
 
-1H : One-handed (the skill or the weapon type)
-DW : Dual-Wield
-AP : Armor Penetration
-AR : Armor Rating
+* 1H : One-handed (the skill or the weapon type)
+* DW : Dual-Wield
+* AP : Armor Penetration
+* AR : Armor Rating
 
 # --Damage Types--
 
