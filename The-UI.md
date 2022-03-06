@@ -63,6 +63,6 @@ Blue Eye - Enchanted, Enchantment is teachable
 
 Red eye - Enchanted,, Player cannot learn the enchant
 
-###Active Effects
+### Active Effects
 
 ![image](https://cdn.discordapp.com/attachments/348579473727160321/948152720613863454/574449680862BD14481D310C9DF367CA4C9D12C9.png)
