@@ -16,7 +16,7 @@
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
 
 ## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
-
+ 
 ## How Do i?????
   * [How Do I tweak the difficulty??](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-tweak-the-difficulty)
   * [How Do I Change The ENB Settings?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-change-the-enb-settings)
@@ -36,6 +36,7 @@
 * Enchantements
 * [Weapons](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit?usp=sharing)
 * [Armor](https://docs.google.com/spreadsheets/d/1zGVErJigPePGmMetQRBgdFgfFEbFU2R_ymiNzGP9Y78/edit?usp=sharing)
+* [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
 
 ##  Perk Analysis
 * Alchemy 
