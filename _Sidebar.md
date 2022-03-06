@@ -42,7 +42,7 @@
 ##  Skill Analysis
 * Alchemy 
 * Alteration
-* Archery
+* [Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
 * Block
 * Conjuration
 * Destruction
