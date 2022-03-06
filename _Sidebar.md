@@ -24,7 +24,7 @@
   * [is there any way to change the font in letters/journals/books?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#is-there-any-way-to-change-the-font-in-lettersjournalsbooks)
 
 ## Mechanic Analysis 
-* Advanced Combat Mechanics(https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
+* [Advanced Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
     * [Resistances](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#resistances-list)
     * [Diseases](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#diseases)
     * [Damage types](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#damage-types)
