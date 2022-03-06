@@ -40,6 +40,8 @@ Heavy Bows:  Long, Imperial, Iron, Steel > Dwarven (Smithing 25) > Orcish (Smith
 
 ![image](https://user-images.githubusercontent.com/26418143/156941909-220fcf0a-938c-4e31-a240-5f772e71e787.png)
 
+## Basic Perks
+
 Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows.[Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
 
 Ranger (15 Marksman required) - You've improved Your footwork with light ranged weaponry.[Allows running and strafing while attacking with light bows and crossbows]
