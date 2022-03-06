@@ -35,7 +35,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 200 |
@@ -100,7 +100,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Hand Placed Spellbook - Dwemer Ruins (Mzark, Dwarven Storehouse, Silent Ruin, Raldbthar) |
 |**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 150 |
@@ -113,7 +113,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Reseach, Starting Spell |
+|**Source**  | Vendor, Spell Reseach, Starting Spell, Hand Placed Spellbook - Fort Snowhawk |
 |**Archtypes**  | Magical Constructs, Light  |
 |**Level**  | Novice |
 |**Base cost** | 150 |
@@ -126,7 +126,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 250 |
@@ -141,7 +141,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
+|**Source**  | Vendor, Spell Research, Hand Placed Spellbook - Apocrypha |
 |**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 75 |
@@ -154,7 +154,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
+|**Source**  | Vendor, Spell Research, Quest Reward |
 |**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 50 |
@@ -181,7 +181,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Halted Stream Camp - Spell Book |
+|**Source**  | Halted Stream Camp - Spell Book, Vendor |
 |**Archtypes**  | Aimed, Telekinesis, Metal  |
 |**Level**  | Apprentice |
 |**Base cost** | 150 |
@@ -205,7 +205,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Hand Placed Spellbook - Haldir Cairn, Mouldering ruin   |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 600 |
@@ -217,7 +217,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1200 |
@@ -286,7 +286,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  |Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1000 |
@@ -328,7 +328,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1000 |
@@ -354,7 +354,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 200 |
@@ -368,7 +368,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 937 |
@@ -382,7 +382,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 600 |
@@ -395,7 +395,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  |Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1000 |
@@ -419,7 +419,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 ### Telekinetic Execution
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor, Spell research|
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1600 |
@@ -431,7 +431,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  |Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 500 |
@@ -443,7 +443,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
+|**Source**  | Vendor, Spell Research, Handplaced in Redwater den and BenKongirike Great hall  |
 |**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 170 |
@@ -455,7 +455,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 500 |
@@ -469,7 +469,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  |Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1200 |
@@ -482,7 +482,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  |Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1200 |
@@ -495,7 +495,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
+|**Source**  | Vendor, Spell research |
 |**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1000 |
