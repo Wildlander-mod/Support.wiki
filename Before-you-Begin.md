@@ -2,6 +2,8 @@
 
 You should not be starting skyrim from steam, you should not be running SKSE, you should not be running mod organizer.  Instead you should be using our dedicated launcher which allows you to customize the Screen resolution, Graphics settings and ENB shaders.
 
+![image](https://user-images.githubusercontent.com/26418143/156929221-ffad3b5a-3ff2-4ce8-ab34-051760b33e50.png)
+
 
 ## Quality Drop down
 
