@@ -1,5 +1,3 @@
-# Your First Character
-
 ## STARTING SKILLS AND ATTRIBUTES
 
 |Race |Abilities | Power | Skill Bonuses |H/M/S |Carry Weight |
