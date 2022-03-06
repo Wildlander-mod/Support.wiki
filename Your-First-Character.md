@@ -1,4 +1,6 @@
-# STARTING SKILLS AND ATTRIBUTES
+# Your First Character
+
+## STARTING SKILLS AND ATTRIBUTES
 
 |Race |Abilities | Power | Skill Bonuses |H/M/S |Carry Weight |
 |--|--|--|--|--|--|
@@ -14,7 +16,7 @@
 |Wood Elf| Resist Disease Strong Stomach| Command Animal |  +15 Archery +5 Light Armor +5 Pickpocket +5 Lockpicking +5 Sneak +5 Alchemy| 90/110/120| 70|
 
 
-# CLASSES
+## CLASSES
 
 * Acrobat: Lockpicking, Marksman, One-Handed, Pickpocket, Sneak, Speechcraft
 * Agent: Illusion, Lockpicking, Marksman, One-Handed, Sneak, Speechcraft
@@ -35,7 +37,7 @@
 * Warrior: Block, Heavy Armor, Marksman, One-Handed, Smithing, Two-Handed
 * Witchhunter: Alchemy, Destruction, Lockpicking, Marksman, One-Handed, Sneak
 
-# STANDING STONES:
+## STANDING STONES:
 
 Note: once you take a stone from given group, you will become locked to that group. For example, after taking Warrior you will be able to change your stone only to Lady/Lord/Steed and not others.
 ## < The Warrior Group >
