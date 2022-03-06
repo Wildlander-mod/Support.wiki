@@ -38,7 +38,7 @@
 * [Armor](https://docs.google.com/spreadsheets/d/1zGVErJigPePGmMetQRBgdFgfFEbFU2R_ymiNzGP9Y78/edit?usp=sharing)
 * [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
 
-##  Perk Analysis
+##  Skill Analysis
 * Alchemy 
 * Alteration
 * Archery
@@ -50,7 +50,7 @@
 * Illusion
 * Light Armor
 * Lockpicking
-* One-Handed 
+* [One-Handed](https://github.com/Wildlander-mod/Support/wiki/One-Hand)
 * Pickpocket
 * Restoration
 * Speech
