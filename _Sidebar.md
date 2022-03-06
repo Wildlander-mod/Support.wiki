@@ -62,6 +62,5 @@
    
 ## Other Resources
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
-* Change Log
-* Thank yous
+* Change Log(https://github.com/Wildlander-mod/Support/wiki/Change-Log)
 * [Useful Resources](https://github.com/Wildlander-mod/Support/wiki/Useful-Resources)
