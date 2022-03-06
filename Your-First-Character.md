@@ -14,6 +14,8 @@
 |Wood Elf| Resist Disease Strong Stomach| Command Animal |  +15 Archery +5 Light Armor +5 Pickpocket +5 Lockpicking +5 Sneak +5 Alchemy| 90/110/120| 70|
 
 
+***
+
 ## CLASSES
 
 * Acrobat: Lockpicking, Marksman, One-Handed, Pickpocket, Sneak, Speechcraft
@@ -35,9 +37,13 @@
 * Warrior: Block, Heavy Armor, Marksman, One-Handed, Smithing, Two-Handed
 * Witchhunter: Alchemy, Destruction, Lockpicking, Marksman, One-Handed, Sneak
 
+
+***
+
 ## STANDING STONES:
 
 Note: once you take a stone from given group, you will become locked to that group. For example, after taking Warrior you will be able to change your stone only to Lady/Lord/Steed and not others.
+
 ## < The Warrior Group >
 * Lady: Those under the sign of the Lady regenerate Stamina faster.
 50% faster Stamina regen
@@ -50,6 +56,9 @@ Fortify Stamina 100 points
 
 * Warrior: The Warrior strengthens those who bear his blessing, allowing a more efficient use with all kinds of weaponry.
 +10 Fortify Marksman, +10 Fortify One-Handed, +10 Fortify Two-Handed, +10 Fortify Armor Penetration
+
+***
+
 ## < The Mage Group >
 
 * Apprentice: The Apprentice greatly enhances magicka regeneration.
@@ -63,6 +72,10 @@ Fortify Magicka 100 points
 
 * Ritual: Those under the Sign of the Ritual are capable of animating hordes of undead for a limited duration once each day.
 Daily power to raise the dead
+
+
+***
+
 ## < The Thief Group >
 
 * Lover: Those under the sign of the lover find it easier to be attractive, intriguing and also use speech to get what they want…
@@ -77,11 +90,142 @@ Daily power of muffle and invisibility for 300 seconds
 * Tower: The Tower grants a blessing of 20 extra carry weight and supernatural lockpicking skills. Expertise is increased by 40 and any effortless lock can be picked in plain sight with nobody noticing, creating a wax-molded copy of the key, if one exists.
 +20 Carry Weight, +40 Lockpicking
 
+***
+
 ## < The Serpent Group >
 
 * Serpent: The Bite of the Serpent will paralyze and poison a target for a moderate duration.
 ‘Venomous Splatter’ poison and paralyze spell
 
 
+***
 
+# Starting your first day
 
+Once you spawn into the world the first thing a new character should make sure of is that they get to a safe location. For brand new players Riverwood is ideal to start with. Riverwood has plentiful trees for wood gathering, a river to drink from, a free wood chopping axe at the lumber mill, a tent, and cooking fire. 
+
+To start earning money in order to feed yourself, you should get a wood chopping axe or a war axe and “Attack” to harvest trees (or use the chopping blocks at the lumber mills). Sell this wood to give yourself a bit of coin.
+
+If you select “smithing” as a starting skill, use the gold to purchase some salt. You should then activate the cows to collect the milk they produce. Finally,  move to a cooking pot and use the crafting (Hotkey “right shift”) to turn the wood into flutes and sell to the Riverwood Trader. If you are not a smith, you can still harvest the cows and drink or sell the milk.
+
+You can also use the wood you obtain to level your camping skills by making kindling and tinder, which will allow you to make a campfire (Hotkey “<“) to keep yourself warm. You should also frequently use the forage(Hotkey “Alt GR”) ability to look for edibles and alchemy ingredients. And when the “drink” icon appears, use the river to drink (Hotkey “ ; “). You should also pick any herbs you spot on your travels - even if you don't plan on being an alchemist - everything sells.
+
+Bathing should be done regularly using the (Hotkey “’ ‘/@ ”) in the river - there are penalties applied to speech and disease resistance the dirtier you are so before selling or buying anything, always bathe.
+
+Food can be purchased from the Inn or by cooking raw meat at the fire using the (Hotkey > ). 
+
+Up until you have a few levels under your belt - beware of wildlife - they will kill you.
+
+One of your first purchases should be a hunting knife from the general store or the local Blacksmith  - as any dead animals can be harvested for food, skins, and alchemy ingredients and having a knife improves your skills. You should also invest in a backpack, cloak and additional waterskins. As a mage character - as Research journal is recommended for training purposes. For alchemists, a mortar and pestle is suggested for crafting on the fly.
+Skyrim is dark at night so torches or a travel lantern (and oil) is highly suggested. Travel Lanterns take up a belt slot and can be turned on or off as needed with the ‘L’ hotkey. More Importantly unlike a torch, they don’t require you to hold it in your hand so you can fight if needed.
+Waterskins are a portable source of water that can be filled from any water source and pressing (hotkey ;),  using a well bucket or by using them from your inventory screen.
+
+Armor/clothing now has two additional statistics - Cover which protects you from wet weather, and warmth which protects from cold. So if upgrading your gear - make sure you pick appropriate stats for where you plan on traveling to. 
+
+Weapons can now degrade in quality, so tempering your weapons to keep them a peak damage either via providing the blacksmith with the materials to do so(for none crafters) or doing it yourself.. A well-made weapon is always better than a basic equivalent.
+
+For a free place to sleep before you leave Riverwood a tent should be purchased. A fur tent protects you from the cold, and a leather tent protects you from rain. If you need to cook while in the middle of nowhere then a cooking pot can be purchased to use with your constructed campfires.
+Checking the nearest cities missive board for delivery quests is a great way to get early gold to get you started.
+
+***
+# Leveling your Character
+
+Once you have the basics of food/water/cleanliness/warmth and shelter covered. You can now focus on leveling your skills.
+ 
+Wildlander is a deleveled world - The importance of understanding this can not be overrated, and people misunderstanding it are a constant source for the kind of question I'm trying to answer with this guide. A very common occurrence is people who think they understand the concept, and promptly ask, why they get their butt handed to them at bleak falls barrow when they try it at level 1. The answer is simply:-
+
+> If it kicks you in the teeth for the 20th time, it's above your paygrade.
+
+Confronted with this, a lot of people ask what they are supposed to do on Lv 1-5, then. The answer is: anything. Save often, try to run from a fight when you start losing, hunt, chop wood, collect ingredients and mix potions, mine ore, craft stuff. Anything. As long as it gets you gold and/or level-ups do it! Following on from that - Training your skills and armor.
+ 
+## Damage Skills
+
+For Melee , archers, or destruction mages - you can head to Whiterun and train on the training dummies at the Jorrvaskr in Whiterun, or to any town – most have dummies. There are two methods, you can use the “activate” option, which only gives a small amount of experience. Or you can actually attack the dummies - giving faster experience at the cost of damaging your weapons. Make sure you monitor your active effects and if you are too tired to train you won’t benefit from the experience. If you get too tired - sleep. 
+
+ 
+## Magic
+ You can use the Research journal to research the spells you have equipped in your hands for “none offensive” spells e.g. conjuration’s spirit wolf. You will need a research journal in your inventory to do this. 
+
+## Armor / Block
+Running in armor will also slowly level it. for block - you can Shield bash training dummies to level it. you can also use the time-honored requiem cheat of allowing slaughterfish to nibble on your toes.
+ 
+## Camping
+Every campfire you build and tent you pitch will level these skills up. The skills menu accessible when using a campfire will allow you to build a fire quicker in harsher environments.
+ 
+## Foraging
+Using the skill will level this up. Higher levels are able to specify what to look for.
+ 
+## Crafting 
+Crafting is based on selling price, so anything crafted at a forge for low materiels, high sell price can level this.
+
+Building a campfire and using the skills menu is how you allocate perks from the camping and sunhelm mods.
+
+***
+# I’ve finished training - Now what?
+
+Firstly - and always when in a major city - check the missive boards for quests which require “easy” kills (mudcrab wolf or skeever parts are examples of such). You can also pick up quests for the easier item retrievals or dungeon cleans. Even if you’re not quite ready yet to take on the challenge or retrievals or clears you can pick them up as most don't have a time limit. 
+ 
+The next section covers combat tactics in detail, but once you have a few levels and more importantly perks under your belt you can start to pick off wildlife. A good place to start killing is in the Whiterun sewers where the first few rooms contain level 1 and 2 mudcrabs and a few skeevers - Be careful about venturing too deeply as there are a few surprises lurking. Once you're comfortable with whiterun sewers, you can venture to riften, solitude or windhelm which also have sewer systems. If you don't want to go north yet - then you can pick off the mudcrabs around the whiterun area, but this is significantly more dangerous with level 10+ sabercats/bears also in the area.
+ 
+After the wildlife has been beaten into submission, you are ready to tackle more intelligent competition in the form of the open world bandit camps. And after those, you can move into the bandit camp inside of dungeons - Helgen, Embershard mine and halted stream camp are recommended “Starter” dungeons for you to test your capabilities. 
+ 
+The final advice regarding early dungeons is that you should not attempt bleak falls barrow or any other draugr areas without decent tempered ‘silver’ weapons and perks in both of your armor and weapon at skill- level 50 at bare minimum! 
+
+***
+# Basic Combat Mechanics
+
+Killing stuff isnt as simple as wading in and slapping enemies til they fall over. In simple terms you need planning & tactics. Never underestimate the power of scouting first. The main reason for this is: if you don't, you die. And you don't even know how it happened.
+
+Stamina is one of the most important parts of combat - if you run out you can be disarmed. Stamina potions are cheap and easy to get mats for also a lifesaver - make sure you carry a supply of these - even if it's only so you can run away, for casters - Magicka potions too. Stamina/Magic Regen food is also a must. 
+
+The questions you should ask yourself - What kinds of enemies do I face? Where are they? How will they try to kill me? How can I kill them? The first two of those questions you can usually answer by opening your eyes and liberal use of the instincts skill and identify target abilities. Use your ears to locate things we cant see. Luckily for us, almost everything in Skyrim sees it as a necessity to constantly make one noise or another. For the third and fourth question, I put humanoid NPCs in categories based on what they are wielding, and what armor they are wearing. 
+
+The most important thing is to know their strengths (so you don't die) and the second most important thing is knowing their weaknesses (so they die).
+
+## Strengths
+
+Unless you invest in the respective perk (which you usually can't at low levels, due to skill requirements) arrows do nothing to heavy armor. Try it once, so you can learn from that mistake.
+
+If you stay too still for too long too close, archers will kill you. Heavy armor helps, but also makes you slower.
+
+Anything with a shield will very successfully block all your attacks, given the chance.
+
+Anything that requires two hands to wield will kill you. Even when blocked, those power attacks take a big toll. And if not blocked, you better not be there when that hammer comes down.
+
+Never underestimate the benefits of side-step-dodging - 2 handed power attacks leave the opposition vulnerable to a quick slash in the back as they fly past you.
+
+It is very hard to outrun guys in light or no armor, especially when you are wearing heavy armor. You can, for a short while, but they will catch up. Because you run slower with less stamina.
+
+Mudcrabs power attack can and does knock you down.
+
+Wolves generally hunt in numbers and will try to flank you. 
+
+## Weaknesses
+Low-quality bows break - when you hit the guy who holds them. Yes. If you manage to close in fast enough, you can knock the bow, that would have killed you a split second later, right out of that archer's hands! (you won't be able to use it afterward, though, so keep that in mind)
+
+Lightly armored bandits die so satisfyingly quickly when caught off guard. (like with an arrow, at close distance)
+
+Heavy's are slow. Seriously. When one of those tries a power attack on you, you can dodge the attack, circle around him, and hit him as hard as you can in the back (unless, of course, you are just as slow)
+
+Archers have a hard time keeping up with zig-zagging, ones with a crossbow have a long reload time, so use this wisely.
+
+For those carrying two-handed weapons, there is a long time between the strike of the power attack, and the time they can do anything again. This means free, unblocked hits for you, which means death for a lot of not so heavy bandits.
+
+Mudcrabs hunch up right before doing the power attack - if you see this it makes it easy to dodge.
+
+A single wolf will always retreat, focus your attacks rather than trying to kill all at once.
+
+Important note: Any other types of the enemy not covered above have their strengths and weaknesses covered in the “Bestiary of Skyrim”. Some require specialist weapons or spells, others take less damage from certain types of damage, or have health regeneration.  
+ 
+## Kill order and tactics
+The first thing I always think about is ranged enemies, and because of them, cover. Where are they now? Where will they go when I go behind this cover? How long can I stay behind that stone before the melees reach me and I have to move?
+
+The second thing is the armor. Or, more importantly, who wears which kind? Because lightly armored bandits are squishy. Even with no perks invested, a few slashes with a one-hander, or a few arrows at medium range, and they go down. They don't necessarily die, but surrenders are more permanent than vanilla.
+
+Another important factor is speed. If you have enough ground between you and the bandits, and you play your cards right, you can kill off the light melee faction before the heavy melee faction even gets there. You could even go so far and try to rush to the ranged guys after killing the light melees, leaving the heavy's panting in the middle. But your speed is important as well. Mostly, because speed usually costs more stamina, and power attacks do as well. And power attacks are useful.
+
+There is no shame in cheesy tactics like kiting stronger enemies to guards and letting them deal with them.
+
+Don't be afraid to run away - if the content is too hard - recruit some friends or temper/enchant your gear (or get a mage or blacksmith to do it for you) and come back later. Enemies in Wildlander stay the same level, so there is no shame in getting more levels and skills under your belt and coming back later. 
+
+There’s power in numbers and wildlander is no exception, if you find somewhere too challenging go recruit some friends!
