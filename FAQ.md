@@ -1,73 +1,72 @@
 ![image](https://user-images.githubusercontent.com/26418143/144291957-c00567fb-bc21-44e7-b36d-6e8453d277d7.png)
 
-- [What is Wildlander?](#what-is-wildlander-)
-- [How do I donate to the project?](#how-do-i-donate-to-the-project-)
+------
+- [What is Wildlander](#what-is-wildlander)
+- [How do I donate to the project](#how-do-i-donate-to-the-project)
 - [Wildlander and Antiviruses](#wildlander-and-antiviruses)
-- [Do i need to uninstall Ultsky?](#do-i-need-to-uninstall-ultsky-)
-- [What version of Special edition is needed?](#what-version-of-special-edition-is-needed-)
-- [Do i need to buy the Anniversary edition DLC?](#do-i-need-to-buy-the-anniversary-edition-dlc-)
-- [I already have legendary Edition of Skyrim, why do I need to buy Special?](#i-already-have-legendary-edition-of-skyrim--why-do-i-need-to-buy-special-)
-- [When is Ultimate Skyrim Returning?](#when-is-ultimate-skyrim-returning-)
+- [Do i need to uninstall Ultsky](#do-i-need-to-uninstall-ultsky)
+- [What version of Special edition is needed](#what-version-of-special-edition-is-needed)
+- [Do i need to buy the Anniversary edition DLC](#do-i-need-to-buy-the-anniversary-edition-dlc)
+- [I already have legendary Edition of Skyrim, why do I need to buy Special](#i-already-have-legendary-edition-of-skyrim--why-do-i-need-to-buy-special)
+- [When is Ultimate Skyrim Returning](#when-is-ultimate-skyrim-returning)
 - [How long to download without nexus Premium](#how-long-to-download-without-nexus-premium)
-- [Can I see the mod lists?](#can-i-see-the-mod-lists-)
-- [Can I see the differences to Ultimate Skyrim?](#can-i-see-the-differences-to-ultimate-skyrim-)
-- [Does this mod pack Support other languages?](#does-this-mod-pack-support-other-languages-)
-- [Does this pack support Ultrawide resolutions?](#does-this-pack-support-ultrawide-resolutions-)
+- [Can I see the mod lists](#can-i-see-the-mod-lists)
+- [Can I see the differences to Ultimate Skyrim](#can-i-see-the-differences-to-ultimate-skyrim)
+- [Does this mod pack Support other languages](#does-this-mod-pack-support-other-languages)
+- [Does this pack support Ultrawide resolutions](#does-this-pack-support-ultrawide-resolutions)
 - [How do I update to the Current Version](#how-do-i-update-to-the-current-version)
-- [Do I have to Update?](#do-i-have-to-update-)
+- [Do I have to Update](#do-i-have-to-update)
 - [How do I Uninstall](#how-do-i-uninstall)
-- [Can I remove the downloads folder?](#can-i-remove-the-downloads-folder-)
+- [Can I remove the downloads folder](#can-i-remove-the-downloads-folder)
 - [Wabbajack Installation Issues](#wabbajack-installation-issues)
-  * [Do i have to install both game and downloads to same drive?](#do-i-have-to-install-both-game-and-downloads-to-same-drive-)
-  * [How much drive space do i need?](#how-much-drive-space-do-i-need-)
-  * [How many mods?](#how-many-mods-)
-  * [Do I need to download everything if i plan on playing potato?](#do-i-need-to-download-everything-if-i-plan-on-playing-potato-)
-  * [Can I just download the Graphics only?](#can-i-just-download-the-graphics-only-)
+  * [Do i have to install both game and downloads to same drive](#do-i-have-to-install-both-game-and-downloads-to-same-drive)
+  * [How much drive space do i need](#how-much-drive-space-do-i-need)
+  * [How many mods](#how-many-mods)
+  * [Do I need to download everything if i plan on playing potato](#do-i-need-to-download-everything-if-i-plan-on-playing-potato)
+  * [Can I just download the Graphics only](#can-i-just-download-the-graphics-only)
   * [Wabbajack fails to download mods or hangs for a long time.](#wabbajack-fails-to-download-mods-or-hangs-for-a-long-time)
   * [Getting a download failed on Original Skyrim files](#getting-a-download-failed-on-original-skyrim-files)
 - [**Launcher Issues**](#--launcher-issues--)
-  * [What do the Dropdowns mean?](#what-do-the-dropdowns-mean-)
+  * [What do the Dropdowns mean](#what-do-the-dropdowns-mean)
   * [Game doesn't boot when launching SKSE / Cannot Start SKSE_Loader Error](#game-doesn-t-boot-when-launching-skse---cannot-start-skse-loader-error)
   * [Launcher locks for Skyrimse.exe and immediately unlocks (game doesn't start)](#launcher-locks-for-skyrimseexe-and-immediately-unlocks--game-doesn-t-start-)
   * [Update/Install of launcher is Hanging](#update-install-of-launcher-is-hanging)
 - [**Customization Questions**](#--customization-questions--)
-  * [I'm nosey, There are Errors in mod organizer, why is this stuff disabled?](#i-m-nosey--there-are-errors-in-mod-organizer--why-is-this-stuff-disabled-)
-  * [Mod X has been updated, can I install that?](#mod-x-has-been-updated--can-i-install-that-)
-  * [Can I remove/disable mod X?](#can-i-remove-disable-mod-x-)
-  * [Can I add additional mods?](#can-i-add-additional-mods-)
+  * [I'm nosey, There are Errors in mod organizer, why is this stuff disabled](#i-m-nosey--there-are-errors-in-mod-organizer--why-is-this-stuff-disabled)
+  * [Mod X has been updated, can I install that](#mod-x-has-been-updated--can-i-install-that)
+  * [Can I remove/disable mod X](#can-i-remove-disable-mod-x)
+  * [Can I add additional mods](#can-i-add-additional-mods)
   * [But i want CBBE/UNP nudes](#but-i-want-cbbe-unp-nudes)
 - [**Gameplay Questions**](#--gameplay-questions--)
-  * [Can I see a list of Known issues?](#can-i-see-a-list-of-known-issues-)
-  * [How can I see the keybindings?](#how-can-i-see-the-keybindings-)
+  * [Can I see a list of Known issues](#can-i-see-a-list-of-known-issues)
+  * [How can I see the keybindings](#how-can-i-see-the-keybindings)
   * [My keybindings don't work](#my-keybindings-don-t-work)
-  * [Why can't I Learn the first crafting perk?](#why-can-t-i-learn-the-first-crafting-perk-)
-  * [Why can't I run or Why is my stamina going down for no reason?](#why-can-t-i-run-or-why-is-my-stamina-going-down-for-no-reason-)
-  * [Why can't I get a blessing at a shrine?](#why-can-t-i-get-a-blessing-at-a-shrine-)
-  * [Why am I not healing?](#why-am-i-not-healing-)
+  * [Why can't I Learn the first crafting perk](#why-can-t-i-learn-the-first-crafting-perk)
+  * [Why can't I run or Why is my stamina going down for no reason](#why-can-t-i-run-or-why-is-my-stamina-going-down-for-no-reason)
+  * [Why can't I get a blessing at a shrine](#why-can-t-i-get-a-blessing-at-a-shrine)
+  * [Why am I not healing](#why-am-i-not-healing)
   * [Lights are flickering on and off](#lights-are-flickering-on-and-off)
-  * [Why is everything so expensive in shops?](#why-is-everything-so-expensive-in-shops-)
+  * [Why is everything so expensive in shops](#why-is-everything-so-expensive-in-shops)
   * [My character's animations are stuck.](#my-character-s-animations-are-stuck)
   * [Why can't I Fast Travel](#why-can-t-i-fast-travel)
   * [My game freezes during loading screens.](#my-game-freezes-during-loading-screens)
-  * [How do I change the difficulty?](#how-do-i-change-the-difficulty-)
+  * [How do I change the difficulty](#how-do-i-change-the-difficulty)
   * [I contracted Sanguinare Vampiris and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-can-t-sleep-)
-  * [Can I remove Quick restore from control?](#can-i-remove-quick-restore-from-control-)
-  * [How Do I Enable Permadeath?](#how-do-i-enable-permadeath-)
+  * [Can I remove Quick restore from control](#can-i-remove-quick-restore-from-control)
+  * [How Do I Enable Permadeath](#how-do-i-enable-permadeath)
 - [**Questing Questions**](#--questing-questions--)
-  * [How do I start the main quest?](#how-do-i-start-the-main-quest-)
-  * [Why can't I obtain the Dragonstone?](#why-can-t-i-obtain-the-dragonstone-)
+  * [How do I start the main quest](#how-do-i-start-the-main-quest)
+  * [Why can't I obtain the Dragonstone](#why-can-t-i-obtain-the-dragonstone)
   * [How do I Become Thane of Whiterun](#how-do-i-become-thane-of-whiterun)
-  * [I can't start the Thieves Guild through Brynjolf.](#i-can-t-start-the-thieves-guild-through-brynjolf)
-  * [How do I start the Dragonborn questline?](#how-do-i-start-the-dragonborn-questline-)
+  * [I can't start the Thieves Guild through Brynjolf](#i-can-t-start-the-thieves-guild-through-brynjolf)
+  * [How do I start the Dragonborn questline](#how-do-i-start-the-dragonborn-questline)
 - [**Crafting Questions**](#--crafting-questions--)
-  * [How do I craft Snowberry Extract?](#how-do-i-craft-snowberry-extract-)
-  * [How do I craft Healing Poultice?](#how-do-i-craft-healing-poultice-)
+  * [How do I craft Snowberry Extract](#how-do-i-craft-snowberry-extract)
+  * [How do I craft Healing Poultice](#how-do-i-craft-healing-poultice)
 
 
 ------
-
-------
-# What is Wildlander?
+# What is Wildlander
 
 Wildlander is the new name for "Ultimate Skyrim SE". We chose to rebrand the project to separate it from the Ultimate Skyrim list and reduce confusion.
 
@@ -79,7 +78,7 @@ This isn't to say some of these features won't return in some fashion in the nex
 You can download and install from [here](https://www.wildlandermod.com/download)
 
 ----
-# How do I donate to the project?
+# How do I donate to the project
 
 if you would like to buy your friendly neighborhood support person a drink: https://ko-fi.com/wildlanderteam
 
@@ -112,31 +111,31 @@ Several Antivirus programs are known to cause issues with the list.
 
 ----------
 
-# Do i need to uninstall Ultsky?
+# Do i need to uninstall Ultsky
 
 Not unless your short of hard drive space - Ultsky uses Oldrim, Wildlander uses new.
 
 ----------
 
-# What version of Special edition is needed?
+# What version of Special edition is needed
 
 Current version from steam installed in english - Update now if you haven't already.
 
 ----------
 
-# Do i need to buy the Anniversary edition DLC?
+# Do i need to buy the Anniversary edition DLC
 
 Nope. But if you already have it - we wont use it and its safe to install without disabling.
 
 ----------
 
-# I already have legendary Edition of Skyrim, why do I need to buy Special? 
+# I already have legendary Edition of Skyrim, why do I need to buy Special 
 
 Special edition is a completely different version of game engine (64 bit instead of 32 bit). This list requires the 64 bit game engine,  with mods which require the 64bit version of SKSE. Therefore cannot be installed on legendary edition.
 
 ----------
 
-# When is Ultimate Skyrim Returning?
+# When is Ultimate Skyrim Returning
 
 Provisional date a installer will be available exclusively from the website  at the end of march. It won't be returning to the wabbajack gallery.
 
@@ -144,12 +143,12 @@ Provisional date a installer will be available exclusively from the website  at 
 
 # How long to download without nexus Premium
 
-Reports of anywhere from 8 hours to 4 days - depending on how much attention you are paying to the Wabbajack downloader, and the speeds you are getting and if you are dowloading to a SSD or HDD 
+Reports of anywhere from 8 hours to 4 days - depending on how much attention you are paying to the Wabbajack downloader, and the speeds you are getting and if you are downloading to a SSD or HDD 
 
 ----------
 
 
-# Can I see the mod lists?
+# Can I see the mod lists
 
 > Ultra: (https://loadorderlibrary.com/lists/wildlander-ultra-profile)
 > 
@@ -163,19 +162,19 @@ Reports of anywhere from 8 hours to 4 days - depending on how much attention you
 
 ----------
 
-# Can I see the differences to Ultimate Skyrim?
+# Can I see the differences to Ultimate Skyrim
 
 Yes - Click [Here](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Ultsky)
 
 ----------
 
-# Does this mod pack Support other languages?
+# Does this mod pack Support other languages
 
 No and if you try then SKSE crashes from Mod Organizer. You will need to install English Skyrim - Special Edition to play this modpack.
 
 ----------
 
-# Does this pack support Ultrawide resolutions?
+# Does this pack support Ultrawide resolutions
 
 Unfortunately, the Wildlander is not capable of supporting Full screen Ultrawide resolutions. The end result from our testing is as below.
 
@@ -199,7 +198,7 @@ Please Note: Some updates will require a brand new game and are not save compati
 
 ----------
 
-# Do I have to Update?
+# Do I have to Update
 
 No, All updates require you to manually run wabbajack to download and install the latest mods for the new build.
 
@@ -215,7 +214,7 @@ Uninstalling the launcher requires you to use windows "Add / remove program" fun
 
 ----------
 
-# Can I remove the downloads folder?
+# Can I remove the downloads folder
 
 Yes - But if you want to install a update, or repair your install - you would need to redownload all 500+ Mods. 
 
@@ -226,32 +225,32 @@ You can however safely move your download folder to another hard drive.
 
 # Wabbajack Installation Issues
 
-## Do i have to install both game and downloads to same drive?
+## Do i have to install both game and downloads to same drive
 
 No, you can have them on seperate drives - just make sure you point your Download location to where you want the zip files it live.
 
 ----------
 
-## How much drive space do i need?
+## How much drive space do i need
 
 Around 180gb
 
 ----------
 
-## How many mods?
+## How many mods
 
 507
 
 ----------
 
-## Do I need to download everything if i plan on playing potato? 
+## Do I need to download everything if i plan on playing potato 
 
 Yes - Wabbajack wont install unless it has all mods, creating a list for potato users only is not easy to do and would require a completely separate wabbajack installer.
 
 ----------
 
 
-## Can I just download the Graphics only?
+## Can I just download the Graphics only
 
 No, again this would be a completely separate list which would need its own separate wabbajack installer.
 
@@ -274,13 +273,13 @@ If these files hang, manually download and add to your wabbajack specified downl
 
 **Skyrim realistic overhaul**
 
-https://www.moddb.com/downloads/start/116891?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 1
+https://www.moddb.com/downloads/start/116891referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 1
 
-https://www.moddb.com/downloads/start/116927?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 2
+https://www.moddb.com/downloads/start/116927referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 2
 
-https://www.moddb.com/downloads/start/116934?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 3
+https://www.moddb.com/downloads/start/116934referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 3
 
-https://www.moddb.com/downloads/start/139489?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads 1.8 Update
+https://www.moddb.com/downloads/start/139489referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads 1.8 Update
 
 **Speedtrees** 
 
@@ -292,7 +291,7 @@ https://build.wabbajack.org/authored_files use the (Slow) HTTP Direct Link
 
 **High poly head 1.4**
 
-You need to create a Vextor plexus account to download high poly head. 
+You need to create a Vector plexus account to download high poly head. 
 if you are still having difficulties downloading this  file through Wabbajack You can download the file manually https://vectorplexus.com/files/file/283-high-poly-head/
 
 **Nexus mods**
@@ -338,7 +337,7 @@ Wildlander requires Anniversary edition, If you get any of the following - updat
 ---
 # **Launcher Issues**
 
-## What do the Dropdowns mean?
+## What do the Dropdowns mean
 
 Quality Drop down
 
@@ -346,7 +345,7 @@ These are your standard Skyrim parameters. The Graphics dropdown determines the 
 
 - Ultra  - Everything on, All the bells and whistles - For "beast" PC's
 - High   - Reduced Draw distances compared to Ultra, but still the full mod package.
-- Medium - Reduced Draw distaces compared to High, but still the full mod package.
+- Medium - Reduced Draw distances compared to High, but still the full mod package.
 - Low    - No grass, no shadows, but still the full mod package.
 - Potato - Stripped down lists for PC's which were build when oldrim was first released. 
 
@@ -404,7 +403,7 @@ Uninstall the launcher from Add-remove programs, then download and manually inst
 
 # **Customization Questions**
 
-## I'm nosey, There are Errors in mod organizer, why is this stuff disabled?
+## I'm nosey, There are Errors in mod organizer, why is this stuff disabled
 
     1) It has a form 43 plugin. We know - this'll be fixed in the hotfix
     2) Reporting files in the overwrite - these are your crash logs
@@ -416,19 +415,19 @@ Finally - your should be using the launcher to play - entering mod organizer is 
 
 ---------
 
-## Mod X has been updated, can I install that?
+## Mod X has been updated, can I install that
 
 No, For stability reasons - only the versions installed by wabbajack are supported.
 
 ----------
 
-## Can I remove/disable mod X?
+## Can I remove/disable mod X
 
 Many mods have a Mod Configuration Menu (MCM) where they can be turned off. You cannot disable anything completely from Mod Organiser - this will deny you access to support.
 
 ----------
 
-## Can I add additional mods?
+## Can I add additional mods
 Currently, we are not supporting any form of modification of Wildlander. 
 
 Any modifications are done at your own risk and will deny you access to support.
@@ -444,13 +443,13 @@ Answer is still no - go straight to horny jail, do not pass go, do not collect 2
 ---
 # **Gameplay Questions**
 
-## Can I see a list of Known issues?
+## Can I see a list of Known issues
 
 Sure - Here's a [link](https://github.com/Wildlander-mod/Support/blob/master/Docs/KnownIssues.MD)
 
 ----------
 
-## How can I see the keybindings?
+## How can I see the keybindings
 
 The in-game hotkey F11 will bring up a Gamepad / keyboard layout of all key bindings. F11 again will hide it.
 
@@ -466,13 +465,13 @@ There is an appropriate guide [here](https://github.com/Wildlander-mod/Support/w
 
 ----------
 
-## Why can't I Learn the first crafting perk?
+## Why can't I Learn the first crafting perk
 
 You need a book called The Craftsman's Manual in your inventory. It can be purchased from most blacksmiths. Most of the Requiem crafting perks require their own books, some of which can be bought while others must be found in the world.
 
 ----------
 
-## Why can't I run or Why is my stamina going down for no reason?
+## Why can't I run or Why is my stamina going down for no reason
 
 Requiem applies a Stamina draining effect when you run, and when you wear armor without the first perk in the heavy/evasion armor tree. Running is the normal speed you move at if you aren't sprinting or specifically holding down the “walk” button. To combat this, make sure to buy food with a “Regenerate 1 stamina per second for X seconds” effect and keep that buff up at all times.
 
@@ -480,13 +479,13 @@ Requiem applies a Stamina draining effect when you run, and when you wear armor 
 
 ----------
 
-## Why can't I get a blessing at a shrine?
+## Why can't I get a blessing at a shrine
 
 Requiem's Gods are unforgiving of crime. Too much crime and they will no longer bless you or heal you!
 
 ----------
 
-## Why am I not healing?
+## Why am I not healing
 
 Requiem disables passive health regeneration, you will need to obtain a healing poltice or a potion to regenerate health.
 
@@ -500,7 +499,7 @@ This is caused by Skyrim's engine limitation of 4 light sources in a area. when 
 
 ----------
 
-## Why is everything so expensive in shops?
+## Why is everything so expensive in shops
 
 You're Naked - Put some clothes on ya filthy animal!
 
@@ -540,7 +539,7 @@ Can also be caused by :-
 
 ----------
 
-## How do I change the difficulty?
+## How do I change the difficulty
 
 The in-game difficulty sliders do not work with Wildlander. Please use the Change Difficulty hotkey instead. 
 
@@ -552,13 +551,13 @@ This is a 'Minor Arcana' change that prevents weak characters from acquiring Vam
 
 ----------
 
-## Can I remove Quick restore from control?
+## Can I remove Quick restore from control
 
 Yes - The keybinding for this is in Iequip. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default keybind.
 
 ----------
 
-## How Do I Enable Permadeath?
+## How Do I Enable Permadeath
 
 In short - there is no permadeath in wildlander as they are all known to cause issues. 
 
@@ -570,13 +569,13 @@ NOTE: Creating a new character without restarting skyrim is known to cause scrip
 
 # **Questing Questions**
 
-## How do I start the main quest?
+## How do I start the main quest
 
 Kill a dragon. 
 
 ----------
 
-## Why can't I obtain the Dragonstone?
+## Why can't I obtain the Dragonstone
 
 This quest is auto completed when you kill a dragon.
 
@@ -584,32 +583,32 @@ This quest is auto completed when you kill a dragon.
 
 ## How do I Become Thane of Whiterun
 
-There is a new way of becoming a Thane of Whiterun. Complete "The Blessings of Nature" quest (Danica by the Gildrergreen tree to start) and talk to Jarl Balgruuf when the Gildergreen tree is repaired\the sappling blooms (note: this requires you to complete any other quest to simulate the passing of time). He'll thank you and allow you to do the standard thaneship quest (help the people of the hold).
+There is a new way of becoming a Thane of Whiterun. Complete "The Blessings of Nature" quest (Danica by the Gildrergreen tree to start) and talk to Jarl Balgruuf when the Gildergreen tree is repaired\the sapling blooms (note: this requires you to complete any other quest to simulate the passing of time). He'll thank you and allow you to do the standard thaneship quest (help the people of the hold).
 
 Note: You can buy Breezehome before this at a much more expensive price, but unless you are thane you do not get the housecarl.
 
 ----------
 
-## I can't start the Thieves Guild through Brynjolf.
+## I can't start the Thieves Guild through Brynjolf
 
 **Thieves Guild Requirements** is included in the list, which requires a certain amount of pockets picked/items stolen.
 
 ----------
 
-## How do I start the Dragonborn questline?
+## How do I start the Dragonborn questline
 
 Dragonborn content is available after completing "A Blade in the Dark" during the Main Quest.
 
 
 # **Crafting Questions**
 
-## How do I craft Snowberry Extract?
+## How do I craft Snowberry Extract
 
 At the forge. Requires Alchemy Lore Perk.
 
 ----------
 
-## How do I craft Healing Poultice?
+## How do I craft Healing Poultice
 
 From the "Shift" craft menu.
 
