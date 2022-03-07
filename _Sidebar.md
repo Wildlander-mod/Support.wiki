@@ -1,4 +1,5 @@
 ## Getting Started
+* [FAQ](https://github.com/Wildlander-mod/Support/wiki/FAQ)
 * [Mod List Summary](https://github.com/Wildlander-mod/Support/wiki/The-Mods)
 * [The UI](https://github.com/Wildlander-mod/Support/wiki/The-UI)
 * [New Abilities](https://github.com/Wildlander-mod/Support/wiki/New-Abilities)
