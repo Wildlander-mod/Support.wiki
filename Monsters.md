@@ -2,7 +2,7 @@
 
 Monsters are creatures with various magical abilities, ranging from magical attacks to various magical resistances.
 
-#Index
+# Index
 - [Chaurus](#chaurus)
 - [Falmer](#falmer)
   * [Melee](#melee)
