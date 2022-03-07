@@ -218,6 +218,23 @@ Wild prey are usually not hostile unless attacked or if one gets to close.
 
 ## **Small Deer**
 
+*Basic Stats*
+|Stat| Value |
+|--|--|
+|Health| 200 |
+|Magicka| 0 |
+|Stamina| 265 |
+|Movement Speed| 170 |
+|Melee Damage| 5 |
+|Ranged Damage| None  |
+|Magical Damage| None  |
+|Standard AR| None |
+|Magical AR| None |
+|AP| None |
+|Health Regeneration| None  |
+| Diseased | No |
+|Can Knockdown Player| No |
+
 
 ## **Deer**
 
@@ -259,9 +276,6 @@ Wild prey are usually not hostile unless attacked or if one gets to close.
 
 ## **Small Elk**
 
-
-## **Elk**
-
 *Basic Stats*
 |Stat| Value |
 |--|--|
@@ -269,6 +283,26 @@ Wild prey are usually not hostile unless attacked or if one gets to close.
 |Magicka| 0 |
 |Stamina| 500 |
 |Movement Speed| 150 |
+|Melee Damage| 30 |
+|Ranged Damage| None  |
+|Magical Damage| None  |
+|Standard AR| None |
+|Magical AR| None |
+|AP| None |
+|Health Regeneration| None  |
+| Diseased | No |
+|Can Knockdown Player| No |
+
+
+## **Elk**
+
+*Basic Stats*
+|Stat| Value |
+|--|--|
+|Health| 375 |
+|Magicka| 0 |
+|Stamina| 500 |
+|Movement Speed| 160 |
 |Melee Damage| 30 |
 |Ranged Damage| None  |
 |Magical Damage| None  |
