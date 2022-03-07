@@ -19,6 +19,16 @@ In general, any Requiem resources you find will be applicable to Wildlander. Som
 
 To report a bug – First query with support, as it might have already been reported. They will advise you if you need to fill out a bug report form.
 
+## Important Information - When starting a new character
+
+If you have played a character, and then start a new character in the same Session. You can get various errors being thrown up by skyrim. Most commonly "Getting asked to restart for the economy" or "Honed Metal has crashed"
+
+This *isn't* a bug with the list. Skyrim does not handle you playing one character, returning to the menu and starting a second. This is because skyrim doesn't unload all of the previous games scripts and can cause severe issues with your new playthrough (hotkeys not working, broken economy, merchants with no gold, or even your character leveling up when they shouldn't be).
+
+Everytime you want to start a new character, you should be closing and reopening skyrim in its entirety.
+
+Please *DO NOT* report bugs relating to this topic as its a flaw with skyrim itself. There is nothing we can do to make this work!
+
 
 ## Thank yous
 We would like to thank Terrorforge, Skjolbir, Goldymires, Semkiry and the whole Requiem Team for the guides used to produce this Wiki.
