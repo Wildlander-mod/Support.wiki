@@ -1,0 +1,200 @@
+from https://www.reddit.com/r/skyrimrequiem/comments/1zm5li/analysis_of_requiem_mechanics_vampirism/ 
+
+Info needs Verifying!
+
+Vampires are pretty infamous if you've been playing Requiem, and god forbid you get a quest from your companion shield brothers to go slay one before they've offered you their special gift.
+
+Requiem is hard to analyze due to the scope of the mod, but I'll do my best to completely detail how vampirism and vampires are different. I think I've covered nearly everything. A lot of this stuff needs verification.
+
+## --Minor Knockdown Immunity--
+
+All vampires in Requiem are tagged with having Minor Knockdown Immunity, this immunity is found in a lot of other creatures as well. Having this immunity prevents you from being staggered by Werewolf Howling, Spell Impacts, Shield Bash Disarms, and possibly other effects.
+
+## --Vampire Feeding--
+
+### Penalty
+
+In Requiem your victims will die if they are at or below 125 health when you feed, and feeding will deal 250 damage when done the first time, and 125 damage the second time, after that it is no longer penalized however I doubt your victim will survive. I suppose this mechanics is to make feeding as a vampire punishing, since in the vanilla Skyrim game you could feed on people left and right without killing a single person.
+
+### Healing
+
+In Requiem you recover 100 HP per feeding.
+
+### Blood Potions
+
+You can use a Blood Potion to sate your blood thirst. A script runs in Requiem that will automatically fill your bottles with blood if you loot an appropriate target with bottles in your inventory, otherwise you will consume the blood instead. I need to look into this further, but there is at least a script doing that much in Requiem.
+
+## --Taboo Items (Meridia's Wrath)--
+
+    Meridia's Beacon - Simply possessing this item will reduce HP by 10,000 (Needs Confirmation)
+
+    Dawnbreaker - Same effect as Meridia's Beacon.
+
+## --Holy Areas--
+
+In Requiem some areas are deemed 'holy' and will penalize you with a visual shader that will blur your vision, and prevent your stamina from regenerating.
+
+    Temple of Talos
+
+    Temple of the Divines
+
+    Temple of Kynareth
+
+    Temple of Mara
+
+    Temple of Dibella
+
+    Stendarr's Beacon
+
+## --Searing Sun--
+
+In Requiem if you find yourself in sunlight you will cease to regenerate Health, Magicka, and Stamina while suffering penalties to each of them depending on your stage of Vampirism.
+
+## --Recovering Health--
+
+    Health Potions - The only healing potions that you can use as a vampire are Potion of Healing (Surpassing) potions. Leaving you to recover through other means.
+
+    Food - Food will no longer heal you as a vampire, I don't know if there are any exceptions.
+
+    Spells - Most healing spells will not work on a Vampire, Necromantic Empowerment (Rank I) is one such exception.
+
+    Feeding - Feeding on humanoids is one of the easier ways to heal
+
+## --Natural Weaknesses--
+
+Vampires share a weakness of Dawnguard weapons, suffering an additional 5 damage from them before damage reduction. Silver weapons deal a bonus 80 damage to vampires as well. As an added bonus, Dawnguard weapons are treated the same as silver, and that is the only way to get a mace with silver properties in Requiem. Making Dawnguard weapons arguably the best against vampires. NPC vampires take 50% reduced damage from Maces and Warhammers that are not silver, and 66% reduced damage from arrows that are not silver as well. Keep that in mind when hunting vampires.
+
+Vampires also share a weakness of fire, so it is a good idea to slay a vampire with a fire enchanted dawnbreaker mace or warhammer, or fire magic.
+
+## --Special Equipment--
+
+[The Dawnbreaker](http://elderscrolls.wikia.com/wiki/Dawnbreaker_(Skyrim) in Requiem is tagged as having the same properties as silver and thus receives the 80 damage bonus against undead, in addition to this it is enchanted to deal 50 fire damage against undead targets, and as it turns out vampires are undead. Furthermore, it has a 2% chance to deal 2500 HP in fire damage, and will make undead up to level 35 flee on contact.
+
+## --Vampire Traits--
+
+These are the benefits and detriments you get just from being a vampire, vampirism has 4 stages depending on your thirst for blood and each stage has different penalties/benefits. You also gain benefits from being well rested (sleeping in a coffin). You advance a stage every 4.8 hours (needs verification) you go without feeding, being recently fed puts you at stage 1.
+
+In Requiem, you start at Stage 4 instead of Stage 1, which means you will be weak until you feed depending on how you look at it.
+
+### Always Active Permanent Changes
+
+    Minor Knockdown Immunity
+
+    Poison Resistance increased by 100% (Not Immune)
+
+    Disease Immunity
+
+    Undead
+
+    Base Carry Weight adjusted to 150
+
+    Base Health adjusted to 50
+
+    Base Magicka adjusted to 50
+
+    Base Stamina adjusted to 50
+
+    Health fortified by 300
+
+    Stamina fortified by 300
+
+    Waterbreathing - Passive and always on
+
+    Taboo items cause detrimental effects (Meridia's Wrath)
+
+    Holy Area Penalties
+
+    Searing Sun - No Health, Stamina, or Magicka Regeneration while in sunlight
+
+    Sneaking improved as if the skill was 20 points higher
+
+    Drain Life Spell - Spell that drains x attributes and transfers it to you, varies by stage.
+
+    Vampire's Servant Spell - Aimed reanimation spell that raises a corpse up to x level for y seconds, varies by stage.
+
+### Stage 1
+
+    Searing Sun - Health, Stamina, and Magicka reduced by 100
+
+    Drain Life will drain 40 Health, 30 Stamina, and 30 Magicka per second
+
+    Vampire's Servant Power will last 10 minutes and reanimate a corpse up to level 50
+
+    [Vampire Strength] - Unarmed damage increased by 25
+
+    [Vampire Strength] - Health increased by 100 between 5PM-7AM or in areas where you would not take Sun Damage.
+
+    Illusion magic is 25% stronger
+
+    All movement is completely silent
+
+    75% Fire Weakness
+
+    95% Frost Resistance
+
+    100 Damage per second to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+
+### Stage 2
+
+    Searing Sun - Health, Stamina, and Magicka reduced by 200
+
+    Drain Life will drain 30 Health, 25 Stamina, and 25 Magicka per second
+
+    Vampire's Servant Power will last 8 minutes and reanimate a corpse up to level 40
+
+    [Vampire Strength] - Unarmed damage increased by 20
+
+    [Vampire Strength] - Health increased by 50 between 5PM-7AM or in areas where you would not take Sun Damage.
+
+    85% Fire Weakness
+
+    85% Frost Resistance
+
+    200 Damage per second to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+
+### Stage 3
+
+    Searing Sun - Health, Stamina, and Magicka reduced by 300
+
+    Drain Life will drain 20 Health, 15 Stamina, and 15 Magicka per second
+
+    Vampire's Servant Power will last 6 minutes and reanimate a corpse up to level 30
+
+    [Vampire Strength] - Unarmed damage increased by 15
+
+    [Vampire Strength] - Health increased by 25 between 5PM-7AM or in areas where you would not take Sun Damage.
+
+    100% Fire Weakness
+
+    75% Frost Resistance
+
+    300 Damage per second to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+
+### Stage 4
+
+    Searing Sun - Health, Stamina, and Magicka reduced by 400
+
+    Drain Life will drain 10 Health, 5 Stamina, and 5 Magicka per second
+
+    Vampire's Servant Power will last 3 minutes and reanimate a corpse up to level 20
+
+    Vampire's Seduction Power - Calms and Charms almost any target, which allows you to feed freely on them.
+
+    Health, Stamina, and Magicka no longer regenerate
+
+    Hated by NPCs and attacked on site
+
+    Vampiric Invisibility - Once a day ability to become invisible and gain Night Vision for 300 seconds.
+
+    150% Fire Weakness
+
+    50% Frost Resistance
+
+    400 Damage per second to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+
+### Well Rested (Slept in a coffin)
+
+    10% Magic Resistance for 12 hours.
+
+    Skill gain increased by 15% for 12 hours.
+
