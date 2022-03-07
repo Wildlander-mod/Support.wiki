@@ -5,49 +5,50 @@ Before we shall delve in details, let it be noted that almost any animal (with t
 
 # Index
 - [Domesticated animals](#domesticated-animals)
-  * [**Chicken**](#--chicken--)
-  * [**Dog**](#--dog--)
-  * [**Cow**](#--cow--)
-  * [**Goat**](#--goat--)
-  * [**Horse**](#--horse--)
-  * [**Husky**](#--husky--)
+  * [**Chicken**](#chicken)
+  * [**Dog**](#dog)
+  * [**Cow**](#cow)
+  * [**Goat**](#goat)
+  * [**Horse**](#horse)
+  * [**Husky**](#husky)
 - [Wild prey](#wild-prey)
-  * [**Ash Hopper**](#--ash-hopper--)
-  * [**Small Deer**](#--small-deer--)
-  * [**Deer**](#--deer--)
-  * [**Vale Deer**](#--vale-deer--)
-  * [**Small Elk**](#--small-elk--)
-  * [**Elk**](#--elk--)
-  * [**Wild Goat**](#--wild-goat--)
-  * [**Rabbit**](#--rabbit--)
-  * [**Mammoth**](#--mammoth--)
-  * [**Bristleback**](#--bristleback--)
+  * [**Ash Hopper**](#ash-hopper)
+  * [**Small Deer**](#small-deer)
+  * [**Deer**](#deer)
+  * [**Vale Deer**](#vale-deer)
+  * [**Small Elk**](#small-elk)
+  * [**Elk**](#elk)
+  * [**Wild Goat**](#wild-goat)
+  * [**Rabbit**](#rabbit)
+  * [**Mammoth**](#mammoth)
+  * [**Bristleback**](#bristleback)
 - [Predators](#predators)
   * [Skeevers](#skeevers)
   * [Horkers](#horkers)
-    + [**Horker Youngling**](#--horker-youngling--)
-    + [**Horker**](#--horker--)
+    + [**Horker Youngling**](#horker-youngling)
+    + [**Horker**](#horker)
   * [Wolves](#wolves)
-    + [**Wolf**](#--wolf--)
-    + [**Ice Wolf**](#--ice-wolf--)
-    + [**Pit Wolf**](#--pit-wolf--)
+    + [**Wolf**](#wolf)
+    + [**Ice Wolf**](#ice-wolf)
+    + [**Pit Wolf**](#pit-wolf)
   * [Mudcrabs](#mudcrabs)
-    + [**Small**](#--small--)
-    + [**Large**](#--large--)
-    + [**Giant**](#--giant--)
+    + [**Small**](#small)
+    + [**Large**](#large)
+    + [**Giant**](#giant)
   * [Bears](#bears)
-    + [**Shared**](#--shared--)
-    + [**Standard**](#--standard--)
-    + [**Cave**](#--cave--)
-    + [**Snow**](#--snow--)
+    + [**Shared**](#shared)
+    + [**Standard**](#standard)
+    + [**Cave**](#cave)
+    + [**Snow**](#snow)
   * [Cats](#cats)
-    + [**Standard**](#--standard---1)
-    + [**Snow**](#--snow---1)
-    + [**Vale**](#--vale--)
+    + [**Standard**](#standard-1)
+    + [**Snow**](#snow-1)
+    + [**Vale**](#vale)
   * [SlaughterFish](#slaughterfish)
-    + [**Standard**](#--Standard--)
-    + [**Huge**](#--huge--)
-    + [**Giant**](#--giant--)
+    + [**Standard**](#standard-2)
+    + [**Huge**](#huge)
+    + [**Giant**](#giant)
+
 
 
 # Domesticated animals
@@ -850,10 +851,9 @@ The snow ones like jumpscares - you have been warned.
 |Ranged (Bows & Crossbows)  | 3 |
 
 ## SlaughterFish
+As they can be found in many provinces, Slaughterfish are also a common sight in Skyrim's waters. Their teeth are as sharp as they are anywhere else, though, and can tear flesh from bone effortlessly. It's highly advised not to venture too far into these waters - if it's necessary, they should be lured to a good position and then be dispatched with arrows. The best option is, however, to blast them to smitherines with a fireball or something similar, as these creatures generally die rather quickly. A rather rare form of this specimen, the giant slaughterfish, has been reported to be seen from time to time in the lands of Skyrim, though they generally can only be found in the oceans. These monstrosities are a whole other form of challenge, as they can even destroy entire ships with their gigantic jaws. Those who are unfortunate enough to face such things most likely are about to be swallowed whole.
 
 ### **Standard**
-
-As they can be found in many provinces, Slaughterfish are also a common sight in Skyrim's waters. Their teeth are as sharp as they are anywhere else, though, and can tear flesh from bone effortlessly. It's highly advised not to venture too far into these waters - if it's necessary, they should be lured to a good position and then be dispatched with arrows. The best option is, however, to blast them to smitherines with a fireball or something similar, as these creatures generally die rather quickly. A rather rare form of this specimen, the giant slaughterfish, has been reported to be seen from time to time in the lands of Skyrim, though they generally can only be found in the oceans. These monstrosities are a whole other form of challenge, as they can even destroy entire ships with their gigantic jaws. Those who are unfortunate enough to face such things most likely are about to be swallowed whole.
 
 *Basic Stats*
 |Stat| Value |
