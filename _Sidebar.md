@@ -19,6 +19,10 @@
 * [Essential Travel Gear](https://github.com/Wildlander-mod/Support/wiki/Essential-adventuring-and-travel-gear)
 
 ## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
+
+## Followers
+  * Available Followers
+  * Follower Live Package
  
 ## How Do i?????
   * [How Do I tweak the difficulty??](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-tweak-the-difficulty)
