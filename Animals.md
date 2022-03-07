@@ -32,9 +32,9 @@ Before we shall delve in details, let it be noted that almost any animal (with t
     + [**Ice Wolf**](#--ice-wolf--)
     + [**Pit Wolf**](#--pit-wolf--)
   * [Mudcrabs](#mudcrabs)
-    + [**Mudcrab Small**](#--mudcrab-small--)
-    + [**Mudcrab Large**](#--mudcrab-large--)
-    + [**Mudcrab Giant**](#--mudcrab-giant--)
+    + [**Small**](#--small--)
+    + [**Large**](#--large--)
+    + [**Giant**](#--giant--)
   * [Bears](#bears)
     + [**Shared**](#--shared--)
     + [**Standard**](#--standard--)
@@ -45,12 +45,9 @@ Before we shall delve in details, let it be noted that almost any animal (with t
     + [**Snow**](#--snow---1)
     + [**Vale**](#--vale--)
   * [SlaughterFish](#slaughterfish)
-    + [**Slaughterfish**](#--slaughterfish--)
-    + [**Huge Slaughterfish**](#--huge-slaughterfish--)
-    + [**Giant Slaughterfish**](#--giant-slaughterfish--)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
+    + [**Standard**](#--Standard--)
+    + [**Huge**](#--huge--)
+    + [**Giant**](#--giant--)
 
 
 # Domesticated animals
@@ -410,8 +407,6 @@ Mammoths are found a plenty on the plains of Skyrim, either roaming the land wil
 |Can Knockdown Player| No |
 
 # Predators
-
-
 ## Skeevers
 
 Looking somewhat like the giant rats that dwell in Cyrodiil, Morrowind, Highrock and other provinces, Skeevers are the representation of these creatures in the land of Skyrim. They are rather small and a little skittish and will only prove to be a nuisance for anyone who can (and does) carry a weapon of any sort. 
@@ -584,7 +579,7 @@ Just before they leap, dodge to the side. Its tricky at first but with practice 
 
 As in many other provinces, mudcrabs can also be found in Skyrim, though their appearance differs from those that dwell in the lands of Cyrodiil and Morrowind, as their carapaces tend to be blue-grey and lack the common green-brown tone. Depending on their age, Skyrim's mudcrabs can be found in many sizes, from very small to very large, though they rarely become any bigger. Although there are claims of at least one mudcrab being as tall as a house in Skyrim's northern coast regions, these most likely are fairytales. Their size determines their overall strength in combat - the bigger they are, the harder they are to kill and the harder they hit. When facing them, magical damage is the best way to deal with them, as their very hard carapaces provide an exceptional amount of protection that will withstand most common weapons. If magic is not available, a skilled warrior might also try a mace or some other form of blunt weapon, as the sheer force of such blows can damage the internal organs of these creatures, rendering their protection practically useless.
 
-### **Mudcrab Small**
+### **Small**
 
 *Basic Stats*
 |Stat| Value |
@@ -611,7 +606,7 @@ As in many other provinces, mudcrabs can also be found in Skyrim, though their a
 
 
 ---
-### **Mudcrab Large**
+### **Large**
 
 *Basic Stats*
 |Stat| Value |
@@ -642,7 +637,7 @@ As in many other provinces, mudcrabs can also be found in Skyrim, though their a
 |Ranged (Bows & Crossbows)  | 3 |
 
 ---
-### **Mudcrab Giant**
+### **Giant**
 
 *Basic Stats*
 |Stat| Value |
@@ -856,7 +851,7 @@ The snow ones like jumpscares - you have been warned.
 
 ## SlaughterFish
 
-### **Slaughterfish**
+### **Standard**
 
 As they can be found in many provinces, Slaughterfish are also a common sight in Skyrim's waters. Their teeth are as sharp as they are anywhere else, though, and can tear flesh from bone effortlessly. It's highly advised not to venture too far into these waters - if it's necessary, they should be lured to a good position and then be dispatched with arrows. The best option is, however, to blast them to smitherines with a fireball or something similar, as these creatures generally die rather quickly. A rather rare form of this specimen, the giant slaughterfish, has been reported to be seen from time to time in the lands of Skyrim, though they generally can only be found in the oceans. These monstrosities are a whole other form of challenge, as they can even destroy entire ships with their gigantic jaws. Those who are unfortunate enough to face such things most likely are about to be swallowed whole.
 
@@ -877,7 +872,7 @@ As they can be found in many provinces, Slaughterfish are also a common sight in
 | Diseased | no |
 |Can Knockdown Player| no |
 
-### **Huge Slaughterfish**
+### **Huge**
 
 
 *Basic Stats*
@@ -909,7 +904,7 @@ As they can be found in many provinces, Slaughterfish are also a common sight in
 |--|--|
 |Poison  | 60% | 
 
-### **Giant Slaughterfish**
+### **Giant**
 
 *Basic Stats*
 |Stat| Value |
