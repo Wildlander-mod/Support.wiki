@@ -112,7 +112,7 @@ Any aditional perks that the Enemy may have which affects gameplay.
         Ash Hopper • Bear • Bristleback • Chicken • Cow • Deer • Dog • Elk • Fox • Goat • Husky •  Horker • Horse 
         • Mammoth • Mudcrab  Rabbit • Sabre Cat • Skeever • Slaughterfish • Wolf
 
-[Monsters](https://github.com/Wildlander-mod/Support/blob/master/Docs/EnemyMonsters.md) – Monsters are creatures with various magical abilities, ranging from magical attacks to various magical resistances.
+[Monsters](https://github.com/Wildlander-mod/Support/wiki/Monsters) – Monsters are creatures with various magical abilities, ranging from magical attacks to various magical resistances.
 
              Chaurus • Falmer •  Frostbite Spider • Giant • Hagraven • Ice Wraith 
              • Magic Anomaly • Netch • Riekling • Spiders • Spriggan • Troll • Werewolf • WereBear • Wisp • Wispmother
