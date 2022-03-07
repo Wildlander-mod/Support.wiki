@@ -117,25 +117,25 @@ Any aditional perks that the Enemy may have which affects gameplay.
              Chaurus • Falmer •  Frostbite Spider • Giant • Hagraven • Ice Wraith 
              • Magic Anomaly • Netch • Riekling • Spiders • Spriggan • Troll • Werewolf • WereBear • Wisp • Wispmother
         
-[Automations](https://github.com/Wildlander-mod/Support/blob/master/Docs/EnemyAutomations.md) – Dwarven Automatons are ancient, robot-like machines encountered in Dwarven Ruins.
+[Automations](https://github.com/Wildlander-mod/Support/wiki/Automations) – Dwarven Automatons are ancient, robot-like machines encountered in Dwarven Ruins.
 
             Dwarven Ballista • Dwarven Centurion • Dwarven Sphere • Dwarven Spider • Enchanted Sphere •  Forgemaster
             
-[Daedra](https://github.com/Wildlander-mod/Support/blob/master/Docs/EnemyDaedra.md) – Daedra are creatures from the planes of Oblivion.
+[Daedra](https://github.com/Wildlander-mod/Support/wiki/Daedra) – Daedra are creatures from the planes of Oblivion.
               
             Ash Guardian • Flame Atronach • Frost Atronach • Lurker • Seeker • Storm Atronach • The Slighted • Dremora
             
-[Dragons](https://github.com/Wildlander-mod/Support/blob/master/Docs/EnemyDragons.MD) – Dragons (drah-gkon and dov-rha to the ancient Nords, or dov in their native language) are large flying reptilian creatures that are encountered in Skyrim. .
+[Dragons](https://github.com/Wildlander-mod/Support/wiki/Dragons) – Dragons (drah-gkon and dov-rha to the ancient Nords, or dov in their native language) are large flying reptilian creatures that are encountered in Skyrim. .
               
             Fire • Fire Spectral Dragon •  Ice • Poison • Skeletal • Serpantine • Durnehviir • Paarthurnax 
             • Vulthuryol  • Krosulhah • Naaslaarum • Sahrotaar • Voslaarum         
             
-[Undead](https://github.com/Wildlander-mod/Support/blob/master/Docs/EnemyUndead.md) – Undead creatures consist of spirits, reanimated skeletons, and reanimated corpses. 
+[Undead](https://github.com/Wildlander-mod/Support/wiki/Undead) – Undead creatures consist of spirits, reanimated skeletons, and reanimated corpses. 
               
             Ash Spawn • Dragon Priest • Draugr • Gargoyles • Ghost • Shades • Skeleton • Vampires       
             
-[Unique and Named creature](https://github.com/Wildlander-mod/Support/blob/master/Docs/EnemyUnique.md) – The various Named Unique Enemies found in Requiems world
+[Unique and Named creature](https://github.com/Wildlander-mod/Support/wiki/UniqueCreatures) – The various Named Unique Enemies found in Requiems world
   
-[Bosses](https://github.com/Wildlander-mod/Support/blob/master/Docs/EnemyBosses.md) – The Bosses
+[Bosses](https://github.com/Wildlander-mod/Support/wiki/Bosses.md) – The Bosses
 
             Ancano  • Aldiun • Ebony Warrior • Champion of Boethiah • Harkon • Malkorian • Miraak • Old Orc • Potema • The Reaper 
