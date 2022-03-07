@@ -35,8 +35,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 200 |
 |**Cast type**  | Concentration |
@@ -48,8 +46,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  | Health, Aimed, Siphoning|
 |**Level**  | Novice |
 |**Base cost** | 40 |
 |**Cast type**  | Concentration |
@@ -74,8 +70,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 ### Absorb Magicka
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 100 |
 |**Cast type**  | Concentration |
@@ -87,8 +81,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 80 |
 |**Cast type**  | Concentration |
@@ -113,8 +105,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Reseach, Starting Spell, Hand Placed Spellbook - Fort Snowhawk |
-|**Archtypes**  | Magical Constructs, Light  |
 |**Level**  | Novice |
 |**Base cost** | 150 |
 |**Cast type**  | Fire and Forget |
@@ -141,8 +131,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research, Hand Placed Spellbook - Apocrypha |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 75 |
 |**Cast type**  | Concentration |
@@ -168,8 +156,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  | Self Targeting, Cloaking, Telekinesis |
 |**Level**  | Apperntice |
 |**Base cost** | 150 |
 |**Cast type**  | Fire and Forget |
@@ -193,8 +179,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 300 |
 |**Cast type**  | Fire And Forget |
@@ -217,8 +201,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1200 |
 |**Cast type**  | Fire and Forget |
@@ -244,8 +226,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Apprentice  |
 |**Base cost** | 150 |
 |**Cast type**  | Fire and Forget |
@@ -272,8 +252,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 200 |
 |**Cast type**  | Fire and Forget |
@@ -300,8 +278,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** |  200 |
 |**Cast type**  | Fire and Forget |
@@ -328,8 +304,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1000 |
 |**Cast type**  | Fire and Forget |
@@ -354,8 +328,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 200 |
 |**Cast type**  | Fire and Forget |
@@ -382,8 +354,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 600 |
 |**Cast type**  | Fire and Forget |
@@ -408,8 +378,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 500 |
 |**Cast type**  | Fire and Forget |
@@ -431,8 +399,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  |Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 500 |
 |**Cast type**  | Concentration |
@@ -443,8 +409,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research, Handplaced in Redwater den and BenKongirike Great hall  |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 170 |
 |**Cast type**  |Concentration  |
@@ -455,8 +419,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 500 |
 |**Cast type**  | Fire and Forget |
@@ -469,8 +431,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  |Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1200 |
 |**Cast type**  | Fire and Forget |
@@ -482,8 +442,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  |Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1200 |
 |**Cast type**  | Fire and Forget |
@@ -495,8 +453,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1000 |
 |**Cast type**  | Fire and Forget |
@@ -507,8 +463,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 250 |
 |**Cast type**  | Fire and Forget |
@@ -521,8 +475,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 300 |
 |**Cast type**  | Fire and Forget |
@@ -535,8 +487,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 ### Transmute Water
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 222 |
 |**Cast type**  | Fire and Forget |
