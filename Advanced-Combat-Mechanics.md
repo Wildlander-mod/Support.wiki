@@ -107,7 +107,7 @@ Any aditional perks that the Enemy may have which affects gameplay.
 
 ### The Guides 
 
-[Animals](https://github.com/Wildlander-mod/Support/blob/master/Docs/EnemyAnimals.md) – Animals comprise various mundane creatures that have no magical or weapon-wielding abilities.
+[Animals](https://github.com/Wildlander-mod/Support/wiki/Animals) – Animals comprise various mundane creatures that have no magical or weapon-wielding abilities.
 
         Ash Hopper • Bear • Bristleback • Chicken • Cow • Deer • Dog • Elk • Fox • Goat • Husky •  Horker • Horse 
         • Mammoth • Mudcrab  Rabbit • Sabre Cat • Skeever • Slaughterfish • Wolf
