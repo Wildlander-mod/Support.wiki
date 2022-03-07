@@ -58,8 +58,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  | Aimed, Health |
 |**Level**  | Adept |
 |**Base cost** | 80 |
 |**Cast type**  | Concentration |
@@ -92,8 +90,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Hand Placed Spellbook - Dwemer Ruins (Mzark, Dwarven Storehouse, Silent Ruin, Raldbthar) |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 150 |
 |**Cast type**  | Fire and Forget |
@@ -116,8 +112,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 250 |
 |**Cast type**  | Fire and Forget |
