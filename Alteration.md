@@ -109,7 +109,7 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Base cost** | 150 |
 |**Cast type**  | Fire and Forget |
 |**Effect**| Creates a hovering light, recast to dispel before timeout (uses magicka). |
-|**Duartion**| 300s|
+|**Duration**| 300s|
 |**Learnable By Players?** | Yes |
 
 ### Detect Aura
@@ -142,8 +142,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research, Quest Reward |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 50 |
 |**Cast type**  | Concentration |
@@ -167,8 +165,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Halted Stream Camp - Spell Book, Vendor |
-|**Archtypes**  | Aimed, Telekinesis, Metal  |
 |**Level**  | Apprentice |
 |**Base cost** | 150 |
 |**Cast type**  | Fire and Forget |
@@ -189,8 +185,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Hand Placed Spellbook - Haldir Cairn, Mouldering ruin   |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 600 |
 |**Cast type**  | Fire and Forget |
@@ -212,14 +206,12 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research, Starting |
-|**Archtypes**  | Armor, Magical Force |
 |**Level**  | Novice |
 |**Base cost** | 100 |
 |**Cast type**  | Fire and Forget |
 |**Effect**| Improves the caster's armor rating. |
 |**Magnitude**| 20|
-|**Duartion **| 60s|
+|**Duration**| 60s|
 |**Learnable By Players?** | Yes |
 
 ### Mage Armor on Self II
@@ -238,8 +230,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Adept |
 |**Base cost** | 200 |
 |**Cast type**  |  Fire and Forget|
@@ -264,12 +254,10 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  |Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1000 |
 |**Cast type**  | Fire and Forget |
-|**Effect**| The caster creates an almost unpenetrable force field that negates nearly all physical damage taken for < dur > seconds. |
+|**Effect**| The caster creates an almost impenetrable force field that negates nearly all physical damage taken for < dur > seconds. |
 |**Duration**| 7s |
 |**Learnable By Players?** | Yes |
 
@@ -290,8 +278,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Expert |
 |**Base cost** | 200 |
 |**Cast type**  | Fire and Forget |
@@ -315,8 +301,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell Research |
-|**Archtypes**  |  |
 |**Level**  | Apprentice |
 |**Base cost** | 175 |
 |**Cast type**  | Fire and Forget |
@@ -340,8 +324,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 937 |
 |**Cast type**  |Fire and Forget  |
@@ -365,8 +347,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 
 | Type | Value  |
 |--|--|
-|**Source**  |Vendor, Spell research |
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1000 |
 |**Cast type**  | Concentration |
@@ -387,8 +367,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 ### Telekinetic Execution
 | Type | Value  |
 |--|--|
-|**Source**  | Vendor, Spell research|
-|**Archtypes**  |  |
 |**Level**  | Master |
 |**Base cost** | 1600 |
 |**Cast type**  |Fire and Forget  |
@@ -482,7 +460,6 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Magnitude**| 20 |
 |**Duration**| 40s|
 |**Learnable By Players?** | Yes |
-|**Immunities**||
 
 ### Transmute Water
 | Type | Value  |
