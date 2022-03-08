@@ -141,9 +141,9 @@ Bosses – The Bosses
 * [Aldiun](https://github.com/Wildlander-mod/Support/wiki/Aldiun) 
 * [Champion of Boethiah](https://github.com/Wildlander-mod/Support/wiki/Champion-of-Boethiah) 
 * [Ebony Warrior](https://github.com/Wildlander-mod/Support/wiki/Ebony-Warrior)
-* Lord Harkon
+* [Lord Harkon](https://github.com/Wildlander-mod/Support/wiki/Lord-Harkon) 
 * [Malkorian](https://github.com/Wildlander-mod/Support/wiki/Malkoran)
 * [Miraak](https://github.com/Wildlander-mod/Support/wiki/Miraak)
-* Old Orc 
-* Potema 
+* [Old Orc](https://github.com/Wildlander-mod/Support/wiki/Old-Orc)
+* [Potema](https://github.com/Wildlander-mod/Support/wiki/Potema) 
 * [The Reaper](https://github.com/Wildlander-mod/Support/wiki/The-Reaper)
