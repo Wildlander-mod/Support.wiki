@@ -1,4 +1,4 @@
-[Back](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
+[Back](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#about-these-guides)
 
 # Shouts
 
@@ -473,4 +473,4 @@ Identical to Labyrinthian Undead dragon - Except
 * Fire ball
 
 
-[Back](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
+[Back](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#about-these-guides)
