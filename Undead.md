@@ -1,6 +1,6 @@
 [Back](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
 
-#Index
+# Index
 - [Ash Spawn](#ash-spawn)
   * [Shared](#shared)
   * [1 hander](#1-hander)
