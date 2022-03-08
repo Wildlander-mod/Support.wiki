@@ -47,3 +47,51 @@ Master Destruction (100 Destruction required) - You've acquired one Destruction 
 ## Rune Branch
 
 Rune Mastery (50 Destruction required, must have Apprentice Destruction and Fire, Frost, and Lightning runes) - You can cast more powerful Runes at longer distances, and you can maintain three Runes at the same time.
+
+# --Spells--
+
+### Arcane Missile
+
+| Type | Value  |
+|--|--|
+|**Level**  | Adept |
+|**Base cost** | 40 |
+|**Cast type**  | Fire and Forget |
+|**Effect**|  |
+|**Magnitude**| 10 |
+|**Learnable By Players?** | Yes |
+
+### Arcane Volley
+
+| Type | Value  |
+|--|--|
+|**Level**  | Master |
+|**Base cost** | 200 |
+|**Cast type**  | Concentration |
+|**Effect**|  |
+|**Magnitude**| 150 |
+|**Learnable By Players?** | Yes |
+
+### Arcane Vortex
+
+| Type | Value  |
+|--|--|
+|**Level**  | Master |
+|**Base cost** | 1200 |
+|**Cast type**  | Concentration |
+|**Effect**|  |
+|**Magnitude**| 300 |
+|**Learnable By Players?** | Yes |
+
+### Chain Lightning
+
+| Type | Value  |
+|--|--|
+|**Level**  | Adept |
+|**Base cost** | 156 |
+|**Cast type**  | Fire and Forget |
+|**Effect**|  |
+|**Magnitude**| 40 |
+|**Learnable By Players?** | Yes |
+
+
