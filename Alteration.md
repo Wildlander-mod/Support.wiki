@@ -291,6 +291,42 @@ Master Alteration (100 Alteration required)  -  Your knowledge of Alteration has
 |**Duration**|4s|
 |**Learnable By Players?** | Yes |
 
+### Mage Coat I
+
+| Type | Value  |
+|--|--|
+|**Level**  | Apprentice |
+|**Base cost** | 188 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| Improves the caster's exposure protection rating. |
+|**Magnitude**| 10 |
+|**Duration**|150s|
+|**Learnable By Players?** | Yes |
+
+### Mage Coat II
+
+| Type | Value  |
+|--|--|
+|**Level**  | Adept |
+|**Base cost** | 241|
+|**Cast type**  | Fire and Forget |
+|**Effect**| Improves the caster's exposure protection rating. |
+|**Magnitude**| 20 |
+|**Duration**|150s|
+|**Learnable By Players?** | Yes |
+
+### Mage Coat III
+
+| Type | Value  |
+|--|--|
+|**Level**  | Expert |
+|**Base cost** | 318 |
+|**Cast type**  | Fire and Forget |
+|**Effect**| Improves the caster's exposure protection rating. |
+|**Magnitude**| 30 |
+|**Duration**|150s|
+|**Learnable By Players?** | Yes |
+
 ### Magelight
 
 | Type | Value  |
