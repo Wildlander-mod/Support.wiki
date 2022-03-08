@@ -53,7 +53,7 @@
 * Block
 * Conjuration
 * Destruction
-* Enchanting
+* [Enchanting](https://github.com/Wildlander-mod/Support/wiki/Enchanting)
 * Heavy Armor
 * Illusion
 * Light Armor
