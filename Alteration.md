@@ -142,7 +142,7 @@ Master Alteration (100 Alteration required)  -  You've acquired one Alteration s
 |**Base cost** | 50 |
 |**Cast type**  | Concentration |
 |**Effect**| The caster detects all nearby living beings and can sense them even through walls. |
-|**Area **| Interior: 100, Area Exterior: 200 |
+|**Area**| Interior: 100, Area Exterior: 200 |
 |**Learnable By Players?** | Yes |
 |**Immunities**||
 
