@@ -1,4 +1,3 @@
-# Ancano
 *Basic Stats*
 |Stat| Value |
 |--|--|
