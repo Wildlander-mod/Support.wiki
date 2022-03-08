@@ -52,7 +52,7 @@
 * [Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
 * Block
 * Conjuration
-* Destruction
+* [Destruction](https://github.com/Wildlander-mod/Support/wiki/Destruction)
 * [Enchanting](https://github.com/Wildlander-mod/Support/wiki/Enchanting)
 * Heavy Armor
 * Illusion
