@@ -68,6 +68,9 @@
 
 ## Special Perk Trees
 * [Vampire Lord](https://github.com/Wildlander-mod/Support/wiki/Vampire-Lord)
+
+## Mod Deep Dives
+* Properties without pestering
    
 ## Other Resources
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
