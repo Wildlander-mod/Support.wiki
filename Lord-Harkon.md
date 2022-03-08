@@ -18,7 +18,7 @@
 |Standard AR| 255 |
 |Magical AR| Unknown |
 |AP| None |
-|Health Regeneration| yes 1/s formally, can also cast Mistform - he becomes invulnerable, but unable to attack, while health, magicka and Stamina regenerate quickly. |
+|Health Regeneration| yes 1/s |
 | Diseased | Yes - Sanguine Vampiris  |
 |Can Knockdown Player| |
 
