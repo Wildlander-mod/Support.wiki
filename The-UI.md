@@ -55,13 +55,13 @@ Left Side – If using bow Contains Ammo currently equipped, count of arrows in 
 
 ## SkyUI Icons
 
-###Inventory Screen
+### Inventory Screen
 
 ![image](https://user-images.githubusercontent.com/26418143/156928413-eca34ea5-a288-4b9e-90e0-3f1d738f5b38.png)
 
-Blue Eye - Enchanted, Enchantment is teachable
+![image](https://user-images.githubusercontent.com/26418143/157344141-ebdcc425-5601-48a6-bbb2-f47d5381c2f9.png) Blue Eye - Enchanted, Enchantment is teachable
 
-Red eye - Enchanted,, Player cannot learn the enchant
+![image](https://user-images.githubusercontent.com/26418143/157344074-8c42d2a3-8214-403b-9bed-cdf82c0d581e.png) Red eye - Enchanted, Player cannot learn the enchant
 
 ### Active Effects
 
