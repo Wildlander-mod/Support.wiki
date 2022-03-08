@@ -19,59 +19,74 @@
 **Akatosh**
 
 > Reduce Shout Cooldown by 10% (note that shout cooldown is 150% at base).
-> After completing Dragonslayer quest, increases magicka, health and stamina by 100
+
+> After completing Dragonslayer quest, increases magicka, health and stamina by 100.
 
 **Arkay**
 
-> Increases health by 25
-> If you've read 75 or more books, increases magicka regeneration by 75%
-> If you've killed 250 or more undead, increases health by 75
+> Increases health by 25.
+
+> If you've read 75 or more books, increases magicka regeneration by 75%.
+
+> If you've killed 250 or more undead, increases health by 75.
 
 **Dibella**
 
-> Fortify persuasion (dialogue speech checks) +10
-> If you have Agent of Dibella, you haggle 15% better
+> Fortify persuasion (dialogue speech checks) +10.
+
+> If you have Agent of Dibella, you haggle 15% better.
 
 **Julianos**
 
-> Increases magicka by 25
-> If your base magicka equals 400 or more, increases magicka by additional 50
-> If you've read 100 books, increases magicka by additional 25
+> Increases magicka by 25.
+
+> If your base magicka equals 400 or more, increases magicka by additional 50.
+
+> If you've read 100 books, increases magicka by additional 25.
 
 **Kynareth**
 
-> If you've not used the stolen Eldergleam Sap to repair the Gildergreen, increases stamina by 25
-> If you bring the sapling to grow into a new Gildergreen for Danica Pure-Spring, increases stamina by additional 75
+> If you've not used the stolen Eldergleam Sap to repair the Gildergreen, increases stamina by 25.
+
+> If you bring the sapling to grow into a new Gildergreen for Danica Pure-Spring, increases stamina by additional 75.
+
 > Note: Cure Disease also requires you not to repair the Gildergreen.
 
 **Mara**
 
-> Restoration spells are 10% stronger
-> If you are Agent of Mara or destroyed the Skull of Corruption, increases health by 50
+> Restoration spells are 10% stronger.
+
+> If you are Agent of Mara or destroyed the Skull of Corruption, increases health by 50.
 
 **Stendarr**
 
-> If you're not a Werewolf, Vampire, and if your Conjuration is below 31 (not equal or less than, only less than), increases protection from drain effects by 10%
-> If you've killed 50 or more Daedra, increases health by 50
+> If you're not a Werewolf, Vampire, and if your Conjuration is below 31 (not equal or less than, only less than), increases protection from drain effects by 10%.
+
+> If you've killed 50 or more Daedra, increases health by 50.
+
 > Note: Cure Disease also has the same requirement.
 
 **Talos**
 
 > If you haven't killed Paarthurnax (It's coded as 'less than' killing him, so finishing it with a choice mod will probably also count as killing him either way) and haven't taken Ogmund's Amulent and returned it to Ondolemar (Search and Seizure must not be completed), you gain 5 Armor Penetration for One-handed and Two-handed.
+
 > Along with requirements above, if you've finished the quest 'Elisif's Tribute', and has confessed to the Thalmor Justiciar on the roads that you're a Talos Worshipper, you get 15 Fortified One-handed and Two-handed.
 
 **Zenithar**
 
-> Haggling increased by 5%
-> For each of the following: 100 weapons made, 100 weapons improved, 100 armor made, 100 armor improved, 100 potions mixed, haggling increased by 3% each for a maximum value of 15%, which means that complete Zenithar buff gives makes the blessed haggle 20% better
+> Haggling increased by 5%.
+
+> For each of the following: 100 weapons made, 100 weapons improved, 100 armor made, 100 armor improved, 100 potions mixed, haggling increased by 3% each for a maximum value of 15%, which means that complete Zenithar buff gives makes the blessed haggle 20% better.
 
 **Nocturnal**
 
-> Makes sneaking 10% easier
+> Makes sneaking 10% easier.
+
 > For each of the following: 100 backstabs, 100 locks picked, 100 sneak attacks, 250 items stolen, 200 pockets picked, sneaking is improved by 3% for a maximum 15%, which makes total buff from Nocturnal equal 25%
 
 **Auriel**
 
 > Bows get 10% more Armor Penetration damage if you're not a Vampire.
+
 > +100 Magicka, Health, Stamina if you're not a Vampire, and has finished the quest Touching the Sky.
 
