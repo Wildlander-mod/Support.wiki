@@ -1,5 +1,7 @@
 # --Perk Analysis--
 
+![reqalteration](https://user-images.githubusercontent.com/89311273/157272559-4921c36f-773c-4b49-a8da-53911d0355d8.jpg)
+
 ## Basic Perks
 
 Novice Alteration -  You've taught yourself a few Novice spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Alteration spells. [**Reduces spell cost by 55%. Increases magnitude and duration of all spells by 1% per skill level.**]
