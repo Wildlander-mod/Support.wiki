@@ -36,10 +36,10 @@
     * [Diseases](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#diseases)
     * [Damage types](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#damage-types)
     * [Enemies & Creatures](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#about-these-guides)
-* Lycanthropy
-* Vampirism(https://github.com/Wildlander-mod/Support/wiki/Vampire)
+* [Lycanthropy](https://github.com/Wildlander-mod/Support/wiki/Lycanthropy)
+* [Vampirism](https://github.com/Wildlander-mod/Support/wiki/Vampirsm)
 * [Shouts](https://github.com/Wildlander-mod/Support/wiki/Shouts)
-* Enchantements
+* [Enchantements](https://github.com/Wildlander-mod/Support/wiki/Enchantements)
 * [Weapons](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit?usp=sharing)
 * [Armor](https://docs.google.com/spreadsheets/d/1zGVErJigPePGmMetQRBgdFgfFEbFU2R_ymiNzGP9Y78/edit?usp=sharing)
 * [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
@@ -66,7 +66,7 @@
 * Two-Handed 
 
 ## Special Perk Trees
-* Vampire Lord(https://github.com/Wildlander-mod/Support/wiki/Vampire-Lord)
+* [Vampire Lord](https://github.com/Wildlander-mod/Support/wiki/Vampire-Lord)
    
 ## Other Resources
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
