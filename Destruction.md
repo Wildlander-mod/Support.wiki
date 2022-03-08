@@ -46,4 +46,4 @@ Master Destruction (100 Destruction required) - You've acquired one Destruction 
 
 ## Rune Branch
 
-Rune Mastery (50 Destruction required) - You can cast more powerful Runes at longer distances, and you can maintain three Runes at the same time.
+Rune Mastery (50 Destruction required, must have Apprentice Destruction and Fire, Frost, and Lightning runes) - You can cast more powerful Runes at longer distances, and you can maintain three Runes at the same time.
