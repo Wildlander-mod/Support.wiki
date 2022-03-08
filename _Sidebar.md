@@ -17,6 +17,7 @@
 * [Tempering your Equipment](https://github.com/Wildlander-mod/Support/wiki/Tempering)
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
 * [Essential Travel Gear](https://github.com/Wildlander-mod/Support/wiki/Essential-adventuring-and-travel-gear)
+* [The DIvines](https://github.com/Wildlander-mod/Support/wiki/The-Divines)
 
 ## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
 
