@@ -48,4 +48,42 @@ Damage Types implemented by Requiem. Weapons are assigned one damage type, and C
 |5 |300
 
 # --Perk Analysis--
+![image](https://user-images.githubusercontent.com/26418143/157328589-d002ff46-ca55-4b3c-abeb-4dec3a846410.png)
+
+**Weapon Mastery I** Diligent practice bolsters the damage and ease of your one-handed and unarmed attacks.<br>[Damage x 1.2, -50% weapon weight penalties]<br>
+**Weapon Mastery II** Improved fighting techniques bolster the damage and ease of your one-handed and unarmed attacks.<br>[Damage x 1.4, -50% weapon weight penalties]
+<br>
+<br>
+**Martial Arts** Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+<br>
+<br>
+**Penetrating Strikes**- One-handed power attacks are easier to execute, and further penetrate enemy armor.<br>[-50% power attack stamina cost, +5 armor penetration]
+<br><br>
+**Dagger Focus I** - Your basic dagger skill increases sneak attack damage and expertise.<br>[Irresistable sneak attack damage x 1.25, +10 armor penetration]<br>
+**Dagger Focus II**- Your advanced dagger skill increases sneak attack damage and expertise.<br>[Irresistable sneak attack damage x 1.55, +20 armor penetration]<br>
+**Dagger  Focus III** - You have mastered the deadly art of the dagger.<br>[Irresistable sneak attack damage x 2, +30 armor penetration]
+<br><br>
+**War Axe Focus I** - Your basic war axe skill increases damage and armor penetration with one-handed chopping weapons.<br>[Damage x 1.05, +10 Armor Penetration]<br>
+**War Axe Focus II** - Your advanced war axe skill further increases damage and armor penetration with one-handed chopping weapons.<br>[Damage x 1.15, +20 armor penetration]<br>
+**War Axe Focus III**- Your masterful skill with one-handed War Axes further enhances his attacks.<br>[+24% attack speed, +21 armor penetration]
+<br><br>
+**Mace Focus I** - Your basic skill with one-handed maces enhances armor penetration.<br>[Power attack damage x 1.05, +15 armor penetration]<br>
+**Mace  Focus II**- Your advanced skill with one-handed maces further enhances armor penetration.<br>[Power attack damage x 1.1, +30 armor penetration]<br>
+**Mace  Focus III**- Your masterful with one-handed maces renders enemy armor almost useless.<br>[Power attack damage x 1.15, +45 armor penetration]
+<br><br>
+**Sword Focus I** - Your basic skill with one-handed blades enhances your attacks.<br>[+8% attack speed, +7 armor penetration]<br>
+**Sword Focus II** - Your improving skill with one-handed blades further enhances your attacks.<br>[+16% attack speed, +14 armor penetration]<br>
+**Sword Focus III** - Your masterful skill with one-handed blades further enhances your attacks.<br>[+24% attack speed, +21 armor penetration]
+<br><br>
+**Powerful Strike** - Your one-handed and unarmed power attacks shatter bone and sinew.<br>[Power attack damage x 1.2]
+<br><br>
+**Powerful Charge** - Your sprinting power attack propels you through the air and deals terrifying damage. <br>[Unlocks sprinting power attack, -25% weapon weight penalties]
+<br><br>
+**Stunning Charge** - Your expertly utilize your weight and momentum during forward power attacks.<br>[Forward power attacks can knock down]
+<br><br>
+**Flurry I**- One-handed and unarmed attacks are 10% faster.<br>
+**Flurry II** - One-handed and unarmed attacks are 25% faster.
+<br><br>
+**Storm of Steel** - Power attacks deal 25% more damage when dual-wielding one-handed weapons.
+
 
