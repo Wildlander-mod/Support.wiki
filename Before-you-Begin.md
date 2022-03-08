@@ -24,3 +24,14 @@ These control the level of ENB Shaders being applied. The Shaders dropdown deter
 * Medium - Zangdar ENB Performance preset
 * Low - Zangdar ENB Performance preset W/o Ambient Occlusion
 * No ENB - Run without shaders at all
+
+
+
+## Suggestions for various GFX cards
+
+960 GTX or lower, potato/low Graphics No shaders.
+1070 GTX or Worse, Medium graphics, No shaders. Depending on Ram and CPU Can push this to a high graphics.
+2060 GTX or worse, High Graphics, Low shaders.
+3060 GTX or worse, Ultra Graphics, low shaders.  Depending on Ram and CPU Can push this to a high shaders.
+Anything higher than a 3060 GTX - Knock yourself out with Ultra/Ultra.
+
