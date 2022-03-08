@@ -27,6 +27,9 @@ In Wildlander, the only way to become a Werewolf is to complete the quest line f
 
 ## Perks
 
+![image](https://user-images.githubusercontent.com/26418143/157204985-120d797c-5f18-46d1-983d-f99e198efc43.png)
+
+
 Animal Vigor - Your werewolf form enhances health and stamina.[+100 Health and stamina]
 
 Beastial Strenth I   - [Deal 25% more damage as a werewolf].
