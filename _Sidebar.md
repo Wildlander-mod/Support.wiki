@@ -61,7 +61,7 @@
 * [One-Handed](https://github.com/Wildlander-mod/Support/wiki/One-Hand)
 * Pickpocket
 * Restoration
-* Speech
+* [Speech](https://github.com/Wildlander-mod/Support/wiki/Speech)
 * Smithing
 * Sneak
 * Two-Handed 
