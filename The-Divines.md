@@ -8,15 +8,17 @@
 
 ## Crimes According to the divines.
 
-* Stolen more than 20 items
+* Stolen more than 10 items
 * Murdered someone
 * have a current bounty
 * Have a lifetime bounty greater than 3000 Septims
-* Member of the Thieves guild (once you steal Madesi's ring)
-* Member of the Dark brotherhood
+* Member of the Thieves guild (Completed "Taking care of Business")
+* Member of the Dark brotherhood (completed "With Friends Like These...")
 
 ## Divines
 **Akatosh**
+
+Akatosh grants the Dragonborn a blessed voice that allows the faster use of their Thu'um. The champions of Akatosh are exalted with substantial increases in all three attributes.
 
 > Reduce Shout Cooldown by 10% (note that shout cooldown is 150% at base).
 
@@ -24,13 +26,17 @@
 
 **Arkay**
 
+Those blessed by Arkay are slightly more resistant to wounds. The champions of Arkay are exalted with greater health and some magicka regeneration.
+
 > Increases health by 25.
 
 > If you've read 75 or more books, increases magicka regeneration by 75%.
 
-> If you've killed 250 or more undead, increases health by 75.
+> If you've killed 250 or more undead, increases health by an additional 75.
 
 **Dibella**
+
+Those blessed by Dibella receive a slight increase in their ability to influence others by speech. The agents of Dibella are exalted with even greater charisma.
 
 > Fortify persuasion (dialogue speech checks) +10.
 
@@ -38,13 +44,17 @@
 
 **Julianos**
 
+Those blessed by Julianos are granted additional magicka. The disciples of Julianos are exalted with even more magicka.
+
 > Increases magicka by 25.
 
-> If your base magicka equals 400 or more, increases magicka by additional 50.
+> If your base magicka equals 250 or more, increases magicka by additional 50.
 
 > If you've read 100 books, increases magicka by additional 25.
 
 **Kynareth**
+
+Those blessed by Kynareth are granted additional stamina. The chosen of Kynareth are exalted with even more stamina.
 
 > If you've not used the stolen Eldergleam Sap to repair the Gildergreen, increases stamina by 25.
 
@@ -54,19 +64,27 @@
 
 **Mara**
 
+Those blessed by Mara find it somewhat easier to cast restoration spells. The messengers of Mara are exalted with additional health.
+
 > Restoration spells are 10% stronger.
 
 > If you are Agent of Mara or destroyed the Skull of Corruption, increases health by 50.
 
+> Note: Mara will not bless you if Erandur is Dead.
+
 **Stendarr**
+
+Those blessed by Stendarr block slightly more damage and are protected from almost any draining magic effects. The champions of Stendarr are exalted with additional health.
 
 > If you're not a Werewolf, Vampire, and if your Conjuration is below 31 (not equal or less than, only less than), increases protection from drain effects by 10%.
 
 > If you've killed 50 or more Daedra, increases health by 50.
 
-> Note: Cure Disease also has the same requirement.
+> Note: Stendarr will not bless nor Cure Disease a Vampire or Werewolf. 
 
 **Talos**
+
+Those blessed by Talos are better at penetrating enemy armor with melee weapons. True worshippers of Talos are exalted with the ancient blessing of strength.
 
 > If you haven't killed Paarthurnax (It's coded as 'less than' killing him, so finishing it with a choice mod will probably also count as killing him either way) and haven't taken Ogmund's Amulent and returned it to Ondolemar (Search and Seizure must not be completed), you gain 5 Armor Penetration for One-handed and Two-handed.
 
@@ -74,11 +92,15 @@
 
 **Zenithar**
 
+Those blessed by Zenithar are granted a slight discount at all merchants. The patrons of Zenithar are granted even greater discounts.
+
 > Haggling increased by 5%.
 
 > For each of the following: 100 weapons made, 100 weapons improved, 100 armor made, 100 armor improved, 100 potions mixed, haggling increased by 3% each for a maximum value of 15%, which means that complete Zenithar buff gives makes the blessed haggle 20% better.
 
 **Nocturnal**
+
+Those blessed by Nocturnal can move slightly more silently.
 
 > Makes sneaking 10% easier.
 
@@ -86,7 +108,10 @@
 
 **Auriel**
 
-> Bows get 10% more Armor Penetration damage if you're not a Vampire.
+Those blessed by Auriel are better at penetrating armor with ranged weapons. The champions of Auriel are exalted with substantial increases in all three attributes.
 
-> +100 Magicka, Health, Stamina if you're not a Vampire, and has finished the quest Touching the Sky.
+> Bows get 10% more Armor Penetration damage
 
+> +100 Magicka, Health, Stamina, if you have finished the quest Touching the Sky.
+
+> Note: Auriel will not bless nor Cure Disease a Vampire.
