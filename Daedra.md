@@ -4,6 +4,31 @@ The Daedra are creatures that roam the Planes of Oblivion, and are usually summo
 A Dremora is a devilish humanoid being wearing Daedric armor and wielding burning Daedric weaponry, but can also be extremely adept at using magic and casting spells.
 Atronachs are humanoid beings (except the Storm Atronach) that are formed out of their own element of power: Flame, Frost, or Storm. 
 
+# Index
+- [Ash Guardian](#ash-guardian)
+- [Atronach](#atronach)
+  * [Flame](#flame)
+    + [*Shared*](#-shared-)
+    + [**Standard**](#--standard--)
+    + [**Potent Flame Thrall**](#--potent-flame-thrall--)
+  * [Frost Atronach](#frost-atronach)
+    + [*Shared*](#-shared--1)
+    + [**Standard**](#--standard---1)
+    + [**Potent Thrall**](#--potent-thrall--)
+  * [Storm](#storm)
+    + [*Shared*](#-shared--2)
+    + [**Standard**](#--standard---2)
+    + [**Potent Thrall**](#--potent-thrall---1)
+  * [Dremora](#dremora)
+- [Lurker](#lurker)
+- [Seeker](#seeker)
+- [Slighted](#slighted)
+  * [Melee Variations](#melee-variations)
+    + [1 hander](#1-hander)
+    + [2 Hander](#2-hander)
+  * [Caster Variations](#caster-variations)
+  * [Archer Variations](#archer-variations)
+
 # Ash Guardian
 
 *Basic Stats*
