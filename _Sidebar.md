@@ -47,24 +47,24 @@
     * [Cheat Sheet (Artefact)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Artefact))
 
 ##  Skill Analysis
-* Alchemy 
+* [Alchemy](https://github.com/Wildlander-mod/Support/wiki/Alchemy)
 * [Alteration](https://github.com/Wildlander-mod/Support/wiki/Alteration)
 * [Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
-* Block
-* Conjuration
+* [Block](https://github.com/Wildlander-mod/Support/wiki/Block)
+* [Conjuration](https://github.com/Wildlander-mod/Support/wiki/Conjuration)
 * [Destruction](https://github.com/Wildlander-mod/Support/wiki/Destruction)
 * [Enchanting](https://github.com/Wildlander-mod/Support/wiki/Enchanting)
-* Heavy Armor
-* Illusion
-* Light Armor
-* Lockpicking
+* [Heavy Armor](https://github.com/Wildlander-mod/Support/wiki/Heavy-Armor)
+* [Illusion](https://github.com/Wildlander-mod/Support/wiki/Illusion)
+* [Light Armor](https://github.com/Wildlander-mod/Support/wiki/Light-Armor)
+* [Lockpicking](https://github.com/Wildlander-mod/Support/wiki/Lockpicking)
 * [One-Handed](https://github.com/Wildlander-mod/Support/wiki/One-Hand)
-* Pickpocket
-* Restoration
+* [Pickpocket](https://github.com/Wildlander-mod/Support/wiki/Pickpocket)
+* [Restoration](https://github.com/Wildlander-mod/Support/wiki/Restoration)
 * [Speech](https://github.com/Wildlander-mod/Support/wiki/Speech)
-* Smithing
-* Sneak
-* Two-Handed 
+* [Smithing](https://github.com/Wildlander-mod/Support/wiki/Smithing)
+* [Sneak](https://github.com/Wildlander-mod/Support/wiki/Sneak)
+* [Two-Handed](https://github.com/Wildlander-mod/Support/wiki/Two-Handed)
 
 ## Special Perk Trees
 * [Vampire Lord](https://github.com/Wildlander-mod/Support/wiki/Vampire-Lord)
