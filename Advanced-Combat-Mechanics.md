@@ -136,6 +136,14 @@ Any aditional perks that the Enemy may have which affects gameplay.
             
 [Unique and Named creature](https://github.com/Wildlander-mod/Support/wiki/UniqueCreatures) – The various Named Unique Enemies found in Requiems world
   
-[Bosses](https://github.com/Wildlander-mod/Support/wiki/Bosses.md) – The Bosses
-
-            Ancano  • Aldiun • Ebony Warrior • Champion of Boethiah • Harkon • Malkorian • Miraak • Old Orc • Potema • The Reaper 
+Bosses – The Bosses
+* [Ancano](https://github.com/Wildlander-mod/Support/wiki/Ancano)  
+* [Aldiun](https://github.com/Wildlander-mod/Support/wiki/Aldiun) 
+* [Champion of Boethiah](https://github.com/Wildlander-mod/Support/wiki/Champion-of-Boethiah) 
+* [Ebony Warrior](https://github.com/Wildlander-mod/Support/wiki/Ebony-Warrior)
+* Lord Harkon
+* [Malkorian](https://github.com/Wildlander-mod/Support/wiki/Malkoran)
+* [Miraak](https://github.com/Wildlander-mod/Support/wiki/Miraak)
+* Old Orc 
+* Potema 
+* [The Reaper](https://github.com/Wildlander-mod/Support/wiki/The-Reaper)
