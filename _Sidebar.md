@@ -37,7 +37,7 @@
     * [Damage types](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#damage-types)
     * [Enemies & Creatures](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#about-these-guides)
 * Lycanthropy
-* Vampirism
+* Vampirism(https://github.com/Wildlander-mod/Support/wiki/Vampire)
 * [Shouts](https://github.com/Wildlander-mod/Support/wiki/Shouts)
 * Enchantements
 * [Weapons](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit?usp=sharing)
@@ -66,7 +66,7 @@
 * Two-Handed 
 
 ## Special Perk Trees
-* Vampire Lord 
+* Vampire Lord(https://github.com/Wildlander-mod/Support/wiki/Vampire-Lord)
    
 ## Other Resources
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
