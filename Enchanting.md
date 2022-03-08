@@ -1,0 +1,184 @@
+Enchanting is the arcane art of infusing matter permanently with magic energy.
+# _Perk Trees_
+
+ 
+
+## [ Enchantment Branch ]
+The Enchantment Branch consists of perks that improve the strength of your Enchantments.
+
+**Enchanter's Insight** (Rank 1/2)
+
+(Rank 1) You've acquired fundamental insights into how matter and magic intertwine. Thus, you can now infuse items with arcane energy at an enchanter and use soul gems to recharge enchanted items of all kinds.
+
+(Rank 2) Your advanced knowledge of arcane energy allows you to improve all your enchantments even more.
+
+Level Required : 0 / 20
+
+Perk Required : None / Enchanter's Insight (Rank 1)
+
+_Effect_ :
+
+(Rank 1) Allows you to enchant items. New enchantments are 1.15x stronger, and allows you to recharge weapons and staves with Soul Gems.
+
+(Rank 2) New enchantments are 1.5x stronger (overwrite Rank 1).
+
+---
+
+**Elemental Lore**
+
+You've learned how to tame the elements most efficiently. Thus, all elemental enchantments are stronger.
+
+Level Required : 25
+
+Perk Required : Enchanter's Insight (Rank 1)
+
+_Effect_ :
+
+New enchantments with Fire Damage, Frost Damage, Shock Damage, Fire Resistance, Frost Resistance, Shock Resistance are 2x stronger.
+
+---
+
+**Corpus Lore**
+You've become skilled in using enchantments to strengthen mind and body. Thus, all such enchantments are stronger.
+
+Level Required : 50
+
+Perk Required : Elemental Lore
+
+_Effect_ :
+
+New enchantments with Magicka, Health, Stamina, Magicka Regen, Health Regen, Stamina Regen are 1.75x stronger.
+
+New enchantments with Restore Health are 1.5x stronger. (This effect is only applied to the enchantment that Konahrik has, which is already pre-enchanted - thus this effect doesn't really do anything yet)
+
+---
+
+**Skill Lore**
+You've become a master of infusing enchantments that transfer knowledge and skill to the user, making all such ones stronger.
+
+Level Required : 75
+
+Perk Required : Corpus Lore
+
+_Effect_ :
+
+New enchantments with Fortify Skill effect are 1.75x stronger. (Stoneskin enchantment also counts for this effect)
+
+---
+
+**Enchantment Mastery**
+
+You've found a way to bind even more energy into inanimate matter. Thus, you can bend the Law of Firsts to an extent and even create Daedric staves. Additionally, all enchanted items also consume less energy.
+
+Level Required : 100
+
+Perk Required : Skill Lore, Artificer's Insight
+
+_Effect_ :
+
+New toggle-able lesser power called 'Bend the Law of Firsts' is added. When the power is active, you can apply two enchantments (can't apply same effect twice) on a single item, but each effect are 55% as strong. (0.55x mult)
+
+Enchantments on weapons and staves consume 15% less charges. (0.85x mult)
+
+Allows you to craft Daedric Staves at the Forge.
+
+
+## [ Experimentation Branch ]
+
+The Experiment Branch consists of perks that allow crafting more magical items and acquiring new unique enchantments.
+
+---
+
+**Soul Gem Mastery**
+
+You've learned how to draw more energy from soul gems and are now able to craft them at a smelter by transmuting and melting certain minerals.
+
+Level Required : 25
+
+Perk Required : Enchanter's Insight (Rank 1)
+
+_Effect_ :
+
+Allows you to craft Soul Gems at the Smelter.
+
+Soul Gems give 1.25x charges when recharging.
+
+---
+
+**Arcane Experimentation**
+
+Your studies have enabled you to research unique enchantments of your own and to craft better staves at the forge.
+
+Level Required : 50
+
+Perk Required : Soul Gem Mastery
+
+_Effect_ :
+
+New lesser power called 'Arcane Experimentation' is added. Activating the power converts 5 Iron Daggers and 3 Grand Soul Gems (filled) into five enchanted Iron Daggers with unique effects - Arcane Power, Fireburst, Frostburst, Shockburst, Force (Rank I). The daggers can be disenchanted to learn the enchantments.
+
+New enchantments are 1.15x stronger.
+
+Allows you to craft Glass Staves at the Forge.
+
+---
+
+**Artificer's Insight**
+
+You could fill grimoires with your newfound knowledge that allows you to create even better enchantments and staves.
+
+Level Required : 75
+
+Perk Required : Arcane Experimentation
+
+_Effect_ :
+
+New lesser power called 'Artificer's Insight' is added. Activating the power converts 5 Iron Daggers and 3 Grand Soul Gems (filled) into five enchanted Iron Daggers with unique effects - Annihilation, Elemental Fury, Spellbreaking, Toxicity, Force (Rank II). The daggers can be disenchanted to learn the enchantments.
+
+New enchantments are 1.15x stronger.
+
+Allows you to craft Ebony Staves at the Forge.
+
+ 
+## [ More Information about Enchanting ]
+### [ No Perk No Enchanting ]
+
+Without Enchanter's Insight (Rank 1), you cannot use enchanting tables.
+
+Recharging enchanted weapons and staves also require Enchanter's Insight (Rank 1). If not you get zero charges from Soul Gems. However, some races (Altmer, Breton, Dunmer) have natural proficiency in Enchanting, and thus can recharge items without the perk.
+
+You can also buy 'Scrolls of Soul Gem Evocation' (mostly from Court Mages) that temporarily allows you to recharge items without Enchanter's Insight (Rank 1). It is however costly, takes long concentration to cast, and temporary.
+
++) Even for the Mace of Molag Bal, you need one of the methods that allow you to recharge items, to make the weapon recharge itself.
+
+### [ Staff Crafting ]
+You can craft Staves at the Forge, using Battlestaves and filled Soul Gems. Basic staves only require Enchanting skill level, while stronger staves require certain perks in Enchanting skill.
+
+Note: You will need pre-filled Soul Gems, which means you can't use Soul Gems that you filled by yourself using Soul Trap effects. However, mods that edits how Soul Trapping works may fix this issue.
+	
+|Materiel| Recipe | Requirement|Applicable Spells|
+|--|--|--|--|
+|Wooden	|1 Wooden Battlestaff, 1 filled Common Soul Gem| 25 |Firesparks, Firebolts, Icewind, Ice Spikes, Lightning Sparks, Lightning Bolts, Healing, Spirit Wolf, Light
+|Silver	|	1 Silver Battlestaff, 1 filled Greater Soul Gem|	50 | Applicable Spells	Fireballs, Fire Runes, Icestorms, Frost Runes, Lightning Shackles, Lightning Runes
+|Glass	|	1 Glass Battlestaff, 1 filled Grand Soul Gem| 50 , Arcane Experimentation perk | Incineration, Icy Spears, Thunderbolts, Flame Atronach, Fire Walls, Frost Walls, Lightning Walls
+|Ebony	|	1 Ebony Battlestaff, 1 filled Grand Soul Gem |	75 , Artificer's Insight perk |Frost Atronach, Storm Atronach, Paralysis
+|Daedric	|	1 Daedric Battlestaff, 12 filled Grand Soul Gem| 100 , Enchanting Mastery perk |Infernal Flames, Souldrinker, Torn Heavens
+
+### [ Soul Gem Crafting ]
+With Soul Gem Mastery perk, you can craft Soul Gems at the Smelter.
+
+Soul Gem Recipes & Requirements:
+
+> 4 Petty Soul Gem = 1 Refined Moonstone, 1 Quicksilver Ingot.
+
+> 2 Lesser Soul Gem = 1 Refined Moonstone, 1 Quicksilver Ingot.
+
+> 1 Common Soul Gem = 1 Refined Moonstone, 1 Quicksilver Ingot. Requires 50 Enchanting skill level.
+
+> 1 Greater Soul Gem = 2 Refined Moonstone, 2 Quicksilver Ingot. Requires 75 Enchanting skill level.
+
+> 1 Grand Soul Gem = 3 Refined Moonstone, 3 Quicksilver Ingot. Requires 100 Enchanting skill level.
+
+> 1 Black Soul Gem = 1 Grand Soul Gem (unfilled), 1 Skull. Requires 100 Enchanting skill level, needs the Necromancer's Amulet in your inventory. Can be crafted only between 23:00~24:00 in-game time.
+
+ 
