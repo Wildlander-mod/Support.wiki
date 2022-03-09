@@ -4,22 +4,24 @@ Morality varies from character to character, much like their morale. Certain fol
 There are four possible values for morality.
 
     0 – Any crime, where the follower will commit any requested crime.
-    1 – Violence against enemies, where the follower will commit crimes against a hostile character and also commits property crimes, but will not attack innocent characters.
+    1 – Violence against enemies, where the follower will commit crimes against a
+        hostile character and also commits property crimes, but will not attack innocent characters.
     2 – Property crimes, where the follower will only commit property crimes such as theft.
-    3 – No crime, where the follower will refuse to commit crimes. However, they will not report crimes you commit even if they are witnesses, unless you steal items they own.
+    3 – No crime, where the follower will refuse to commit crimes. However, they will not report 
+        crimes you commit even if they are witnesses, unless you steal items they own.
 
 
 # Housecarls
 
 All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. A Housecarl's main skills are Heavy Armor, with variations in One-Handed, Archery and Blocking perks, again with the exception being Valdimar (Heavy Armor, One-Handed, Alteration, Destruction and Restoration). 
 
-|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
 |Argis the Bulwark |Vlindrel Hall, Markarth |Thane of Markarth |Warrior |Nord |	Yes |Yes |No |10 | None|0|Yes
 |Calder | Hjerim, Windhelm |Thane of Eastmarch |Warrior |Nord |	Yes |Yes |Yes |10  |None |0|Yes
 |Gregor | The White Hall, Dawnstar |Thane of The Pale |	Warrior |Nord |	Yes |Yes |Yes |10  |None |0|Yes
 |Iona |Honeyside, Riften |Thane of The Rift| Warrior |Nord |Yes |Yes |Yes |10  |None |0|Yes
-|Jordis the Sword-Maiden |Proudspire Manor, Solitude |	Thane of Haafingar |Warrior |Nord |Yes |Yes |Yes |10  | None |0|Yes
+|Jordis the Sword-Maiden |Proudspire Manor, Solitude |Thane of Haafingar |Warrior |Nord |Yes |Yes |Yes |10| None |0|Yes
 |Lydia |Breezehome, Whiterun |Thane of Whiterun |Warrior |Nord |Yes |Yes |Yes |6 |None |0|Yes
 |Rayya | Jarl's Longhouse, Falkreath |Thane of Falkreath |Warrior |Redguard |Yes |Yes |Yes | 10  |None |0|Yes
 |Valdimar |Highmoon Hall, Morthal |Thane of Hjaalmarch |Sorcerer |Nord 	|Yes |Yes |Yes 	| 10  |None|0 |Yes
@@ -90,14 +92,14 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 ### Valdimar 
 
 # Dark Brotherhood
-|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
 Cicero|Dawnstar Sanctuary|Hail Sithis!|Assassin|Imperial|No|No|No||50|0
 Dark Brotherhood Initiate Female|Dawnstar Sanctuary|Hail Sithis!|Assassin|Nord|No|No|No||100|0
 Dark Brotherhood Initiate Male|Dawnstar Sanctuary|Hail Sithis!|Assassin|Nord|No|No|No||100|0
 
 # Dawnguard
-|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
 Ingjard|Fort Dawnguard|Prophet.|Warrior|Nord|No|Yes|Yes||None|3
 Durak|Fort Dawnguard|Prophet.|Ranger|Orsimer|No|Yes|Yes||None|3
@@ -111,14 +113,14 @@ Garmr|Castle Volkihar|The Bloodstone Chalice|Death Hound|Death Hound|No|No|No|||
 Serana|Dimhollow Cavern|Kindred Judgment|Vampire|Nord (vampire)|No|No|No|||
 
 # College of Winterhold
-|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
 Brelyna Maryon|Hall of Attainment|Brelyna's Practice|Mystic|Dunmer|Yes|Yes|Yes||30|0
 J'zargo|Hall of Attainment|J'zargo's Experiment|Sorcerer|Khajiit|No|Yes|No||None |0
 Onmund|Hall of Attainment|Onmund's Request|Sorcerer|Nord|Yes |Yes|Yes||30|0
 
 # Companions
-|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
 Aela the Huntress|Jorrvaskr|Glory of the Dead|Ranger|Nord|Yes|Yes|Yes||50|3
 Athis|Jorrvaskr|Glory of the Dead|Warrior|Dunmer|Yes|Yes|No||25|3
@@ -130,7 +132,7 @@ Vilkas|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|Yes||50|3|Yes
 
 
 # Miscellaneous followers
-|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
 Adelaisa Vendicci|Solitude|Rise in the East|Citizen|Imperial|No|Yes|Yes||25|3
 Ahtar the Jailer|Solitude|Kill the Bandit Leader|Warrior| Nord|No|Yes|No||30|3
@@ -181,7 +183,7 @@ Vorstag|Markarth|Pay Him|Warrior| Nord|Yes|Yes|No||40|0|No
 ### Uthgerd the Unbroken
 
 # Animal followers
-|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
 Barbas|Outside Falkreath|Begin Speak to Lod|Daedra|Daedra|No|No|No|||3
 Meeko|Wandering near Meeko's Shack|None|Dog|Dog|No|No|No|||3
