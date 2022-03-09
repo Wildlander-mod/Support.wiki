@@ -13,24 +13,24 @@ There are four possible values for morality.
 
 All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. A Housecarl's main skills are Heavy Armor, with variations in One-Handed, Archery and Blocking perks, again with the exception being Valdimar (Heavy Armor, One-Handed, Alteration, Destruction and Restoration). 
 
-|Name |	Location |	Prerequisite 	|Class 	|Race 	|Marriage 	|Blades 	|Steward 	|Min Level| Max Level |Morality|
-|--|--|--|--|--|--|--|--|--|--|--|
-|Argis the Bulwark |Vlindrel Hall, Markarth |Thane of Markarth |Warrior |Nord |	Yes 	|Yes 	|No 	|10 | None|0
-|Calder | Hjerim, Windhelm |Thane of Eastmarch |Warrior |Nord |	Yes 	|Yes 	|Yes 	|10  |None |0
-|Gregor | The White Hall, Dawnstar |Thane of The Pale |	Warrior |Nord |	Yes 	|Yes 	|Yes 	|10  |None |0
-|Iona |Honeyside, Riften |Thane of The Rift| Warrior |Nord 	|Yes 	|Yes 	|Yes 	|10  |None |0
-|Jordis the Sword-Maiden |Proudspire Manor, Solitude |	Thane of Haafingar |Warrior |	Nord |	Yes 	|Yes 	|Yes 	|10  | None |0
-|Lydia |Breezehome, Whiterun |Thane of Whiterun |Warrior |Nord |Yes 	|Yes 	|Yes 	|6 |None |0
-|Rayya | Jarl's Longhouse, Falkreath |Thane of Falkreath |Warrior |Redguard |	Yes 	|Yes 	|Yes 	| 10  |None |0
-|Valdimar |Highmoon Hall, Morthal |Thane of Hjaalmarch |Sorcerer |Nord 	|Yes 	|Yes 	|Yes 	| 10  |None|0 |
+|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|--|--|--|--|--|--|--|--|--|--|--|--|
+|Argis the Bulwark |Vlindrel Hall, Markarth |Thane of Markarth |Warrior |Nord |	Yes |Yes |No |10 | None|0|Yes
+|Calder | Hjerim, Windhelm |Thane of Eastmarch |Warrior |Nord |	Yes |Yes |Yes |10  |None |0|Yes
+|Gregor | The White Hall, Dawnstar |Thane of The Pale |	Warrior |Nord |	Yes |Yes |Yes |10  |None |0|Yes
+|Iona |Honeyside, Riften |Thane of The Rift| Warrior |Nord |Yes |Yes |Yes |10  |None |0|Yes
+|Jordis the Sword-Maiden |Proudspire Manor, Solitude |	Thane of Haafingar |Warrior |Nord |Yes |Yes |Yes |10  | None |0|Yes
+|Lydia |Breezehome, Whiterun |Thane of Whiterun |Warrior |Nord |Yes |Yes |Yes |6 |None |0|Yes
+|Rayya | Jarl's Longhouse, Falkreath |Thane of Falkreath |Warrior |Redguard |Yes |Yes |Yes | 10  |None |0|Yes
+|Valdimar |Highmoon Hall, Morthal |Thane of Hjaalmarch |Sorcerer |Nord 	|Yes |Yes |Yes 	| 10  |None|0 |Yes
 
 ## Spells
 ### Valdimar 
-"Turn Lesser Undead"  The caster causes Undead up to level 6 to flee for 30 seconds.
-"Fast Healing" Heals the caster by 20 points. 
-"Lesser Ward"The caster creates a protective shield that negates a great amount of physical damage and negates up to 40 points of spell damage or effects.
-"Mage Armor on Self (Rank I)" Improves the caster's armor rating by 24 points for 60 seconds.
-"Ice Spike" A spike of ice that does 30 points of frost damage to Health and Stamina.
+* "Turn Lesser Undead"  The caster causes Undead up to level 6 to flee for 30 seconds.
+* "Fast Healing" Heals the caster by 20 points. 
+* "Lesser Ward"The caster creates a protective shield that negates a great amount of physical damage and negates up to 40 points of spell damage or effects.
+* "Mage Armor on Self (Rank I)" Improves the caster's armor rating by 24 points for 60 seconds.
+* "Ice Spike" A spike of ice that does 30 points of frost damage to Health and Stamina.
 
 ## Perks 
 
@@ -90,15 +90,15 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 ### Valdimar 
 
 # Dark Brotherhood
-|Name |	Location |	Prerequisite 	|Class 	|Race 	|Marriage 	|Blades 	|Steward 	|Min Level| Max Level |Morality|
-|--|--|--|--|--|--|--|--|--|--|--|
+|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|--|--|--|--|--|--|--|--|--|--|--|--|
 Cicero|Dawnstar Sanctuary|Hail Sithis!|Assassin|Imperial|No|No|No||50|0
 Dark Brotherhood Initiate Female|Dawnstar Sanctuary|Hail Sithis!|Assassin|Nord|No|No|No||100|0
 Dark Brotherhood Initiate Male|Dawnstar Sanctuary|Hail Sithis!|Assassin|Nord|No|No|No||100|0
 
 # Dawnguard
-|Name |	Location |	Prerequisite 	|Class 	|Race 	|Marriage 	|Blades 	|Steward 	|Min Level| Max Level |Morality|
-|--|--|--|--|--|--|--|--|--|--|--|
+|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|--|--|--|--|--|--|--|--|--|--|--|--|
 Ingjard|Fort Dawnguard|Prophet.|Warrior|Nord|No|Yes|Yes||None|3
 Durak|Fort Dawnguard|Prophet.|Ranger|Orsimer|No|Yes|Yes||None|3
 Agmaer|Fort Dawnguard|Prophet.|Bandit|Nord|No|Yes|Yes|5|25|0
@@ -111,27 +111,27 @@ Garmr|Castle Volkihar|The Bloodstone Chalice|Death Hound|Death Hound|No|No|No|||
 Serana|Dimhollow Cavern|Kindred Judgment|Vampire|Nord (vampire)|No|No|No|||
 
 # College of Winterhold
-|Name |	Location |	Prerequisite 	|Class 	|Race 	|Marriage 	|Blades 	|Steward 	|Min Level| Max Level |Morality|
-|--|--|--|--|--|--|--|--|--|--|--|
+|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|--|--|--|--|--|--|--|--|--|--|--|--|
 Brelyna Maryon|Hall of Attainment|Brelyna's Practice|Mystic|Dunmer|Yes|Yes|Yes||30|0
 J'zargo|Hall of Attainment|J'zargo's Experiment|Sorcerer|Khajiit|No|Yes|No||None |0
 Onmund|Hall of Attainment|Onmund's Request|Sorcerer|Nord|Yes |Yes|Yes||30|0
 
 # Companions
-|Name |	Location |	Prerequisite 	|Class 	|Race 	|Marriage 	|Blades 	|Steward 	|Min Level| Max Level |Morality|
-|--|--|--|--|--|--|--|--|--|--|--|
+|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|--|--|--|--|--|--|--|--|--|--|--|--|
 Aela the Huntress|Jorrvaskr|Glory of the Dead|Ranger|Nord|Yes|Yes|Yes||50|3
 Athis|Jorrvaskr|Glory of the Dead|Warrior|Dunmer|Yes|Yes|No||25|3
 Farkas|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|No||50|3
 Njada Stonearm|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|Yes||25|3
 Ria|Jorrvaskr|Glory of the Dead|Warrior|Imperial|Yes|Yes|Yes||25|3
 Torvar|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|No||25|3
-Vilkas|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|Yes||50|3
+Vilkas|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|Yes||50|3|Yes
 
 
 # Miscellaneous followers
-|Name |	Location |	Prerequisite 	|Class 	|Race 	|Marriage 	|Blades 	|Steward 	|Min Level| Max Level |Morality|
-|--|--|--|--|--|--|--|--|--|--|--|
+|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|--|--|--|--|--|--|--|--|--|--|--|--|
 Adelaisa Vendicci|Solitude|Rise in the East|Citizen|Imperial|No|Yes|Yes||25|3
 Ahtar the Jailer|Solitude|Kill the Bandit Leader|Warrior| Nord|No|Yes|No||30|3
 Annekke Crag-Jumper|Darkwater Crossing|Kill the Bandit Leader|Ranger|Nord|No|Yes|Yes||30|3
@@ -150,27 +150,44 @@ Golldir|Hillgrund's Tomb|Help him in Ancestral Worship|Warrior| Nord|No|Yes|Yes|
 Illia|Darklight Tower|Help her in Repentance|Mage|Imperial|No|Yes|Yes||40|3
 Janessa|Whiterun|Pay Her|Ranger|Dunmer|Yes|Yes|No||40|0
 Kharjo|Khajiit Caravan|Retrieve his Moon Amulet|Warrior| Khajiit|No|Yes|No||30|3
-Lob|Largashbur|The Cursed Tribe|Ranger| Orsimer|No|Yes|Yes||30|3
-Marcurio|Riften|Pay Him|Mage| Imperial|Yes|Yes|Yes||40|0
-Mjoll the Lioness|Riften|Retrieve Grimsever|Warrior|Nord|yes|yes|No||40|0
+Lob|Largashbur|The Cursed Tribe|Ranger| Orsimer|No|Yes|Yes||30|3|No
+Marcurio|Riften|Pay Him|Mage| Imperial|Yes|Yes|Yes||40|0|Yes
+Mjoll the Lioness|Riften|Retrieve Grimsever|Warrior|Nord|yes|yes|No||40|0|Yes
 Ogol|Largashbur|The Cursed Tribe|Warrior| Orsimer|No|Yes|Yes||30|3
 Ralis Sedarys|Kolbjorn Barrow|Spare him at the end of Unearthed|Nighblade| Dunmer|No|Yes|No||60|3
-Roggi Knot-Beard|Kynesgrove|Find Roggi Knot-Beard's Ancestral Shield|Miner|Nord|Yes|yes|yes||20|3
-Stenvar|Windhelm|Pay Him|Warrior| Nord|Yes|Yes|No||40|0
+Roggi Knot-Beard|Kynesgrove|Find Roggi Knot-Beard's Ancestral Shield|Miner|Nord|Yes|yes|yes||20|3|No
+Stenvar|Windhelm|Pay Him|Warrior| Nord|Yes|Yes|No||40|0|Yes
 Talvas Fathryon|Tel Mithryn|From the Ashes|Conjurer| Dunmer|No|Yes|Yes||25|3
 Teldryn Sero|Raven Rock|Pay Him|Spellsword| Dunmer|No|Yes|No||60|0
-Ugor|Largashbur|The Cursed Tribe|Ranger| Orsimer|No|Yes|Yes||30|3
-Uthgerd the Unbroken|Whiterun|Beat her in a brawl|Warrior|Nord|Yes|Yes|Yes||30|3
-Vorstag|Markarth|Pay Him|Warrior| Nord|Yes|Yes|No||40|0
+Ugor|Largashbur|The Cursed Tribe|Ranger| Orsimer|No|Yes|Yes||30|3|Yes
+Uthgerd the Unbroken|Whiterun|Beat her in a brawl|Warrior|Nord|Yes|Yes|Yes||30|3|Yes
+Vorstag|Markarth|Pay Him|Warrior| Nord|Yes|Yes|No||40|0|No
+
+## Perks
+
+### Stevar
+* Fortitude - He has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and His heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - He can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows him to deflect 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated.Armor weight penalties are reduced.
+
+### Ugor
+* Fortitude - He has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and His heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - He can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows him to deflect 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated.Armor weight penalties are reduced.
+* Power of the Combatant Once a day, he can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds. 
+
+### Uthgerd the Unbroken
 
 # Animal followers
-|Name |	Location |	Prerequisite 	|Class 	|Race 	|Marriage 	|Blades 	|Steward 	|Min Level| Max Level |Morality|
-|--|--|--|--|--|--|--|--|--|--|--|
+|Name |	Location |Prerequisite|Class|Race|Marriage|Blades|Steward |Min Level| Max Level |Morality|Perks|
+|--|--|--|--|--|--|--|--|--|--|--|--|
 Barbas|Outside Falkreath|Begin Speak to Lod|Daedra|Daedra|No|No|No|||3
 Meeko|Wandering near Meeko's Shack|None|Dog|Dog|No|No|No|||3
 Steadfast Dwarven Sphere|Kagrumez|"During ""The Kagrumez Gauntlet"""|Dwarven Sphere|Dwarven Sphere|No|No|No|||3
 Steadfast Dwarven Spider|Kagrumez|"During ""The Kagrumez Gauntlet"""|Dwarven Spider|Dwarven Spider|No|No|No|||3
-Vigilance|Markarth Stables|500g|Dog|Dog|No|No|No|||3
-Stump|Riverwood||Dog|Dog|No|No|No|2|None|3
-Stray Dog|Random||Dog|Dog|No|No|No|||3
+Vigilance|Markarth Stables|500g|Dog|Dog|No|No|No|||3|No
+Stump|Riverwood||Dog|Dog|No|No|No|2|None|3|No
+Stray Dog|Random||Dog|Dog|No|No|No|||3|No
 
