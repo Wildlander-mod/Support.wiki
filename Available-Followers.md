@@ -1,3 +1,14 @@
+# Morality
+
+Morality varies from character to character, much like their morale. Certain followers,  are lawful citizens and will report the Dragonborn to the guards if they witness a crime, or simply leave their service. Other followers,  will readily commit any crime they are ordered to do and will ignore any criminal behavior by the Dragonborn. Some will report the Dragonborn for a serious crime, such as murder, but not for a petty crime. 
+There are four possible values for morality.
+
+    0 – Any crime, where the follower will commit any requested crime.
+    1 – Violence against enemies, where the follower will commit crimes against a hostile character and also commits property crimes, but will not attack innocent characters.
+    2 – Property crimes, where the follower will only commit property crimes such as theft.
+    3 – No crime, where the follower will refuse to commit crimes. However, they will not report crimes you commit even if they are witnesses, unless you steal items they own.
+
+
 # Housecarls
 
 All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. A Housecarl's main skills are Heavy Armor, with variations in One-Handed, Archery and Blocking perks, again with the exception being Valdimar (Heavy Armor, One-Handed, Alteration, Destruction and Restoration). 
