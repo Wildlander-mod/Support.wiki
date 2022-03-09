@@ -22,7 +22,7 @@
 ## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
 
 ## Followers
-  * Available Followers
+  * [Available Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers)
   * Follower Live Package
  
 ## How Do i?????
