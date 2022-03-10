@@ -157,7 +157,7 @@ Damage x 1.2 with bow and crossbow attacks
 
 You've learned how to hit the weakest parts of armor, making armored foes more vulnerable to ranged weapons. 
 
-Level Required : 
+Level Required : 45
 
 Perk Required : Precise Aim
 
@@ -171,7 +171,7 @@ _Effect_ :
 
 You've mastered the technique of hitting weak armor parts, making armored foes even more vulnerable to ranged weapons. 
 
-Level Required : 
+Level Required : 80
 
 Perk Required : Piercing shot
 
