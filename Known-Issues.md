@@ -30,7 +30,7 @@ This document will contain all of the known gameplay related issues. It excludes
   * [Wearable lanterns](#wearable-lanterns)
   * [Bathing](#bathing)
 - [Immersion issues](#immersion-issues)
-  * [NPC's](#npc-s)
+  * [NPC's](#npcs)
   * [Objects / Buildings](#objects-buildings)
   * [Sounds](#sounds)
   * [Followers](#followers)
