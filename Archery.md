@@ -42,33 +42,157 @@ Heavy Bows:  Long, Imperial, Iron, Steel > Dwarven (Smithing 25) > Orcish (Smith
 
 ## Basic Perks
 
-Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows.[Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+**Ranged Combat Training** 
 
-Ranger (15 Marksman required) - You've improved Your footwork with light ranged weaponry.[Allows running and strafing while attacking with light bows and crossbows]
+Basic ranged training enhances damage with bows and crossbows.
+
+Level Required : 0 
+
+Perk Required : None 
+
+_Effect_ :
+
+Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration
+
+----
+**Ranger** 
+
+You've improved Your footwork with light ranged weaponry.
+
+Level Required : 15
+
+Perk Required :  Ranged Combat Training
+
+_Effect_ :
+
+Allows running and strafing while attacking with light bows and crossbows
 
 ## Trick Branch
-Eagle Eye (25 Marksman required) - By concentrating only on your target and holding your breath, you can now aim much more precisely.[Adds armor penetration. Grants the ability to zoom in on a target by holding the right mouse button]  
 
-Marksman's Focus  (50 Marksman required) - Ranged weapons are easier to handle, and aiming precisely seems to slow time. [time slows by 75% while zooming, -25% weapon weight penalties]
+**Eagle Eye** 
 
-Quick Shot (60 Marksman required) -You have learned to draw and fire in one single movement, increasing your rate of fire with all bows greatly. [+10 armor penetration, +50% draw speed with bows]
+ By concentrating only on your target and holding your breath, you can now aim much more precisely.
 
-Rapid Reload (60 Marksman required) You have familiarized yourself with the mechanics of your crossbow and can use this knowledge to reload it significantly faster. [+10 armor penetration, +50% reload speed with crossbows]
+Level Required : 25
 
-Power Shot (75 Marksmanship required) - Your shots land with tremendous impact, occasionally staggering foes.[70% chance to stagger targets] (Exceptions are very large or tough enemies like giants, mammoths, Centurions, etc.)
+Perk Required :  Ranged Combat Training
+
+_Effect_ :
+
+Adds armor penetration. Grants the ability to zoom in on a target by holding the right mouse button
+
+---  
+
+**Marksman's Focus** 
+
+Ranged weapons are easier to handle, and aiming precisely seems to slow time. 
+
+Level Required : 50
+
+Perk Required :  Eagle Eye
+
+_Effect_ :
+
+time slows by 75% while zooming, -25% weapon weight penalties
+
+----
+
+**Quick Shot**
+
+You have learned to draw and fire in one single movement, increasing your rate of fire with all bows greatly. 
+
+Level Required : 60
+
+Perk Required :  Marksman's Focus
+
+_Effect_ :
+
++10 armor penetration, +50% draw speed with bows
+
+---
+
+**Rapid Reload** 
+
+You have familiarized yourself with the mechanics of your crossbow and can use this knowledge to reload it significantly faster. 
+
+Level Required : 60
+
+Perk Required : Quick Shot
+
+_Effect_ :
+
++10 armor penetration, +50% reload speed with crossbows
+
+----
+
+**Power Shot**
+
+Your shots land with tremendous impact, occasionally staggering foes.
+
+Level Required : 75
+
+Perk Required : Rapid Reload
+
+_Effect_ :
+
+70% chance to stagger targets (Exceptions are very large or tough enemies like giants, mammoths, Centurions, etc.)
 
 ## Damage Branch
 
-Precise Aim (20 Marksman required) - Your aim is now precise enough to target weak spots in the enemy's defenses. [Damage x 1.2 with bow and crossbow attacks]
+**Precise Aim** 
 
-Piercing Shot - You've learned how to hit the weakest parts of armor, making armored foes more vulnerable to ranged weapons. [+10 armor penetration, +50% armor penetration from ammunition]
+Your aim is now precise enough to target weak spots in the enemy's defenses. 
 
-Penetrating Shot You've mastered the technique of hitting weak armor parts, making armored foes even more vulnerable to ranged weapons. [+15 Armor penetration, +100% armor penetration from ammunition]
+Level Required : 20
+
+Perk Required : Ranged Combat Training
+
+_Effect_ :
+
+Damage x 1.2 with bow and crossbow attacks
+
+---
+
+**Piercing Shot** 
+
+You've learned how to hit the weakest parts of armor, making armored foes more vulnerable to ranged weapons. 
+
+Level Required : 
+
+Perk Required : Precise Aim
+
+_Effect_ :
+
++10 armor penetration, +50% armor penetration from ammunition
+
+---
+
+**Penetrating Shot** 
+
+You've mastered the technique of hitting weak armor parts, making armored foes even more vulnerable to ranged weapons. 
+
+Level Required : 
+
+Perk Required : Piercing shot
+
+_Effect_ :
+
++15 Armor penetration, +100% armor penetration from ammunition
 
 
 ## Mastery
 
-Stunning Precision (100 Marksman required) - Any successful staggering shot will almost always stun the target momentarily. [Staggering hits will also stun your target]
+**Stunning Precision**
+
+Any successful staggering shot will almost always stun the target momentarily. 
+
+Level Required : 100 
+
+Perk Required : Penetrating Shot, Power Shot
+
+_Effect_ :
+
+Staggering hits will also stun your target
 
 
 # --Ammunition--
