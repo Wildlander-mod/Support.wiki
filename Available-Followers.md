@@ -193,3 +193,10 @@ Vigilance|Markarth Stables|500g|Dog|Dog|No|No|No|||3|No
 Stump|Riverwood||Dog|Dog|No|No|No|2|None|3|No
 Stray Dog|Random||Dog|Dog|No|No|No|||3|No
 
+# Mod Added Followers
+|Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
+|--|--|--|--|--|--|--|--|--|--|--|--|
+Ralya|Cidhna Mine| | Assasin| Breton|Yes
+Runs-With-Sticks|Cidhna Mine| |Spellword|Argonian|Yes
+
+
