@@ -8,8 +8,8 @@ This document will contain all of the known gameplay related issues. It excludes
   * [Crash to Desktop on save when using the BitDefender Antivirus.](#crash-to-desktop-on-save-when-using-the-bitdefender-antivirus)
   * [Crash to Desktop when entering a building or on "finalising setup" Error code fiss.dll+4481 or SkyrimSE.exe+D6DDDA](#crash-to-desktop-when-entering-a-building-or-on--finalising-setup--error-code-fissdll-4481-or-skyrimseexe-d6ddda)
   * [when using a crossbow for the first time Crash code SkyrimSE.exe+7BEC84](#when-using-a-crossbow-for-the-first-time-crash-code-skyrimseexe-7bec84)
-  * [Entering Windpeak Inn in dawnstar while on quest  "Rise in the East"](#entering-windpeak-inn-in-dawnstar-while-on-quest---rise-in-the-east-)
-  * [Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread)](#crash-on-save-with-crash-code-making-no-reference-to-skyrimseexe--eg-unhandled-native-exception-occurred-at-0x0-on-thread-)
+  * [Entering Windpeak Inn in dawnstar while on quest  "Rise in the East"](#entering-windpeak-inn-in-dawnstar-while-on-quest-rise-in-the-east)
+  * [Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread)](#crash-on-save-with-crash-code-making-no-reference-to-skyrimseexe--eg-unhandled-native-exception-occurred-at-0x0-on-thread)
   * [Unidentified causes.](#unidentified-causes)
 - [M/O 2 issues](#m-o-2-issues)
 - [Launcher issues](#launcher-issues)
@@ -17,6 +17,7 @@ This document will contain all of the known gameplay related issues. It excludes
 - [When I equip my Lantern/Backpack I get a pouch/book/holder/carpet appearing at my feet](#when-i-equip-my-lantern-backpack-i-get-a-pouch-book-holder-carpet-appearing-at-my-feet)
 - [All forms of nighteye do not work. With ENB, no changes are made, without ENB whole screen goes blue.](#all-forms-of-nighteye-do-not-work-with-enb--no-changes-are-made--without-enb-whole-screen-goes-blue)
 - [Gameplay Issues](#gameplay-issues)
+- [Horse Issues](#horse-issues)
 - [Quest Issues](#quest-issues)
   * [Cannot progress Companions](#cannot-progress-companions)
     + [For the first quest](#for-the-first-quest)
@@ -30,7 +31,7 @@ This document will contain all of the known gameplay related issues. It excludes
   * [Bathing](#bathing)
 - [Immersion issues](#immersion-issues)
   * [NPC's](#npc-s)
-  * [Objects / Buildings](#objects---buildings)
+  * [Objects / Buildings](#objects-buildings)
   * [Sounds](#sounds)
   * [Followers](#followers)
   * [Crafting](#crafting)
@@ -182,6 +183,13 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 - ENB when raining at night looks overly bright.
 - Asking a enchanter to recharge your weapon will take the gold, but not recharge.   
 
+---
+# Horse Issues
+-  Randomly stop wearing barding
+-  Die when you are inside of a dungeon and should not because they were not being attacked when you entered.
+-  Disappear from your ownership altogether (only to reappear at the original location) - seems to affect only stolen horses
+-  Start walking back to their stables instead of waiting (purchased horses)  
+-  they have no mane :( 
 
 ---
 # Quest Issues
@@ -191,6 +199,7 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 - I have "requiem for a better times" is stuck installing. This will not affect your gameplay - ignore it. (Will be hotfixed)
 - Thieves guild despite meeting the requirements (Will be hotfixed)
 
+---
 ## Cannot progress Companions
 
 For ESF The requirements shown in the MCM do not reflect the requirements imported by dylan. 
@@ -213,11 +222,11 @@ For ESF The requirements shown in the MCM do not reflect the requirements import
          4) 20 radiants
          5) 1 Radiant for each circle member.
          6) 20 days passed since First quest
-
+---
    
 ## Tolfdir will make his observations about the Orb, but Ancano will not interrupt the conversation. 
    
-   This is intended. Not so fast mages guild has been added to intentionally delay proceeding to the next phase of the questline to give the player time to improve in skill before tackling labyrintian which is "end game" content.  After 8 days the Psijic monk will have arrived and if you enter the Hall of Elements Ancano will be looking for you. The quest will proceed from there.
+   This is intended. Not so fast mages guild has been added to intentionally delay proceeding to the next phase of the questline to give the player time to improve in skill before tackling labyrinthian which is "end game" content.  After 8 days the Psijic monk will have arrived and if you enter the Hall of Elements Ancano will be looking for you. The quest will proceed from there.
 
 ---
 # Mod Issues.
@@ -270,13 +279,14 @@ Work around: don't take a bath in cold water ;)
 9) There is a stubborn pig in windhelm which likes being in the way
 10) The fell pony that is encountered by the smuggler's cave west of Whiterun, Frost and Lady Alfsigr  either does not equip any saddle given, or the saddle is invisible. 
 11) Farkas and Aela go invisible in werewolf form (So does Sinding and all other werewolves).  
-12) Dawnstar carriage driver apparently thinks that standing inside his carrige, instead of sitting on the seat is a great place to stand (his horse is disconnected too)  
-13) Sybille Stentor apparently doesnt realise the sun is fatal to vampires, and likes to go for afternoon stroll up to Castle Dour   
+12) Dawnstar carriage driver apparently thinks that standing inside his carriage, instead of sitting on the seat is a great place to stand (his horse is disconnected too)  
+13) Sybille Stentor apparently doesn't realise the sun is fatal to vampires, and likes to go for afternoon stroll up to Castle Dour   
 14) Muiri in Markarth has purple hair.
 15) Karita in the Windpeak Inn in Dawnstar has a NSFW issue with her model. Her nipple can be seen with her default outfit.
 16) Lord Harkon goes invisible in Vampire lord form.
    
 ## Objects / Buildings
+
 1) Several wells are missing bucket activators
 2) Imperial Alehouse in Solitude is locked
 3) Several Barrels, Chests, Woodpiles and Herbs don't have ownership and should
