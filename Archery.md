@@ -163,7 +163,7 @@ Perk Required : Precise Aim
 
 _Effect_ :
 
-+10 armor penetration, +50% armor penetration from ammunition
++50% armor penetration from ammunition
 
 ---
 
@@ -177,7 +177,7 @@ Perk Required : Piercing shot
 
 _Effect_ :
 
-+15 Armor penetration, +100% armor penetration from ammunition
++100% armor penetration from ammunition
 
 
 ## Mastery
