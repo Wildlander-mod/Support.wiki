@@ -38,7 +38,8 @@ Heavy Bows:  Long, Imperial, Iron, Steel > Dwarven (Smithing 25) > Orcish (Smith
 
 # --Perk Analysis--
 
-![image](https://user-images.githubusercontent.com/26418143/156941909-220fcf0a-938c-4e31-a240-5f772e71e787.png)
+![image](https://user-images.githubusercontent.com/26418143/157956960-b24226e0-5f13-4365-8731-bbf5bcd3e34b.png)
+
 
 ## Basic Perks
 
