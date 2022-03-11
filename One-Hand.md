@@ -48,8 +48,7 @@ Damage Types implemented by Requiem. Weapons are assigned one damage type, and C
 |5 |300
 
 # --Perk Analysis--
-![image](https://user-images.githubusercontent.com/26418143/157493178-ba6ed0b4-30ef-4db2-9699-3fb03a8f66a8.png)
-
+![image](https://user-images.githubusercontent.com/26418143/157974906-3927905b-d6d6-4615-9f1a-1d76cfce46b6.png)
 
 **Weapon Mastery I** Diligent practice bolsters the damage and ease of your one-handed and unarmed attacks.<br>[Damage x 1.2, -50% weapon weight penalties]<br>
 **Weapon Mastery II** Improved fighting techniques bolster the damage and ease of your one-handed and unarmed attacks.<br>[Damage x 1.4, -50% weapon weight penalties]
