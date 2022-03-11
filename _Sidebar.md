@@ -19,7 +19,7 @@
 * [Tempering your Equipment](https://github.com/Wildlander-mod/Support/wiki/Tempering)
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
 * [Essential Travel Gear](https://github.com/Wildlander-mod/Support/wiki/Essential-adventuring-and-travel-gear)
-* [The DIvines](https://github.com/Wildlander-mod/Support/wiki/The-Divines)
+* [The Divines](https://github.com/Wildlander-mod/Support/wiki/The-Divines)
 
 ## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
 
@@ -33,6 +33,13 @@
   * [How Do I Add Mods?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-add-mods)
   * [is there any way to change the font in letters/journals/books?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#is-there-any-way-to-change-the-font-in-lettersjournalsbooks)
 
+## Crafting
+  * Basic (no skill required)
+  * Survival (camping supplies)
+  * Weapons
+  * Armor
+  * Other (Portable crafting stations ect.)
+
 ## Mechanic Analysis 
 * [Advanced Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
     * [Resistances](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#resistances-list)
@@ -42,11 +49,10 @@
 * [Lycanthropy](https://github.com/Wildlander-mod/Support/wiki/Lycanthropy)
 * [Vampirism](https://github.com/Wildlander-mod/Support/wiki/Vampirsm)
 * [Shouts](https://github.com/Wildlander-mod/Support/wiki/Shouts)
-* [Enchantements](https://github.com/Wildlander-mod/Support/wiki/Enchantements)
+* [Enchantments](https://github.com/Wildlander-mod/Support/wiki/Enchantements)
 * [Weapons](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit?usp=sharing)
 * [Armor](https://docs.google.com/spreadsheets/d/1zGVErJigPePGmMetQRBgdFgfFEbFU2R_ymiNzGP9Y78/edit?usp=sharing)
-* [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
-    * [Cheat Sheet (Artefact)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Artefact))
+
 
 ##  Skill Analysis
 * [Alchemy](https://github.com/Wildlander-mod/Support/wiki/Alchemy)
@@ -73,6 +79,15 @@
 
 ## Mod Deep Dives
 * Properties without pestering
+* Follower Live Package
+* [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
+
+## Cheat Sheets
+* [Alchemy Ingredients & Recipes (cheat sheet)]
+* [Spell Research Cheat Sheet (Artefact)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Artefact))
+* [Spell Research Cheat Sheet (Alchemy)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Alchemy))
+* [Spell Research Cheat Sheet (Spells)]
+
    
 ## Other Resources
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
