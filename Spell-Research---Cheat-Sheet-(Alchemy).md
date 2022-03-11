@@ -1,4 +1,37 @@
-Spell Research extends the alchemy/spell system with the introduction of magical liquids (solutions) that are produced by breaking down ingredients, potions, or enchanted artifacts, using an alembic or a cauldron. These liquids can be used with an alembic in a few ways:
+Spell Research extends the alchemy/spell system with the introduction of magical liquids (solutions) that are produced by breaking down ingredients, potions, or enchanted artifacts, using an alembic or a cauldron.
+
+Alchemy can be a much quicker way to gain experience about spell archetypes, however, it notoriously requires a large amount of material.
+
+# Getting started
+
+To start you will need one (or both) of the tools below
+- Alembic: Required for analyzing or mixing magical liquids. Can break down (dissolve) small quantities of ingredients into liquids. Can crafted at a forge using 1x steel ingot + 5x building glass + Craftsmanship perk.
+- Cauldron: Used to break down large quantities of ingredients, potions [v2.0+], and enchanted artifacts, into magical liquids. Requires fuel to work. Any ingredients or poisons that have a ‘weakness’ effect can fuel the cauldron (e.g. Salt pies). Can be crafted at a forge using 8x Iron Ingots + Craftsmanship perk.
+
+Both of these items can be bought from apothecaries, or commissioned at a smith if you cannot craft it yourself. Also, spell vendors sometimes carry alembics for sale.
+
+You will also need a large supply of ingredients or potions The gardening system from Hearthfire may actually be useful here.
+
+Once you have enough materials you can start dissolving.
+
+Use your alembic, then select "Dissolve Items", you can then place in your alembic ingredients, potions, or artifacts to dissolve.
+
+However, alembics can only dissolve a small amount of material at a time. So they are often used as field tools.
+
+To dissolve larger amounts at a time, you need to use a Cauldron.
+* Once you have acquired a cauldron, you need to place it. 
+* Simply use it in your inventory, and it will be placed in front of you.
+* For a cauldron to dissolve items, you need to supply it with fuel.
+* It is fueled with ingredients and potions that have "Weakness" effects.
+* Cauldrons lose any remaining fuel when they are moved, keep that in mind when you place them.
+
+Dissolving items will give you a large amount of bizarre liquids, which you can then use in your alembic.
+
+You can either select "Analyze Liquids", which will have you perform some tests on these liquids, which will in turn give you some experience in spell archetypes. This also gives you some experience in your Alchemy skill.
+
+You can also select "Mix Ingredients". This will allow to mix together three of these liquids to create alchemical ingredients (elixirs) to be used in the vanilla alchemy system. You can also create rare vanilla ingredients and other useful materials if you find the required materials.
+
+If you manage to find the right recipes you can mass produce a large amount of powerful potions.
 
 Analyzing liquids with an alembic grants elemental archetype XP and some alchemy XP.
 
@@ -36,34 +69,8 @@ Strongest    ------------------------ Weakest
 
 Sila - Adonai - Baume - Goria - Gravia - Haelia
 
-
 Each one can be upgraded or downgraded using an alembic (Mix ingredients menu). Upgrading liquids requires 3 of the same kind to produce one stronger liquid, or each one can be reduced to 2 weaker liquids.
 
 For example a liquid called Relleis sa Goria would be a medium strength water archtype liquid. Mixing 3 of these will produce Relleis sa Baume, and so on.
 
-**Tools** 
-- Alembic: Required for analyzing or mixing magical liquids. Can break down (dissolve) small quantities of ingredients into liquids. Can be purchased, or crafted at a forge using 1x steel ingot + 5x building glass + Craftsmanship perk.
-
-- Cauldron: Used to break down large quantities of ingredients, potions [v2.0+], and enchanted artifacts, into magical liquids. Requires fuel to work. Any ingredients or poisons that have a ‘weakness’ effect can fuel the cauldron (e.g. Salt pies). Can be purchased from alchemists, or crafted at a forge using 8x Iron Ingots + Craftsmanship perk.
-
-**Analyzing liquids**
-
-Each liquid is associated with one elemental archetype (the middle-line archetype when analyzing a spell). Analyzing liquids with an alembic provides another source of XP in those archetypes, as well as some alchemy XP.
-
-Depending on the tier of the liquid being analyzed, XP is added to different archetype tiers. For example, Extenuant and Mollis liquids mostly grant XP to novice and apprentice levels of an archetype, and little XP in the higher levels. The stronger liquids, e.g. Aeque and Saturatus, grant high XP in all the archetype tiers including expert and master.
-
-Analyzing liquids in bulk grants exponentially higher XP than analyzing them one at a time.
-
-**Elixirs**
-
-Elixirs are not potions, as the name may suggest. They are in fact ingredients that can be used to craft potions. Elixirs are created from magical liquids in the Mix Ingredients menu of the alembic.
-
-There are 6 tiers of elixirs based on potency: Dilute, Weak, Mild, Strong, Potent, Concentrated. Each one is crafted from 3 different liquids of an equivalent tier. For example, a Mild elixir (rank 3) is crafted from three different Mitis liquids.
-
-Unlike standard ingredients, elixirs have 4 identical effects, which means that each elixir can be used to craft a single type of potion. Despite this limitation, some of the elixir types (e.g. potent, concentrated) are much stronger than standard ingredients, and can be used to craft much better potions.
-
-# Ingredients
-
-
-
-# Elixirs
+##
