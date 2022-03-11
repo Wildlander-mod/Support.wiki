@@ -1,6 +1,5 @@
 # --Perk Analysis--
-
-![reqblock](https://user-images.githubusercontent.com/89311273/157356603-6536aad5-7e46-4c97-8091-d73bdcbadbbb.png)
+![image](https://user-images.githubusercontent.com/26418143/157915747-b1f8ab81-743e-4caa-a7c3-9d8d48645087.png)
 
 ## Basic Perks
 
