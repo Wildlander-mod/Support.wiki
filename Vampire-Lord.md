@@ -74,11 +74,15 @@ Description: The power of undeath grants you a greater resistance to wounds, a s
 
 Effect: Health fortified by 200, Stamina fortified by 300, and Magicka fortified by 100
 
+---
+
 ### Blood Healing
 
 Description: The sweet taste of the juice of life restores your body. Killing mortals with your bite heals all your wounds as you drink them dry...
 
 Effect: Same as vanilla Skyrim
+
+---
 
 ### Detect All Creatures
 
@@ -86,11 +90,15 @@ Description: You've gained the ability to detect about any entity nearby.
 
 Effect: Same as vanilla Skyrim
 
+---
+
 ### Mist Form
 
 Description: You've gained the ability to transform into a practically invulnerable cloud of mist that boosts your regeneration.
 
 Effect: For 15 seconds you regenerate 250 HP per second, 100 Magicka per second, 50 Stamina per second, and are invisible and silent.
+
+---
 
 ### Supernatural Reflexes
 
@@ -98,17 +106,23 @@ Description: You've gained the power to move incredibly fast, thereby also slowi
 
 Effect: Time slows down by 80% for 10 seconds.
 
+---
+
 ### Unearthly Will
 
 Description: Your power allows you to rule over dark magic, decreasing the cost of all Night Powers and Blood Magic.
 
 Effect: Same as vanilla Skyrim
 
+---
+
 ### Poison Talons
 
 Description: Your fearsome talons become even more deadly, as they now drain the life forces of those they strike.
 
 Effect: Drains 75 HP from the target with your melee attacks.
+
+---
 
 ### Night Cloak
 
@@ -118,11 +132,15 @@ Effect: Between 7PM-5AM you resist 50% magic damage, absorbs 10 health per secon
 
 Exception List: Undead, Ghosts, Dwarven Constructs, Daedra, Harkon
 
+---
+
 ### Vampiric Grip
 
 Description: Your Blood Magic now allows you to grab a target from afar, choking it to death when it is close.
 
 Effect: Absorbs 20 HP a second from the target of your grip while you are gripping them.
+
+---
 
 ### Summon Gargoyle
 
@@ -130,7 +148,9 @@ Description: Your knowledge about Blood Magic now grants you the ability to call
 
 Effect: Summons a gargoyle to fight for you for 60 seconds, the gargoyle will have 1000 HP but otherwise is functionally the same as the vanilla version of this spell
 
-Corpse Curse
+---
+
+### Corpse Curse
 
 Description: Your deep insights in Blood Magic now allow you to evoke a magical blast that paralyses hit targets.
 
