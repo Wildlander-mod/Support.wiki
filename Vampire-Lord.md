@@ -63,6 +63,9 @@ Does not stack with regular Vampire Traits, consider the below to be your only a
 
 ## --Vampire Lord Perks--
 
+![image](https://user-images.githubusercontent.com/26418143/157992960-41b4cff2-d47c-48b8-bd43-20281325fa5a.png)
+
+
 All of these perks are Vampire Lord form only.
 
 ### Power of the Grave
