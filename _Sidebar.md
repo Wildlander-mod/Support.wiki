@@ -1,4 +1,5 @@
 * [To DO list](https://github.com/Wildlander-mod/Support/wiki/toDO)
+* [Submitting a page/Correction](https://github.com/Wildlander-mod/Support/wiki/Pages)
 
 ## Getting Started
 * [FAQ](https://github.com/Wildlander-mod/Support/wiki/FAQ)
