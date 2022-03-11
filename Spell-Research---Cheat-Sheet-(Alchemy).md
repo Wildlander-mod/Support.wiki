@@ -33,6 +33,7 @@ There are a lot different kinds of liquids - one for each elemental archetype. T
 * Wel - Air
 
 Strongest    ------------------------ Weakest
+
 Sila - Adonai - Baume - Goria - Gravia - Haelia
 
 
