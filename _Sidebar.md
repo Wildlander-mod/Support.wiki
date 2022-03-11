@@ -81,6 +81,7 @@
 ## Mod Deep Dives
 * Properties without pestering
 * Follower Live Package
+* Iequip
 * [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
 
 ## Cheat Sheets
@@ -89,7 +90,9 @@
 * [Spell Research Cheat Sheet (Alchemy)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Alchemy))
 * [Spell Research Cheat Sheet (Spells)]
 
-   
+## Class Guides
+* [Template](https://github.com/Wildlander-mod/Support/wiki/Class-Guide-Template)
+
 ## Other Resources
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
 * [Change Log](https://github.com/Wildlander-mod/Support/wiki/Change-Log)
