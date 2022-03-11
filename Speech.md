@@ -85,7 +85,7 @@ Factions possible to disguise as are Thalmor, Imperial, Stormcloak, Forsworn, Ne
 <li>Improves Shout recovery by 10%.</li>
 </ul>
 </blockquote>
-<h3 id="wiki_descructive_urge">Descructive Urge</h3>
+<h3 id="wiki_descructive_urge">Destructive Urge</h3>
 <blockquote>
 <ul>
 <li>As long as you meditate on the &quot;Yol&quot; word, all your shouts have magnitude increased by 15%. If you change the word you meditate on, effect won&#39;t be applied. The same goes for other perks concerning word meditation.</li>
