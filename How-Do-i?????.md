@@ -17,3 +17,7 @@ At present This is unsuported and unrecommended.
 ## is there any way to change the font in letters/journals/books?
 
 Thats being fixed in the bugfix patch coming soon but - it cant be edited in the current build without installing a additional mod to do so - and that will remove your right to support
+
+## Break Down Armor
+
+Use the Breakdown keybind "?"
