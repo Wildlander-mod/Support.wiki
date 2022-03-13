@@ -41,19 +41,25 @@ There are a lot different kinds of liquids - one for each elemental archetype. T
 
 * Agea - Magicka 
 * Agea Arden - Resistances
+* Aka ry Relleis - Time
 * Altadoon - Weapons
 * Altadoon ry Bet - Diseases
+* Arden - Sheild
 * Ayammis - Life 
 * Ayammis Malata - Souls
 * Bal - Earth
 * Betaltadoon - Poisons
 * Betayammis - Creatures
 * Dunayammis - Undead
+* Dunruhn - Trap
 * Ghartok - Stamina 
 * Karan - Armor
+* Karen Kogo - Force
 * Karan ry Ayammis - Health 
 * Latta - Light
+* Latta Loria - Shadow
 * Mafre - Frost
+* Mallari - Metal
 * Malatu Magicka - Arcane Energy
 * Mer Ayammis - Mortals
 * Mer ry Wel - Apparitions
@@ -62,8 +68,11 @@ There are a lot different kinds of liquids - one for each elemental archetype. T
 * Mora - Nature
 * Pellenni Ayammis - Daedra
 * Relleis - Water
+* Rellers ry Molag - Acid
+* Varla ye Wel - Sun
 * Volen Magicka - Magical Constructs
 * Wel - Air
+* Wel sa bell - Shock
 
 Strongest    ------------------------ Weakest
 
