@@ -26,7 +26,7 @@ Low%|High%|Label| Damage/protection of item
 571|690|Master Work|48-59 Bonus Damage/Armor 
 700|Onwards|Legendary| 60 Minumum
 
-Degrade Rules 
+## Degrade Rules 
 * On hit a random piece of armor is degraded.
 * Shields only degrade when blocking
 * Weapons degrade on contact with anything (not just enemies).
