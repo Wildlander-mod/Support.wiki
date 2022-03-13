@@ -40,13 +40,13 @@ E.g Hide cuiass
 
 Armor Type
 |Materiel| Multiplier| 
-|--|--|--|
+|--|--|
 Light|1|
 Heavy|0.7|
 
 Armor Material
 |Materiel| Multiplier| 
-|--|--|--|
+|--|--|
 Missing Material|2.5| 
 Forsworn|2.5|
 Animal Hide|2.5|
@@ -88,7 +88,7 @@ Daedric|0.8|
 Weapon Material
 
 |Materiel| Multiplier| 
-|--|--|--|
+|--|--|
 Draugr|2.5|
 Iron|2.5|
 Falmer|2.5|
