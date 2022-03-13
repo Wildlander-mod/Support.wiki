@@ -75,13 +75,23 @@ Perks Required : Dwarven Smithing, Morrowind Smithing, must have The Almanac of 
 
 ---
 
-**Nordic Smithing**
+**Morrowind Smithing**
 
-a
+You've learned the Dunmer art of crafting items from fine chitin - a technique possessed only by talented Dunmer smiths.
 
 Level Required : 50
 
-Perk Required : Dwarven Smithing
+Perks Required : Craftsmanship, must have Blacksmithing of Morrowind in inventory
+
+---
+
+**Nordic Smithing**
+
+You can now craft contemporary Nordic equipment by combining Quicksilver & Ebony. <br> This alloy is one of the firmest materials on Nirn.
+
+Level Required : 55
+
+Perks Required : Dwarven Smithing, Morrowind Smithing, must have Art of the Nordic Blacksmiths in inventory
 
 ---
 
@@ -143,6 +153,16 @@ Perks Required : Elven Smithing, Morrowind Smithing, must have An Introduction t
 ## Mastery Branch
 
 These perks will allow you to smith rare, extremely powerful armors and improve them more effectively.
+
+---
+
+**Stahlrim Smithing**
+
+In exchange for your aid, the Skaal have shared the sacred art of Stalhrim shaping.
+
+Level Required : 85
+
+Perks Required : Glass Smithing, Ebony Smithing
 
 ---
 
