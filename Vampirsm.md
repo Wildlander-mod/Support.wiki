@@ -1,7 +1,5 @@
 from https://www.reddit.com/r/skyrimrequiem/comments/1zm5li/analysis_of_requiem_mechanics_vampirism/ 
 
-Info needs Verifying!
-
 Vampires are pretty infamous if you've been playing Requiem, and god forbid you get a quest from your companion shield brothers to go slay one before they've offered you their special gift.
 
 Requiem is hard to analyze due to the scope of the mod, but I'll do my best to completely detail how vampirism and vampires are different. I think I've covered nearly everything. A lot of this stuff needs verification.
@@ -22,13 +20,14 @@ In Requiem you recover 100 HP per feeding.
 
 ### Blood Potions
 
-You can use a Blood Potion to sate your blood thirst. A script runs in Requiem that will automatically fill your bottles with blood if you loot an appropriate target with bottles in your inventory, otherwise you will consume the blood instead. I need to look into this further, but there is at least a script doing that much in Requiem.
+You can use a Blood Potion to sate your blood thirst. A script runs in Requiem that will automatically fill your bottles with blood if you loot an appropriate target with bottles in your inventory, otherwise you will consume the blood instead. 
 
-## --Taboo Items (Meridia's Wrath)--
+## --Taboo Items (Meridia's Malediction)--
 
-    Meridia's Beacon - Simply possessing this item will reduce HP by 10,000 (Needs Confirmation)
+    Meridia's Beacon - Simply possessing this item will Damage Health by 20 points every second. 
+                       As it cannot be dropped, this is essentially a death sentence.
 
-    Dawnbreaker - Same effect as Meridia's Beacon.
+    Dawnbreaker      - Same effect as Meridia's Beacon. But unlike the beacon - this at least can be dropped.
 
 ## --Holy Areas--
 
@@ -52,13 +51,15 @@ In Requiem if you find yourself in sunlight you will cease to regenerate Health,
 
 ## --Recovering Health--
 
-    Health Potions - The only healing potions that you can use as a vampire are Potion of Healing (Surpassing) potions. Leaving you to recover through other means.
+    Health Potions - The only healing potions that you can use as a vampire are Potion of Healing (Surpassing) potions. 
+                     Leaving you to recover through other means.
 
-    Food - Food will no longer heal you as a vampire, I don't know if there are any exceptions.
+    Food - Eating standard Food to 'well fed' will no longer heal you as a vampire.
 
-    Spells - Most healing spells will not work on a Vampire, Necromantic Empowerment (Rank I) is one such exception.
+    Spells - Restoration healing spells will not work on a Vampire, Necromantic Empowerment (Rank I) from the Conjuration tree 
+             is the only exception.
 
-    Feeding - Feeding on humanoids is one of the easier ways to heal
+    Feeding - Feeding on humanoids is one of the easier ways to heal 
 
 ## --Natural Weaknesses--
 
@@ -84,15 +85,13 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     Disease Immunity
 
-    Undead
+    Undead ( Silver Weapons do increased damage and weak to fire)
 
-    Base Carry Weight adjusted to 150
+    Base Carry Weight Increased by 40
 
-    Base Health adjusted to 50
+    Base Magicka Regeneration increased (Differs by Player race)
 
-    Base Magicka adjusted to 50
-
-    Base Stamina adjusted to 50
+    Base Stamina Regeneration increased (Differs by Player race)
 
     Health fortified by 300
 
@@ -109,6 +108,9 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
     Sneaking improved as if the skill was 20 points higher
 
     Drain Life Spell - Spell that drains x attributes and transfers it to you, varies by stage.
+
+    Vampire Thermal Vision - Your vampiric blood allows you to see in the dark at will, and to thermally sense living targets. 
+                             Your thermal senses can  even work through walls, provided the target is close.
 
     Vampire's Servant Spell - Aimed reanimation spell that raises a corpse up to x level for y seconds, varies by stage.
 
@@ -132,7 +134,7 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     95% Frost Resistance
 
-    100 Damage per second to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+    100 Damage to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
 
 ### Stage 2
 
@@ -150,7 +152,7 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     85% Frost Resistance
 
-    200 Damage per second to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+    200 Damage to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
 
 ### Stage 3
 
@@ -168,7 +170,7 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     75% Frost Resistance
 
-    300 Damage per second to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+    300 Damage to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
 
 ### Stage 4
 
@@ -190,7 +192,7 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     50% Frost Resistance
 
-    400 Damage per second to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+    400 Damage to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
 
 ### Well Rested (Slept in a coffin)
 
