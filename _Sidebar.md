@@ -10,6 +10,7 @@
 * [Changes From Vanilla](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Vanilla)
 * [Changes from Ultsky](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Ultsky)
 * [Before you Begin](https://github.com/Wildlander-mod/Support/wiki/Before-you-Begin)
+* [Stability Test - Recommended before Starting Playing](https://github.com/Wildlander-mod/Support/wiki/Stability-Test)
 
 ## Your First Character
 * [Choosing Race / Class/ Stones](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-skills-and-attributes)
