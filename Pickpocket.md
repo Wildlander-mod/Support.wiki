@@ -67,4 +67,6 @@ Level Required : 100
 
 Perk Required : Misdirection
 
+_Note_: No penalty for wearing heavy armor, being detected negates the effects of this perk.
+
 ---
