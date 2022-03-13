@@ -55,6 +55,7 @@
 * [Shouts](https://github.com/Wildlander-mod/Support/wiki/Shouts)
 * [Enchantments](https://github.com/Wildlander-mod/Support/wiki/Enchantements)
 * [Weapons](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit?usp=sharing)
+* [Unique Weapons & Daedric Artifacts Effects](https://github.com/Wildlander-mod/Support/wiki/Unique-Weapons-&-Daedric-Artifacts)
 * [Armor](https://docs.google.com/spreadsheets/d/1zGVErJigPePGmMetQRBgdFgfFEbFU2R_ymiNzGP9Y78/edit?usp=sharing)
 
 
