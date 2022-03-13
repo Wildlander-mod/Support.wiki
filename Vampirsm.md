@@ -51,7 +51,7 @@ In Requiem if you find yourself in sunlight you will cease to regenerate Health,
 
 ## --Recovering Health--
 
-    Health Potions - The only healing potions that you can use as a vampire are Potion of Healing (Surpassing) potions. 
+    Health Potions - The only healing potion that you can use as a vampire are Potion of Healing (Surpassing).
                      Leaving you to recover through other means.
 
     Food - Eating standard Food to 'well fed' will no longer heal you as a vampire.
