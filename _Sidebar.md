@@ -85,7 +85,7 @@
 * [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
 
 ## Cheat Sheets
-* [Alchemy Recipes (cheat sheet)]
+* [Alchemy Recipes (cheat sheet)](https://github.com/Wildlander-mod/Support/wiki/Alchemy-Recipes)
 * [Alchemy Ingridient Effect List](https://github.com/Wildlander-mod/Support/wiki/Alchemy-Ingridient-Effect-List)
 * [Spell Research Cheat Sheet (Artefact)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Artefact))
 * [Spell Research Cheat Sheet (Alchemy)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Alchemy))
