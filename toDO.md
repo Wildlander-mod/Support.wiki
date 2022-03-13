@@ -1,5 +1,3 @@
-Vampire Page - check and verify
-
 Vampire lord - check and verify
 
 Available followers - In progress - Lizzy doing
@@ -10,9 +8,7 @@ Enchantment guide - what exists and what they do base stats
 
 Crafting guide - what you can craft, what they do and materiels.
 
-Tempering guide needs expanding to explain more about the levels and item degradation 
-
-perk analysis
+perk analysis needs tarting up
 
 Various cheat sheets, Alchemy & spells themselves
 
