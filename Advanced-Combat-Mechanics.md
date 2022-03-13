@@ -82,6 +82,8 @@ For enemies wearing standard armor, and therefore with standard resistances you 
 
 For enemies weapons and arrows you can check the weapon guide [here](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit#gid=0)
 
+For the Afflicted, the only difference between a Bandit and them is the addition of the Poisonous Breath ability - This brutally painful poison deals 50 damage for 2 seconds.
+
 ## About these Guides
 
 **Varients**
