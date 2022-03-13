@@ -1,0 +1,41 @@
+
+
+## Wildlander Stability Test
+
+_As the great quote goes: “Better be Safe than 15hours in-sorry”_ 😝
+
+_This guide has been created for new users in mind that want to stress test the stability of their game after downloading **base** Wildlander._
+
+**Steps For Initial Stress Test**
+
+1)  	Start a New Game Skip through all the options.
+2)  	Open MCM Menu
+3)  	Find “Sunhelm” and **Disable **
+4)  	Find “Frostfall” and **Disable**
+5)  	Open Console by pressing '~' “Tilde” Key is below ESC*
+6)  	type: tgm   (Enter)  *  This Enables “The God Mode*
+7)  	player.setav speedmult 1200 (Enter) *This adjusts your characters speed*
+8)  	set timescale to 1000 (Enter) *This adjusts your worlds timescale*
+9)  	coc whiterun (Enter) *This teleports you to Whiterun*
+10)  	Your goal now is to run from Whiterun to Solitude Docks
+        - You will get some stutter, maybe even a lot - that is fine. You just don't want to CTD.
+        - Stay on the road the best you can while also trying to complete this as fast as you can
+        - This may make you motion-sick - but this is Unavoidable as we are trying to force skyrim to load as much as possible
+          as fast as possible.
+11)  	Run to Solitude Docks
+12)  	Once at the end of the docks _boat on your right_, spin and generally move around erratically
+13)     If you do not experience any crashes throughout, your installation you should be fine to continue knowing you have a stable game :) 
+
+
+### I Crashed Jumping and Spinning at The Solitude Docks Now What!
+If you make it to Solitude Docks **but** crashed while there/spinning
+
+     Test again lower ENB shader
+         
+### I Crashed On The Way To Solitude!
+Your Wildlander graphics settings are too high!
+
+     Test again lower Graphics preset
+
+**Congratulations! You’ve finished the Stress Test!!** 🎉🎉🎉🎉
+
