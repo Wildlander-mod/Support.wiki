@@ -1,16 +1,18 @@
 * [To DO list](https://github.com/Wildlander-mod/Support/wiki/toDO)
 * [Submitting a page/Correction](https://github.com/Wildlander-mod/Support/wiki/Pages)
 
-## Getting Started
+## Support
 * [FAQ](https://github.com/Wildlander-mod/Support/wiki/FAQ)
 * [Known Issues](https://github.com/Wildlander-mod/Support/wiki/Known-Issues)
 * [Mod List Summary](https://github.com/Wildlander-mod/Support/wiki/The-Mods)
+
+## Getting Started - Recommended Reading
+* [Before you Begin](https://github.com/Wildlander-mod/Support/wiki/Before-you-Begin)
+* [Stability Test - Recommended before Starting Playing](https://github.com/Wildlander-mod/Support/wiki/Stability-Test)
 * [The UI](https://github.com/Wildlander-mod/Support/wiki/The-UI)
 * [New Abilities](https://github.com/Wildlander-mod/Support/wiki/New-Abilities)
 * [Changes From Vanilla](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Vanilla)
 * [Changes from Ultsky](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Ultsky)
-* [Before you Begin](https://github.com/Wildlander-mod/Support/wiki/Before-you-Begin)
-* [Stability Test - Recommended before Starting Playing](https://github.com/Wildlander-mod/Support/wiki/Stability-Test)
 
 ## Your First Character
 * [Choosing Race / Class/ Stones](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-skills-and-attributes)
