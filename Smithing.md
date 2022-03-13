@@ -128,6 +128,7 @@ Your growing skill with light materials allows you to craft scale armors, and im
 Level Required : 25
 
 Perk Required : Craftsmanship, must have An Introduction to Scale Armors in inventory
+
 ---
 
 **Elven Smithing**
