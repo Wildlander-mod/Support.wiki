@@ -304,6 +304,7 @@ Work around: don't take a bath in cold water ;)
 
 ## Followers
 1) If a follower is marked as a sheogorath worshipper, they don't attack they throw cheese.  go FLP MCM menu Then change the religion for sheogorath to -2 for whichever follower is lobbing them.
+2) Delphine cannot accept followers to join the blades - Current work around is to console skip the quest setstage FreeformSkyhavenTempleA 40
    
 ## Crafting
 1) Crating some items say require forge - when you are already using one.
