@@ -22,6 +22,7 @@
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
 * [Essential Travel Gear](https://github.com/Wildlander-mod/Support/wiki/Essential-adventuring-and-travel-gear)
 * [The Divines](https://github.com/Wildlander-mod/Support/wiki/The-Divines)
+* [The Quests](https://github.com/Wildlander-mod/Support/wiki/The-Quests)
 
 ## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
 
