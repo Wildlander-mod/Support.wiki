@@ -34,6 +34,7 @@
   * [How Do I Change The ENB Settings?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-change-the-enb-settings)
   * [How Do I Add Mods?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-add-mods)
   * [is there any way to change the font in letters/journals/books?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#is-there-any-way-to-change-the-font-in-lettersjournalsbooks)
+  * [Breakdown Armor](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#break-down-armor)
 
 ## Crafting
   * Basic (no skill required)
