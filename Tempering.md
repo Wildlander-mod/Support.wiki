@@ -32,11 +32,17 @@ Degrade Rules
 * Weapons degrade on contact with anything (not just enemies).
 * Daedric Artifact do not degrade.
 * The better the materiel the slower it degrades
-* Durability loss is calulated by the base Weapon hit 0.2% or power attack loss of 3%  multiplied by the materiel table below.
+* Durability loss for weapons is calulated by the base Weapon hit 0.2% or power attack hit of 3% multiplied by the Weapon materiel table below.
+* Durability loss for armor is calulated by the Armor type Multiplied by 0.2% Weapon hit multiplied by the Armor materiel table below.
 
 E.g Hide cuiass
-1(light armor) * 2.5(Animal Hide)  * 0.2% = 0.5% loss per standard attack
-1(light armor) * 2.5(Animal Hide)  * 3% = 7.5% loss per Power attack
+
+* 1(light armor) * 2.5(Animal Hide)  * 0.2% = 0.5% Durability loss per standard attack
+
+E.g Orcish Weapon
+
+* 1.3(Orcish)  * 0.2% = 0.26% Durability loss per standard attack
+* 1.3(Orcish)  * 3%   = 3.9% Durability loss per Power attack
 
 Armor Type
 |Materiel| Multiplier| 
@@ -86,7 +92,6 @@ Dragonplate|0.85|
 Daedric|0.8|
 
 Weapon Material
-
 |Materiel| Multiplier| 
 |--|--|
 Draugr|2.5|
