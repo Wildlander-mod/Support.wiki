@@ -315,7 +315,7 @@
    </td>
    <td><strong>Produced</strong>
    </td>
-   <td colspan="2" ><strong>Item 1</strong>
+   <td colspan="2" ><strong>Material 1</strong>
    </td>
   </tr>
   <tr>
@@ -344,7 +344,7 @@
    </td>
    <td><strong>Produced</strong>
    </td>
-   <td colspan="2" ><strong>Item 1</strong>
+   <td colspan="2" ><strong>Material 1</strong>
    </td>
   </tr>
   <tr>
@@ -373,11 +373,11 @@
    </td>
    <td><strong>Produced</strong>
    </td>
-   <td colspan="2" ><strong>Item 1</strong>
+   <td colspan="2" ><strong>Material 1</strong>
    </td>
-   <td colspan="2" ><strong>Item 2</strong>
+   <td colspan="2" ><strong>Material 2</strong>
    </td>
-   <td colspan="2" ><strong>Item 3</strong>
+   <td colspan="2" ><strong>Material 3</strong>
    </td>
   </tr>
   <tr>
@@ -1210,17 +1210,17 @@
    </td>
    <td><strong>Produced</strong>
    </td>
-   <td colspan="2" ><strong>Item 1</strong>
+   <td colspan="2" ><strong>Material 1</strong>
    </td>
-   <td colspan="2" ><strong>Item 2</strong>
+   <td colspan="2" ><strong>Material 2</strong>
    </td>
-   <td colspan="2" ><strong>Item 3</strong>
+   <td colspan="2" ><strong>Material 3</strong>
    </td>
-   <td colspan="2" ><strong>Item 4</strong>
+   <td colspan="2" ><strong>Material 4</strong>
    </td>
-   <td colspan="2" ><strong>Item 5</strong>
+   <td colspan="2" ><strong>Material 5</strong>
    </td>
-   <td colspan="2" ><strong>Item 6</strong>
+   <td colspan="2" ><strong>Material 6</strong>
    </td>
   </tr>
   <tr>
