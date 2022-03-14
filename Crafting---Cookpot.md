@@ -2,7 +2,7 @@
 
 
 ## Dyes
-
+Requires: Alchemical Lore
 
 <table>
   <tr>
@@ -9417,7 +9417,7 @@ Alchemy Reagents and Soul Tomato
 
 
 ## Dyed Cloth
-
+Requires: Craftmanship
 
 <table>
   <tr>
