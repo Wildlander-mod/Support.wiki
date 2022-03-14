@@ -43,6 +43,7 @@
   * Basic (no skill required)
   * Survival (camping supplies)
   * [Tanning](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tanning-Rack)
+  * [Smelting](https://github.com/Wildlander-mod/Support/wiki/Crafting-Smelting)
   * Weapons
   * Armor
   * [Tempering](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tempering)
