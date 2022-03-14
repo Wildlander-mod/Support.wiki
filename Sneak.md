@@ -1,22 +1,24 @@
 # --Mechanics --
 
-## Destined to Fail
-
-Without the first perk in the Sneak tree, your odds of being detected are tripled. Which typically results in making sneaking around impossible.
+Unperked your odds of being detected are tripled, and therefore you are guarenteed to be detected. 
 
 Wearing Heavy armor is the equivalent of trying to sneak up on someone while dragging a sack of cans behind you - Noisy and not going to happen.
 
 ## Sleeping Targets
 
-In Requiem, somewhat realistically you deal 100x more damage to a sleeping target, which is particularly useful if you feel like assassinating someone.
+You deal 100x more damage to a sleeping target.
 
 ## Sneak Attack Immune
 
-A lot of higher level creatures in Requiem are immune to taking additional damage from sneak attacks, you will still have 'sneak attack was successful' messages from the way it was coded, but you will only deal normal damage. Here is a list of creatures which are immune.
+Some endgame creatures in Requiem are immune to sneak attacks, while you will still have 'sneak attack was successful' notification, you will only deal normal damage.
+
+Here is a list of creatures which are immune.
 
 * Storm Atronach
 * Flame Atronach
 * Frost Atronach
+* Ash Guardians
+* Ash Spawn
 * Death Hounds
 * Everything found in Soul Cairn
 * Dragon Priests
@@ -24,6 +26,7 @@ A lot of higher level creatures in Requiem are immune to taking additional damag
 * Dwarven Spiders
 * Dwarven Spheres
 * Ice Wraiths
+* All variants of Draugr 
 * All variants of Skeletons
 * All variants of Spriggans
 * Wisps & their mothers
