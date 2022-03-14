@@ -45,6 +45,7 @@
   * [Tanning](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tanning-Rack)
   * Weapons
   * Armor
+  * [Tempering](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tempering)
   * [Cookpot Cooking](https://github.com/Wildlander-mod/Support/wiki/Crafting---Cookpot)
   * Other (Portable crafting stations ect.)
        * [Cooking](https://github.com/Wildlander-mod/Support/wiki/Cooking-Other)
