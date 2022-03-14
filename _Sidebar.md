@@ -44,7 +44,9 @@
   * Survival (camping supplies)
   * Weapons
   * Armor
+  * [Cookpot Cooking](https://github.com/Wildlander-mod/Support/wiki/Crafting---Cookpot)
   * Other (Portable crafting stations ect.)
+       * [Cooking](https://github.com/Wildlander-mod/Support/wiki/Cooking-Other)
 
 ## Mechanic Analysis 
 * [Advanced Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
