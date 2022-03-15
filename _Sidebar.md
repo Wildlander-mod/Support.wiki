@@ -48,7 +48,7 @@
   * Weapons
        * [Staff Enchanter](https://github.com/Wildlander-mod/Support/wiki/Staff-Enchanter)
        * [SkyForge](https://github.com/Wildlander-mod/Support/wiki/SkyForged---Weapons)
-       * [Forge]
+       * [Forge](https://github.com/Wildlander-mod/Support/wiki/Crafting---Weapons-(Forge))
   * Armor
        * [Skyforge](https://github.com/Wildlander-mod/Support/wiki/Skyforged---Armor)
        * [Forge]
