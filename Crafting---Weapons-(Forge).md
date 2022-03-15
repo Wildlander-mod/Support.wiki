@@ -6132,3 +6132,3488 @@
   </tr>
 </table>
 
+## Ammunition
+
+
+
+
+<table>
+  <tr>
+   <td><strong>Qty Made</strong>
+   </td>
+   <td><strong>Item Name</strong>
+   </td>
+   <td><strong>Perks Required</strong>
+   </td>
+   <td colspan="2" ><strong>Material 1</strong>
+   </td>
+   <td colspan="2" ><strong>Material 2</strong>
+   </td>
+   <td colspan="2" ><strong>Material 3</strong>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Ancient Nordic
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Iron
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Crude)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Animal Bone (Large)
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Crude)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Decent)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Animal Bone (Large)
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Decent)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Good)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Animal Bone (Large)
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Good)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Great)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Animal Bone (Large)
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Great)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Superlative)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Animal Bone (Large)
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Bone (Superlative)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+3</p>
+
+   </td>
+   <td>Fragment: Bone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+150</p>
+
+   </td>
+   <td>Arrow: Daedric
+   </td>
+   <td>Daedric
+   </td>
+   <td><p style="text-align: right">
+150</p>
+
+   </td>
+   <td>Arrow: Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Soul Gem: Black
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Daedra Heart
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Daedric Fire
+   </td>
+   <td>Arcane Craftsmanship,Daedric
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Daedric
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Daedric Ice
+   </td>
+   <td>Arcane Craftsmanship,Daedric
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Daedric
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Daedric Shock
+   </td>
+   <td>Arcane Craftsmanship,Daedric
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Daedric
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dragonbone
+   </td>
+   <td>Draconic,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Dragon Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dragonbone Fire
+   </td>
+   <td>Arcane Craftsmanship,Draconic,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dragonbone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dragonbone Ice
+   </td>
+   <td>Arcane Craftsmanship,Draconic,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dragonbone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dragonbone Shock
+   </td>
+   <td>Arcane Craftsmanship,Draconic,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dragonbone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dwarven
+   </td>
+   <td>Dwarven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Dwarven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dwarven Fire
+   </td>
+   <td>Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dwarven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dwarven Ice
+   </td>
+   <td>Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dwarven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dwarven Shock
+   </td>
+   <td>Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Dwarven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Ebony
+   </td>
+   <td>Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Ebony Fire
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Ebony Ice
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Ebony Shock
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Elven
+   </td>
+   <td>Elven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Calcinium
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Elven Fire
+   </td>
+   <td>Arcane Craftsmanship,Elven,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Elven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Elven Ice
+   </td>
+   <td>Arcane Craftsmanship,Elven,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Elven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Elven Shock
+   </td>
+   <td>Arcane Craftsmanship,Elven,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Elven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+24</p>
+
+   </td>
+   <td>Arrow: Falmer
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Chaurus Chitin
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+24</p>
+
+   </td>
+   <td>Arrow: Forsworn
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Doe Antlers
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Glass
+   </td>
+   <td>Glass
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Malachite
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Glass Fire
+   </td>
+   <td>Arcane Craftsmanship,Glass,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Glass
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Glass Ice
+   </td>
+   <td>Arcane Craftsmanship,Glass,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Glass
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Glass Shock
+   </td>
+   <td>Arcane Craftsmanship,Glass,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Glass
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Iron
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Iron
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Iron Fire
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Iron
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Iron Ice
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Iron
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Iron Shock
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Iron
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Nordic
+   </td>
+   <td>Nordic
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Galatite
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Nordic Fire
+   </td>
+   <td>Arcane Craftsmanship,Nordic
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Nordic
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Nordic Frost
+   </td>
+   <td>Arcane Craftsmanship,Nordic
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Nordic
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Nordic Shock
+   </td>
+   <td>Arcane Craftsmanship,Nordic
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Nordic
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Orcish
+   </td>
+   <td>Orcish
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Orichalcum
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Orcish Fire
+   </td>
+   <td>Arcane Craftsmanship,Orcish,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Orcish
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Orcish Ice
+   </td>
+   <td>Arcane Craftsmanship,Orcish,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Orcish
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Orcish Shock
+   </td>
+   <td>Arcane Craftsmanship,Orcish,
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Orcish
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Silver
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Silver
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Silver Fire
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Silver
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Silver Ice
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Silver
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Silver Shock
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Silver
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Stalhrim
+   </td>
+   <td>,Stalhrim
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Stalhrim
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Stalhrim Fire
+   </td>
+   <td>Arcane Craftsmanship,Stalhrim
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Stalhrim
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Stalhrim Frost
+   </td>
+   <td>Arcane Craftsmanship,Stalhrim
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Stalhrim
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Stalhrim Shock
+   </td>
+   <td>Arcane Craftsmanship,Stalhrim
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Stalhrim
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Steel
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Steel Fire
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Steel Ice
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Steel Shock
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Arrow: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+5</p>
+
+   </td>
+   <td>Arrow: Stone (Crude)
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Sharp Rock
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ancient Nordic Hero
+   </td>
+   <td>Advanced Blacksmithing
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Corundum
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ancient Nordic Hero Fire
+   </td>
+   <td>Arcane Craftsmanship,Advanced Blacksmithing
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ancient Nordic Hero
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ancient Nordic Hero Frost
+   </td>
+   <td>Arcane Craftsmanship,Advanced Blacksmithing
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ancient Nordic Hero
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ancient Nordic Hero Shock
+   </td>
+   <td>Arcane Craftsmanship,Advanced Blacksmithing
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ancient Nordic Hero
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+150</p>
+
+   </td>
+   <td>Bolt: Daedric
+   </td>
+   <td>Daedric
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Soul Gem: Black
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Daedra Heart
+   </td>
+   <td><p style="text-align: right">
+150</p>
+
+   </td>
+   <td>Bolt: Ebony
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Daedric Fire
+   </td>
+   <td>Arcane Craftsmanship,Daedric
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Daedric
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Daedric Ice
+   </td>
+   <td>Arcane Craftsmanship,Daedric
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Daedric
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Daedric Shock
+   </td>
+   <td>Arcane Craftsmanship,Daedric
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Daedric
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dark Brotherhood
+   </td>
+   <td>Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dark Brotherhood Fire
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dark Brotherhood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dark Brotherhood Frost
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dark Brotherhood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+25</p>
+
+   </td>
+   <td>Bolt: Dark Brotherhood Shock
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dark Brotherhood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dawnguard
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Silver
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dawnguard Fire
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dawnguard
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dawnguard Frost
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dawnguard
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dawnguard Shock
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dawnguard
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dragonbone
+   </td>
+   <td>Draconic,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Dragon Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dragonbone Fire
+   </td>
+   <td>Arcane Craftsmanship,Draconic,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dragonbone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dragonbone Ice
+   </td>
+   <td>Arcane Craftsmanship,Draconic,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dragonbone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dragonbone Shock
+   </td>
+   <td>Arcane Craftsmanship,Draconic,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dragonbone
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven
+   </td>
+   <td>Dwarven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Dwarven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven Fire
+   </td>
+   <td>Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven Fireburst
+   </td>
+   <td>,Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven Ice
+   </td>
+   <td>Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven Iceburst
+   </td>
+   <td>,Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven Shock
+   </td>
+   <td>Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven Shockburst
+   </td>
+   <td>,Arcane Craftsmanship,Dwarven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Dwarven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ebony
+   </td>
+   <td>Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Ebony
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ebony Fire
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ebony
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ebony Ice
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ebony
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ebony Shock
+   </td>
+   <td>Arcane Craftsmanship,Ebony,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Ebony
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Elven
+   </td>
+   <td>Elven
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Calcinium
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Elven Fire
+   </td>
+   <td>Arcane Craftsmanship,Elven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Elven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Elven Ice
+   </td>
+   <td>Arcane Craftsmanship,Elven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Elven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Elven Shock
+   </td>
+   <td>Arcane Craftsmanship,Elven,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Elven
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Glass
+   </td>
+   <td>Glass
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Malachite
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Glass Fire
+   </td>
+   <td>Arcane Craftsmanship,Glass,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Glass
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Glass Ice
+   </td>
+   <td>Arcane Craftsmanship,Glass,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Glass
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Glass Shock
+   </td>
+   <td>Arcane Craftsmanship,Glass,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Glass
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Imperial
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Imperial Fire
+   </td>
+   <td>,Craftmanship,Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Imperial
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Imperial Frost
+   </td>
+   <td>,Craftmanship,Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Imperial
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Imperial Shock
+   </td>
+   <td>,Craftmanship,Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Imperial
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Iron
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Iron
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Iron Fire
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Iron
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Iron Ice
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Iron
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Iron Shock
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Iron
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Orcish
+   </td>
+   <td>Orcish
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Orichalcum
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Orcish Fire
+   </td>
+   <td>Arcane Craftsmanship,Orcish,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Orcish
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Orcish Ice
+   </td>
+   <td>Arcane Craftsmanship,Orcish,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Orcish
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Orcish Shock
+   </td>
+   <td>Arcane Craftsmanship,Orcish,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Orcish
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Silver
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Silver
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Silver Fire
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Silver
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Silver Ice
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Silver
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Silver Shock
+   </td>
+   <td>Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Silver
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stalhrim
+   </td>
+   <td>Stalhrim,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Stalhrim
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stalhrim Fire
+   </td>
+   <td>Arcane Craftsmanship,Stalhrim
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stalhrim
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stalhrim Frost
+   </td>
+   <td>Arcane Craftsmanship,Stalhrim
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stalhrim
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stalhrim Shock
+   </td>
+   <td>Arcane Craftsmanship,Stalhrim
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stalhrim
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Steel
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Steel Fire
+   </td>
+   <td>Arcane Craftsmanship,
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Steel
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Steel Ice
+   </td>
+   <td>,Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Steel
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Steel Shock
+   </td>
+   <td>,Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Steel
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stormcloak
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stormcloak Fire
+   </td>
+   <td>,Craftmanship,Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stormcloak
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stormcloak Frost
+   </td>
+   <td>,Craftmanship,Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stormcloak
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stormcloak Shock
+   </td>
+   <td>,Craftmanship,Arcane Craftsmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Stormcloak
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Thieves Guild
+   </td>
+   <td>Advanced Blacksmithing
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Ingot: Steel
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Thieves Guild Fire
+   </td>
+   <td>Arcane Craftsmanship,Advanced Blacksmithing
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fire Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Thieves Guild
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Thieves Guild Frost
+   </td>
+   <td>Arcane Craftsmanship,Advanced Blacksmithing
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Frost Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Thieves Guild
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Thieves Guild Shock
+   </td>
+   <td>Arcane Craftsmanship,Advanced Blacksmithing
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Void Salts
+   </td>
+   <td><p style="text-align: right">
+15</p>
+
+   </td>
+   <td>Bolt: Thieves Guild
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+</table>
