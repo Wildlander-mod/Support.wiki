@@ -40,12 +40,18 @@
   * [Breakdown Armor](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#break-down-armor)
 
 ## Crafting
-  * [Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
-  * Survival (camping supplies)
+  * [Player Crafting - Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
+  * [Player Crafting - Advanced](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting---With-Perks-Required)
   * [Tanning](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tanning-Rack)
   * [Smelting](https://github.com/Wildlander-mod/Support/wiki/Crafting-Smelting)
+  * [Spinning Wheel](https://github.com/Wildlander-mod/Support/wiki/Spinning-Wheel)
   * Weapons
+       * [Staff Enchanter](https://github.com/Wildlander-mod/Support/wiki/Staff-Enchanter)
+       * [SkyForge](https://github.com/Wildlander-mod/Support/wiki/SkyForged---Weapons)
+       * [Forge]
   * Armor
+       * [Skyforge](https://github.com/Wildlander-mod/Support/wiki/Skyforged---Armor)
+       * [Forge]
   * [Tempering](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tempering)
   * [Cookpot Cooking](https://github.com/Wildlander-mod/Support/wiki/Crafting---Cookpot)
   * Other (Portable crafting stations ect.)
