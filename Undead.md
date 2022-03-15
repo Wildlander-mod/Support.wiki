@@ -213,7 +213,7 @@ In Requiem - these guys are various shades of "utter bastard"
 |Standard AR| 240 |
 |Magical AR| 10 and 30% absorb|
 |AP| None |
-|Health Regeneration| Yes - 80/s  |
+|Health Regeneration| Yes - 80/s normally, reducing to 40/s if on fire |
 |Magic Regeneration| Yes - 50/s  |
 | Diseased | No |
 |Can Knockdown Player| No |
