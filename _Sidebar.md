@@ -40,7 +40,7 @@
   * [Breakdown Armor](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#break-down-armor)
 
 ## Crafting
-  * Basic (no skill required)
+  * [Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
   * Survival (camping supplies)
   * [Tanning](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tanning-Rack)
   * [Smelting](https://github.com/Wildlander-mod/Support/wiki/Crafting-Smelting)
