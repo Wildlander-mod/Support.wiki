@@ -57,7 +57,7 @@ Does not stack with regular Vampire Traits, consider the below to be your only a
 
     Adds 10 damage and a powerful knockback to the Bats spell
 
-[Equipment] Amulet of the Gargoyle
+### [Equipment] Amulet of the Gargoyle
 
     While wearing this amulet, your Summon Gargoyle spell summons an additional Gargoyle for 30 seconds.
 
