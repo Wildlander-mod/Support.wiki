@@ -2102,8 +2102,860 @@
   </tr>
 </table>
 
+## Backpacks and Lanterns
 
-Other Misc Items
+
+
+<table>
+  <tr>
+   <td>Fur Backpack - Black
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+4</p>
+
+   </td>
+   <td>Leather Strips
+   </td>
+   <td><p style="text-align: right">
+4</p>
+
+   </td>
+   <td>Hide Lace
+   </td>
+   <td><p style="text-align: right">
+2</p>
+
+   </td>
+   <td>Fur Plate
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+4</p>
+
+   </td>
+   <td>Leather Strips
+   </td>
+   <td><p style="text-align: right">
+4</p>
+
+   </td>
+   <td>Hide Lace
+   </td>
+   <td><p style="text-align: right">
+2</p>
+
+   </td>
+   <td>Fur Plate
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack - White
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+4</p>
+
+   </td>
+   <td>Leather Strips
+   </td>
+   <td><p style="text-align: right">
+4</p>
+
+   </td>
+   <td>Hide Lace
+   </td>
+   <td><p style="text-align: right">
+2</p>
+
+   </td>
+   <td>Fur Plate
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Akatosh - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Akatosh
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Akatosh - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Akatosh
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Akatosh - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Akatosh
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Arkay - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Arkay
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Arkay - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Arkay
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Arkay - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Arkay
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Dibella - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Dibella
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Dibella - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Dibella
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Dibella - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Dibella
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Julianos - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Julianos
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Julianos - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Julianos
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Julianos - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Julianos
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Kynareth - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Kynareth
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Kynareth - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Kynareth
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Kynareth - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Kynareth
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Kyne - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Dragon Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Kyne - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Dragon Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Kyne - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Dragon Bone
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Mara - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Mara
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Mara - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Mara
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Mara - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Mara
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Stendarr - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Stendarr
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Stendarr - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Stendarr
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Stendarr - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Stendarr
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Talos - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Talos
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Talos - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Talos
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Talos - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Talos
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Zenithar - Black
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Zenithar
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Black
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Zenithar - Brown
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Zenithar
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - Brown
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Fur Backpack of Zenithar - White
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Amulet of Zenithar
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Fur Backpack - White
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Iron Travel Lantern
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Iron Lantern
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Leather Strips
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Iron Travel Lantern
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Iron Lantern
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Hide Lace
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Paper Travel Lantern
+   </td>
+   <td>Craftmanship
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Paper Roll
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+1</p>
+
+   </td>
+   <td>Leather Strips
+   </td>
+  </tr>
+  <tr>
+   <td>Wooden Walking Stick
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+2</p>
+
+   </td>
+   <td>Leather Strips
+   </td>
+   <td><p style="text-align: right">
+4</p>
+
+   </td>
+   <td>Deadwood
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Wooden Walking Stick
+   </td>
+   <td>
+   </td>
+   <td><p style="text-align: right">
+2</p>
+
+   </td>
+   <td>Wood
+   </td>
+   <td><p style="text-align: right">
+2</p>
+
+   </td>
+   <td>Leather Strips
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+</table>
+
+
+
+## Other Misc Items
 
 
 <table>
