@@ -51,7 +51,7 @@
        * [Forge](https://github.com/Wildlander-mod/Support/wiki/Crafting---Weapons-(Forge))
   * Armor
        * [Skyforge](https://github.com/Wildlander-mod/Support/wiki/Skyforged---Armor)
-       * [Forge]
+       * [Forged Armor and saddles](https://github.com/Wildlander-mod/Support/wiki/Forged-Armor-&-Saddles)
   * [Jewellry, Cloaks, Hoods and Circlets(Forged)](https://github.com/Wildlander-mod/Support/wiki/Cloaks,-Jewellry,-Hoods,-Circlets-%5BForged%5D)
   * [Tempering](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tempering)
   * [Cookpot Cooking](https://github.com/Wildlander-mod/Support/wiki/Crafting---Cookpot)
