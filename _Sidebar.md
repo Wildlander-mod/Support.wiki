@@ -108,6 +108,7 @@
 * [Spell Research Cheat Sheet (Artefact)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Artefact))
 * [Spell Research Cheat Sheet (Alchemy)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Alchemy))
 * [Spell Research Cheat Sheet (Spells)]
+* [Smithing Book Locations](https://github.com/Wildlander-mod/Support/wiki/Smithing-Book-Locations)
 
 ## Class Guides
 * [Template](https://github.com/Wildlander-mod/Support/wiki/Class-Guide-Template)
