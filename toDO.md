@@ -12,7 +12,7 @@ Summons guide - kinda like the enemy guide but for player cast summons (or NPC c
 
 Enchantment guide - what exists and what they do base stats
 
-Crafting guide - what you can craft, and materiels.
+Crafting guide -  Indexes.
 
 Various cheat sheets, Alchemy & spells themselves
 
