@@ -47,7 +47,7 @@ In Requiem some areas are deemed 'holy' and will penalize you with a visual shad
 
 ## --Searing Sun--
 
-In Requiem if you find yourself in sunlight you will cease to regenerate Health, Magicka, and Stamina while suffering penalties to each of them depending on your stage of Vampirism.
+In Requiem if you find yourself in sunlight you will cease to regenerate Health, Magicka, and Stamina while suffering penalties to each of them depending on your stage of Vampirism. To walk in the sunlight you would need to have at least 401 hp as stage 1 vampire, and a extra hundred for every stage of hungry afterwards.
 
 ## --Recovering Health--
 
