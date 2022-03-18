@@ -14,7 +14,9 @@ Enchantment guide - what exists and what they do base stats
 
 Crafting guide -  Indexes.
 
-Various cheat sheets, Alchemy & spells themselves
+Food & Drink Guide
+
+Various cheat sheets Alchemy & spells themselves
 
 Deep Dives
 * FLP
