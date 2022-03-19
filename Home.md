@@ -8,7 +8,7 @@ The whole experience is built around [Requiem - the Roleplaying Overhaul](https:
 
 In general, any Requiem resources you find will be applicable to Wildlander. Some information may be outdated, some may be overwritten by other mods in Wildlander, and some may have been disabled entirely, but the core principles are the same.
 
-## browser extentions
+## Recommended Browser Extentions
 
 To use this wiki - I recommend the following browser extentions - makes the pages full screen, and adds a search box 
 
