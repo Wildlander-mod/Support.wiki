@@ -8,6 +8,14 @@ The whole experience is built around [Requiem - the Roleplaying Overhaul](https:
 
 In general, any Requiem resources you find will be applicable to Wildlander. Some information may be outdated, some may be overwritten by other mods in Wildlander, and some may have been disabled entirely, but the core principles are the same.
 
+## browser extentions
+
+To use this wiki - I recommend the following browser extentions - makes the pages full screen, and adds a search box 
+
+* Firefox https://addons.mozilla.org/en-US/firefox/addon/github-wiki-search/ and https://addons.mozilla.org/en-US/firefox/addon/wide-github-chrome/
+* Chrome https://chrome.google.com/webstore/detail/github-wiki-search/neadealkfeligebmmolcibhbcdfplhhg?hl=en and https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj?hl=en
+
+
 
 ## Getting Help
 * Firstly – Most Common Questions are answered in our [FAQ](https://github.com/Wildlander-mod/Support/wiki/FAQ).
