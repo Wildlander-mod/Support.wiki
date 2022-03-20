@@ -44,6 +44,11 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 * Power of the Combatant Once a day, he can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds. 
 
 ### Calder 
+* Fortitude - He has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and his heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - He can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows her to deflect 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Power of the Combatant Once a day, he can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
 
 ### Gregor 
 * Fortitude - He has a permanent bonus of 40 stamina and 20 carry weight.
@@ -55,7 +60,6 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 * Weapon Mastery II Improved fighting techniques bolster the damage and ease of his one-handed and unarmed attacks.[Damage x 1.4, -50% weapon weight penalties]
 * Experienced Blocking - He blocks 50% more damage with weapon or shield. Each successful block restores 12 points of stamina.
 
-
 ### Iona 
 * Fortitude - she has a permanent bonus of 40 stamina and 20 carry weight.
 * Combat Training - Heavy armor power attacks require less stamina to execute, and her heavy gauntlets improve unarmed damage based on material. 
@@ -66,6 +70,13 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 * Improved Blocking Her honed blocking technique mitigates 25% more damage.
 
 ### Jordis 
+* Fortitude - she has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and her heavy gauntlets improve unarmed damage based on material. 
+* Weapon Mastery II - Improved fighting techniques bolster the damage and ease of her one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Relentless Onslaught - she can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows her to deflect 80% of all incoming melee damage
+* Improved Blocking - Her honed blocking technique mitigates 25% more damage.
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Power of the Combatant Once a day, she can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds. 
 
 ### Lydia 
 * Fortitude - she has a permanent bonus of 40 stamina and 20 carry weight.
@@ -94,23 +105,267 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 # Dark Brotherhood
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
-Cicero|Dawnstar Sanctuary|Hail Sithis!|Assassin|Imperial|No|No|No||50|0
-Dark Brotherhood Initiate Female|Dawnstar Sanctuary|Hail Sithis!|Assassin|Nord|No|No|No||100|0
-Dark Brotherhood Initiate Male|Dawnstar Sanctuary|Hail Sithis!|Assassin|Nord|No|No|No||100|0
+Cicero|Dawnstar Sanctuary|Hail Sithis!|Assassin|Imperial|No|No|No||50|0|Yes
+Dark Brotherhood Initiate Female|Dawnstar Sanctuary|Hail Sithis!|Assassin|Nord|No|No|No||100|0|Yes
+Dark Brotherhood Initiate Male|Dawnstar Sanctuary|Hail Sithis!|Assassin|Nord|No|No|No||100|0|Yes
+
+## Perks 
+
+### Cicero
+
+* Armsman - One-Handed weapons do 140% damage.
+* Locksmithing Lore - His meticulous study of lockpicking boosts his expertise by 25 points. He can pick adept locks effortlessly, and you can attempt to open Expert Locks.
+* Masterly Lockpicking - Hegain 35 points of Lockpicking expertise. Expert locks are effortless for you, and you can now attempt Master locks.
+* Cheap Tricks - He has learned the basics of picking locks and gained 20 skill expertise. He can pick novice and apprentice locks without difficulty,  and adept locks remain challenging but not impossible. 
+
+### Dark Brotherhood Initiate Female
+
+* Armsman - One-Handed weapons do 140% damage.
+* Precise Aim - Her precise aim reveals weak spots in the enemy's defenses. [Damage x 1.2 with bow and crossbow attacks]
+* OverDraw - Bows do 140% damage.
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Locksmithing Lore - Her meticulous study of lockpicking boosts his expertise by 25 points. She can pick adept locks effortlessly, and she can attempt to open Expert Locks.
+* Cheap Tricks - She has learned the basics of picking locks and gained 20 skill expertise. Hecan pick novice and apprentice locks without difficulty,  and adept locks remain challenging but not impossible. Piercing Shot - She’s learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons. [+10 expertise, +50% expertise from ammunition]
+* Penetrating Shot - She can keenly spot the gaps in armor, further increasing armor penetration with ranged weapons. [+15 expertise, +100% expertise from ammunition]
+
+### Dark Brotherhood Initiate Male
+
+* Armsman - One-Handed weapons do 140% damage.
+* OverDraw - Bows do 140% damage.
+* Locksmithing Lore - His meticulous study of lockpicking boosts his expertise by 25 points. Hecan pick adept locks effortlessly, and you can attempt to open Expert Locks.
+* Cheap Tricks - He has learned the basics of picking locks and gained 20 skill expertise. He can pick novice and apprentice locks without difficulty,  and adept locks remain challenging but not impossible. 
+* Penetrating Shot - Hekeenly spot the gaps in armor, further increasing armor penetration with ranged weapons. [+15 expertise, +100% expertise from ammunition]
+
 
 # Dawnguard
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
-Ingjard|Fort Dawnguard|Prophet.|Warrior|Nord|No|Yes|Yes||None|3
-Durak|Fort Dawnguard|Prophet.|Ranger|Orsimer|No|Yes|Yes||None|3
-Agmaer|Fort Dawnguard|Prophet.|Bandit|Nord|No|Yes|Yes|5|25|0
-Beleval|Fort Dawnguard|Prophet.|Bandit|Bosmer|No|Yes|Yes|5|25|0
-Celann|Fort Dawnguard|Prophet.|Warrior|Breton|No|Yes|Yes||None|3
-Armored Troll|Fort Dawnguard|A New Order & 500g |Troll|Troll|No|No|No|||3
-Bran|Fort Dawnguard|A New Order|Armored War Dog|Armored War Dog|No|No|No|||3
-CuSith|Castle Volkihar|The Bloodstone Chalice|Death Hound|Death Hound|No|No|No|||3
-Garmr|Castle Volkihar|The Bloodstone Chalice|Death Hound|Death Hound|No|No|No|||3
-Serana|Dimhollow Cavern|Kindred Judgment|Vampire|Nord (vampire)|No|No|No|||
+Ingjard|Fort Dawnguard|Prophet|Warrior|Nord|No|Yes|Yes||None|3|yes
+Durak|Fort Dawnguard|Prophet|Ranger|Orsimer|No|Yes|Yes||None|3|Yes
+Agmaer|Fort Dawnguard|Prophet|Bandit|Nord|No|Yes|Yes|5|25|0|Yes
+Beleval|Fort Dawnguard|Prophet|Bandit|Bosmer|No|Yes|Yes|5|25|0|Yes
+Celann|Fort Dawnguard|Prophet|Warrior|Breton|No|Yes|Yes||None|3|Yes
+Armored Troll|Fort Dawnguard|A New Order & 500g |Troll|Troll|No|No|No|||3|No
+Bran|Fort Dawnguard|A New Order|Armored War Dog|Armored War Dog|No|No|No|||3|No
+CuSith|Castle Volkihar|The Bloodstone Chalice|Death Hound|Death Hound|No|No|No|||3|No
+Garmr|Castle Volkihar|The Bloodstone Chalice|Death Hound|Death Hound|No|No|No|||3|No
+Serana|Dimhollow Cavern|Kindred Judgment|Vampire|Nord (vampire)|No|No|No|||Yes
+
+## Magic
+### Ingjard / Agmaer / Durak / Beleval
+* Increases Magic Resistance by 75%.
+* Increases his health by 50 points and renders you immune to almost all magical draining effects.
+
+### Celann
+* Arcane Ward (Rank II) - Increases armor rating by 40 points and negates up to 40 points of spell damage or effects
+* Heal Self (Rank II) - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons.,
+* Healing Hands (Rank I)  - Heals the target by 5 points per second, but not the undead, atronachs or constructs
+* Sunfire - The caster evokes a ball of searing sunlight that deals 35 points of sun damage to any undead.
+* Poison on Self - The caster's body becomes protected by positive energies that weaken the effects of poison by 20 percent for one hour.
+* Increases Magic Resistance by 75%.
+* Increases his health by 50 points and renders you immune to almost all magical draining effects.
+
+### Serana
+* Ice Spike - The caster evokes a spike of ice that deals 15 points of frost and 15 points of physical damage to Health and Stamina
+* Lightning Shackles - The caster evokes a lightning bolt that deals 40 points of shock damage to Health and half to Magicka and hits multiple targets at once if they stand close to each other
+* Ice Storm - The caster evokes a freezing whirlwind that deals 40 points of frost damage per second to Health and Stamina.
+* Revenant - The caster reanimates a powerful dead body for 60 seconds.
+* Thunderbolt - The caster evokes a thunderbolt that deals 65 points of shock damage to Health and half that to Magicka
+* Drain Life - Absorb 35 points of health per second from the target, absorb 35 points of magicka per second from the target, absorb 35 points of stamina per second from the target.
+* Raise Zombie - The caster reanimates a weak dead body for 60 seconds.
+
+## Perks
+### Agmaer 
+* Defensive Stance - Blocking no longer slows him down.
+* Elemental Protection - His raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking - He blocks 50% more damage with a weapon or shield. Each successful block restores 12 points of stamina.
+* Improved Blocking - His honed blocking technique mitigates 25% more damage.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective.  His equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Unstoppable Charge - He can now sprint with his shield raised, knocking down enemies in his path. Wearing heavier gear increases the damage inflicted on the target.
+* Combat Reflexes - He can enter a combat trance, slowing the world around him by 50% for 30 seconds. The ability costs 90 stamina initially, and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
+* Dexterity - His practiced endurance lessens the stamina cost of power attacks by 6%for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Finesse - His training enhances his power attack damage by 3%for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and his heavy gauntlets improve unarmed damage based on material. Armor weight penalties are further reduced.
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - He receive a permanent bonus of 40 stamina and 20 carry weight. Armor weight penalties are further reduced.
+* Juggernaut - Armor rating is increased by 10%, weight is reduced by 15%, and incoming stagger effects are reduced by 90%, provided he is wearing a full set of heavy armor. Armor weight penalties are also further reduced.
+* Power of the Combatant - Once a day, He can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds. Armor weight penalties are further reduced.
+* Relentless Onslaught - He can sprint in heavy armor at no stamina penalty. Armor weight penalties are further reduced. Sprinting in a full set of heavy armor allows him to deflect 80% of all incoming melee damage.
+* Piercing Shot - He’s learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons.[+10 expertise, +50% expertise from ammunition]
+* Precise Aim - His precise aim reveals weak spots in the enemy’s defenses.[Damage x 1.2 with bow and crossbow attacks]
+* Quick Shot - Hedraw and release in a single fluid motion, quickening his rate of fire with all bows.[+10 expertise, +50% draw speed with bows]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows.[Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - He has improved his footwork with light ranged weaponry.[Allows running while attacking with light bows and crossbows]
+* Rapid Reload - His advanced mechanical knowledge lessens reload time for all crossbows.[+50% reload speed with crossbows]
+* Flurry - One-handed and unarmed attacks are 10% faster.
+* Mace Focus - His basic skill with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Mace Focus II - His advanced skill with one-handed maces further enhances armor penetration. [Power attack damage x 1.1, +30 armor penetration]
+* Martial Arts - He’s  a passionate pugilist. Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander, his sprinting power attack propels him through the air and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - His one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Sword Focus - His basic skill with one-handed blades enhances his attacks. [+8% attack speed, +7 armor penetration]
+* Sword Focus II - His improving skill with one-handed blades further enhances his attacks. [+16% attack speed, +14 armor penetration]
+* War Axe Focus - His basic war axe skill increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* War Axe Focus II - His advanced war axe skill further increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* Weapon Mastery - Diligent practice bolsters the damage and ease of hisone-handed and unarmed attacks. [Damage x 1.2, -50% weapon weight penalties]
+* Weapon Mastery II - Improved fighting techniques bolster the damage and ease of his one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+
+### Beleval
+* Defensive Stance - Blocking no longer slows him down.
+* Elemental Protection - His raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking - he blocks 50% more damage with weapon or shield. Each successful block restores 12 points of stamina.
+* Improved Blocking - His honed blocking technique mitigates 25% more damage.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective.  His equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Dexterity - His practiced endurance lessens the stamina cost of power attacks by 6%for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and his heavy gauntlets improve unarmed damage based on material. Armor weight penalties are further reduced.
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - Hereceive a permanent bonus of 40 stamina and 20 carry weight. Armor weight penalties are further reduced.
+* Juggernaut - Armor rating is increased by 10%, weight is reduced by 15%, and incoming stagger effects are reduced by 90%, provided he is are wearing a full set of heavy armor. Armor weight penalties are also further reduced.
+* Power of the Combatant - Once a day, he can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds. Armor weight penalties are further reduced.
+* Relentless Onslaught - He can sprint in heavy armor at no stamina penalty. Armor weight penalties are further reduced. Sprinting in a full set of heavy armor allows him to deflect 80% of all incoming melee damage.
+* Cheap Tricks - He has learned the basics of picking locks and gained 20 skill expertise. Hecan pick novice and apprentice locks without difficulty,  and adept locks remain challenging but not impossible. 
+* Penetrating Shot - He can keenly spot the gaps in armor, further increasing armor penetration with ranged weapons.[+15 expertise, +100% expertise from ammunition]
+* Piercing Shot - He has learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons.[+10 expertise, +50% expertise from ammunition]
+* Power Shot - His shots land with tremendous impact, occasionally staggering foes.[70% chance to stagger targets]
+* Precise Aim - His precise aim reveals weak spots in the enemy’s defenses.[Damage x 1.2 with bow and crossbow attacks]
+* Quick Shot - He draws and release in a single fluid motion, quickening his rate of fire with all bows.[+10 expertise, +50% draw speed with bows]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows.[Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - He has improved his footwork with light ranged weaponry.[Allows running while attacking with light bows and crossbows]
+* Rapid Reload - His advanced mechanical knowledge lessens reload time for all crossbows.[+10 expertise, +50% reload speed with crossbows]
+* Stunning Precision - Any successful staggering shot will almost always stun the target. [Staggering hits will also stun the target]
+* Flurry - One-handed and unarmed attacks are 10% faster.
+* Flurry II - One-handed and unarmed attacks are 25% faster.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander, his sprinting power attack propels him through the air and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - His one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Storm of Steel - Power attacks deal 25% more damage when dual-wielding one-handed weapons.
+* War Axe Focus - His basic war axe skill increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* War Axe Focus II - His advanced war axe skill further increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* War Axe Focus III - His masterful war axe skill increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.3, +30 armor penetration]
+* Weapon Mastery - Diligent practice bolsters the damage and ease of hisone-handed and unarmed attacks. [Damage x 1.2, -50% weapon weight penalties]
+* Weapon Mastery II - Improved fighting techniques bolster the damage and ease of hisone-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Devastating Strike - His two-handed power attacks are even deadlier, and absolutely devastate foes. [Power attack damage x 1.25]
+
+### Celann
+* Defensive Stance - Blocking no longer slows him down.
+* Disarming Bash - His precise bashes have a chance to disarm opponents. [25% chance with a shield, 6% chance with a weapon.]
+* Elemental Protection - His raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking - He blocks 50% more damage with weapon or shield. Each successful block restores 12 points of stamina.
+* Improved Blocking - His honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with his shield will sometimes knock his opponent over.  Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective.  His equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Unstoppable Charge - Hecan now sprint with his shield raised, knocking down enemies in his path. Wearing heavier gear increases the damage inflicted on the target.
+* Agile Spellcasting - Specialized training allows him to cast spells in light armor without penalties.
+* Agility - Light armor weight penalties are reduced. Hetake 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Combat Reflexes - Hecan enter a combat trance, slowing the world around him by 50% for 30 seconds. The ability costs 90 stamina initially, and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
+* Dexterity - His practiced endurance lessens the stamina cost of power attacks by 6%for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Finesse - His training enhances his power attack damage by 3%for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Meteoric Reflexes - His lightning-fast reflexes grant him a 50% chance to mitigate 95% of all incoming melee damage, provided he is not wearing any heavy armor.
+* Vexing Flanker - His running melee attacks receive 4% damage bonus for every piece of Evasion armor or clothing currently equipped, for up to 16% total bonus. He is also immune to killmoves.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander, his sprinting power attack propels him through the air and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - His one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Stunning Charge - He expertly utilize his weight and momentum during forward power attacks. [Forward power attacks can knock down]
+* War Axe Focus - His basic war axe skill increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* War Axe Focus II - His advanced war axe skill further increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* War Axe Focus III - His masterful war axe skill increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.3, +30 armor penetration]
+* Weapon Mastery - Diligent practice bolsters the damage and ease of hisone-handed and unarmed attacks. [Damage x 1.2, -50% weapon weight penalties]
+* Weapon Mastery II - Improved fighting techniques bolster the damage and ease of hisone-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Apprentice Restoration - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Benefactor’s Insight - He can dual-cast Restoration spells to augment their power by 125% for double magicka cost.
+* Focused Mind - He’s learned to keep your concentration when running or sustaining damage,  thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+* Improved Healing - Healing spells are 25% more effective.
+* Improved Wards - His arcane wards are 25% more effective, absorb 25% Magicka from hostile spells,  and cost 5% less Magicka to cast.
+* Mysticism - Spells that affect the Undead and Daedra are 10% more effective and last 25% longer.
+* Novice Restoration -  Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Power of Life - Once a day, he can cast Power of Life. [This power cures all poisons, and heals 5000 health/sec. for 12 seconds.]
+* Respite - Healing spells restore both health and stamina.
+* Barbaric Might - Two-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+
+
+### Durak
+* Defensive Stance - Blocking no longer slows him down.
+* Disarming Bash - His precise bashes have a chance to disarm opponents. [25% chance with a shield, 6% chance with a weapon.]
+* Elemental Protection - His raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking - he blocks 50% more damage with a weapon or shield. Each successful block restores 12 points of stamina.
+* Improved Blocking - His honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with his shield will sometimes knock his opponent over.  Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield.Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective.  His equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Unstoppable Charge - Hecan now sprint with his shield raised, knocking down enemies in his path.Wearing heavier gear increases the damage inflicted on the target.
+* Agility - Light armor weight penalties are reduced. Hetake 25% less damage from falling. Wearing heavy armor negates all bonuses.Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Combat Reflexes - Hecan enter a combat trance, slowing the world around him by 50% for 30 seconds. The ability costs 90 stamina initially,and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
+* Dexterity - His practiced endurance lessens the stamina cost of power attacks by 6%for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Finesse - His training enhances his power attack damage by 3%for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Meteoric Reflexes - His lightning-fast reflexes grant him a 50% chance to mitigate 95% of all incoming melee damage, provided he is not wearing any heavy armor.
+* Cheap Tricks - he has learned the basics of picking locks and gained 20 skill expertise. Hecan pick novice and apprentice locks without difficulty, and adept locks remain challenging but not impossible. 
+* Locksmithing Lore - His meticulous study of lockpicking boosts his expertise by 25 points. Hecan pick adept locks effortlessly, and him can attempt to open Expert Locks.
+* Penetrating Shot - Hekeenly spot the gaps in armor, further increasing armor penetration with ranged weapons.[+15 expertise, +100% expertise from ammunition]
+* Piercing Shot - He has learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons.[+10 expertise, +50% expertise from ammunition]
+* Power Shot - His shots land with tremendous impact, occasionally staggering foes.[70% chance to stagger targets]
+* Precise Aim - His precise aim reveals weak spots in the enemy’s defences.[Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows.[Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - He has improved his footwork with light ranged weaponry.[Allows running while attacking with light bows and crossbows]
+* Rapid Reload - His advanced mechanical knowledge lessens reload time for all crossbows.[+10 expertise, +50% reload speed with crossbows]
+* Mace Focus - His basic skill with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander, his sprinting power attack propels him through the air and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - His one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Sword Focus - His basic skill with one-handed blades enhances hisattacks. [+8% attack speed, +7 armor penetration]
+* War Axe Focus - His basic war axe skill increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* War Axe Focus II - His advanced war axe skill further increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* War Axe Focus III - His masterful war axe skill increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.3, +30 armor penetration]
+* Weapon Mastery - Diligent practice bolsters the damage and ease of his one-handed and unarmed attacks. [Damage x 1.2, -50% weapon weight penalties]
+* Weapon Mastery II - Improved fighting techniques bolster the damage and ease of his one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+
+### Ingjard
+* Defensive Stance - Blocking no longer slows him down.
+* Experienced Blocking - he blocks 50% more damage with a weapon or shield. Each successful block restores 12 points of stamina.
+* Improved Blocking - His honed blocking technique mitigates 25% more damage.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield.Successful Power Bashes stagger most foes, and cost additional stamina.
+* Agility - Light armor weight penalties are reduced. Hetake 25% less damage from falling. Wearing heavy armor negates all bonuses.Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Combat Reflexes - Hecan enter a combat trance, slowing the world around him by 50% for 30 seconds. The ability costs 90 stamina initially,and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
+* Dexterity - His practiced endurance lessens the stamina cost of power attacks by 6%for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Finesse - His training enhances his power attack damage by 3%for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Meteoric Reflexes - His lightning-fast reflexes grant him a 50% chance to mitigate 95% of all incoming melee damage, provided he is not wearing any heavy armor.
+* Penetrating Shot - Hekeenly spot the gaps in armor, further increasing armor penetration with ranged weapons.[+15 expertise, +100% expertise from ammunition]
+* Piercing Shot - He has learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons.[+10 expertise, +50% expertise from ammunition]
+* Power Shot - His shots land with tremendous impact, occasionally staggering foes.[70% chance to stagger targets]
+* Precise Aim - His precise aim reveals weak spots in the enemy’s defenses.[Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows.[Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - He has improved his footwork with light ranged weaponry.[Allows running while attacking with light bows and crossbows]
+* Rapid Reload - His advanced mechanical knowledge lessens reload time for all crossbows.[+10 expertise, +50% reload speed with crossbows]
+* Barbaric Might - Two-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Battleaxe Focus - His basic battleaxe skill increases damage and armor penetration with all two-handed chopping weapons. [Damage x 1.05, +10 armor penetration]
+* Cleave - His power attacks are truly devastating and he can cut down multiple foes with a single sweeping blow. [Sideways power attack can hit multiple targets]
+* Devastating Charge - He's learned to perform a leaping power attack while sprinting, reducing his enemies to smithereens. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Devastating Cleave - He's enhanced his cleave with terrifying finesse and power. [Sideways power attacks can knock down]
+* Devastating Strike - His two-handed power attacks are even deadlier, and absolutely devastate foes. [Power attack damage x 1.25]
+* Greatsword Focus - His basic skill with bladed two-handers enhances his attacks. [+10% attack speed with greatswords, +7 armor penetration]
+* Great Weapon Mastery - Diligent practice bolsters the damage and ease of his two-handed weapon attacks. [Damage x 1.2, -50% weapon weight penalties]
+* Great Weapon Mastery II - Advanced martial techniques further increase the damage and ease of his two-handed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Mighty Strike - A single strike from his two-handed weapon can fell almost any foe. [damage x 1.25, +20 expertise]
+* Warhammer Focus - His basic warhammer skill enhances all attacks with blunt two-handers. [Power attack damage x 1.05, +15 armor penetration]
+* Warhammer Focus II - His advanced warhammer skill further enhances all attacks with blunt two-handers. [Power attack damage x 1.1, +30 armor penetration]
+* Warhammer Focus III - His masterful warhammer skill further enhances all attacks with blunt two-handers. [Power attack damage x 1.15, +45 armor penetration]
+
+### Serana
+
+* Magic Resistance - She gains 10% resistance to hostile magic effects.
+* Necromancy - Undead and ghostly summons last 50% longer. She can reanimate more powerful corpses (3x higher level) that last 10x longer.
+* Cryomancy - All frost spells deal 15% more damage.
+* Finesse - Her training enhances your power attack damage by 3%for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Mace Focus - Her basic skill with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Mace Focus II - Her advanced skill with one-handed maces further enhances armor penetration. [Power attack damage x 1.1, +30 armor penetration]
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Sword Focus - Her basic skill with one-handed blades enhances your attacks. [+8% attack speed, +7 armor penetration]
+* Sword Focus II - Her improving skill with one-handed blades further enhances your attacks. [+16% attack speed, +14 armor penetration]
+* War Axe Focus - Her basic war axe skill increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* War Axe Focus II - Her advanced war axe skill further increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
 
 # College of Winterhold
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
@@ -118,6 +373,8 @@ Serana|Dimhollow Cavern|Kindred Judgment|Vampire|Nord (vampire)|No|No|No|||
 Brelyna Maryon|Hall of Attainment|Brelyna's Practice|Mystic|Dunmer|Yes|Yes|Yes||30|0
 J'zargo|Hall of Attainment|J'zargo's Experiment|Sorcerer|Khajiit|No|Yes|No||None |0
 Onmund|Hall of Attainment|Onmund's Request|Sorcerer|Nord|Yes |Yes|Yes||30|0
+
+
 
 # Companions
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
@@ -167,20 +424,6 @@ Vorstag|Markarth|Pay Him|Warrior| Nord|Yes|Yes|No||40|0|No
 
 ## Perks
 
-### Stevar
-* Fortitude - He has a permanent bonus of 40 stamina and 20 carry weight.
-* Combat Training - Heavy armor power attacks require less stamina to execute, and His heavy gauntlets improve unarmed damage based on material. 
-* Relentless Onslaught - He can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows him to deflect 80% of all incoming melee damage
-* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated.Armor weight penalties are reduced.
-
-### Ugor
-* Fortitude - He has a permanent bonus of 40 stamina and 20 carry weight.
-* Combat Training - Heavy armor power attacks require less stamina to execute, and His heavy gauntlets improve unarmed damage based on material. 
-* Relentless Onslaught - He can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows him to deflect 80% of all incoming melee damage
-* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated.Armor weight penalties are reduced.
-* Power of the Combatant Once a day, he can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds. 
-
-### Uthgerd the Unbroken
 
 # Animal followers
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
