@@ -149,7 +149,7 @@ Armored Troll|Fort Dawnguard|A New Order & 500g |Troll|Troll|No|No|No|||3|No
 Bran|Fort Dawnguard|A New Order|Armored War Dog|Armored War Dog|No|No|No|||3|No
 CuSith|Castle Volkihar|The Bloodstone Chalice|Death Hound|Death Hound|No|No|No|||3|No
 Garmr|Castle Volkihar|The Bloodstone Chalice|Death Hound|Death Hound|No|No|No|||3|No
-Serana|Dimhollow Cavern|Kindred Judgment|Vampire|Nord (vampire)|No|No|No|||Yes
+Serana|Dimhollow Cavern|Kindred Judgment|Vampire|Nord (vampire)|No|No|No| | | |Yes
 
 ## Magic
 ### Ingjard / Agmaer / Durak / Beleval
