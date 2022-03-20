@@ -19,10 +19,10 @@ buffs +50 of every stat, as well as the strongest secondary effect of each stat-
 Increases magic resistance by 25%. Increases poison resistance by 100%. Increases disease resistance by 100%.
 
 ### Ring of Namira (Ring) 
-gives +250 Stamina, pretty solid stamina/health regen when you feed on someone. Big power boost for most everyone.
+Gives +250 Stamina, pretty solid health foritifcation (50 points) for 5 Minuites when you feed on someone. Big power boost for most everyone.
 
 ### Masque of Clavicus Vile (Heavy? Helm) 
-gives some decent bonuses: fortify barter 20%, fortify speech 5% magicka regeneration.
+Gives some decent bonuses: fortify barter 20%, fortify speech 5% magicka regeneration.
 
 ### Sanguine's Rose (1H Staff) 
 Need to drink "Nord Mead" and be completely naked (nothing in helmet, chest, gloves, boots, or slots; rings, amulets, and bandoliers are okay) in order for it to work. The staff will summon a Dremora. It should be noted that the Sanguine Rose also works with alcohol (I got it to work with Alto Wine). However, summoning the dremora cost the entire charge of the staff for one summon, and it only lasted 20 seconds. 
