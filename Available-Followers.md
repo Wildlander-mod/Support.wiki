@@ -375,7 +375,6 @@ J'zargo|Hall of Attainment|J'zargo's Experiment|Sorcerer|Khajiit|No|Yes|No||None
 Onmund|Hall of Attainment|Onmund's Request|Sorcerer|Nord|Yes |Yes|Yes||30|0
 
 
-
 # Companions
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
@@ -391,15 +390,15 @@ Vilkas|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|Yes||50|3|Yes
 # Miscellaneous followers
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
-Adelaisa Vendicci|Solitude|Rise in the East|Citizen|Imperial|No|Yes|Yes||25|3
-Ahtar the Jailer|Solitude|Kill the Bandit Leader|Warrior| Nord|No|Yes|No||30|3
-Annekke Crag-Jumper|Darkwater Crossing|Kill the Bandit Leader|Ranger|Nord|No|Yes|Yes||30|3
-Aranea Lenith|Shrine of Azura|Side with her during The Black Star|Mage|Dunmer|No|Yes|No||30|0
-Belrand|Solitude|Pay Him|Spellsword| Nord|Yes|Yes|Yes||40|0
-Benor|Morthal|Beat him in a brawl|Warrior| Redguard|Yes|Yes|No||30|0
-Borgakh the Steel Heart|Mor Khazgur|Pay her dowry or persuade her|Warrior|Orc|Yes|Yes|No||30|3
-Cosnach|Markath|Beat him in a brawl or give him a drink|Warrior| Breton|Yes|Yes|No||30|3
-Darkeethus|Darkwater Pass / Darkwater Crossing||Ranger| Argonian|Yes|Yes|No||30|3
+Adelaisa Vendicci|Solitude|Rise in the East|Citizen|Imperial|No|Yes|Yes||25|3|Yes
+Ahtar the Jailer|Solitude|Kill the Bandit Leader|Warrior| Nord|No|Yes|No||30|3|No
+Annekke Crag-Jumper|Darkwater Crossing|Kill the Bandit Leader|Ranger|Nord|No|Yes|Yes||30|3|Yes
+Aranea Lenith|Shrine of Azura|Side with her during The Black Star|Mage|Dunmer|No|Yes|No||30|0|Yes
+Belrand|Solitude|Pay Him|Spellsword| Nord|Yes|Yes|Yes||40|0|Yes
+Benor|Morthal|Beat him in a brawl|Warrior| Redguard|Yes|Yes|No||30|0|Yes
+Borgakh the Steel Heart|Mor Khazgur|Pay her dowry or persuade her|Warrior|Orc|Yes|Yes|No||30|3|Yes
+Cosnach|Markath|Beat him in a brawl or give him a drink|Warrior| Breton|Yes|Yes|No||30|3|No
+Darkeethus|Darkwater Pass / Darkwater Crossing||Ranger| Argonian|Yes|Yes|No||30|3|Yes
 Eola|Markarth|The Taste of Death|Nightblade|Breton|No|Yes|Yes||30|3
 Erandur|Dawnstar|Spare his life in Waking Nightmare|Healer| Dunmer|No|Yes|No||50|3
 Erik The Slayer|Rorikstead|Pay Him|Barbarian|Nord|No|Yes|Yes||40|0
@@ -430,8 +429,8 @@ Vorstag|Markarth|Pay Him|Warrior| Nord|Yes|Yes|No||40|0|No
 |--|--|--|--|--|--|--|--|--|--|--|--|
 Barbas|Outside Falkreath|Begin Speak to Lod|Daedra|Daedra|No|No|No|||3
 Meeko|Wandering near Meeko's Shack|None|Dog|Dog|No|No|No|||3
-Steadfast Dwarven Sphere|Kagrumez|"During ""The Kagrumez Gauntlet"""|Dwarven Sphere|Dwarven Sphere|No|No|No|||3
-Steadfast Dwarven Spider|Kagrumez|"During ""The Kagrumez Gauntlet"""|Dwarven Spider|Dwarven Spider|No|No|No|||3
+Lesser Enchanted Sphere|Kagrumez|"During ""The Kagrumez Gauntlet"""|Dwarven Sphere|Dwarven Sphere|No|No|No|||3|
+Lesser Enchanted Spider|Kagrumez|"During ""The Kagrumez Gauntlet"""|Dwarven Spider|Dwarven Spider|No|No|No|||3|Yes
 Vigilance|Markarth Stables|500g|Dog|Dog|No|No|No|||3|No
 Stump|Riverwood||Dog|Dog|No|No|No|2|None|3|No
 Stray Dog|Random||Dog|Dog|No|No|No|||3|No
@@ -439,7 +438,13 @@ Stray Dog|Random||Dog|Dog|No|No|No|||3|No
 # Mod Added Followers
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
-Ralya|Cidhna Mine| | Assasin| Breton|Yes
-Runs-With-Sticks|Cidhna Mine| |Spellword|Argonian|Yes
+Ralya|Cidhna Mine| | Assasin| Breton|Yes?|?| | |0|Yes
+Runs-With-Sticks|Cidhna Mine| |Spellword|Argonian|Yes?|?| | |0|Yes
+Amanra Solas|College of Winterhold||Elemental Mage|Redguard|Yes|||25|75||Yes
+Sameth|College of Winterhold||Elemental Mage|Breton|Yes|||25|75||Yes
+Mercanaries|Main city Inn's||Warrior|Nord|Yes||||||Yes
+Soh'ja Zahan|Dawnstar Sanctuary| | Assasin|Khajiit|Yes|?|?|10|100|0|Yes
+Tae-Ja|Dawnstar Sanctuary| | Assasin|Argonian|Yes|?|?|10|100|0|Yes
+
 
 
