@@ -4,7 +4,7 @@ Requiem Mechanics - The mass System, and all those derived attribute stuff
 
 Available followers - In progress - Lizzy doing
 
-To each perk page - Any "none vanilla" mechanics, standardise Format and add Trainer locations
+To each perk page - Any "none vanilla" mechanics, standardise Format
 
 To each Magic perk page - the spells in that school
 
