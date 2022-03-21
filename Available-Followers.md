@@ -370,9 +370,134 @@ Serana|Dimhollow Cavern|Kindred Judgment|Vampire|Nord (vampire)|No|No|No| | | |Y
 # College of Winterhold
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
-Brelyna Maryon|Hall of Attainment|Brelyna's Practice|Mystic|Dunmer|Yes|Yes|Yes||30|0
-J'zargo|Hall of Attainment|J'zargo's Experiment|Sorcerer|Khajiit|No|Yes|No||None |0
-Onmund|Hall of Attainment|Onmund's Request|Sorcerer|Nord|Yes |Yes|Yes||30|0
+Brelyna Maryon|Hall of Attainment|Brelyna's Practice|Mystic|Dunmer|Yes|Yes|Yes||30|0|Yes
+J'zargo|Hall of Attainment|J'zargo's Experiment|Sorcerer|Khajiit|No|Yes|No||None |0|Yes
+Onmund|Hall of Attainment|Onmund's Request|Sorcerer|Nord|Yes |Yes|Yes||30|0|Yes
+
+
+
+## Spells
+
+### Brelyna Maryon
+
+
+
+* Mage Armor on Self (Rank I) - Improves the caster's armor rating by 24 points for 60 seconds.,
+* Mage Armor on Self (Rank II) - Improves the caster's armor rating by 36 points for 60 seconds.,
+* Mage Armor on Self (Rank III) - Improves the caster's armor rating by 48 points for 60 seconds.,
+* Paralyze (Rank I) - The caster tries to telekinetically imprison the target for 1 seconds.,
+* Summon Spirit Wolf - The caster summons the spirit of a feral wolf for 60 seconds.,
+* Summon Flame Atronach - The caster summons a Flame Atronach for 60 seconds.,
+* Summon Frost Atronach - The caster summons a Frost Atronach for 60 seconds.,
+* Flames - The caster evokes a gout of fire that burns everyone inside for 20 points per second. When the spell is released, the flames slowly dim. Targets already on fire take extra damage. Casting multiple Firesparks at the same target will not increase the applied damage.
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage.,
+* Fireball - The caster evokes a flaming projectile that deals 40 points of damage to everything in its impact radius. Targets on fire take extra damage.,,,
+* Lesser Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 40 points of spell damage or effects
+* Healing - Heals the caster by 5 points per second.
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons
+* Steadfast Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 60 points of spell damage or effects. Also renders the caster immune to most paralyzing effects
+* Greater Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 80 points of spell damage or effects. Also renders the caster immune to most paralyzing and life drain effects
+
+### J'zargo
+
+
+
+* Magelight - The caster creates a ball of bright light that lasts 300 seconds and sticks where it strikes.
+* Paralyze (Rank I) - The caster tries to telekinetically imprison the target for 1 seconds.,
+* Soul Trap (Rank I) - The caster makes the target vulnerable to soul gems for 60 seconds. If it dies within this duration, a part of its soul can be captured in a gem of an appropriate size.
+* Firesparks - The caster evokes a gout of fire that burns everyone inside for 20 points per second. When the spell is released, the flames slowly dim. Targets already on fire take extra damage. Casting multiple Firesparks at the same target will not increase the applied damage.
+* Icewind - The caster evokes a blast of cold that freezes everyone inside for 17 points per second, draining both health and stamina. When the spell is released, the cold slowly ebbs away. Casting multiple Icewinds at the same target will not increase the applied damage
+* Frostbite - The caster evokes a blast of cold that freezes everyone inside for 20 points per second, draining both health and stamina. When the spell is released, the cold slowly ebbs away. Casting multiple Icewinds at the same target will not increase the applied damage
+* Lightning Sparks - The caster causes lightning arcs to spring forth that shocks everyone inside for 20 points per second, draining both health and magicka. When the spell is released, the currents slowly ebbs away. Casting multiple Lightning Sparks at the same target will not increase the applied damage
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage
+* Icy Shard - The caster evokes a spike of ice that deals 15 points of frost and 15 points of physical damage to Health and Stamina
+* Ice Spike - The caster evokes a spike of ice that deals 15 points of frost and 15 points of physical damage to Health and Stamina
+* Lightning Bolt - The caster evokes a bolt of lightning that deals 25 points of shock damage to Health and half that to Magicka.
+* Enraging Orb - The target hit by this orb will attack anything nearby for up to 30 secondsEmpowering the spell causes a tireless rage, increasing damage and stamina regeneration by 25%.
+* Arcane Ward (Rank III) - The caster creates a protective shield that negates a great amount of physical damage and negates up to 60 points of spell damage and has a chance to reflect a fraction of absorbed spells. Also renders the caster immune to most paralyzing effects
+* Healing Hands (Rank II) - Heals the target by 30 points, but not undead, atronachs or machines
+* Turn Undead (Rank II) - The caster causes Undead up to level 13 to flee for 30 seconds
+
+### Onmund
+
+
+
+* Summon Flame Atronach - The caster summons a Flame Atronach for 8 seconds.
+* Banish Daedra (Rank II) - The caster sends even powerful creatures back to the realms of Oblivion.If the target is not banished it will be dealt 30 unresistable damage and staggered.
+* Command Daedra - The caster takes over the control of the target summoned or raised creature.
+* Summon Frost Atronach - The caster summons a Frost Atronach for 60 seconds.
+* Summon Storm Atronach - The caster summons a Storm Atronach for 60 seconds.
+* Lightning Bolt - The caster evokes a bolt of lightning that deals 25 points of shock damage to Health and half that to Magicka.
+* Chain Lightning - The caster evokes a lightning bolt that deals 40 points of shock damage to Health and half to Magicka and hits multiple targets at once if they stand close to each other.
+* Icy Spear - The caster evokes a spear of ice that deals 35 points of frost and 35 points of physical damage to Health and Stamina.
+* Incinerate - The caster evokes a blast of fire that deals 65 points of damage. Targets on fire take extra damage.
+* Lightning Strike - The caster evokes a thunderbolt that deals 65 points of shock damage to Health and half that to Magicka.
+* Lesser Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 40 points of spell damage or effects
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons
+
+ 
+
+##Perks
+
+### Brelyna Maryon
+
+
+
+* Adept Alteration - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Expert Alteration -  Expert spells cost 55% less magicka, and improve 4% per skill level.
+* Improved Mage Armor - All "Mage Armor on Self" spells provide additional damage resistance, if not wearing any armor.
+* Magic Resistance - Has 10% resistance to hostile magic effects.
+* Adept Conjuration - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Apprentice Conjuration - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Extended Binding - Can summon Daedra and Spirits up to five times farther away for 25% less magicka.
+* Apprentice Destruction - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Novice Destruction -  Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Pyromancy I -  All fire spells deal 15% more damage.
+* Apprentice Restoration -  Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Focused Mind - Has learned to keep concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+* Improved Healing - Healing spells are 25% more effective.
+
+ 
+
+### J'zargo
+
+
+
+* Improved Mage Armor - All "Mage Armor on Self" spells provide additional damage resistance, if not wearing any armor.
+* Apprentice Destruction - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Empowered Elements - Can dual-cast Destruction spells to augment their power by 125% for double magicka cost.
+* Novice Destruction -  Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Pyromancy I -  All fire spells deal 15% more damage.
+* Apprentice Restoration -  Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Improved Healing - Healing spells are 25% more effective.
+* Improved Wards - Arcane wards are 25% more effective, absorb 25% Magicka from hostile spells, and cost 5% less Magicka to cast.
+
+### Onmund
+
+
+
+* Adept Alteration - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Apprentice Alteration - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Magic Resistance - Gained 20% resistance to hostile magic effects.
+* Novice Alteration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Adept Conjuration - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Apprentice Conjuration - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Expert Conjuration - Expert spells cost 55% less magicka, and improve 4% per skill level.
+* Extended Binding - Can summon Daedra and Spirits up to five times farther away for 25% less magicka.
+* Novice Conjuration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Adept Destruction - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Apprentice Destruction - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Cryomancy - All frost spells deal 15% more damage.
+* Electromancy - All shock spells deal 15% more damage.
+* Empowered Elements - Can dual-cast Destruction spells to augment their power by 125% for double magicka cost.
+* Expert Destruction - Expert spells cost 55% less magicka, and improve 4% per skill level.
+* Impact - Dual-casted projectile Destruction spells have 25% chance of staggering foes. 
+* Novice Destruction -  Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Pyromancy I -  All fire spells deal 15% more damage.
+* Apprentice Restoration -  Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Improved Healing - Healing spells are 25% more effective.
+* Novice Restoration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+
 
 
 # Companions
