@@ -27,8 +27,8 @@ Each of the houses on the list above can also be purchased for a reduced price b
 > - If the player is the Dragonborn, this can be achieved by negotiating for the transfer of Riften to the Empire in the quest "Seasons Unending".
 
 ### Solitude:
-1. Complete the quest "The Man Who Cried Wolf" which can be started by speaking to Falk Firebeard.
-1. Complete the quest "Elisif's Tribute" which can be started by speaking to Jarl Elisif.
+* Complete the quest "The Man Who Cried Wolf" which can be started by speaking to Falk Firebeard.
+* Complete the quest "Elisif's Tribute" which can be started by speaking to Jarl Elisif.
 
 ### Whiterun:
 * Complete two bounties in Whiterun Hold. These can be obtained from Proventus Avenicci.
