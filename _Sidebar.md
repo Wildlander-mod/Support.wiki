@@ -99,7 +99,7 @@
 * [Vampire Lord](https://github.com/Wildlander-mod/Support/wiki/Vampire-Lord)
 
 ## Mod Deep Dives
-* Properties without pestering
+* [Properties Without Pestering](https://github.com/Wildlander-mod/Support/wiki/Properties-Without-Pestering)
 * Follower Live Package
 * Iequip
 * [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
