@@ -32,6 +32,7 @@ Each of the houses on the list above can also be purchased for a reduced price b
 > 1. "Elisif's Tribute" which can be started by speaking to Jarl Elisif.
 
 ### Whiterun:
+* Complete the quest "The Blessings of Nature" which can be started by speaking to Danica Pure-Spring.
 * Complete two bounties in Whiterun Hold. These can be obtained from Proventus Avenicci.
 * If the player is a Stormcloak, complete the quest "The Battle For Whiterun" and install Vignar Gray-Mane as Jarl of Whiterun.
 
