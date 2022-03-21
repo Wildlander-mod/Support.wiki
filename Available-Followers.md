@@ -433,15 +433,11 @@ Onmund|Hall of Attainment|Onmund's Request|Sorcerer|Nord|Yes |Yes|Yes||30|0|Yes
 * Incinerate - The caster evokes a blast of fire that deals 65 points of damage. Targets on fire take extra damage.
 * Lightning Strike - The caster evokes a thunderbolt that deals 65 points of shock damage to Health and half that to Magicka.
 * Lesser Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 40 points of spell damage or effects
-* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons 
 
- 
-
-##Perks
+## Perks
 
 ### Brelyna Maryon
-
-
 
 * Adept Alteration - Adept spells cost 55% less magicka, and improve 3% per skill level.
 * Expert Alteration -  Expert spells cost 55% less magicka, and improve 4% per skill level.
