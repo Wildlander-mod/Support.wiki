@@ -10,7 +10,7 @@ Players will still need to complete the quest "Blood On The Ice" in Windhelm to 
 
 Each of the houses on the list above can also be purchased for a reduced price by doing one of the following:
 
-Markarth:
+### Markarth:
 * Speak to Jarl Igmund and complete the following quests:
 > 1. Kill the leader of a Forsworn Group.
 > 1. Find Hrolfdir's Shield. The player must be at least level 20 to receive this quest.
@@ -18,7 +18,7 @@ Markarth:
 > - If the player is a Stormcloak, this can be achieved by liberating The Reach.
 > - If the player is the Dragonborn, this can be achieved by negotiating for the transfer of Markarth to the Stormcloaks in the quest "Seasons Unending".
 
-Riften:
+### Riften:
 * Gain influence with Jarl Laila Law-Giver:
 > 1. Complete the quest "Skooma Trade" in Riften which can be started by speaking to Wujeeta.
 > 1. Complete quests for the citizens of Riften until the miscellaneous tasks section of the quest log instructs the player to speak with the Jarl.
@@ -26,14 +26,14 @@ Riften:
 > - If the player is an Imperial, this can be achieved by liberating The Rift.
 > - If the player is the Dragonborn, this can be achieved by negotiating for the transfer of Riften to the Empire in the quest "Seasons Unending".
 
-Solitude:
+### Solitude:
 1. Complete the quest "The Man Who Cried Wolf" which can be started by speaking to Falk Firebeard.
 1. Complete the quest "Elisif's Tribute" which can be started by speaking to Jarl Elisif.
 
-Whiterun:
+### Whiterun:
 * Complete two bounties in Whiterun Hold. These can be obtained from Proventus Avenicci.
 * If the player is a Stormcloak, complete the quest "The Battle For Whiterun" and install Vignar Gray-Mane as Jarl of Whiterun.
 
-Windhelm:
+### Windhelm:
 * If the player is a Stormcloak, complete the quest "Rescue from Fort Neugrad".
 * If the player is an Imperial, complete the Civil War and install Brunwulf Free-Winter as Jarl of Windhelm.
