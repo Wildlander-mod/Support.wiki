@@ -117,7 +117,8 @@
 
 ## Other Resources
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
-* [Change Log](https://github.com/Wildlander-mod/Support/wiki/Change-Log)
+* [Wildlander Change Log](https://github.com/Wildlander-mod/Support/wiki/Change-Log)
+* [Launcher Change log](https://github.com/Wildlander-mod/Launcher/blob/main/CHANGELOG.md)
 * [Useful Resources](https://github.com/Wildlander-mod/Support/wiki/Useful-Resources)
 
 ## Modlists
