@@ -21,7 +21,6 @@ These are your standard Skyrim parameters. The Graphics dropdown determines the 
 These control the level of ENB Shaders being applied. The Shaders dropdown determines the quality of post-processing effects, such as environment lighting, particle lighting, ambient occlusion, sun rays, and water effects. These elements are very heavy on the GPU.
 
 * Ultra - Default Zangdar's ENB Everything on, All the bells and whistles
-* Medium - Zangdar ENB Performance preset
 * Low - Zangdar ENB Performance preset W/o Ambient Occlusion
 * No ENB - Run without shaders at all
 
