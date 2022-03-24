@@ -34,7 +34,7 @@ These control the level of ENB Shaders being applied. The Shaders dropdown deter
 
 2060 GTX or worse, High Graphics, Low shaders.
 
-3060 GTX or worse, Ultra Graphics, low shaders.  Depending on Ram and CPU Can push this to a high shaders.
+3060 GTX or worse, Ultra Graphics, Low shaders.  Depending on Ram and CPU Can push this to a high shaders.
 
-Anything higher than a 3060 GTX - Knock yourself out with Ultra/Ultra.
+Anything higher than a 3060 GTX - Knock yourself out with whatever takes your fancy.
 
