@@ -508,6 +508,268 @@ Torvar|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|No||25|3
 Vilkas|Jorrvaskr|Glory of the Dead|Warrior|Nord|Yes|Yes|Yes||50|3|Yes
 
 
+
+## Spells 
+
+### Aela the Huntress / Farkas / Vilkas
+
+
+
+* Increases Magic Resistance by 75%.
+
+## Perks
+
+### Aela the Huntress
+
+
+
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Dexterity - Lessens the stamina cost of power attacks by 6% for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Dodge - Trained reflexes allow dodging of incoming attacks.[ Each Dodge Expends 15 points of stamina]
+* Finesse - Enhanced power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Vexing Flanker - Running melee attacks receive 4% damage bonus for every piece of Evasion armor or clothing currently equipped, for up to 16% total bonus. Is immune to killmoves.
+* Eagle Eye - Can steady your breathing to aim more precisely with a nocked arrow.
+* Penetrating Shot - Can keenly spot the gaps in armor, further increasing armor penetration with ranged weapons. [+15 expertise, +100% expertise from ammunition]
+* Piercing Shot - Has  learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons. [+10 expertise, +50% expertise from ammunition]
+* Power Shot - Shots land with tremendous impact, occasionally staggering foes. [70% chance to stagger targets]
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Quick Shot - Draw and release in a single fluid motion, quickening your rate of fire with all bows. [+10 expertise, +50% draw speed with bows]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - Has improved your footwork with light ranged weaponry. [Allows running while attacking with light bows and crossbows]
+* Rapid Reload - Has advanced mechanical knowledge, to lessen reload time for all crossbows. [+10 expertise, +50% reload speed with crossbows]
+* Stunning Precision - Any successful staggering shot will almost always stun the target. [Staggering hits will also stun the target]
+* Dagger Focus - Has basic dagger skills, increases sneak attack damage and expertise. [Irresistable sneak attack damage x 1.25, +10 armor penetration]
+* Dagger Focus - Has advanced dagger skills,  increases sneak attack damage and expertise. [Irresistable sneak attack damage x 1.55, +20 armor penetration]
+* Flurry - One-handed and unarmed attacks are 25% faster.
+* Martial Arts - Is a passionate pugilist. Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Anatomical Lore - Has knowledge of vital organs to improve sneak attacks against men and mer. Melee strikes against humanoids deal 5x damage, while ranged attacks are 2x stronger.
+* Deft Strike - Sneak attacks with daggers, swords, or ranged weapons  bypass 50% of the target’s armor.
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+* Muffled Movement - Move 15% more quietly, when not wearing any heavy armor.
+* Shadowrunner -  15% harder to detect,  movement is 10% less audible, and  takes 25% less damage from falling.  Heavy armor nullifies these bonuses.
+* Stealth II - Sneaking ability is 35% more effective.  Heavy armor nullifies this bonus.
+
+ 
+
+### Athis
+
+
+
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Dexterity - Lessens the stamina cost of power attacks by 6% for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Dodge - Trained reflexes allow dodging of incoming attacks.[ Each Dodge Expends 15 points of stamina]
+* Finesse - Enhanced power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Vexing Flanker - Running melee attacks receive 4% damage bonus for every piece of Evasion armor or clothing currently equipped, for up to 16% total bonus. Is immune to killmoves.
+* Eagle Eye - Can steady your breathing to aim more precisely with a nocked arrow.
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - Has improved your footwork with light ranged weaponry. [Allows running while attacking with light bows and crossbows]
+* Dagger Focus I - Has basic dagger skills, increases sneak attack damage and expertise. [Irresistable sneak attack damage x 1.25, +10 armor penetration]
+* Dagger Focus II - Has advanced dagger skills,  increases sneak attack damage and expertise. [Irresistable sneak attack damage x 1.55, +20 armor penetration]
+* Dagger Focus III - Has have mastered the deadly art of the dagger. [Irresistable sneak attack damage x 2, +30 armor penetration]
+* Flurry - One-handed and unarmed attacks are 25% faster.
+* Mace Focus - Has basic skills with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Mace Focus II - Has advanced skills with one-handed maces further enhances armor penetration. [Power attack damage x 1.1, +30 armor penetration]
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Storm of Steel - Power attacks deal 25% more damage when dual-wielding one-handed weapons.
+* Stunning Charge - Can expertly utilize weight and momentum during forward power attacks. [Forward power attacks can knock down]
+* Sword Focus - Has basic skills with one-handed blades enhances attacks. [+8% attack speed, +7 armor penetration]
+* Sword Focus - Has advanced skills with one-handed blades further enhances  attacks. [+16% attack speed, +14 armor penetration]
+* Sword Focus - Has masterful skills with one-handed blades further enhances  attacks. [+24% attack speed, +21 armor penetration]
+* War Axe Focus - Has  basic war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* War Axe Focus - Has advanced war axe skill that further increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+
+ 
+
+ 
+
+### Farkas
+
+
+
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material.
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Elemental Protection - A raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with a shield will sometimes knock over opponents.   Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Juggernaut - Armor rating is increased by 10%, weight is reduced by 15%, and incoming stagger effects are reduced by 90%, only when wearing a full set of heavy armor. Armor weight penalties are also further reduced.
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Mace Focus - Has basic skills with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Martial Arts - Is a passionate pugilist. Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Sword Focus - Has basic skills with one-handed blades enhances attacks. [+8% attack speed, +7 armor penetration]
+* War Axe Focus - Has  basic war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Barbaric Might - Two-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Battleaxe Focus - Has basic battleaxe skill, to increases damage and armor penetration with all two-handed chopping weapons. [Damage x 1.05, +10 armor penetration]
+* Battleaxe Focus II - Has advanced battleaxe skill to further increases damage and armor penetration with all two-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* Cleave - Power attacks are truly devastating and  can cut down multiple foes with a single sweeping blow. [Sideways power attack can hit multiple targets]
+* Devastating Charge -  Has learned to perform a leaping power attack while sprinting, reducing  enemies to smithereens. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Devastating Cleave - Has an enhanced cleave with terrifying finesse and power. [Sideways power attacks can knock down]
+* Devastating Strike - Two-handed power attacks are even deadlier, and absolutely devastate foes. [Power attack damage x 1.25]
+* Greatsword Focus - Has basic skill with bladed two-handers which enhances attacks. [+10% attack speed with greatswords, +7 armor penetration]
+* Greatsword Focus II - Has advanced skill with bladed two-handers further enhancing attacks. [+20% attack speed with greatswords, +14 armor penetration]
+* Greatsword Focus III - Is a master of the two-handed blade. [+30% attack speed with greatswords, +21 armor penetration]
+* Great Weapon Mastery II- Advanced martial techniques further increase the damage and ease of  two-handed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Mighty Strike - A single strike from any two-handed weapon can fell almost any foe. [damage x 1.25]
+* Warhammer Focus - Has basic warhammer skill to enhance all attacks with blunt two-handers. [Power attack damage x 1.05, +15 armor penetration]
+* Warhammer Focus II - Has advanced warhammer skill to further enhance all attacks with blunt two-handers. [Power attack damage x 1.1, +30 armor penetration]
+*  
+
+ 
+
+### Njada Stonearm
+
+
+
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material.
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Defensive Stance - Move at normal speed while blocking.
+* Disarming Bash - Bashes have a chance to disarm opponents.  [25% chance with a shield, 6% chance with a weapon.]
+* Elemental Protection - A raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with a shield will sometimes knock over opponents.   Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Unstoppable Charge - Can Sprint with  shield raised, knocking down enemies in path. Wearing heavier gear increases the damage inflicted on the target.
+* Eagle Eye - Can steady your breathing to aim more precisely with a nocked arrow.
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - Has improved your footwork with light ranged weaponry. [Allows running while attacking with light bows and crossbows]
+* Mace Focus - Has basic skills with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Mace Focus II - Has advanced skills with one-handed maces further enhances armor penetration. [Power attack damage x 1.1, +30 armor penetration]
+* Martial Arts - Is a passionate pugilist. Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Sword Focus - Has basic skills with one-handed blades enhances attacks. [+8% attack speed, +7 armor penetration]
+* Sword Focus - Has advanced skills with one-handed blades further enhances  attacks. [+16% attack speed, +14 armor penetration]
+* Sword Focus - Has masterful skills with one-handed blades further enhances  attacks. [+24% attack speed, +21 armor penetration]
+* War Axe Focus - Has  basic war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* War Axe Focus - Has advanced war axe skill that further increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+*  
+
+ 
+
+### Ria
+
+
+
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Dexterity - Lessens the stamina cost of power attacks by 6% for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Dodge - Trained reflexes allow dodging of incoming attacks.[ Each Dodge Expends 15 points of stamina]
+* Finesse - Enhanced power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Vexing Flanker - Running melee attacks receive 4% damage bonus for every piece of Evasion armor or clothing currently equipped, for up to 16% total bonus. Is immune to killmoves.
+* Marksman’s Focus - Ranged weapons are easier to handle, and aiming precisely seems to slow time. [time slows by 75% while zooming, -25% weapon weight penalties]
+* Piercing Shot - Has  learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons. [+10 expertise, +50% expertise from ammunition]
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Mace Focus - Has basic skills with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Sword Focus - Has basic skills with one-handed blades enhances attacks. [+8% attack speed, +7 armor penetration]
+* War Axe Focus - Has  basic war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+
+ 
+
+### Torvar
+
+
+
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material.
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Eagle Eye - Can steady your breathing to aim more precisely with a nocked arrow.
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - Has improved your footwork with light ranged weaponry. [Allows running while attacking with light bows and crossbows]
+* Mace Focus - Has basic skills with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Sword Focus - Has basic skills with one-handed blades enhances attacks. [+8% attack speed, +7 armor penetration]
+* War Axe Focus - Has  basic war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* War Axe Focus - Has advanced war axe skill that further increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+
+ 
+
+### Vilkas
+
+
+
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material.
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Elemental Protection - A raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with a shield will sometimes knock over opponents.   Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Mace Focus - Has basic skills with one-handed maces enhances armor penetration. [Power attack damage x 1.05, +15 armor penetration]
+* Martial Arts - Is a passionate pugilist. Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Sword Focus - Has basic skills with one-handed blades enhances attacks. [+8% attack speed, +7 armor penetration]
+* War Axe Focus - Has  basic war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Barbaric Might - Two-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Battleaxe Focus - Has basic battleaxe skill, to increases damage and armor penetration with all two-handed chopping weapons. [Damage x 1.05, +10 armor penetration]
+* Battleaxe Focus II - Has advanced battleaxe skill to further increases damage and armor penetration with all two-handed chopping weapons. [Damage x 1.15, +20 armor penetration]
+* Battleaxe Focus III - Has become a master of battle axe combat, allowing devastating attacks with them. [Damage x 1.3, +30 armor penetration]
+* Cleave - Power attacks are truly devastating and  can cut down multiple foes with a single sweeping blow. [Sideways power attack can hit multiple targets]
+* Devastating Charge -  Has learned to perform a leaping power attack while sprinting, reducing  enemies to smithereens. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Devastating Cleave - Has an enhanced cleave with terrifying finesse and power. [Sideways power attacks can knock down]
+* Devastating Strike - Two-handed power attacks are even deadlier, and absolutely devastate foes. [Power attack damage x 1.25]
+* Greatsword Focus - Has basic skill with bladed two-handers which enhances attacks. [+10% attack speed with greatswords, +7 armor penetration]
+* Greatsword Focus II - Has advanced skill with bladed two-handers further enhancing attacks. [+20% attack speed with greatswords, +14 armor penetration]
+* Great Weapon Mastery II- Advanced martial techniques further increase the damage and ease of  two-handed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Mighty Strike - A single strike from any two-handed weapon can fell almost any foe. [damage x 1.25]
+* Warhammer Focus - Has basic warhammer skill to enhance all attacks with blunt two-handers. [Power attack damage x 1.05, +15 armor penetration]
+* Warhammer Focus II - Has advanced warhammer skill to further enhance all attacks with blunt two-handers. [Power attack damage x 1.1, +30 armor penetration]
+
+
 # Miscellaneous followers
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
