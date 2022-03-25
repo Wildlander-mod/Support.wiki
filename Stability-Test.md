@@ -13,7 +13,7 @@ _This guide has been created for new users in mind that want to stress test the 
 3) Find “Sunhelm” and **Disable **
 4) Find “Frostfall” and **Disable**
 5) Open Console by pressing '~' “Tilde” Key is below ESC*
-6) type: tgm   (Enter)  *  This Enables “The God Mode*
+6) type: tgm   (Enter)  *  This Enables "The God Mode"
 7) player.setav speedmult 1200 (Enter) *This adjusts your characters speed*
 8) set timescale to 1000 (Enter) *This adjusts your worlds timescale*
 9) coc whiterun (Enter) *This teleports you to Whiterun*
