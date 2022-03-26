@@ -66,6 +66,7 @@
     * [Diseases](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#diseases)
     * [Damage types](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#damage-types)
     * [Enemies & Creatures](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#about-these-guides)
+* [Magic Mechanics](https://github.com/Wildlander-mod/Support/wiki/Magic-Mechanics)
 * [Lycanthropy](https://github.com/Wildlander-mod/Support/wiki/Lycanthropy)
 * [Vampirism](https://github.com/Wildlander-mod/Support/wiki/Vampirsm)
 * [Shouts](https://github.com/Wildlander-mod/Support/wiki/Shouts)
