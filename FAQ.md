@@ -137,7 +137,7 @@ Special edition is a completely different version of game engine (64 bit instead
 
 # When is Ultimate Skyrim Returning
 
-Provisional date a installer will be available exclusively from the website  at the end of march. It won't be returning to the wabbajack gallery.
+A installer will be available exclusively from the website with the launch of wildlander 1.1. It won't be returning to the wabbajack gallery.
 
 ----------
 
