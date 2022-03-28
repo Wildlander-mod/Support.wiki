@@ -147,6 +147,7 @@
 * The Eyes of Beauty SSE - Vampires
 * Project Clarity - Creature Textures Redone
 * Skyrim Realistic Overhaul
+* Elwaps Speedtrees
 * Better Dynamic Snow SE
 * Majestic Mountains - BDS With LOD Fix
 * Project Clarity - Vanilla Armor Textures Redone
