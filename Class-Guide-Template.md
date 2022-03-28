@@ -12,9 +12,9 @@
 # Perks
 < Suggested perks selected for this class>
 
-# Recommended weapons
+# Recommended weapons / Spells
 
-# Recommended armor
+# Recommended armor / Clothing
 
 # Strengths
 
