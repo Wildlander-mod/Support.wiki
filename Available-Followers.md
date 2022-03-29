@@ -804,7 +804,529 @@ Ugor|Largashbur|The Cursed Tribe|Ranger| Orsimer|No|Yes|Yes||30|3|Yes
 Uthgerd the Unbroken|Whiterun|Beat her in a brawl|Warrior|Nord|Yes|Yes|Yes||30|3|Yes
 Vorstag|Markarth|Pay Him|Warrior| Nord|Yes|Yes|No||40|0|No
 
+## Spells
+
+### Aranea Ienith
+* Absorb Health - Absorbs 10 points of the target’s health per second. The spell has a short distance and requires a momentary focus on the target before applying.
+* Mage Armor on Self (Rank III) - Improves the caster’s armor rating by 48 points for 60 seconds
+* Mage Armor on Target (Rank I) - Improves the target’s armor rating by 96 points for 60 seconds.
+* Summon Spectral Warhound - The caster summons the ghost of a feral hound for 10 seconds.
+* Spectral Arrow - The caster calls forth a lesser daedric entity shaped like an arrow and fires it at his target. If it hits, it deals 25 points of irresistible damage. The arrow will also hinder the target and reduce his attack speed by 10% for 10 seconds
+* Banish Daedra (Rank II) - The caster sends even powerful creatures back to the realms of Oblivion.If the target is not banished it will be dealt 30 unresistable damage and staggered.
+* Command Daedra - The caster takes over the control of the target summoned or raised creature.
+* Summon Storm Atronach - The caster summons a Storm Atronach for 60 seconds.
+* Summon Storm Thrall - The caster summons an exceptionally strong Storm Atronach that brings the devastating havoc of Oblivion’s storms upon its foes
+* Firesparks - The caster evokes a gout of fire that burns everyone inside for 20 points per second. When the spell is released, the flames slowly dim. Targets already on fire take extra damage. Casting multiple Firesparks at the same target will not increase the applied damage.
+* Icewind - The caster evokes a blast of cold that freezes everyone inside for 17 points per second, draining both health and stamina. When the spell is released, the cold slowly ebbs away. Casting multiple Icewinds at the same target will not increase the applied damage
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage
+* Icy Shard - The caster evokes a spike of ice that deals 15 points of frost and 15 points of physical damage to Health and Stamina
+* Lightning Bolt - The caster evokes a bolt of lightning that deals 25 points of shock damage to Health and half that to Magicka.
+* Lightning Jolt - The caster surrounds the target with crackling lightning, dealing 1 shock damage per second to Health and twice the amount to Magicka for 30 seconds.
+* Lightning Shackles - The caster evokes a lightning bolt that deals 40 points of shock damage to Health and half to Magicka and hits multiple targets at once if they stand close to each other.
+* Lightning Cloak - For 20 seconds nearby opponents take 30 points of shock damage and half magicka damage, Increases shock resistance by 30%
+* Lightning Ray - The caster creates a crackling beam of lightning that deals 40 points of shock damage per second and half that to Magicka.
+* Lightning Strike - The caster evokes a thunderbolt that deals 65 points of shock damage to Health and half that to Magicka.
+* Heal Self (Rank III) - Heals the caster by 40 points. The spell does not affect undead, atronachs and automatons. Also cures almost all diseases the caster is suffering from.
+* Arcane Ward (Rank IV) - The caster creates a protective shield that negates a great amount of physical damage and negates up to 80 points of spell damage and always reflects a fraction of absorbed spells. It also renders the caster immune to most paralyze effects
+* Powerful Healing Aura on Target - The recipient is surrounded by a powerful aura that restores health and protects from almost all magical drain effects for 3600 seconds
+* Healing Hands (Rank III) - Heals everyone close to the caster by 50 points. The spell does not affect undead, atronachs and automatons.
+
+### Belrand
+* Mage Armor on Self (Rank I) - Improves the caster's armor rating by 24 points for 60 seconds.,
+* Summon Spirit Wolf - The caster summons the spirit of a feral wolf for 12 seconds
+* Ice Spike - The caster evokes a spike of ice that deals 15 points of frost and 15 points of physical damage to Health and Stamina
+* Lesser Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 40 points of spell damage or effects
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons
+
+### Eola
+* Mage Armor on Self (Rank I) - Improves the caster's armor rating by 24 points for 60 seconds.,
+* Mage Armor on Self (Rank III) - Improves the caster's armor rating by 48 points for 60 seconds.,
+* Raise Zombie - The caster reanimates a weak dead body for 60 seconds
+* Reanimate Corpse - The caster reanimates a more powerful dead body for 60 seconds
+* Summon Flame Atronach - The caster summons a Flame Atronach for 60 seconds
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage.,
+* Lightning Bolt - The caster evokes a bolt of lightning that deals 25 points of shock damage to Health and half that to Magicka.
+* Chain Lightning - The caster evokes a lightning bolt that deals 40 points of shock damage to Health and half to Magicka and hits multiple targets at once if they stand close to each other.
+* Fireball - The caster evokes a flaming projectile that deals 40 points of damage to everything in its impact radius. Targets on fire take extra damage.
+* Incinerate - The caster evokes a blast of fire that deals 65 points of damage. Targets on fire take extra damage.
+* Thunderbolt - The caster evokes a thunderbolt that deals 65 points of shock damage to Health and half that to Magicka.
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons
+* Steadfast Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 60 points of spell damage or effects. Also renders the caster immune to most paralyzing effects
+* Heal Self (Rank III) - Heals the caster by 40 points. The spell does not affect undead, atronachs and automatons. Also cures almost all diseases the caster is suffering from. 
+
+### Erandur
+* Summon Spectral Warhound - The caster summons the ghost of a feral hound for 10 seconds.
+* Spectral Arrow - The caster calls forth a lesser daedric entity shaped like an arrow and fires it at his target. If it hits, it deals 25 points of irresistible damage. The arrow will also hinder the target and reduce his attack speed by 10% for 10 seconds
+* Banish Daedra (Rank II) - The caster sends even powerful creatures back to the realms of Oblivion.If the target is not banished it will be dealt 30 unresistable damage and staggered.
+* Command Daedra - The caster takes over the control of the target summoned or raised creature.
+* Summon Storm Atronach - The caster summons a Storm Atronach for 60 seconds.
+* Firesparks - The caster evokes a gout of fire that burns everyone inside for 20 points per second. When the spell is released, the flames slowly dim. Targets already on fire take extra damage. Casting multiple Firesparks at the same target will not increase the applied damage.
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage
+* Arcane Ward (Rank III) - The caster creates a protective shield that negates a great amount of physical damage and negates up to 60 points of spell damage and has a chance to reflect a fraction of absorbed spells. Also renders the caster immune to most paralyzing effects
+* Heal Self (Rank III) - Heals the caster by 40 points. The spell does not affect undead, atronachs and automatons. Also cures almost all diseases the caster is suffering from.
+* Arcane Ward (Rank IV) - The caster creates a protective shield that negates a great amount of physical damage and negates up to 80 points of spell damage and always reflects a fraction of absorbed spells. Also renders the caster immune to most paralyzing effects
+* Powerful Healing Aura on Target - The recipient is surrounded by a powerful aura that restores health and protects from almost all magical drain effects for 3600 seconds
+* Healing Hands (Rank III) - Heals everyone close to the caster by 50 points. The spell does not affect undead, atronachs and automatons.
+ 
+
+### Frea
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons 
+* Healing Hands (Rank II) - Heals the target by 30 points, but not undead, atronachs or machines
+* Heal Self (Rank III) - Heals the caster by 40 points. The spell does not affect undead, atronachs and automatons. Also cures almost all diseases the caster is suffering from.
+* Mage Armor on Self (Rank IV) - Improves the caster’s armor rating by 60 points for 60 seconds
+
+### Illia
+
+* Absorb Health - Absorbs 10 points of the target’s health per second. The spell has a short distance and requires a momentary focus on the target before applying.
+* Mage Armor on Self (Rank III) - Improves the caster’s armor rating by 48 points for 60 seconds
+* Mage Armor on Target (Rank I) - Improves the target’s armor rating by 96 points for 60 seconds.
+* Summon Spectral Warhound - The caster summons the ghost of a feral hound for 10 seconds.
+* Banish Daedra - The caster sends weaker summoned daedric creatures back to the realms of Oblivion. If the target is not banished, it will be dealt 20 unresistable damage and staggered.
+* Summon Flame Atronach - The caster summons a Flame Atronach for 8 seconds.
+* Spectral Arrow - The caster calls forth a lesser daedric entity shaped like an arrow and fires it at his target. If it hits, it deals 25 points of irresistible damage. The arrow will also hinder the target and reduce his attack speed by 10% for 10 seconds.,
+* Firesparks - The caster evokes a gout of fire that burns everyone inside for 20 points per second. When the spell is released, the flames slowly dim. Targets already on fire take extra damage. Casting multiple Firesparks at the same target will not increase the applied damage.
+* Icewind - The caster evokes a blast of cold that freezes everyone inside for 17 points per second, draining both health and stamina. When the spell is released, the cold slowly ebbs away. Casting multiple Icewinds at the same target will not increase the applied damage
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage
+* Icy Shard - The caster evokes a spike of ice that deals 15 points of frost and 15 points of physical damage to Health and Stamina
+* Lightning Bolt - The caster evokes a bolt of lightning that deals 25 points of shock damage to Health and half that to Magicka.
+* Frost Cloak - For 20 seconds, opponents in melee range take &lt;30> points frost damage and Stamina damage per second. Increases fire resistance by 30%
+* Icesphere - The caster evokes a freezing whirlwind that deals 40 points of frost damage per second to Health and Stamina.
+* Heal Self (Rank III) - Heals the caster by 40 points. The spell does not affect undead, atronachs and automatons. Also cures almost all diseases the caster is suffering from
+* Arcane Ward (Rank IV) - The caster creates a protective shield that negates a great amount of physical damage and negates up to 80 points of spell damage and always reflects a fraction of absorbed spells. It also renders the caster immune to most paralyzing effects.
+* Powerful Healing Aura on Target - The recipient is surrounded by a powerful aura that restores health and protects from almost all magical drain effects for 3600 seconds
+* Healing Hands (Rank III) - Heals everyone close to the caster by 50 points. The spell does not affect undead, atronachs and automatons.
+* Ice Volley - A volley of frozen shards that do 70 points of damage, and twice as much Stamina damage.
+
+### Marcurio
+* Mage Armor on Self (Rank III) - Improves the caster's armor rating by 48 points for 60 seconds.,
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage.,
+* Lightning Bolt - The caster evokes a bolt of lightning that deals 25 points of shock damage to Health and half that to Magicka.
+* Chain Lightning - The caster evokes a lightning bolt that deals 40 points of shock damage to Health and half to Magicka and hits multiple targets at once if they stand close to each other.
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons
+* Steadfast Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 60 points of spell damage or effects. Also renders the caster immune to most paralyzing effects
+* Heal Self (Rank III) - Heals the caster by 40 points. The spell does not affect undead, atronachs and automatons. Also cures almost all diseases the caster is suffering from.
+* Turn Undead - The caster causes Undead up to level 13 to flee for 30 seconds
+
+ 
+
+### Talvas Fathryon
+
+* Mage Armor on Self (Rank II) - Improves the caster's armor rating by 36 points for 60 seconds.,
+* Summon Flame Atronach - The caster summons a Flame Atronach for 60 seconds
+* Summon Frost Atronach - The caster summons a Frost Atronach for 60 seconds
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage.,
+* Fireball - The caster evokes a flaming projectile that deals 40 points of damage to everything in its impact radius. Targets on fire take extra damage.
+* Ice Storm - The caster evokes a freezing whirlwind that deals 40 points of frost damage per second to Health and Stamina
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons
+* Steadfast Ward - The caster creates a protective shield that negates a great amount of physical damage and negates up to 60 points of spell damage or effects. Also renders the caster immune to most paralyzing effects
+
+### Teldryn Sero
+* Lightning Bolt - The caster evokes a bolt of lightning that deals 25 points of shock damage to Health and half that to Magicka.
+* Fast Healing - Heals the caster by 20 points. The spell does not affect undead, atronachs and automatons
+* Firebolt - The caster evokes a blast of fire that deals 25 points of damage. Targets on fire take extra damage
+* Summon Flame Atronach - The caster summons a Flame Atronach for 60 seconds
+
+ 
+
 ## Perks
+
+ 
+
+### Adelaisa Vendicci
+
+
+
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+
+### Annekke Crag-Jumper
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Cheap Tricks - Has learned the basics of picking locks and gained 20 skill expertise. Can pick novice and apprentice locks without difficulty,  and adept locks remain challenging but not impossible.
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - Has improved your footwork with light ranged weaponry. [Allows running while attacking with light bows and crossbows]
+
+### Aranea Ienith
+    * Adept Alteration - Adept spells cost 55% less magicka and improve 3% per skill level.
+    * Apprentice Alteration - Apprentice spells cost 55% less magicka and improve 2% per skill level.
+    * Improved Mage Armor - All "Mage Armor on Self" spells provide additional damage resistance, if not wearing any armor.
+    * Magic Resistance - Has gained 30% resistance to hostile magic effects.
+    * Novice Alteration - Novice spells cost 55% less magicka and improve 1% per skill level.
+    * Apprentice Conjuration - Apprentice spells cost 55% less magicka and improve 2% per skill level.
+    * Cognitive Flexibility II - Has mastered the art of Cognitive Flexibility.  Can now maintain three summons of any type.
+    * Elemental Binding - Atronachs are much stronger, and high-level Thralls are immune to Banishment and Control spells.
+    * Extended Binding - Can summon Daedra and Spirits up to five times farther away for 25% less magicka.
+    * Novice Conjuration - Novice spells cost 55% less magicka and improve 1% per skill level.
+    * Stabilized Binding - The caster can bend the barriers between realms, extending the duration of summoned Spirits and Daedra by 50%
+    * Summoner’s Insight - The Caster can dual-cast Conjuration spells to increase their duration by 125% for double magicka cost.
+    * Adept Destruction - Adept spells cost 55% less magicka and improve 3% per skill level.
+    * Apprentice Destruction - Apprentice spells cost 55% less magicka and improve 2% per skill level.
+    * Cryomancy - All frost spells deal 15% more damage.
+    * Electromancy - All shock spells deal 15% more damage.
+    * Electrostatic Discharge - The caster’s shock spells damage an opponent’s Magicka alongside their Health.
+    * Novice Destruction - Novice spells cost 55% less magicka, and improve 1% per skill level.
+    * Agile Spellcasting - Specialized training allows casting of spells in light armor without penalties.
+    * Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+    * Windrunner - Stamina regenerates 50% faster when standing still or walking, and the stamina penalty for running is nullified.
+    * Adept Restoration - Adept spells cost 55% less magicka, and improve 3% per skill level.
+    * Apprentice Restoration - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+    * Focused Mind - Has learned to keep concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+    * Improved Healing - Healing spells are 25% more effective.
+    * Novice Restoration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+    * Respite - Healing spells restore both health and stamina.
+    * Light Steps - Careful movement prevents triggering pressure plates and other traps.
+
+### Belrand
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Cryomancy - All frost spells deal 15% more damage.
+* Finesse - Enhanced power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* War Axe Focus - Has  basic war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.05, +10 Armor Penetration]
+* Focused Mind - Has learned to keep concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+* Improved Healing - Healing spells are 25% more effective.
+
+ 
+
+### Benor
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+
+### Borgakh
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Defensive Stance - Move at normal speed while blocking.
+* Elemental Protection - A raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking - block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with a shield will sometimes knock over opponents.   Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Juggernaut - Armor rating is increased by 10%, weight is reduced by 15%, and incoming stagger effects are reduced by 90%, only when wearing a full set of heavy armor. Armor weight penalties are also further reduced.
+* Penetrating Shot - Can keenly spot the gaps in armor, further increasing armor penetration with ranged weapons. [+15 expertise, +100% expertise from ammunition]
+* Piercing Shot - Has  learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons. [+10 expertise, +50% expertise from ammunition]
+* Power Shot - Shots land with tremendous impact, occasionally staggering foes. [70% chance to stagger targets]
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Flurry - One-handed and unarmed attacks are 25% faster.
+* Mace Focus - Has  mastered skills  with one-handed maces renders enemy armor almost useless. [Power attack damage x 1.15, +45 armor penetration]
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Storm of Steel - Power attacks deal 25% more damage when dual-wielding one-handed weapons.
+* Stunning Charge - Can expertly utilize weight and momentum during forward power attacks. [Forward power attacks can knock down]
+* Sword Focus - Has masterful skills with one-handed blades that further enhances  attacks. [+24% attack speed, +21 armor penetration]
+* War Axe Focus - Has masterful war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.3, +30 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+
+### Derkeethus
+* Cheap Tricks - Has learned the basics of picking locks and gained 20 skill expertise. Can pick novice and apprentice locks without difficulty,  and adept locks remain challenging but not impossible.
+
+### Eola
+    * Improved Mage Armor - All "Mage Armor on Self" spells provide additional damage resistance, if not wearing any armor.
+    * Magic Resistance - Has 10% resistance to hostile magic effects.
+    * Electromancy - All shock spells deal 15% more damage.
+    * Pyromancy I -  All fire spells deal 15% more damage.
+    * Focused Mind - Has learned to keep concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+    * Improved Healing - Healing spells are 25% more effective.
+
+### Erandur
+* Magic Resistance - Has gained 30% resistance to hostile magic effects.
+* Apprentice Conjuration - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Cognitive Flexibility II -Has mastered the art of Cognitive Flexibility.  Can now maintain three summons of any type.
+* Elemental Binding - Atronachs are much stronger,  and high-level Thralls are immune to Banishment and Control spells.
+* Extended Binding - Can summon Daedra and Spirits up to five times farther away for 25% less magicka.
+* Novice Conjuration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Stabilized Binding - The caster can bend the barriers between realms, extending the duration of summoned Spirits and Daedra by 50%
+* Summoner’s Insight - The Caster can dual-cast Conjuration spells to increase their duration by 125% for double magicka cost.
+* Agile Spellcasting - Specialized training allows casting of spells in light armor without penalties.
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Windrunner - Stamina regenerates 50% faster  when standing still or walking, and the stamina penalty for running is nullified.
+* Adept Restoration - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Apprentice Restoration -  Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Focused Mind - Has learned to keep concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+* Improved Healing - Healing spells are 25% more effective.
+* Novice Restoration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Respite - Healing spells restore both health and stamina.
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+
+### Erik the Slayer
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Armsman - Deals 140% damage with one-handed weapons
+
+### Frea
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Improved Mage Armor - All "Mage Armor on Self" spells provide additional damage resistance, if not wearing any armor.
+* Magic Resistance - Gained 20% resistance to hostile magic effects.
+* Metamagical Thesis - The casters fundamental knowledge of Aetherial power decreases magicka cost for all spells by 10%
+* Spell Armor - The casters Mage Armor spells reduce incoming elemental damage by 15%.
+* Stability - The casters skillful Alteration holds firm, even under duress.  All Alteration spells last 50% longer.
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Combat Casting - Less affected by heavy armor, reducing penalties for Novice and Apprentice spells.
+* Combat Trance - Less distracted while wearing Heavy Armor, allowing casting of Adept spells at almost no penalty.
+* Empowered Mage armor - Protection spells are 2.5 times as strong if not wearing armor.
+* Recovery - Magicka regenerates 50% faster.
+* Eagle Eye - Can steady your breathing to aim more precisely with a nocked arrow.
+* Piercing Shot - Has  learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons. [+10 expertise, +50% expertise from ammunition]
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Flurry - One-handed and unarmed attacks are 25% faster.
+* Martial Arts - Is a passionate pugilist. Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Storm of Steel - Power attacks deal 25% more damage when dual-wielding one-handed weapons.
+* War Axe Focus - Has masterful war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.3, +30 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Focused Mind - Has learned to keep concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+* Improved Healing - Healing spells are 25% more effective.
+* Power of Life - Once a day, can cast Power of Life. [This power cures all poisons, and heals 5000 health/sec. for 12 seconds.]
+
+### Ghorbash
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Defensive Stance - Move at normal speed while blocking.
+* Elemental Protection - A raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with a shield will sometimes knock over opponents.   Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Juggernaut - Armor rating is increased by 10%, weight is reduced by 15%, and incoming stagger effects are reduced by 90%, only when wearing a full set of heavy armor. Armor weight penalties are also further reduced.
+* Penetrating Shot - Can keenly spot the gaps in armor, further increasing armor penetration with ranged weapons. [+15 expertise, +100% expertise from ammunition]
+* Piercing Shot - Has  learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons. [+10 expertise, +50% expertise from ammunition]
+* Power Shot - Shots land with tremendous impact, occasionally staggering foes. [70% chance to stagger targets]
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Mace Focus - Has  mastered skills  with one-handed maces renders enemy armor almost useless. [Power attack damage x 1.15, +45 armor penetration]
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Storm of Steel - Power attacks deal 25% more damage when dual-wielding one-handed weapons.
+* Stunning Charge - Can expertly utilize weight and momentum during forward power attacks. [Forward power attacks can knock down]
+* Sword Focus - Has masterful skills with one-handed blades that further enhances  attacks. [+24% attack speed, +21 armor penetration]
+* War Axe Focus - Has masterful war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.3, +30 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+
+### Golldir
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Defensive Stance - Move at normal speed while blocking.
+* Disarming Bash - Bashes have a chance to disarm opponents.  [25% chance with a shield, 6% chance with a weapon.]
+* Elemental Protection - A raised shield negates 50% of all incoming elemental damage.
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with a shield will sometimes knock over opponents.   Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Unstoppable Charge - Can Sprint with  shield raised, knocking down enemies in path. Wearing heavier gear increases the damage inflicted on the target.
+* Juggernaut - Armor rating is increased by 10%, weight is reduced by 15%, and incoming stagger effects are reduced by 90%, only when wearing a full set of heavy armor. Armor weight penalties are also further reduced.
+* Penetrating Shot - Can keenly spot the gaps in armor, further increasing armor penetration with ranged weapons. [+15 expertise, +100% expertise from ammunition]
+* Piercing Shot - Has  learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons. [+10 expertise, +50% expertise from ammunition]
+* Power Shot - Shots land with tremendous impact, occasionally staggering foes. [70% chance to stagger targets]
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Quick Shot - Draw and release in a single fluid motion, quickening your rate of fire with all bows. [+10 expertise, +50% draw speed with bows]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Flurry - One-handed and unarmed attacks are 25% faster.
+* Mace Focus II - Has advanced skills with one-handed maces further enhances armor penetration. [Power attack damage x 1.1, +30 armor penetration]
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Stunning Charge - Can expertly utilize weight and momentum during forward power attacks. [Forward power attacks can knock down]
+* Sword Focus - Has advanced skills with one-handed blades that further enhances  attacks. [+16% attack speed, +14 armor penetration]
+* War Axe Focus - Has masterful war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.3, +30 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+
+## Illia
+* Adept Alteration - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Apprentice Alteration - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Improved Mage Armor - All "Mage Armor on Self" spells provide additional damage resistance, if not wearing any armor.
+* Magic Resistance - Has gained 30% resistance to hostile magic effects.
+* Novice Alteration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Apprentice Conjuration - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Novice Conjuration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Adept Destruction - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Apprentice Destruction - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Cryomancy - All frost spells deal 15% more damage.
+* Deep Freeze - Many of the casters' ice spells can freeze enemies who are susceptible to frost.
+* Novice Destruction -  Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Agile Spellcasting - Specialized training allows casting of spells in light armor without penalties.
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Windrunner - Stamina regenerates 50% faster  when standing still or walking, and the stamina penalty for running is nullified.
+* Adept Restoration - Adept spells cost 55% less magicka, and improve 3% per skill level.
+* Apprentice Restoration -  Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Focused Mind - Has learned to keep concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+* Improved Healing - Healing spells are 25% more effective.
+* Novice Restoration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Respite - Healing spells restore both health and stamina.
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+
+### Jenassa
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Combat Reflexes -  can enter a combat trance, slowing the world around you by 50% for 30 seconds. The ability costs 90 stamina initially, and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
+* Finesse - Enhanced power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Cheap Tricks - Has learned the basics of picking locks and gained 20 skill expertise. Can pick novice and apprentice locks without difficulty,  and adept locks remain challenging but not impossible.
+* Locksmithing Lore -  Meticulous study of lockpicking boosts  expertise by 25 points. Can pick adept locks effortlessly, and  can attempt to open Expert Locks.
+* Power Shot - Shots land with tremendous impact, occasionally staggering foes. [70% chance to stagger targets]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Ranger - Has improved your footwork with light ranged weaponry. [Allows running while attacking with light bows and crossbows]
+* Sword Focus - Has basic skills with one-handed blades that enhance attacks. [+8% attack speed, +7 armor penetration]
+* Weapon Mastery - Diligent practice bolsters the damage and ease of one-handed and unarmed attacks.[Damage x 1.2, -50% weapon weight penalties]
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+* Stealth II - Sneaking ability is 35% more effective.  Heavy armor nullifies this bonus.
+
+### Kharjo
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+* Cheap Tricks - Has learned the basics of picking locks and gained 20 skill expertise. Can pick novice and apprentice locks without difficulty,  and adept locks remain challenging but not impossible.
+
+### Marcurio
+* Improved Mage Armor - All "Mage Armor on Self" spells provide additional damage resistance, if not wearing any armor.
+* Magic Resistance - Has 10% resistance to hostile magic effects.
+* Apprentice Destruction - Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Electromancy - All shock spells deal 15% more damage.
+* Empowered Elements - Can dual-cast Destruction spells to augment their power by 125% for double magicka cost.
+* Novice Destruction -  Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Pyromancy I -  All fire spells deal 15% more damage.
+* Recovery - Magicka regenerates 50% faster.
+* Apprentice Restoration -  Apprentice spells cost 55% less magicka, and improve 2% per skill level.
+* Improved Healing - Healing spells are 25% more effective.
+* Improved Wards - Arcane wards are 25% more effective, absorb 25% Magicka from hostile spells, and cost 5% less Magicka to cast.
+* Respite - Healing spells restore both health and stamina.
+
+### Mjoll the Lioness
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Juggernaut - Armor rating is increased by 10%, weight is reduced by 15%, and incoming stagger effects are reduced by 90%, only when wearing a full set of heavy armor. Armor weight penalties are also further reduced.
+* Barbarian – Two-handed weapons do 150% damage
+* Barbaric Might - Two-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Battleaxe Focus - Has basic battleaxe skill, to increase damage and armor penetration with all two-handed chopping weapons. [Damage x 1.05, +10 armor penetration]
+* Greatsword Focus - Has basic skill with bladed two-handers which enhances attacks. [+10% attack speed with greatswords, +7 armor penetration]
+* Warhammer Focus - Has masterful warhammer skill to further enhances all attacks with blunt two-handers.[Power attack damage x 1.15, +45 armor penetration]
+
+### Ralis Sedarys
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Cryomancy - All frost spells deal 15% more damage.
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Dodge - Trained reflexes allow dodging of incoming attacks.[ Each Dodge Expends 15 points of stamina]
+* Finesse - Enhanced power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Vexing Flanker - Running melee attacks receive 4% damage bonus for every piece of Evasion armor or clothing currently equipped, for up to 16% total bonus. Is immune to killmoves.
+* Windrunner - Stamina regenerates 50% faster  when standing still or walking, and the stamina penalty for running is nullified.
+* Flurry - One-handed and unarmed attacks are 25% faster.
+* Martial Arts - Is a passionate pugilist. Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Charge - When unarmed or wielding a one-hander,  a sprinting power attack cuts through the air resistance and deals terrifying damage. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* War Axe Focus - Has masterful war axe skill that increases damage and armor penetration with one-handed chopping weapons. [Damage x 1.3, +30 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+
+### Stenvar
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+
+
+### Talvas Fathryon
+* Magic Resistance - Gained 20% resistance to hostile magic effects.
+* Stability - The casters skillful Alteration holds firm, even under duress.  All Alteration spells last 50% longer.
+* Extended Binding - Can summon Daedra and Spirits up to five times farther away for 25% less magicka.
+* Stabilized Binding - The caster can bend the barriers between realms, extending the duration of summoned Spirits and Daedra by 50%
+* Cryomancy - All frost spells deal 15% more damage.
+* Impact - Dual-casted projectile Destruction spells have 25% chance of staggering foes. 
+* Pyromancy I -  All fire spells deal 15% more damage.
+* Empowered Mage armor - Protection spells are 2.5 times as strong if not wearing armor.
+* Recovery - Magicka regenerates 50% faster.
+* Improved Healing - Healing spells are 25% more effective.
+* Improved Wards - Arcane wards are 25% more effective, absorb 25% Magicka from hostile spells, and cost 5% less Magicka to cast.
+* Mysticism - Spells that affect the Undead and Daedra are 10% more effective and last 25% longer.
+* Respite - Healing spells restore both health and stamina.
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+* Muffled Movement - Move 15% more quietly, when not wearing any heavy armor.
+
+### Teldryn Sero
+
+
+* Summoner’s Insight - The Caster can dual-cast Conjuration spells to increase their duration by 125% for double magicka cost.
+* Agility - Light armor weight penalties are reduced. 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+* Combat Reflexes -  can enter a combat trance, slowing the world around you by 50% for 30 seconds. The ability costs 90 stamina initially, and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
+* Dexterity - Lessens the stamina cost of power attacks by 6% for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+* Dodge - Trained reflexes allow dodging of incoming attacks.[ Each Dodge Expends 15 points of stamina]
+* Finesse - Enhanced power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+* Penetrating Strikes - One-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Powerful Strike - one-handed and unarmed power attacks shatter bone and sinew. [Power attack damage x 1.2]
+* Sword Focus - Has basic skills with one-handed blades that enhance attacks. [+8% attack speed, +7 armor penetration]
+* Weapon Mastery - Improved fighting techniques bolster the damage and ease of  one-handed and unarmed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Focused Mind - Has learned to keep concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+
+### Ugor
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+
+### Uthgerd the Unbroken
+* Combat Training - Heavy armor power attacks require less stamina to execute, and heavy gauntlets improve unarmed damage based on material. 
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Fortitude - has a permanent bonus of 40 stamina and 20 carry weight.
+* Power of the Combatant Once a day, can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+* Relentless Onslaught - Can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows deflection 80% of all incoming melee damage
+* Disarming Bash - Bashes have a chance to disarm opponents.  [25% chance with a shield, 6% chance with a weapon.]
+* Experienced Blocking -  block 50% more damage with weapon or shield.  Each successful block restores 12 points of stamina.
+* Improved Blocking - Honed blocking technique mitigates 25% more damage.
+* Overpowering Bashes - Power bashing with a shield will sometimes knock over opponents.   Wearing heavier gear improves the chance of success.
+* Powerful Bashes - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+* Strong Grip - Blocking with shield or weapon is 40% more effective. Shields can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+* Juggernaut - Armor rating is increased by 10%, weight is reduced by 15%, and incoming stagger effects are reduced by 90%, only when wearing a full set of heavy armor. Armor weight penalties are also further reduced.
+* Penetrating Shot - Can keenly spot the gaps in armor, further increasing armor penetration with ranged weapons. [+15 expertise, +100% expertise from ammunition]
+* Piercing Shot - Has  learned to hit the weakest parts of armor, rendering armored foes more vulnerable to ranged weapons. [+10 expertise, +50% expertise from ammunition]
+* Power Shot - Shots land with tremendous impact, occasionally staggering foes. [70% chance to stagger targets]
+* Precise Aim - Precise aim reveals weak spots in the enemy’s defenses. [Damage x 1.2 with bow and crossbow attacks]
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Martial Arts - Is a passionate pugilist. Unarmed power attacks deal 30 more damage and cost 66% less stamina.
+* Light Steps - Careful movement prevents triggering pressure plates and other traps.
+* Barbaric Might - Two-handed power attacks are easier to execute, and further penetrate enemy armor. [-50% power attack stamina cost, +5 armor penetration]
+* Battleaxe Focus III - Has become a master of battle axe combat, allowing devastating attacks with them. [Damage x 1.3, +30 armor penetration]
+* Cleave - Power attacks are truly devastating and  can cut down multiple foes with a single sweeping blow. [Sideways power attack can hit multiple targets]
+* Devastating Charge -  Has learned to perform a leaping power attack while sprinting, reducing  enemies to smithereens. [Unlocks sprinting power attack, -25% weapon weight penalties]
+* Devastating Cleave - Has an enhanced cleave with terrifying finesse and power. [Sideways power attacks can knock down]
+* Devastating Strike - Two-handed power attacks are even deadlier, and absolutely devastate foes. [Power attack damage x 1.25]
+* Greatsword Focus III - Is a master of the two-handed blade. [+30% attack speed with greatswords, +21 armor penetration]
+* Great Weapon Mastery II- Advanced martial techniques further increase the damage and ease of  two-handed attacks. [Damage x 1.4, -50% weapon weight penalties]
+* Mighty Strike - A single strike from any two-handed weapon can fell almost any foe. [damage x 1.25]
+* Warhammer Focus - Has masterful warhammer skill to further enhances all attacks with blunt two-handers.[Power attack damage x 1.15, +45 armor penetration]
 
 
 # Animal followers
@@ -812,20 +1334,16 @@ Vorstag|Markarth|Pay Him|Warrior| Nord|Yes|Yes|No||40|0|No
 |--|--|--|--|--|--|--|--|--|--|--|--|
 Barbas|Outside Falkreath|Begin Speak to Lod|Daedra|Daedra|No|No|No|||3
 Meeko|Wandering near Meeko's Shack|None|Dog|Dog|No|No|No|||3
-Lesser Enchanted Sphere|Kagrumez|"During ""The Kagrumez Gauntlet"""|Dwarven Sphere|Dwarven Sphere|No|No|No|||3|
-Lesser Enchanted Spider|Kagrumez|"During ""The Kagrumez Gauntlet"""|Dwarven Spider|Dwarven Spider|No|No|No|||3|Yes
 Vigilance|Markarth Stables|500g|Dog|Dog|No|No|No|||3|No
-Stump|Riverwood||Dog|Dog|No|No|No|2|None|3|No
-Stray Dog|Random||Dog|Dog|No|No|No|||3|No
 
 # Mod Added Followers
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
 |--|--|--|--|--|--|--|--|--|--|--|--|
-Ralya|Cidhna Mine| | Assasin| Breton|Yes?|?| | |0|Yes
+Ralya|Cidhna Mine| | Assassin| Breton|Yes?|?| | |0|Yes
 Runs-With-Sticks|Cidhna Mine| |Spellword|Argonian|Yes?|?| | |0|Yes
 Amanra Solas|College of Winterhold||Elemental Mage|Redguard|Yes|||25|75||Yes
 Sameth|College of Winterhold||Elemental Mage|Breton|Yes|||25|75||Yes
-Mercanaries|Main city Inn's||Warrior|Nord|Yes||||||Yes
+Mercenaries|Main city Inn's||Warrior|Nord|Yes||||||Yes
 Soh'ja Zahan|Dawnstar Sanctuary| | Assasin|Khajiit|Yes|?|?|10|100|0|Yes
 Tae-Ja|Dawnstar Sanctuary| | Assasin|Argonian|Yes|?|?|10|100|0|Yes
 
