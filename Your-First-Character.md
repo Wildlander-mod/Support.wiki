@@ -186,18 +186,8 @@ In order of difficulty for starting content :-
 * Everything else.
  
 The final advice regarding early dungeons is that you should not attempt bleak falls barrow or any other draugr areas without decent tempered ‘silver’ weapons and perks in both of your armor and weapon at skill- level 50 at bare minimum! 
-
-
-***
-# Basic Combat Mechanics
-
-In this world everybody and everything hits harder. You, the wildlife and NPCs. You will die faster and kill faster. It changes the game, it's deadlier and each strike feels harder than the last. It's really Fun, with a real sence of achievement when you kill a difficult creature for the first time. But at the same time there is less room for mistakes - one wrong move and your staring at your enemies feet. Killing stuff isnt as simple as wading in and slapping enemies til they fall over, chugging the occasional health potion when you get a bit low. In simple terms you need planning & tactics. Never underestimate the power of scouting first. The main reason for this is: if you don't, you die. And you don't even know how it happened.
-
-The questions you should ask yourself - What kinds of enemies do I face? Where are they? How will they try to kill me? How can I kill them? The first two of those questions you can usually answer by opening your eyes and liberal use of the instincts skill and identify target abilities. Use your ears to locate things we cant see. Luckily for us, almost everything in Skyrim sees it as a necessity to constantly make one noise or another. For the third and fourth question, I put humanoid NPCs in categories based on what they are wielding, and what armor they are wearing. Charging in Hacking and slashing without proper target planning will generally kill you. Trading blows is all well and good if your armor is better that theirs but if its the opposite way around - thats quick trip to the morgue (on in a vampire's case - the buffet table). You need to understand each opponent tactics an behavior in order to use the right tactics against them.
-
-The most important thing is to know their strengths (so you don't die) and the second most important thing is knowing their weaknesses (so they die).
-
-##  Stamina Management
+---
+#  Stamina Management
 
 Stamina is one of the most important parts of combat - for all classes!
 
@@ -212,6 +202,30 @@ There are tools in order to help you manage your stamina at lower level :
     * Bestial stew : 3 stamina / sec for strong stomach race. It's a huge advantage at low levels.
     * Stamina Potion are pretty rare. But easy to brew if you have alchemy.
     * Raw Ingredients : some of them can be eat in combat for 1stam/sec or 2stam/sec
+
+#  Health Management
+
+Wildlander has no passive health regeneration. You will not heal from your wounds by "sleeping it off". 
+
+When you get hurt fighting - the only ways to heal are :-
+
+* Restoration spells (for the living)
+* Conjouration spells (for the undead)
+* Health potions 
+* Healing Poultice (Crafted via a bandage{any cloth item} and medical salve{at a forge, with any "healing" alchemy reagent}
+* Alchemy Perk
+* Raw Ingredients 
+* Enchantments 
+
+
+---
+# Basic Combat Mechanics
+
+In this world everybody and everything hits harder. You, the wildlife and NPCs. You will die faster and kill faster. It changes the game, it's deadlier and each strike feels harder than the last. It's really Fun, with a real sence of achievement when you kill a difficult creature for the first time. But at the same time there is less room for mistakes - one wrong move and your staring at your enemies feet. Killing stuff isnt as simple as wading in and slapping enemies til they fall over, chugging the occasional health potion when you get a bit low. In simple terms you need planning & tactics. Never underestimate the power of scouting first. The main reason for this is: if you don't, you die. And you don't even know how it happened.
+
+The questions you should ask yourself - What kinds of enemies do I face? Where are they? How will they try to kill me? How can I kill them? The first two of those questions you can usually answer by opening your eyes and liberal use of the instincts skill and identify target abilities. Use your ears to locate things we cant see. Luckily for us, almost everything in Skyrim sees it as a necessity to constantly make one noise or another. For the third and fourth question, I put humanoid NPCs in categories based on what they are wielding, and what armor they are wearing. Charging in Hacking and slashing without proper target planning will generally kill you. Trading blows is all well and good if your armor is better that theirs but if its the opposite way around - thats quick trip to the morgue (on in a vampire's case - the buffet table). You need to understand each opponent tactics an behavior in order to use the right tactics against them.
+
+The most important thing is to know their strengths (so you don't die) and the second most important thing is knowing their weaknesses (so they die).
 
 ## Strengths
 
