@@ -19,6 +19,8 @@
 * [Starting your first day](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-your-first-day)
 * [Leveling Your Character](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#leveling-your-character)
 * [I’ve finished training - Now what?](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character##ive-finished-training---now-what)
+* [Stamina Management](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#stamina-management)
+* [Health Management](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#health-management)
 * [Basic Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#basic-combat-mechanics)
 * [Tempering your Equipment](https://github.com/Wildlander-mod/Support/wiki/Tempering)
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
