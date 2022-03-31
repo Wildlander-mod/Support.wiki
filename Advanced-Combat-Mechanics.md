@@ -8,6 +8,27 @@ Ghosts and Dragur will only be in summary form for the various types. They will 
 
 The final section of this page contains links to the various enemy types in the game, broken by their type. 
 
+## Mass Effect
+
+The weight of your currently equipped gear has a significant impact on many things you do. It affects mobility, spellcasting and combat effectiveness. (Requiem manual p122 Located in Mods\Requiem \Documentation)
+
+Mass effect isn't directly linked to the type of armor you are wearing, but rather its weight. Your weapon is also taken in account. 
+
+What you need to remember :
+
+High mass (wearing HA most of the time) cons :
+* Less movement speed
+* Higher casting cost
+* Higher stamina cost for attack
+* noise, it makes sneaking harder (but not impossible)
+
+High mass pros :
+* better resistance to stagger and knockback effect
+* better chance to trigger stagger and knockback effect on enemies. Bullrushing mechanics is your friend.
+* high level of AR ('cause you are wearing heavier armor)
+
+
+
 ## Resistances List
 
 List of basic resistances used in Skyrim.
