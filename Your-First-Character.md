@@ -167,23 +167,51 @@ Building a campfire and using the skills menu is how you allocate perks from the
 # I’ve finished training - Now what?
 
 Firstly - and always when in a major city - check the missive boards for quests which require “easy” kills (mudcrab wolf or skeever parts are examples of such). You can also pick up quests for the easier item retrievals or dungeon cleans. Even if you’re not quite ready yet to take on the challenge or retrievals or clears you can pick them up as most don't have a time limit. 
+
+Early on, scavenging from battles is an excellent way to get starter equipment, gold and smithing materials. If you run accross a big skermish between Imperials / Stormcloaks, stripsearch those battlefields and keep what you can use, disassemble or sell the rest.
  
 The next section covers combat tactics in detail, but once you have a few levels and more importantly perks under your belt you can start to pick off wildlife. A good place to start killing is in the Whiterun sewers where the first few rooms contain level 1 and 2 mudcrabs and a few skeevers - Be careful about venturing too deeply as there are a few surprises lurking. Once you're comfortable with whiterun sewers, you can venture to Markarth, solitude or windhelm which also have sewer systems. If you don't want to go north yet - then you can pick off the mudcrabs around the whiterun area, but this is significantly more dangerous with level 10+ sabercats/bears also in the area.
+
+Get a Crossbow, Aas fast as possible - make sure you are not in combat when you equip it, and load it to that its ready for use. Ideally you want one that doesn't break from damage - Dawnguard is a good example. Crossbows make short work of lots of the wildlife and bandits that will make your life a big problem.
  
 After the wildlife has been beaten into submission, you are ready to tackle more intelligent competition in the form of the open world bandit camps. And after those, you can move into the bandit camp inside of dungeons - Helgen, Embershard mine and halted stream camp are recommended “Starter” dungeons for you to test your capabilities. 
+
+In order of difficulty for starting content :-
+* Animals 
+* Bandits 
+* Forsworn (unless Hagravens are present) 
+* Draugr (unless Dragon priests are present)  
+* Giant 
+* Mage 
+* Everything else.
  
 The final advice regarding early dungeons is that you should not attempt bleak falls barrow or any other draugr areas without decent tempered ‘silver’ weapons and perks in both of your armor and weapon at skill- level 50 at bare minimum! 
+
 
 ***
 # Basic Combat Mechanics
 
-Killing stuff isnt as simple as wading in and slapping enemies til they fall over. In simple terms you need planning & tactics. Never underestimate the power of scouting first. The main reason for this is: if you don't, you die. And you don't even know how it happened.
+In this world everybody and everything hits harder. You, the wildlife and NPCs. You will die faster and kill faster. It changes the game, it's deadlier and each strike feels harder than the last. It's really Fun, with a real sence of achievement when you kill a difficult creature for the first time. But at the same time there is less room for mistakes - one wrong move and your staring at your enemies feet. Killing stuff isnt as simple as wading in and slapping enemies til they fall over, chugging the occasional health potion when you get a bit low. In simple terms you need planning & tactics. Never underestimate the power of scouting first. The main reason for this is: if you don't, you die. And you don't even know how it happened.
 
-Stamina is one of the most important parts of combat - if you run out you can be disarmed. Stamina potions are cheap and easy to get mats for also a lifesaver - make sure you carry a supply of these - even if it's only so you can run away, for casters - Magicka potions too. Stamina/Magic Regen food is also a must. 
-
-The questions you should ask yourself - What kinds of enemies do I face? Where are they? How will they try to kill me? How can I kill them? The first two of those questions you can usually answer by opening your eyes and liberal use of the instincts skill and identify target abilities. Use your ears to locate things we cant see. Luckily for us, almost everything in Skyrim sees it as a necessity to constantly make one noise or another. For the third and fourth question, I put humanoid NPCs in categories based on what they are wielding, and what armor they are wearing. 
+The questions you should ask yourself - What kinds of enemies do I face? Where are they? How will they try to kill me? How can I kill them? The first two of those questions you can usually answer by opening your eyes and liberal use of the instincts skill and identify target abilities. Use your ears to locate things we cant see. Luckily for us, almost everything in Skyrim sees it as a necessity to constantly make one noise or another. For the third and fourth question, I put humanoid NPCs in categories based on what they are wielding, and what armor they are wearing. Charging in Hacking and slashing without proper target planning will generally kill you. Trading blows is all well and good if your armor is better that theirs but if its the opposite way around - thats quick trip to the morgue (on in a vampire's case - the buffet table). You need to understand each opponent tactics an behavior in order to use the right tactics against them.
 
 The most important thing is to know their strengths (so you don't die) and the second most important thing is knowing their weaknesses (so they die).
+
+##  Stamina Management
+
+Stamina is one of the most important parts of combat - for all classes!
+
+For Melee/Archer characters  The new stamina system will change your gameplay even more. You will fall short if you hack and Slash or worse power attack too often. For a melee character low stamina is death penalty. When your stamina is below a certain threshold you start to be slow, you don't block effectivly anymore and your damage will drop a lot. If you run out - the enemies will knock your weapons clean our of you arms.
+
+So don't sprint too much, don't attack too much, become a true warrior, observe and attack when you will hit.
+
+For Caster characters, you dont escape either - Severe spell cost penalties apply if you drop below 20% stamina and you will be slower at running, allowing your opponents to be able to catch and kill you.
+
+There are tools in order to help you manage your stamina at lower level :
+    * Stews - 2 hours of stamina regeneration. Keep on on you at all times. (Apple Cabbage Stew for a quick and cheap to obtain , 1 Salt, 1 Red Apple, 1 Cabbage, 1 Bottled Water)
+    * Bestial stew : 3 stamina / sec for strong stomach race. It's a huge advantage at low levels.
+    * Stamina Potion are pretty rare. But easy to brew if you have alchemy.
+    * Raw Ingredients : some of them can be eat in combat for 1stam/sec or 2stam/sec
 
 ## Strengths
 
@@ -218,7 +246,7 @@ Mudcrabs hunch up right before doing the power attack - if you see this it makes
 
 A single wolf will always retreat, focus your attacks rather than trying to kill all at once.
 
-Important note: Any other types of the enemy not covered above have their strengths and weaknesses covered in the “Bestiary of Skyrim”. Some require specialist weapons or spells, others take less damage from certain types of damage, or have health regeneration.  
+Important note: Any other types of the enemy not covered above have their strengths and weaknesses covered in the “Bestiary of Skyrim” (or in the advanced combat mechanics section of this wiki). Some require specialist weapons or spells, others take less damage from certain types of damage, or have health regeneration.  
  
 ## Kill order and tactics
 The first thing I always think about is ranged enemies, and because of them, cover. Where are they now? Where will they go when I go behind this cover? How long can I stay behind that stone before the melees reach me and I have to move?
