@@ -213,7 +213,7 @@ When you get hurt fighting - the only ways to heal are :-
 * Restoration spells (for the living)
 * Conjouration spells (for the undead)
 * Health potions 
-* Healing Poultice (Crafted via a bandage{any cloth item} and medical salve{at a forge, with any "healing" alchemy reagent}
+* Healing Poultice (Crafted at a forge, using a bandage{at a forge, crafted from any cloth item} and medical salve{at a forge, with any "healing" alchemy reagent})
 * Alchemy Perk
 * Raw Ingredients 
 * Enchantments 
