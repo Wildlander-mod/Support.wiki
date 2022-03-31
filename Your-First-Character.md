@@ -186,6 +186,7 @@ In order of difficulty for starting content :-
 * Everything else.
  
 The final advice regarding early dungeons is that you should not attempt bleak falls barrow or any other draugr areas without decent tempered ‘silver’ weapons and perks in both of your armor and weapon at skill- level 50 at bare minimum! 
+
 ---
 #  Stamina Management
 
