@@ -17,7 +17,6 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
     * An Alchemy book on a table through a door to the left of the alchemy lab in Arcadia's Cauldron
     * An Archery book on the top shelf behind the counter of the Drunken Huntsman
     * An Archery book in Honningbrew Meadery bookshelf to the left when entering (Also in House Clan Battle-Born or House Gray-Mane or in the Temple of Kynareth)
-    * An Enchanting book between the bed and end table in Carlotta Valentina's house (requires lockpicking 50 or finishing her mini quest)
     * A Heavy Armor book on an end table in the main hall in Jorrvaskr
     * A Two-handed book in Kodlak Whiteman's room in the Jorrvaskr Living Quarters
     * An Illusion book sitting on a table in the Jarl's quarters of Dragonsreach
