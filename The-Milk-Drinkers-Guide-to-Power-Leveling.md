@@ -7,7 +7,7 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
     * Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can to begin levelling Smithing. Even if you're a magic user, this will help you gain levels.
     * Perk lockpicking and open every locked door you see for experience. 
     * Don't forget to pick ingredients on the way to Whiterun and perk the first level of Alchemy.
-    * Stop by in Riverwood for an easy free quest for Faendal or Sven involving Camilla. Whomever you choose to favour, be sure to loot their house bare. (They are not a follower in wildlander so it doesnt matter who you pick)
+
 
 
 # Whiterun
