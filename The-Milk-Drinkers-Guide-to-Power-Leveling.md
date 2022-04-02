@@ -12,18 +12,18 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
 
 # Whiterun
 
-    Once you get to Whiterun you're going to want to loot Whiterun of all its skill books. These are located in the following areas:
+    Once you get to Whiterun you can loot the city of all its skill books. In Wildlander, this does require that you steal the book and then study them. The books are located in the following areas:
 
-    * An Alchemy book on a table through a door to the left of the alchemy lab in Arcadia's Cauldron
-    * An Archery book on the top shelf behind the counter of the Drunken Huntsman
+    * An Alchemy book (Herbalist's Guide to Skyrim) on a table through a door to the left of the alchemy lab in Arcadia's Cauldron
+    * An Archery book (Black Arrow, The, Part II) on the top shelf behind the counter of the Drunken Huntsman
     * An Archery book in Honningbrew Meadery bookshelf to the left when entering (Also in House Clan Battle-Born or House Gray-Mane or in the Temple of Kynareth)
-    * A Heavy Armor book on an end table in the main hall in Jorrvaskr
-    * A Two-handed book in Kodlak Whiteman's room in the Jorrvaskr Living Quarters
-    * An Illusion book sitting on a table in the Jarl's quarters of Dragonsreach
-    * A Restoration book on a bookshelf in the Temple of Kynareth
-    * A Smithing book on the shelf next to the Skyforge 
-    * A Speech book on the cupboard opposite the entrance at Belethor's General Goods
-    * A Two-Handed book in the House of Clan Battleborn
+    * A Heavy Armor book (Hallgerd's Tale) on an end table in the main hall in Jorrvaskr
+    * A Two-handed book (Song of Hrormir) in Kodlak Whiteman's room in the Jorrvaskr Living Quarters
+    * An Illusion book (Before the Ages of Man) sitting on a table in the Jarl's quarters of Dragonsreach
+    * A Restoration book (Withershins) on a bookshelf in the Temple of Kynareth
+    * A Smithing book (Armorer's Challenge, The) on the shelf next to the Skyforge 
+    * A Speech book (Biography of the Wolf Queen) on the cupboard opposite the entrance at Belethor's General Goods
+    * A Two-Handed book (Battle of Sancre Tor) in the House of Clan Battleborn
 
 As soon as possible, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach. Once delivered, you can loot Dragonsreach dry. breakdown all silver and iron and steel you find and begin making weapons and armor before breaking those, too. Gather ingredients for making beef stew, bestial stew, and apple cabbage stew. Doing this quest also gives you a free bed in Dragonsreach.
 
