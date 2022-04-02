@@ -12,7 +12,7 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
 
 # Whiterun
 
-    Once you get to Whiterun you can loot the city of all its skill books. In Wildlander, this does require that you steal the book and then study them. The books are located in the following areas:
+    Once you get to Whiterun you can loot the city of all its skill books. In Wildlander, this does require that you steal the book and then study it. The books are located in the following areas:
 
     * An Alchemy book (Herbalist's Guide to Skyrim) on a table through a door to the left of the alchemy lab in Arcadia's Cauldron
     * An Archery book (Black Arrow, The, Part II) on the top shelf behind the counter of the Drunken Huntsman
