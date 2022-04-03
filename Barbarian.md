@@ -6,7 +6,8 @@
 This class revolves around the [Evasion](https://github.com/Wildlander-mod/Support/wiki/Evasion) and [Two-Handed](https://github.com/Wildlander-mod/Support/wiki/Two-Handed) skills in order to dodge attacks and deliver heavy blows. As this build is a bit more risky than other Warrior-archetype builds, I would recommend a build such as the Knight (to be added) for newer players.
 
 # Skills
-## Starting Skills
+
+# Starting Skills
 -[Two-handed](https://github.com/Wildlander-mod/Support/wiki/Two-handed)
 -[Evasion](https://github.com/Wildlander-mod/Support/wiki/Evasion)
 -[Block](https://github.com/Wildlander-mod/Support/wiki/Block)
