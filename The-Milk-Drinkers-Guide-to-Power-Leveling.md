@@ -20,17 +20,21 @@ Head first to the big burning Inn type structure as lots of tankards and iron it
 
 After that, if you are capable of picking the locks - into the fort proper. Use the left hand door to the barracks area.
 
-    * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. Open all of the chests and barrels - litrally strip the place - dont worry about your carry weight, we can address that once we arrive in the kitchen. Use the pull cords to open the gates into the main part of the fort.
-    * Collect the wood by the fireplace and craft yourself a chest (this is why the smithing was recommended) - this will make carrying you loot a lot easier. Make sure you pick up everything in this room as well - all goes into your chest.
+    * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. 
+    * Open all of the chests and barrels - litrally strip the place - dont worry about your carry weight, we can address that once we arrive in the kitchen. 
+    * Use the pull cords to open the gates into the main part of the fort.
+    * Collect the wood by the fireplace and craft yourself a chest (this is why the smithing was recommended) - this will make carrying you loot a lot easier. 
+    * Make sure you pick up everything in this room as well - all goes into your chest.
     * There is a crossbow/blots located on the barrels. A barrel full of vital potions are here, too.
     * If you didn't pick smithing, Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
-    * continue though the fort picking up everything (the crushing devices in the dungeons can be left as these dont have a sell value and cannot be broken down). Pick open every locked door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death.
+    * Continue though the fort picking up everything (the crushing devices in the dungeons can be left as these dont have a sell value and cannot be broken down). 
+    * Pick open every locked door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death.
 
 If its dark when you exit, you can use the bed in the burning inn to sleep in - its a lot safer to make the riverwood run in daylight. Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way. At the guardian stones - loot the alchemy bag. 
 
 Cross the river and go to Anise's Cabin and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot (including her veggie patch outside). You can either walk down to riverwood looting herbs (safest) on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts). 
 
-Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to (not player crafting - else it won't count) to level smithing - you may need to purchase the smithing toolkit from him. Make sure you craft some more lockpicks with you looted materiels, you will need them in dragonreach.
+Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to (not player crafting - else it won't count) to level smithing - you may need to purchase the smithing toolkit from him. Make sure you craft some more lockpicks with you looted materiels, you will need them in dragonreach. Also recommend crafting a Alchemist and Chef's toolkit.
 
 Keep a bow and some arrows or the crossbow if you are a physical fighter - its safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant. Break metal everything else down and resmelt into ingots. Use these to temper your weapons. Anything extra ingots continue to craft, smelt, breakdown until you run out of materiel. The unenchanted clothing can be broken down and converted to bandages at the forge, while any healing alchemy reagent can be made into medicial paste. Both these items should be combined to give you 102 healing poultices. The enchanted clothing you obtained should be kept and sold to Farengar once you arrive in whiterun if you dont intend on wearing it yourself. Anything else you are carrying which cant be broken down should be sold to Lucan. Hold on to your alchemy supplies - Arcadia has better buying prices than the riverwood alchemist.
 
