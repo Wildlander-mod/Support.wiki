@@ -1,3 +1,5 @@
+This guide assumes that you dont mind stealing!
+
 # Helgen
 
 If you are capable - I recommend looting Helgen first - 3 days after game starts it fills with bandits. Grab yourself some lockpicks or a pair of knock Scrolls (to unlock the front door before going in) 
@@ -7,8 +9,6 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
     * Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can to begin levelling Smithing. Even if you're a magic user, this will help you gain levels.
     * Perk lockpicking and open every locked door you see for experience. 
     * Don't forget to pick ingredients on the way to Whiterun and perk the first level of Alchemy.
-
-
 
 # Whiterun
 
@@ -27,11 +27,11 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
 
 As soon as possible, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach. Once delivered, you can loot Dragonsreach dry. breakdown all silver and iron and steel you find and begin making weapons and armor before breaking those, too. Gather ingredients for making beef stew, bestial stew, and apple cabbage stew. Doing this quest also gives you a free bed in Dragonsreach.
 
-At Farengar, get the quest to deliver frost salts to Arcadia. Once completed, loot her shop of alchemy ingredients. Begin crating potions. Sell them back to her one at a time and buy training with the surplus money. Maintain a surplus of 2,500 septims for wagon rides to other cities.
+At Farengar, get the quest to deliver frost salts to Arcadia. Once completed, begin crating potions with the herbs you gathered on the way from helgan. Sell them to her one at a time and buy training with the surplus money. Maintain a surplus of 2,500 septims for wagon rides to other cities.
 
 If your speechcaft is high enough you can talk to Mikael for Carlotta and loot her shop of garlic and vegetables.
 
-If you don't mind stealing, you can grab a mammoth tusk in the Jarl's quarters and give it to Ysolda to get free speech experience (untested)
+You can grab a mammoth tusk in the Jarl's quarters and give it to Ysolda to get free speech experience (untested)
 
 Pick all locked doors while in sneak mode. Even if you're not a thief, you'll get lockpicking experience. Lockpick locked chests and display cases in Dragonsreach. Do this everywhere in Skyrim.
 
