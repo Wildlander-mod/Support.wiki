@@ -7,12 +7,12 @@ This class revolves around the [Evasion](https://github.com/Wildlander-mod/Suppo
 
 # Skills
 
-# Starting Skills
--[Two-handed](https://github.com/Wildlander-mod/Support/wiki/Two-handed)
--[Evasion](https://github.com/Wildlander-mod/Support/wiki/Evasion)
--[Block](https://github.com/Wildlander-mod/Support/wiki/Block)
--[Smithing](https://github.com/Wildlander-mod/Support/wiki/Smithing)
--[Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
+## Starting Skills
+-[Two-handed](https://github.com/Wildlander-mod/Support/wiki/Two-handed) (required)
+-[Evasion](https://github.com/Wildlander-mod/Support/wiki/Evasion) (required)
+-[Block](https://github.com/Wildlander-mod/Support/wiki/Block) (required)
+-[Smithing](https://github.com/Wildlander-mod/Support/wiki/Smithing) (required)
+-[Archery](https://github.com/Wildlander-mod/Support/wiki/Archery) (required)
 -[Alchemy](https://github.com/Wildlander-mod/Support/wiki/Alchemy) (optional)
 -[Speech](https://github.com/Wildlander-mod/Support/wiki/Speech) (optional)
 
