@@ -2,33 +2,39 @@
 
 This guide is designed to get you levels quickly, with very minimal in the way of danger.
 
-Character created must have Lockpicking perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft, Smithing & Alchemy.
+Character created must have Lockpicking and Smithing perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft & Alchemy.
 
 Should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving, set up you weapon favorites. Also make sure to forage whenever near wooden stumps / Fallen trees with Mushrooms.
 
 If starting at Falkreath Border - then make your way to Helgan, avoid fighting the bandits as they generally have bows.
 
-if starting at Helgen Border - walk past but do not enter the abanoned outpost, there is a chest to your right as you approch the bottom of the hill near the edge of the mountain. next to the chest is a skeleton which a iron waraxe to loot (useful for chopping trees). The chest normally contains some expensive goodies. If you exposure meter gets too high - use the axe on trees to build a campfire.
+if starting at Helgen Border - do not enter the abandoned outpost, at the bottom of the first hill where the path veers off the the left, there is a chest to your right near the edge of the mountain. Next to the chest is a skeleton which a iron war-axe to loot (useful for chopping trees). The chest normally contains some expensive goodies. If you exposure meter gets too high - use the axe on trees to build a campfire.
 
-Carefully make your way to Helgan killing bunnies and foxes on the way. Collect all Herbs and the like on the way.
+Carefully make your way to Helgan killing deer, bunnies and foxes on the way and looting. Collect all Herbs and the like on the way.
 
 # Helgen
 
-If you are capable of picking the locks - I recommend looting Helgen first before doing anything else - 3 days after game starts it fills with bandits. 
+I recommend looting Helgen first before doing anything else - 3 days after game starts it fills with bandits. 
 
-    * Loot everything useful in Helgen. There is a full set of heavy or light armor with all required weapons. Pick up everything, open all of the chests and barrels - litrally strip the place.
-    * There is a crossbow located in the room with the fireplace. A barrel full of vital potions are here, too.
-    * Collect the wood by the fireplace and craft yourself a chest - this will make carrying you loot a lot easier.
-    * Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can to begin levelling Smithing. Even if you're a magic user, this will help you gain levels.
-    * Open every locked door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a bunch of spiders and death.
+Head first to the big burning Inn type structure as lots of tankards and iron items you can break down for fragments. You can use the fallen tree to access the upper level which has more items / mead bottles. 
 
-Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way. At the guardian stones - loot the alchemy bag. 
+After that, if you are capable of picking the locks - into the fort proper. Use the left hand door to the barracks area.
 
-Go to Anise's Cabin, across the river, and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot. You can either walk down to riverwood looking herbs (safest) on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts).
+    * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. Open all of the chests and barrels - litrally strip the place - dont worry about your carry weight, we can address that once we arrive in the kitchen. Use the pull cords to open the gates into the main part of the fort.
+    * Collect the wood by the fireplace and craft yourself a chest (this is why the smithing was recommended) - this will make carrying you loot a lot easier. Make sure you pick up everything in this room as well - all goes into your chest.
+    * There is a crossbow/blots located on the barrels. A barrel full of vital potions are here, too.
+    * If you didn't pick smithing, Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
+    * continue though the fort picking up everything (the crushing devices in the dungeons can be left as these dont have a sell value and cannot be broken down). Pick open every locked door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death.
 
-Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to (not player crafting - else it won't count) to level smithing. Make sure you craft some more lockpicks with you looted materiels, you will need them in dragonreach. Keep a bow and some arrows or the crossbow if you are a physical fighter - its safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant.
+If its dark when you exit, you can use the bed in the burning inn to sleep in - its a lot safer to make the riverwood run in daylight. Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way. At the guardian stones - loot the alchemy bag. 
 
-Leave Riverwood and head to whiterun, again picking up herbs & free vegetables on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area. (If you are a theif, you can avoid this altogether, and steal a low value item - like some wood from one of the woodpiles in riverwood and immidiatly surrender to the guard who will teleport you to dragonreach.) One you make it to whiterun - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.
+Cross the river and go to Anise's Cabin and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot (including her veggie patch outside). You can either walk down to riverwood looting herbs (safest) on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts). 
+
+Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to (not player crafting - else it won't count) to level smithing - you may need to purchase the smithing toolkit from him. Make sure you craft some more lockpicks with you looted materiels, you will need them in dragonreach.
+
+Keep a bow and some arrows or the crossbow if you are a physical fighter - its safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant. Break metal everything else down and resmelt into ingots. Use these to temper your weapons. Anything extra ingots continue to craft, smelt, breakdown until you run out of materiel. The unenchanted clothing can be broken down and converted to bandages at the forge, while any healing alchemy reagent can be made into medicial paste. Both these items should be combined to give you 102 healing poultices. The enchanted clothing you obtained should be kept and sold to Farengar once you arrive in whiterun if you dont intend on wearing it yourself. Anything else you are carrying which cant be broken down should be sold to Lucan. Hold on to your alchemy supplies - Arcadia has better buying prices than the riverwood alchemist.
+
+Leave Riverwood and head to whiterun, again picking up herbs & free vegetables from the farm on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area. (If you are a theif, you can avoid this altogether, and steal a low value item - like some wood from one of the woodpiles in riverwood and immidiatly surrender to the guard who will teleport you to dragonreach.) use ranged attacks to help out the companions with their giant problem. One you make it to whiterun - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.
 
 # Whiterun
 
@@ -69,7 +75,9 @@ If you're feeling like easy combat, head northwest to a mammoth graveyard and lu
 
 If you meet any slow moving deadly enemies like large mudcrabs or trolls, lure them to Whiterun guards and let them take care of them. Harvest the dead animals.
 
-Once you have cleared whiterun, get in the wagon and drive to Markarth.
+If you have collected Unusual gems and dont intend on joining the thieves guild - the kadjiit caravans will purchase them from you.
+
+Once you have cleared whiterun area, get in the wagon and drive to Markarth.
 
 # Markarth
 
