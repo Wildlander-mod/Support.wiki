@@ -8,7 +8,7 @@ This class revolves around the [Evasion](https://github.com/Wildlander-mod/Suppo
 # Skills
 
 ## Starting Skills
--[Two-handed](https://github.com/Wildlander-mod/Support/wiki/Two-handed) (required)
+-e[Two-handed](https://github.com/Wildlander-mod/Support/wiki/Two-handed) (required)
 -[Evasion](https://github.com/Wildlander-mod/Support/wiki/Evasion) (required)
 -[Block](https://github.com/Wildlander-mod/Support/wiki/Block) (required)
 -[Smithing](https://github.com/Wildlander-mod/Support/wiki/Smithing) (required)
