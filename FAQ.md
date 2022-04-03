@@ -1,56 +1,56 @@
 ![image](https://user-images.githubusercontent.com/26418143/144291957-c00567fb-bc21-44e7-b36d-6e8453d277d7.png)
 
 ------
-- [What is Wildlander](#what-is-wildlander)
-- [How do I donate to the project](#how-do-i-donate-to-the-project)
+- [What is Wildlander?](#what-is-wildlander)
+- [How do I donate to the project?](#how-do-i-donate-to-the-project)
 - [Wildlander and Antiviruses](#wildlander-and-antiviruses)
-- [Do i need to uninstall Ultsky](#do-i-need-to-uninstall-ultsky)
-- [What version of Special edition is needed](#what-version-of-special-edition-is-needed)
-- [Do i need to buy the Anniversary edition DLC](#do-i-need-to-buy-the-anniversary-edition-dlc)
-- [I already have legendary Edition of Skyrim, why do I need to buy Special](#i-already-have-legendary-edition-of-skyrim--why-do-i-need-to-buy-special)
-- [When is Ultimate Skyrim Returning](#when-is-ultimate-skyrim-returning)
-- [How long to download without nexus Premium](#how-long-to-download-without-nexus-premium)
-- [Can I see the mod lists](#can-i-see-the-mod-lists)
-- [Can I see the differences to Ultimate Skyrim](#can-i-see-the-differences-to-ultimate-skyrim)
-- [Does this mod pack Support other languages](#does-this-mod-pack-support-other-languages)
-- [Does this pack support Ultrawide resolutions](#does-this-pack-support-ultrawide-resolutions)
-- [How do I update to the Current Version](#how-do-i-update-to-the-current-version)
-- [Do I have to Update](#do-i-have-to-update)
-- [How do I Uninstall](#how-do-i-uninstall)
-- [Can I remove the downloads folder](#can-i-remove-the-downloads-folder)
+- [Do I need to uninstall Ultsky?](#do-i-need-to-uninstall-ultsky)
+- [What version of Special Edition is needed?](#what-version-of-special-edition-is-needed)
+- [Do I need to buy the Anniversary Edition DLC?](#do-i-need-to-buy-the-anniversary-edition-dlc)
+- [I already have the Legendary Edition of Skyrim, why do I need to buy Special Edition?](#i-already-have-legendary-edition-of-skyrim--why-do-i-need-to-buy-special)
+- [When is Ultimate Skyrim returning?](#when-is-ultimate-skyrim-returning)
+- [How long will it take to download without Nexus Premium?](#how-long-to-download-without-nexus-premium)
+- [Can I see a list of mods?](#can-i-see-the-mod-lists)
+- [Can I see the differences between Ultimate Skyrim and Wildlander?](#can-i-see-the-differences-to-ultimate-skyrim)
+- [Does this mod pack support other languages?](#does-this-mod-pack-support-other-languages)
+- [Does this pack support ultrawide resolutions?](#does-this-pack-support-ultrawide-resolutions)
+- [How do I update to the current version?](#how-do-i-update-to-the-current-version)
+- [Do I have to update the pack?](#do-i-have-to-update)
+- [How do I uninstall?](#how-do-i-uninstall)
+- [Can I remove the downloads folder?](#can-i-remove-the-downloads-folder)
 - [Wabbajack Installation Issues](#wabbajack-installation-issues)
-  * [Do i have to install both game and downloads to same drive](#do-i-have-to-install-both-game-and-downloads-to-same-drive)
-  * [How much drive space do i need](#how-much-drive-space-do-i-need)
-  * [How many mods](#how-many-mods)
-  * [Do I need to download everything if i plan on playing potato](#do-i-need-to-download-everything-if-i-plan-on-playing-potato)
-  * [Can I just download the Graphics only](#can-i-just-download-the-graphics-only)
+  * [Do I have to install both the game and the downloads to the same drive?](#do-i-have-to-install-both-game-and-downloads-to-same-drive)
+  * [How much drive space do I need?](#how-much-drive-space-do-i-need)
+  * [How many mods are in the pack?](#how-many-mods)
+  * [Do I need to download everything if I plan on playing potato](#do-i-need-to-download-everything-if-i-plan-on-playing-potato)
+  * [Can I just download the graphics only?](#can-i-just-download-the-graphics-only)
   * [Wabbajack fails to download mods or hangs for a long time.](#wabbajack-fails-to-download-mods-or-hangs-for-a-long-time)
-  * [Getting a download failed on Original Skyrim files](#getting-a-download-failed-on-original-skyrim-files)
+  * [Getting a download failed on original Skyrim files](#getting-a-download-failed-on-original-skyrim-files)
 - [**Launcher Issues**](#--launcher-issues--)
-  * [What do the Dropdowns mean](#what-do-the-dropdowns-mean)
+  * [What do the dropdowns mean?](#what-do-the-dropdowns-mean)
   * [Game doesn't boot when launching SKSE / Cannot Start SKSE_Loader Error](#game-doesn-t-boot-when-launching-skse---cannot-start-skse-loader-error)
   * [Launcher locks for Skyrimse.exe and immediately unlocks (game doesn't start)](#launcher-locks-for-skyrimseexe-and-immediately-unlocks--game-doesn-t-start-)
-  * [Update/Install of launcher is Hanging](#update-install-of-launcher-is-hanging)
+  * [Update/Install of launcher is hanging](#update-install-of-launcher-is-hanging)
 - [**Customization Questions**](#--customization-questions--)
   * [I'm nosey, There are Errors in mod organizer, why is this stuff disabled](#i-m-nosey--there-are-errors-in-mod-organizer--why-is-this-stuff-disabled)
   * [Mod X has been updated, can I install that](#mod-x-has-been-updated--can-i-install-that)
-  * [Can I remove/disable mod X](#can-i-remove-disable-mod-x)
-  * [Can I add additional mods](#can-i-add-additional-mods)
-  * [But i want CBBE/UNP nudes](#but-i-want-cbbe-unp-nudes)
+  * [Can I remove/disable mod X?](#can-i-remove-disable-mod-x)
+  * [Can I add additional mods?](#can-i-add-additional-mods)
+  * [But I want CBBE/UNP nudes](#but-i-want-cbbe-unp-nudes)
 - [**Gameplay Questions**](#--gameplay-questions--)
   * [Can I see a list of Known issues](#can-i-see-a-list-of-known-issues)
   * [How can I see the keybindings](#how-can-i-see-the-keybindings)
   * [My keybindings don't work](#my-keybindings-don-t-work)
-  * [Why can't I Learn the first crafting perk](#why-can-t-i-learn-the-first-crafting-perk)
-  * [Why can't I run or Why is my stamina going down for no reason](#why-can-t-i-run-or-why-is-my-stamina-going-down-for-no-reason)
-  * [Why can't I get a blessing at a shrine](#why-can-t-i-get-a-blessing-at-a-shrine)
-  * [Why am I not healing](#why-am-i-not-healing)
+  * [Why can't I Learn the first crafting perk?](#why-can-t-i-learn-the-first-crafting-perk)
+  * [Why can't I run or Why is my stamina going down for no reason?](#why-can-t-i-run-or-why-is-my-stamina-going-down-for-no-reason)
+  * [Why can't I get a blessing at a shrine?](#why-can-t-i-get-a-blessing-at-a-shrine)
+  * [Why am I not healing?](#why-am-i-not-healing)
   * [Lights are flickering on and off](#lights-are-flickering-on-and-off)
-  * [Why is everything so expensive in shops](#why-is-everything-so-expensive-in-shops)
+  * [Why is everything so expensive in shops?](#why-is-everything-so-expensive-in-shops)
   * [My character's animations are stuck.](#my-character-s-animations-are-stuck)
-  * [Why can't I Fast Travel](#why-can-t-i-fast-travel)
+  * [Why can't I fast travel?](#why-can-t-i-fast-travel)
   * [My game freezes during loading screens.](#my-game-freezes-during-loading-screens)
-  * [How do I change the difficulty](#how-do-i-change-the-difficulty)
+  * [How do I change the difficulty?](#how-do-i-change-the-difficulty)
   * [I contracted Sanguinare Vampiris and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-can-t-sleep-)
   * [Can I remove Quick restore from control](#can-i-remove-quick-restore-from-control)
   * [How Do I Enable Permadeath](#how-do-i-enable-permadeath)
@@ -66,7 +66,7 @@
 
 
 ------
-# What is Wildlander
+# What is Wildlander?
 
 Wildlander is the new name for "Ultimate Skyrim SE". We chose to rebrand the project to separate it from the Ultimate Skyrim list and reduce confusion.
 
@@ -78,7 +78,7 @@ This isn't to say some of these features won't return in some fashion in the nex
 You can download and install from [here](https://www.wildlandermod.com/download)
 
 ----
-# How do I donate to the project
+# How do I donate to the project?
 
 if you would like to buy your friendly neighborhood support person a drink: https://ko-fi.com/wildlanderteam
 
@@ -111,44 +111,44 @@ Several Antivirus programs are known to cause issues with the list.
 
 ----------
 
-# Do i need to uninstall Ultsky
+# Do I need to uninstall Ultsky?
 
 Not unless your short of hard drive space - Ultsky uses Oldrim, Wildlander uses new.
 
 ----------
 
-# What version of Special edition is needed
+# What version of Special Edition is needed?
 
 Current version from steam installed in english - Update now if you haven't already.
 
 ----------
 
-# Do i need to buy the Anniversary edition DLC
+# Do I need to buy the Anniversary Edition DLC?
 
 Nope. But if you already have it - we wont use it and its safe to install without disabling.
 
 ----------
 
-# I already have legendary Edition of Skyrim, why do I need to buy Special 
+# I already have Legendary Edition of Skyrim, why do I need to buy Special Edition?
 
 Special edition is a completely different version of game engine (64 bit instead of 32 bit). This list requires the 64 bit game engine,  with mods which require the 64bit version of SKSE. Therefore cannot be installed on legendary edition.
 
 ----------
 
-# When is Ultimate Skyrim Returning
+# When is Ultimate Skyrim returning?
 
 A installer will be available exclusively from the website with the launch of wildlander 1.1. It won't be returning to the wabbajack gallery.
 
 ----------
 
-# How long to download without nexus Premium
+# How long to download without Nexus Premium?
 
 Reports of anywhere from 8 hours to 4 days - depending on how much attention you are paying to the Wabbajack downloader, and the speeds you are getting and if you are downloading to a SSD or HDD 
 
 ----------
 
 
-# Can I see the mod lists
+# Can I see the mod lists?
 
 > Ultra: (https://loadorderlibrary.com/lists/wildlander-ultra-profile)
 > 
@@ -162,13 +162,13 @@ Reports of anywhere from 8 hours to 4 days - depending on how much attention you
 
 ----------
 
-# Can I see the differences to Ultimate Skyrim
+# Can I see the differences between Ultimate Skyrim and Wildlander?
 
 Yes - Click [Here](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Ultsky)
 
 ----------
 
-# Does this mod pack Support other languages
+# Does this mod pack support other languages?
 
 No and if you try then SKSE crashes from Mod Organizer. You will need to install English Skyrim - Special Edition to play this modpack.
 
@@ -225,13 +225,13 @@ You can however safely move your download folder to another hard drive.
 
 # Wabbajack Installation Issues
 
-## Do i have to install both game and downloads to same drive
+## Do I have to install both game and downloads to same drive
 
 No, you can have them on seperate drives - just make sure you point your Download location to where you want the zip files it live.
 
 ----------
 
-## How much drive space do i need
+## How much drive space do I need
 
 Around 180gb
 
@@ -243,7 +243,7 @@ Around 180gb
 
 ----------
 
-## Do I need to download everything if i plan on playing potato 
+## Do I need to download everything if I plan on playing potato 
 
 Yes - Wabbajack wont install unless it has all mods, creating a list for potato users only is not easy to do and would require a completely separate wabbajack installer.
 
@@ -308,7 +308,7 @@ https://github.com/wabbajack-tools/mod-lists/blob/master/reports/wildlander/stat
 ## Getting a download failed on Original Skyrim files
 
 If you get the following error - Make sure Steam is installed in English, validate your game files in Steam. Steam > Right Click > Properties > Local files tab
-- Unable to download Skyrim_Default.ini 
+- Unable to download Skyrim_Default.ini
 
 Wildlander requires Anniversary edition, If you get any of the following - update your Skyrim.
 
@@ -434,10 +434,10 @@ Any modifications are done at your own risk and will deny you access to support.
 
 Changing the mod list - even simple changes can break mod lists in surprising ways.  Requiem touches all parts of skyrim and generally requires patches to add anything. 
 
-If you want to do it anyway - i will give this free advise - don't run LOOT, it will break the modlist any mods should be added and ordered manually..
+If you want to do it anyway - I will give this free advise - don't run LOOT, it will break the modlist any mods should be added and ordered manually..
 
 ---
-##  But i want CBBE/UNP nudes
+##  But I want CBBE/UNP nudes
 Answer is still no - go straight to horny jail, do not pass go, do not collect 200 septims.
 
 ---
