@@ -7,7 +7,7 @@ This class revolves around the [Evasion](https://github.com/Wildlander-mod/Suppo
 
 # Skills
 ## Starting Skills
-
+[Two-Handed](https://github.com/Wildlander-mod/Support/wiki/Barbarian)
 
 ## Secondary Skills
 
