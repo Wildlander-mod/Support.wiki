@@ -7,13 +7,13 @@ This class revolves around the [Evasion](https://github.com/Wildlander-mod/Suppo
 
 # Skills
 ## Starting Skills
-[Two-handed](https://github.com/Wildlander-mod/Support/wiki/Two-handed)
-[Evasion](https://github.com/Wildlander-mod/Support/wiki/Evasion)
-[Block](https://github.com/Wildlander-mod/Support/wiki/Block)
-[Smithing](https://github.com/Wildlander-mod/Support/wiki/Smithing)
-[Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
-[Alchemy](https://github.com/Wildlander-mod/Support/wiki/Alchemy) (optional)
-[Speech] (https://github.com/Wildlander-mod/Support/wiki/Speech) (optional)
+-[Two-handed](https://github.com/Wildlander-mod/Support/wiki/Two-handed)
+-[Evasion](https://github.com/Wildlander-mod/Support/wiki/Evasion)
+-[Block](https://github.com/Wildlander-mod/Support/wiki/Block)
+-[Smithing](https://github.com/Wildlander-mod/Support/wiki/Smithing)
+-[Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
+-[Alchemy](https://github.com/Wildlander-mod/Support/wiki/Alchemy) (optional)
+-[Speech](https://github.com/Wildlander-mod/Support/wiki/Speech) (optional)
 
 Note: Alchemy is.....a bit broken. While it is possible to play an alchemy character without breaking the game, in its current state it is easy to even unintentionally become extremely strong very quickly via Alchemy. If you want to have a more challenging experience, I would recommend opting for Speech over Alchemy.
 
