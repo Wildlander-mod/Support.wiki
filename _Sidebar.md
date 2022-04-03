@@ -88,7 +88,7 @@
 * [Enchanting](https://github.com/Wildlander-mod/Support/wiki/Enchanting)
 * [Heavy Armor](https://github.com/Wildlander-mod/Support/wiki/Heavy-Armor)
 * [Illusion](https://github.com/Wildlander-mod/Support/wiki/Illusion)
-* [Light Armor](https://github.com/Wildlander-mod/Support/wiki/Light-Armor)
+* [Evasion](https://github.com/Wildlander-mod/Support/wiki/Evasion)
 * [Lockpicking](https://github.com/Wildlander-mod/Support/wiki/Lockpicking)
 * [One-Handed](https://github.com/Wildlander-mod/Support/wiki/One-Hand)
 * [Pickpocket](https://github.com/Wildlander-mod/Support/wiki/Pickpocket)
