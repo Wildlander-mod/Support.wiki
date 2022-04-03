@@ -6,39 +6,42 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
 
     * Loot everything useful in Helgen. There is a full set of heavy or light armor with all required weapons. Carry all you can take. You can even breakdown what you don't need for easier carrying.
     * There is a crossbow located in the room with the fireplace. A barrel full of vital potions are here, too.
+    * collect the wood by the fireplace and craft yourself a chest - this will make carrying you loot a lot easier.
     * Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can to begin levelling Smithing. Even if you're a magic user, this will help you gain levels.
     * Perk lockpicking and open every locked door you see for experience. 
 
-Run from helgan to Whiterun killing any critters Rabbits/foxes you spot on the way. Should you encounter Wolves, sprint to riverwood and let the guards take care of them.
+Run from helgan to Riverwood killing any critters Rabbits/foxes you spot on the way. Should you encounter Wolves, sprint to riverwood and let the guards take care of them.
 
-Don't forget to pick ingredients on the way to Whiterun and perk the first level of Alchemy.
+Go to Anise's Cabin, near Riverwood, and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot.
 
-Grab an Alchemy book in Anise's Cabin, near Riverwood, on a table at the foot of the bed (Anise won't aggro unless you go into her locked cellar).
+Speak to Alvor and do the smithing intro quest chain, use the forge to craft and break down iron daggers to level smithing. If you have lockpicking, make sure you craft some lockpicks with you looted materiels. 
+
+Leave Riverwood and head to whiterun, again picking up herbs on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area. If you are a theif, you can steal a low value item and immidiatly surrender to the guard who will teleport you to dragonreach.
 
 # Whiterun
 
-Once you get to Whiterun you can loot the city of all its skill books. In Wildlander, this does require that you steal the book and then study it. The books are located in the following areas:
+Once you get to Whiterun you can read the skill books in the city. The books are located in the following areas:
 
-    * An Alchemy book (Herbalist's Guide to Skyrim) on a table through a door to the left of the alchemy lab in Arcadia's Cauldron
-    * An Archery book (Black Arrow, The, Part II) on the top shelf behind the counter of the Drunken Huntsman
-    * An Archery book in Honningbrew Meadery bookshelf to the left when entering (Also in House Clan Battle-Born or House Gray-Mane or in the Temple of Kynareth)
-    * A Heavy Armor book (Hallgerd's Tale) on an end table in the main hall in Jorrvaskr
-    * A Two-handed book (Song of Hrormir) in Kodlak Whiteman's room in the Jorrvaskr Living Quarters
-    * An Illusion book (Before the Ages of Man) sitting on a table in the Jarl's quarters of Dragonsreach
-    * A Restoration book (Withershins) on a bookshelf in the Temple of Kynareth
-    * A Smithing book (Armorer's Challenge, The) on the shelf next to the Skyforge 
-    * A Speech book (Biography of the Wolf Queen) on the cupboard opposite the entrance at Belethor's General Goods
-    * A Two-Handed book (Battle of Sancre Tor) in the House of Clan Battleborn
+    * An Alchemy book (Herbalist's Guide to Skyrim) on a table through a door to the left of the alchemy lab in Arcadia's Cauldron.
+    * An Archery book (Black Arrow, The, Part II) on the top shelf behind the counter of the Drunken Huntsman.
+    * An Archery book in Honningbrew Meadery bookshelf to the left when entering (Also in House Clan Battle-Born or House Gray-Mane or in the Temple of Kynareth).
+    * A Heavy Armor book (Hallgerd's Tale) on an end table in the main hall in Jorrvaskr.
+    * A Two-handed book (Song of Hrormir) in Kodlak Whiteman's room in the Jorrvaskr Living Quarters.
+    * An Illusion book (Before the Ages of Man) sitting on a table in the Jarl's quarters of Dragonsreach.
+    * A Restoration book (Withershins) on a bookshelf in the Temple of Kynareth.
+    * A Smithing book (Armorer's Challenge, The) on the shelf next to the Skyforge .
+    * A Speech book (Biography of the Wolf Queen) on the cupboard opposite the entrance at Belethor's General Goods.
+    * A Two-Handed book (Battle of Sancre Tor) in the House of Clan Battleborn.
 
-As soon as possible, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach. Once delivered, you can take everything not nailed down in Dragonsreach. Breakdown all silver and iron and steel you find and begin making weapons and armor before breaking those, too. Gather ingredients for making beef stew, bestial stew, and apple cabbage stew. Doing this quest also gives you a free bed in Dragonsreach.
+If you are tired, there is a free bed in the outlaw's refuge. Make sure you pick up any herbs. Loot all of the chicken nests and cows.
 
-At Farengar, get the quest to deliver frost salts to Arcadia. Once completed, begin crating potions with the herbs you gathered on the way from Helgan. Sell them to her one at a time and buy training with the surplus money. Maintain a surplus of 2,500 septims for wagon rides to other cities.
+As soon as possible, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach. Once delivered, you can take everything not nailed down in Dragonsreach (specifically the great porch and Jarl's quarters have the most free items). Breakdown all silver and iron and steel you find and begin making weapons and armor before breaking those, too. Lockpick locked chests and display cases. Gather ingredients for making beef stew, bestial stew, and apple cabbage stew. Doing this quest also gives you a free bed in Dragonsreach. You can take a mammoth tusk in the Jarl's quarters storage room and give it to Ysolda to get free speech experience .
+
+At Farengar, get the quest to deliver frost salts to Arcadia. Once completed, begin crating potions with the herbs you gathered on the way from Helgan. Sell them to her one at a time, along with any surplus ale, wine and mead. Buy training with the surplus money. Maintain a surplus of 2,500 septims for wagon rides to other cities. 
 
 If your speechcaft is high enough you can talk to Mikael for Carlotta and loot her shop of garlic and vegetables.
 
-You can steal a mammoth tusk in the Jarl's quarters and give it to Ysolda to get free speech experience (untested)
-
-Pick all locked doors while in sneak mode. Even if you're not a thief, you'll get lockpicking experience. Lockpick locked chests and display cases in Dragonsreach. Do this everywhere in Skyrim.
+Pick all locked doors while in sneak mode. Even if you're not a thief, you'll get lockpicking experience. Do this everywhere in Skyrim.
 
 If you join the Companions you can get a lot more free weapons and armor from Jorrvaskr, including powerful two-handed weapons. When "testing your arm" against Vilkas you can get some free one-handed experience bashing his shield. WARNING: In some rare instances he will kill you, usually for casting mage armor and using magic. If not - you can use the dummies and Jorrvaskr to train a few hours for safe experience. 
 
@@ -56,7 +59,7 @@ Get in the wagon and drive to Markarth.
 
 Once in Markarth grab the meat from the dog handler to deliver inside (spiced beef to Voada)
 
-Loot all the skill books in Markarth: 
+Read all the skill books in Markarth: 
 
     * Alteration book on a table to the right of the Jarl's throne in Understone Keep
     * Conjuration book on a dresser in the Jarl's bed chamber in Understone Keep (lockpicking required)
@@ -83,7 +86,7 @@ Use the wagon to Solitude
 
 # Solitude
 
-In Solitude watch the execution scene and then begin looting books: 
+In Solitude watch the execution scene and then begin reading books: 
 
      * Archery book on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
      * Light Armor book on a table in the soldier's quarters of Castle Dour
@@ -122,7 +125,7 @@ Use the wagon to Windhelm
 
 # Windhelm
 
-Grab the books: 
+Read the books: 
 
     * Alchemy book on a table on the second floor of the New Gnisis Cornerclub
     * Blocking book in Jarl Ulfric's bedroom in the Palace of the Kings in Windhelm (Requires the quest from Captain Aldis in Solitude)
@@ -141,7 +144,7 @@ Use the wagon to Dawnstar.
 
 # Dawnstar
 
-Skill books: 
+Read the Skill books: 
 
     * Conjuration book behind the sales counter in the Mortar and Pestle Shop; 
     * Destruction book on a table up the left staircase in White Hall; 
@@ -155,7 +158,7 @@ Wagon to Falkreath
 
 # Falkreath
 
-Skill Books:
+Read the Skill Books:
 
     * Alchemy book under some baskets in the back right corner of the store Grave Concoctions;
     * Blocking book on a table in the war room of the Jarl's Longhouse; 
