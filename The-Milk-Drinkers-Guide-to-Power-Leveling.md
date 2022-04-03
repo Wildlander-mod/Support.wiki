@@ -75,7 +75,7 @@ Use the wagon to Solitude
 
 # Solitude
 
-    In Solitude watch the execution scene and then begin looting books: 
+In Solitude watch the execution scene and then begin looting books: 
      * Archery book on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
      * Light Armor book on a table in the soldier's quarters of Castle Dour
      * Light Armor book in the top floor bedroom of the smithy; Speech book on the top floor of the Bard's College in Solitude.
@@ -186,13 +186,14 @@ Wagon to Morthal
 # Morthal
 
 Skill Books:
+
       * There's a one-handed book inside the bucket on the barrel to the left of the bed of Jorgen and Lami's House; 
       * A Heavy Armor book inside the guardhouse; 
       * An Enchanting book and a Restoration book on a bookshelf in Falion's House;
       * A Lockpicking book on a bookshelf in Highmoon Hall; 
       * A Pickpocket book on a shelf under a basket in Thonnir's house
 
-Other locations
+# Other locations
 
 There are a few other places you can go that aren't too dangerous in the early game
 
