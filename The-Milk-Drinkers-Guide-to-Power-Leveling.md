@@ -2,17 +2,19 @@
 
 This guide is designed to get you levels quickly, with very minimal in the way of danger.
 
-Character created must have Lockpicking & Speechcraft perks to make best use of this guide. First perks should be allocated into Smithing & Alchemy.
+Character created must have Lockpicking perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft, Smithing & Alchemy.
 
-Should choose either Falkreath or Helgen Border start.
+Should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving, set up you weapon favorites. Also make sure to forage whenever near wooden stumps / Fallen trees with Mushrooms.
 
-If starting at Falkreath - then make your way to Helgan, picking and herbs on the road.
+If starting at Falkreath Border - then make your way to Helgan, avoid fighting the bandits as they generally have bows.
 
-if starting at Helgen Border - walk past but do not enter the abanoned outpost, there is a chest to your right as you approch the bottom of the hill near the edge of the mountain. next to the chest is a skeleton which a iton waraxe to loot. the chest normally contains some expensive goodies. Carefully make your way to helgan killing bunnies and foxes on the way, but watch your exposure meter. collect snowberries, purple mountain flowers and the like on the way.
+if starting at Helgen Border - walk past but do not enter the abanoned outpost, there is a chest to your right as you approch the bottom of the hill near the edge of the mountain. next to the chest is a skeleton which a iron waraxe to loot (useful for chopping trees). The chest normally contains some expensive goodies. If you exposure meter gets too high - use the axe on trees to build a campfire.
+
+Carefully make your way to Helgan killing bunnies and foxes on the way. Collect all Herbs and the like on the way.
 
 # Helgen
 
-If you are capable - I recommend looting Helgen first - 3 days after game starts it fills with bandits. Grab yourself some lockpicks or a pair of knock Scrolls (to unlock the front door before going in) 
+If you are capable of picking the locks - I recommend looting Helgen first before doing anything else - 3 days after game starts it fills with bandits. 
 
     * Loot everything useful in Helgen. There is a full set of heavy or light armor with all required weapons. Pick up everything, open all of the chests and barrels - litrally strip the place.
     * There is a crossbow located in the room with the fireplace. A barrel full of vital potions are here, too.
@@ -20,13 +22,13 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
     * Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can to begin levelling Smithing. Even if you're a magic user, this will help you gain levels.
     * Open every locked door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a bunch of spiders and death.
 
-Run from helgan to Riverwood killing any critters Rabbits/foxes you spot on the way. at the guardian stones - look the alchemy bag. 
+Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way. At the guardian stones - loot the alchemy bag. 
 
-Go to Anise's Cabin, Across the river, and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot. you can either walk down to riverwood looking herbs (safest), or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts).
+Go to Anise's Cabin, across the river, and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot. You can either walk down to riverwood looking herbs (safest) on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts).
 
 Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to (not player crafting - else it won't count) to level smithing. Make sure you craft some more lockpicks with you looted materiels, you will need them in dragonreach. Keep a bow and some arrows or the crossbow if you are a physical fighter - its safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant.
 
-Leave Riverwood and head to whiterun, again picking up herbs & free vegetables on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area. (If you are a theif, you can avoid this altogether, and steal a low value item - like some wood from one of the woodpiles and immidiatly surrender to the guard who will teleport you to dragonreach.) One you make it to whiterun - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.
+Leave Riverwood and head to whiterun, again picking up herbs & free vegetables on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area. (If you are a theif, you can avoid this altogether, and steal a low value item - like some wood from one of the woodpiles in riverwood and immidiatly surrender to the guard who will teleport you to dragonreach.) One you make it to whiterun - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.
 
 # Whiterun
 
@@ -47,11 +49,11 @@ You can read the skill books in the city. The books are located in the following
     * A Smithing book (Armorer's Challenge, The) on the shelf next to the Skyforge .
     * An Illusion book (Before the Ages of Man) sitting on a table in the Jarl's quarters of Dragonsreach.
 
-Deliver a sword to Proventus Avenicci. Once delivered, you can take everything not nailed down in Dragonsreach (Specifically the great porch and Jarl's quarters have the most free items). Breakdown all silver and iron and steel you find for easier carry. Lockpick locked chests and display cases. Gather ingredients for making beef stew, bestial stew, and apple cabbage stew. Doing this quest also gives you a free bed in Dragonsreach. You can take a mammoth tusk in the Jarl's quarters storage room and give it to Ysolda to get free speech experience.
+Deliver the sword to Proventus Avenicci. Once delivered, you can take everything not nailed down in Dragonsreach (Specifically the great porch and Jarl's quarters have the most free items). Breakdown all silver and iron and steel you find for easier carry. Lockpick locked chests and display cases. Doing this quest also gives you a free bed in Dragonsreach. You can take a mammoth tusk in the Jarl's quarters storage room and give it to Ysolda to get free speech experience. If you dont plan on joining the companions you can use the dummies at the great porch to train a few hours for safe experience.
 
 At Farengar, get the quest to deliver frost salts to Arcadia.
 
-If you join the Companions you can get a lot more free weapons and armor from Jorrvaskr, including powerful two-handed weapons. When "testing your arm" against Vilkas you can get some free one-handed experience bashing his shield. WARNING: In some rare instances he will kill you, usually for casting mage armor and using magic. If not - you can use the dummies and Jorrvaskr to train a few hours for safe experience. again after joining - strip the place of anything not nailed down.
+If you join the Companions you can get a lot more free weapons and armor from Jorrvaskr, including powerful two-handed weapons. When "testing your arm" against Vilkas you can get some free one-handed experience bashing his shield. WARNING: In some rare instances he will kill you, usually for casting mage armor and using magic. If not - you can use the dummies at Jorrvaskr to train a few hours for safe experience. again after joining - strip the place of anything not nailed down.
 
 Deliver frost salts to Arcadia, then use her alchemy table to begin crating potions with the herbs you gathered on the way from Helgan. Sell them to her one at a time, along with any surplus ale, wine and mead. Buy training with the surplus money. Maintain a surplus of 3000 septims for wagon rides to other cities. Stop next door at Belethor and sell all the Glazed items you looted from dragon reach - these cant be broken down.
 
