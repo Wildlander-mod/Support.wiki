@@ -1,4 +1,4 @@
-This guide assumes that you dont mind stealing!
+Recommended allocating 1 perks in each Lockpick, Speech, Alchemy and Smithing.
 
 # Helgen
 
@@ -8,11 +8,16 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
     * There is a crossbow located in the room with the fireplace. A barrel full of vital potions are here, too.
     * Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can to begin levelling Smithing. Even if you're a magic user, this will help you gain levels.
     * Perk lockpicking and open every locked door you see for experience. 
-    * Don't forget to pick ingredients on the way to Whiterun and perk the first level of Alchemy.
+
+Run from helgan to Whiterun killing any critters Rabbits/foxes you spot on the way. Should you encounter Wolves, sprint to riverwood and let the guards take care of them.
+
+Don't forget to pick ingredients on the way to Whiterun and perk the first level of Alchemy.
+
+Grab an Alchemy book in Anise's Cabin, near Riverwood, on a table at the foot of the bed (Anise won't aggro unless you go into her locked cellar).
 
 # Whiterun
 
-    Once you get to Whiterun you can loot the city of all its skill books. In Wildlander, this does require that you steal the book and then study it. The books are located in the following areas:
+Once you get to Whiterun you can loot the city of all its skill books. In Wildlander, this does require that you steal the book and then study it. The books are located in the following areas:
 
     * An Alchemy book (Herbalist's Guide to Skyrim) on a table through a door to the left of the alchemy lab in Arcadia's Cauldron
     * An Archery book (Black Arrow, The, Part II) on the top shelf behind the counter of the Drunken Huntsman
@@ -25,31 +30,34 @@ If you are capable - I recommend looting Helgen first - 3 days after game starts
     * A Speech book (Biography of the Wolf Queen) on the cupboard opposite the entrance at Belethor's General Goods
     * A Two-Handed book (Battle of Sancre Tor) in the House of Clan Battleborn
 
-As soon as possible, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach. Once delivered, you can loot Dragonsreach dry. breakdown all silver and iron and steel you find and begin making weapons and armor before breaking those, too. Gather ingredients for making beef stew, bestial stew, and apple cabbage stew. Doing this quest also gives you a free bed in Dragonsreach.
+As soon as possible, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach. Once delivered, you can take everything not nailed down in Dragonsreach. Breakdown all silver and iron and steel you find and begin making weapons and armor before breaking those, too. Gather ingredients for making beef stew, bestial stew, and apple cabbage stew. Doing this quest also gives you a free bed in Dragonsreach.
 
-At Farengar, get the quest to deliver frost salts to Arcadia. Once completed, begin crating potions with the herbs you gathered on the way from helgan. Sell them to her one at a time and buy training with the surplus money. Maintain a surplus of 2,500 septims for wagon rides to other cities.
+At Farengar, get the quest to deliver frost salts to Arcadia. Once completed, begin crating potions with the herbs you gathered on the way from Helgan. Sell them to her one at a time and buy training with the surplus money. Maintain a surplus of 2,500 septims for wagon rides to other cities.
 
 If your speechcaft is high enough you can talk to Mikael for Carlotta and loot her shop of garlic and vegetables.
 
-You can grab a mammoth tusk in the Jarl's quarters and give it to Ysolda to get free speech experience (untested)
+You can steal a mammoth tusk in the Jarl's quarters and give it to Ysolda to get free speech experience (untested)
 
 Pick all locked doors while in sneak mode. Even if you're not a thief, you'll get lockpicking experience. Lockpick locked chests and display cases in Dragonsreach. Do this everywhere in Skyrim.
 
-If you join the Companions you can get a lot more free weapons and armor from Jorrvaskr, including powerful two-handed weapons. When "testing your arm" against Vilkas you can get some free one-handed experience bashing his shield. WARNING: In some rare instances he will kill you, usually for casting mage armor and using magic.
+If you join the Companions you can get a lot more free weapons and armor from Jorrvaskr, including powerful two-handed weapons. When "testing your arm" against Vilkas you can get some free one-handed experience bashing his shield. WARNING: In some rare instances he will kill you, usually for casting mage armor and using magic. If not - you can use the dummies and Jorrvaskr to train a few hours for safe experience. 
+
+Shopping list before leaving whiterun:- Backpack, lantern, harvesting knife for skinning/ havesting dead animals.
 
 If you're feeling brave, head north from Whiterun and collect two treasure chests; one to the east by the river with mudcrabs (watch for wolves and bears and sabre cats) and one by the eastern wall of Whiterun on a hill. Proceed north along the road and let the guards kill the 3 bandits that spawn. Loot their corpses. Continue to Lorius' farm and convince him to help Cicero for free speech experience.
 
-If you're feeling like easy combat, head northwest to a mammoth graveyard and lure the 2 poachers to the Whiterun guard by Cicero's wagon. Loot their corpses. If you didn't get a mammoth tusk before, loot the mammoth and give it to Ysolda.
+If you're feeling like easy combat, head northwest to a mammoth graveyard and lure the 2 poachers to the Whiterun guard by Cicero's wagon. Loot their corpses. If you didn't steal the mammoth tusk before - this is your best change to get one, harvest the mammoth (this may take several trips to take everything and run back to whiterun to sell it) - make sure to give the tusk to Ysolda. 
 
-If you meet any slow moving deadly enemies like large mudcrabs or trolls, lure them to Whiterun guards. Loot the dead.
+If you meet any slow moving deadly enemies like large mudcrabs or trolls, lure them to Whiterun guards and let them take care of them. Harvest the dead.
 
-Get in the wagon and drive to Markarth
+Get in the wagon and drive to Markarth.
 
 # Markarth
 
 Once in Markarth grab the meat from the dog handler to deliver inside (spiced beef to Voada)
 
-    Loot all the skill books in Markarth: 
+Loot all the skill books in Markarth: 
+
     * Alteration book on a table to the right of the Jarl's throne in Understone Keep
     * Conjuration book on a dresser in the Jarl's bed chamber in Understone Keep (lockpicking required)
     * Illusion book in the right room in Nepos' House (Nepos won't aggro until you do the Forsworn Conspiracy quest)
@@ -57,7 +65,7 @@ Once in Markarth grab the meat from the dog handler to deliver inside (spiced be
     * Light Armor book on a table in the guard tower, along with a One-handed book on a table nearby
     * Restoration book on a shelf next the priest's bed in the Hall of the Dead; Speech book on a crate behind the counter at Arnleif and Sons Trading Company.
 
-This is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. 
+For smiths, this is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. 
 
 You can talk to Mulush gro-Shugurz for Omluag for free speech experience. While you're at it, if you do the first few parts of the Forsworn Conspiracy you can get another speech check on him.
 
@@ -76,6 +84,7 @@ Use the wagon to Solitude
 # Solitude
 
 In Solitude watch the execution scene and then begin looting books: 
+
      * Archery book on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
      * Light Armor book on a table in the soldier's quarters of Castle Dour
      * Light Armor book in the top floor bedroom of the smithy; Speech book on the top floor of the Bard's College in Solitude.
@@ -157,7 +166,7 @@ Skill Books:
     * Speech book behind the counter in the Dead Man's Drink tavern; 
     * Two-handed book upstairs on a chest in front of the bed of the barracks in Falkreath.
 
-There are a few simple quests to do, including stealing a private letter for Dengeir (careful, Hod's house is really hard to get into without being seen); and delivering Berit's ashes to Runil (Thadgeir)
+There are a few simple quests to do, including stealing a private letter for Dengeir (careful, Hod's house is really hard to get into without being seen), and delivering Berit's ashes to Runil (Thadgeir)
 
 Wagon to Winterhold
 
@@ -179,7 +188,7 @@ If you have the speech, or magic skill to enter
 
 While in Winterhold you can steal Arcane Authority for Malur Seloth and also convince Ranmir to pay his debt to Haran
 
-There are a bunch of Winterhold College quests that can be done without leaving town
+There are a bunch of Winterhold College quests that can be done without leaving town, again assuming you can enter the college.
 
 Wagon to Morthal
 
@@ -200,7 +209,6 @@ There are a few other places you can go that aren't too dangerous in the early g
 Skill Books:
 
     * There's a Sneaking book south of Shor's Watchtower in a hollow tree, north of Riften; 
-    * An Alchemy book in Anise's Cabin, near Riverwood, on a table at the foot of the bed (Anise won't aggro unless you go into her locked cellar); 
     * An Enchanting book on a treasure crate above the Eldergleam Sanctuary; 
     * A One-handed book by the fisherman at the west end of Lake Ilinalta; 
     * A Sneaking book on a bedside table in the cellar of Nightgate Inn
