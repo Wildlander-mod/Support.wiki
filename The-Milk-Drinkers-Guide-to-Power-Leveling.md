@@ -2,7 +2,7 @@
 
 This guide is designed to get you levels quickly, with very minimal in the way of danger.
 
-Character created must have Lockpicking and Smithing perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft & Alchemy.
+Character created must have Lockpicking and Smithing perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft, then Alchemy.
 
 Should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving, set up you weapon favorites. Also make sure to forage whenever near wooden stumps / Fallen trees with Mushrooms.
 
@@ -21,30 +21,38 @@ Head first to the big burning Inn type structure as lots of tankards and iron it
 After that, if you are capable of picking the locks - into the fort proper. Use the left hand door to the barracks area.
 
     * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. 
-    * Open all of the chests and barrels - litrally strip the place - dont worry about your carry weight, we can address that once we arrive in the kitchen. 
+    * Open all of the chests and barrels - literally strip the place - don't worry about your carry weight if you have smithing, we can address that once we arrive in the kitchen. 
     * Use the pull cords to open the gates into the main part of the fort.
-    * Collect the wood by the fireplace and craft yourself a chest (this is why the smithing was recommended) - this will make carrying you loot a lot easier. 
+    * Collect the wood by the fireplace and craft yourself a chest (Requires Smithing) - this will make carrying you loot a lot easier. Place it in the room and start filling it with all the loot you are going to sell or use to level smithing later.
     * Make sure you pick up everything in this room as well - all goes into your chest.
-    * There is a crossbow/blots located on the barrels. A barrel full of vital potions are here, too.
-    * If you didn't pick smithing, Do not forget the Craftman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
-    * Continue though the fort picking up everything (the crushing devices in the dungeons can be left as these dont have a sell value and cannot be broken down). 
-    * Pick open every locked door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death.
+    * There is a crossbow/bolts located on the barrels. One of the barrels is full of vital potions - make sure you check and collect everything.
+    * If you didn't pick smithing, Do not forget the Craftsman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
+    * Continue though the fort picking up everything (The crushing devices in the dungeons can be left as these don't have a sell value and cannot be broken down). Make sure you check every chest, shelf, bag and body in the area.
+    * Pick open every locked jail door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death. Don't forget to pick up your chest before leaving.
 
-If its dark when you exit, you can use the bed in the burning inn to sleep in - its a lot safer to make the riverwood run in daylight. Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way. At the guardian stones - loot the alchemy bag. 
+If it's dark when you exit, you can use the bed in the burning inn to sleep in - it's a lot safer to make the riverwood run in daylight. Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way - stick to the roads and avoid the bandit camp. At the guardian stones - loot the alchemy bag. Check the hunter's stocks on the shore of the river near the ferry, they sometimes have beef.
 
-Cross the river and go to Anise's Cabin and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot (including her veggie patch outside). You can either walk down to riverwood looting herbs (safest) on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts). 
+Cross the river and go to Anise's Cabin and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot (including her veggie patch outside). You can either walk down to riverwood looting herbs (safer if you are already overburdened) on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts). 
 
-Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to (not player crafting - else it won't count) to level smithing - you may need to purchase the smithing toolkit from him. Make sure you craft some more lockpicks with you looted materiels, you will need them in dragonreach. Also recommend crafting a Alchemist and Chef's toolkit.
+Once you arrive at riverwood go to the campsite outside of the town and place your chest, empty it with the exception to your alchemy stocks and the enchanted clothing items.
 
-Keep a bow and some arrows or the crossbow if you are a physical fighter - its safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant. Break metal everything else down and resmelt into ingots. Use these to temper your weapons. Anything extra ingots continue to craft, smelt, breakdown until you run out of materiel. The unenchanted clothing can be broken down and converted to bandages at the forge, while any healing alchemy reagent can be made into medicial paste. Both these items should be combined to give you 102 healing poultices. The enchanted clothing you obtained should be kept and sold to Farengar once you arrive in whiterun if you dont intend on wearing it yourself. Anything else you are carrying which cant be broken down should be sold to Lucan. Hold on to your alchemy supplies - Arcadia has better buying prices than the riverwood alchemist.
+Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to to level smithing (Don't use player crafting - it won't count for the quest) - if you didn't perk into Smithing in character create, you may need to purchase the smithing toolkit from him. Make sure you craft some more lockpicks with you looted materiels, you will need them in Dragonreach. Also recommend crafting a Alchemist and Chef's toolkit. 
 
-Leave Riverwood and head to whiterun, again picking up herbs & free vegetables from the farm on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area. (If you are a theif, you can avoid this altogether, and steal a low value item - like some wood from one of the woodpiles in riverwood and immidiatly surrender to the guard who will teleport you to dragonreach.) use ranged attacks to help out the companions with their giant problem. One you make it to whiterun - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.
+Run around riverwood looting any vegetables or chicken nests which aren't marked as steal, click the cows for their milk. empty and fill water bottles at the river. Then use the cooking pot & chefs toolkit to craft any stews you can make. Surplus ingredients go back in your chest.  
+
+Keep a bow and some arrows or the crossbow & bolts if you are a physical fighter(it's safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant). Break everything metal/hide/leather down and re-smelt into ingots. Use these to temper your weapons. You can use the wood chopping blocks at the lumber mill to get yourself some more wood and craft yourself some arrows or bolts if you are a archer. With any extra ingots/leather continue to craft, smelt, breakdown until you run out of materiel. The unenchanted clothing can be broken down and converted to bandages at the forge, while any healing alchemy reagent (e.g Blue mountain flowers) can be made into medical paste. Both these items should be combined to give you healing poultices (I suggest carrying 1-3 at all times unless you are perked into restoration). By this point you should have leveled up at least once, so make sure to invest that point into Speechcraft (and alchemy if you have two perks available)
+
+The enchanted clothing you obtained should be kept and sold to Farengar once you arrive in whiterun(if you don't intend on wearing it yourself). Hold on to your alchemy supplies - Arcadia has better prices than the riverwood alchemist. Anything else you are carrying which can't be broken down should be sold to the riverwood trader. Finally pick up your chest.
+
+Leave Riverwood and head to whiterun, again picking up herbs & free vegetables from the farm on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area if they start to fight stand on the large rock and be prepared to ranged shoot the survivors. Once again looting/clean/skin any corpses.  Note: If you are a thief, you can avoid this altogether, and steal a low value item - like some wood from one of the woodpiles in riverwood and immediately offer to pay your fine to the guard which will teleport you to Dragonreach. 
+
+Once past the fights, pick any herbs or skill a skin critters until you arrive at the whiterun farms. Use ranged attacks to help out the companions with their giant problem. You can generally loot some or all of the crops in this area. As chests cannot be placed in settled areas, I generally place mine in this area. I place inside any meat I have collected and collect the enchanted gear I plan on selling and alchemy reagents. Once you make it to whiterun proper - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.  
 
 # Whiterun
 
 As soon as you arrive, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach.
 
-If you are tired, there is a free bed in the outlaw's refuge. Make sure you pick up any herbs. Loot all chicken nests and cows.
+If you are tired, there is a free bed in the outlaw's refuge. Make sure you pick up any herbs around town, Loot all chicken nests and activate the cows for milk.
 
 You can read the skill books in the city. The books are located in the following areas - Grab them as you see them:
 
@@ -59,19 +67,19 @@ You can read the skill books in the city. The books are located in the following
     * A Smithing book (Armorer's Challenge, The) on the shelf next to the Skyforge .
     * An Illusion book (Before the Ages of Man) sitting on a table in the Jarl's quarters of Dragonsreach.
 
-Deliver the sword to Proventus Avenicci. Once delivered, you can take everything not nailed down in Dragonsreach (Specifically the great porch and Jarl's quarters have the most free items). Breakdown all silver and iron and steel you find for easier carry. Lockpick locked chests and display cases. Doing this quest also gives you a free bed in Dragonsreach. You can take a mammoth tusk in the Jarl's quarters storage room and give it to Ysolda to get free speech experience. If you dont plan on joining the companions you can use the dummies at the great porch to train a few hours for safe experience.
+Deliver the sword to Proventus Avenicci. Once delivered, you can take everything not nailed down in Dragonsreach (Specifically the great porch and Jarl's quarters have the most free items). Breakdown all silver and iron and steel you find for easier carry. Lockpick locked chests and display cases. Doing this quest also gives you a free bed in Dragonsreach. You can take a mammoth tusk in the Jarl's quarters storage room and give it to Ysolda to get free speech experience. If you don't plan on joining the companions you can use the dummies at the great porch to train a few hours for safe experience.
 
-At Farengar, get the quest to deliver frost salts to Arcadia.
+At Farengar, get the quest to deliver frost salts to Arcadia. Sell him the enchanted robes you collected from helgan.
 
 If you join the Companions you can get a lot more free weapons and armor from Jorrvaskr, including powerful two-handed weapons. When "testing your arm" against Vilkas you can get some free one-handed experience bashing his shield. WARNING: In some rare instances he will kill you, usually for casting mage armor and using magic. If not - you can use the dummies at Jorrvaskr to train a few hours for safe experience. again after joining - strip the place of anything not nailed down.
 
-Deliver frost salts to Arcadia, then use her alchemy table to begin crating potions with the herbs you gathered on the way from Helgan. Sell them to her one at a time, along with any surplus ale, wine and mead. Buy training with the surplus money. Maintain a surplus of 3000 septims for wagon rides to other cities. Stop next door at Belethor and sell all the Glazed items you looted from dragon reach - these cant be broken down.
+Deliver frost salts to Arcadia, then use her alchemy table to begin crafting potions with the herbs you gathered on the way from Helgan. Sell them to her one at a time, along with any ale, wine and mead that you picked up from Dragonreach. Buy training with the surplus money. Maintain a surplus of 3000 septims for wagon rides to other cities. Stop next door at Belethor and sell all the Glazed items you looted from dragon reach - these can't be broken down.
 
-If your speechcaft is high enough (>25) you can talk to Mikael for Carlotta, complete the quest and then loot her shop of garlic and vegetables.
+If your speechcraft is high enough (>25) you can talk to Mikael for Carlotta, complete the quest and then loot her shop of garlic and vegetables.
 
 Pick all locked doors while in sneak mode. Even if you're not a thief, you'll get lockpicking experience. Do this everywhere in Skyrim.
 
-Shopping list before leaving whiterun:- Backpack, lantern, Tent and a set of harvesting knifes (orcish/elven) for skinning / havesting dead animals - the harvesting knifes is better purchased if the general store or blacksmith has stock - if not ask the blacksmith to craft them for you, the rest you can craft yourself.
+Shopping list before leaving whiterun:- Backpack, Iron lantern, Tent and a set of harvesting knifes (orcish/elven) for skinning / harvesting dead animals - the harvesting knives should be purchased if the general store or blacksmith has stock - if not ask the blacksmith to craft them for you, the rest you can craft yourself.
 
 If you're feeling brave, head north from Whiterun and collect two treasure chests; one to the east by the river with mudcrabs (watch for wolves and bears and sabre cats) and one by the eastern wall of Whiterun on a hill. Proceed north along the road and let the guards kill the 3 bandits that spawn. Loot their corpses. Continue to Lorius' farm and convince him to help Cicero for free speech experience.
 
@@ -79,7 +87,7 @@ If you're feeling like easy combat, head northwest to a mammoth graveyard and lu
 
 If you meet any slow moving deadly enemies like large mudcrabs or trolls, lure them to Whiterun guards and let them take care of them. Harvest the dead animals.
 
-If you have collected Unusual gems and dont intend on joining the thieves guild - the kadjiit caravans will purchase them from you.
+If you have collected Unusual gems and don't intend on joining the thieves guild - the Khajiit caravans will purchase them from you.
 
 Once you have cleared whiterun area, get in the wagon and drive to Markarth.
 
@@ -244,7 +252,7 @@ Skill Books:
     * A One-handed book by the fisherman at the west end of Lake Ilinalta; 
     * A Sneaking book on a bedside table in the cellar of Nightgate Inn
 
-If you travel to Rorikstead, you can get speech experience to convince Erik's father Mralki to purchase armor for his son
+If you travel to Rorikstead, you can get speech experience to convince Erik's father Mralki to purchase armor for his son.
 
 
 
