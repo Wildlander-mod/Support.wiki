@@ -1,7 +1,7 @@
 ### Important: This wiki is under construction and content can change on a daily basis.
 
 
-Wildlander is a total conversion modpack for _The Elder Scrolls V: Skyrim Special Edition_ that aims to bring the frozen north into your home. Whether you want to call it immersion, realism, roleplaying, or simple masochism, the end-goal is to make you actually feel like an intrepid adventurer climbing snow-covered mountains, delving into ancient ruins, and getting your bits bitten off by packs of hungry wolves.
+Wildlander is a total conversion modpack for _The Elder Scrolls V: Skyrim Special Edition_ that aims to bring the frozen north into your home. Whether you want to call it immersion, realism, role-playing, or simple masochism, the end-goal is to make you actually feel like an intrepid adventurer climbing snow-covered mountains, delving into ancient ruins, and getting your bits bitten off by packs of hungry wolves.
 
 Wildlander is made up of hundreds of publicly available mods made by almost as many talented mod authors. These mods have been carefully selected, tested, and tweaked by Dylan to iron out any technical difficulties and maintain a consistent experience.
 
@@ -11,9 +11,20 @@ The whole experience is built around [Requiem - the Roleplaying Overhaul](https:
 
 In general, any Requiem resources you find will be applicable to Wildlander. Some information may be outdated, some may be overwritten by other mods in Wildlander, and some may have been disabled entirely, but the core principles are the same.
 
-## Recommended Browser Extentions
+Wildlander is intended to be a challenging experience, with several new mechanics which cannot be turned off or bypassed. For completely new players who have never played a requiem based list before I say this.
 
-To use this wiki - I recommend the following browser extentions - makes the pages full screen, and adds a search box 
+```diff
+Imagine you, having just finished high school are magically picked up and dropped into skyrim.
+You find at your feet a weapon, maybe some armor, a potion and a day's supply of food - that's how you start wildlander.
+You don't have a clue how to use the weapon, wear the armor, cast a spell, mix a potion or even something as simple as making a fire. 
+You need to learn how to do everything. Waving a sword around at a wolf like a madman is only going to give you a sore arm and the wolf some lunch.
+
+@@ This is the wildlander experience and its heart @@
+```
+
+## Recommended Browser Extensions
+
+To use this wiki - I recommend the following browser extensions - makes the pages full screen, and adds a search box 
 
 * Firefox https://addons.mozilla.org/en-US/firefox/addon/github-wiki-search/ and https://addons.mozilla.org/en-US/firefox/addon/wide-github-chrome/
 * Chrome https://chrome.google.com/webstore/detail/github-wiki-search/neadealkfeligebmmolcibhbcdfplhhg?hl=en and https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj?hl=en
