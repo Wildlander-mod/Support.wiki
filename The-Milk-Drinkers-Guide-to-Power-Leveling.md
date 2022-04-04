@@ -75,6 +75,8 @@ If you join the Companions you can get a lot more free weapons and armor from Jo
 
 Deliver frost salts to Arcadia, then use her alchemy table to begin crafting potions with the herbs you gathered on the way from Helgan. Sell them to her one at a time, along with any ale, wine and mead that you picked up from Dragonreach. Buy training with the surplus money. Maintain a surplus of 3000 septims for wagon rides to other cities. Stop next door at Belethor and sell all the Glazed items you looted from dragon reach - these can't be broken down.
 
+Check the missive's board for each delivery quests to other major cities along with hunt the vampire quests - you should check this board every time you enter a city. You don't have to hunt the vampire, the guards will take care of them. Delivery quests have a time limit, so make sure to only pick up ones you are going to visit in the next few days.
+
 If your speechcraft is high enough (>25) you can talk to Mikael for Carlotta, complete the quest and then loot her shop of garlic and vegetables.
 
 Pick all locked doors while in sneak mode. Even if you're not a thief, you'll get lockpicking experience. Do this everywhere in Skyrim.
