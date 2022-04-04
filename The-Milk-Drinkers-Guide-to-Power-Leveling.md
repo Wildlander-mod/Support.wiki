@@ -10,7 +10,7 @@ If starting at Falkreath Border - then make your way to Helgan, avoid fighting t
 
 if starting at Helgen Border - do not enter the abandoned outpost, at the bottom of the first hill where the path veers off the the left, there is a chest to your right near the edge of the mountain. Next to the chest is a skeleton which a iron war-axe to loot (useful for chopping trees). The chest normally contains some expensive goodies. If you exposure meter gets too high - use the axe on trees to build a campfire.
 
-Carefully make your way to Helgan killing deer, bunnies and foxes on the way and looting. Collect all Herbs and the like on the way.
+Carefully make your way to Helgan killing deer, bunnies and foxes on the way and looting. Collect all Herbs.
 
 # Helgen
 
@@ -20,15 +20,15 @@ Head first to the big burning Inn type structure as lots of tankards and iron it
 
 After that, if you are capable of picking the locks - into the fort proper. Use the left hand door to the barracks area.
 
-    * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. 
-    * Open all of the chests and barrels - literally strip the place - don't worry about your carry weight if you have smithing, we can address that once we arrive in the kitchen. 
-    * Use the pull cords to open the gates into the main part of the fort.
-    * Collect the wood by the fireplace and craft yourself a chest (Requires Smithing) - this will make carrying you loot a lot easier. Place it in the room and start filling it with all the loot you are going to sell or use to level smithing later.
-    * Make sure you pick up everything in this room as well - all goes into your chest.
-    * There is a crossbow/bolts located on the barrels. One of the barrels is full of vital potions - make sure you check and collect everything.
-    * If you didn't pick smithing, Do not forget the Craftsman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
-    * Continue though the fort picking up everything (The crushing devices in the dungeons can be left as these don't have a sell value and cannot be broken down). Make sure you check every chest, shelf, bag and body in the area.
-    * Pick open every locked jail door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death. Don't forget to pick up your chest before leaving.
+> * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. 
+> * Open all of the chests and barrels - literally strip the place - don't worry about your carry weight if you have smithing, we can address that once we arrive in the kitchen. 
+> * Use the pull cords to open the gates into the main part of the fort.
+> * Collect the wood by the fireplace and craft yourself a chest (Requires Smithing) - this will make carrying you loot a lot easier. Place it in the room and start filling it with all the loot you are going to sell or use to level smithing later.
+> * Make sure you pick up everything in this room as well - all goes into your chest.
+> * There is a crossbow/bolts located on the barrels. One of the barrels is full of vital potions - make sure you check and collect everything.
+> * If you didn't pick smithing, Do not forget the Craftsman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
+> * Continue though the fort picking up everything (The crushing devices in the dungeons can be left as these don't have a sell value and cannot be broken down). Make sure you check every chest, shelf, bag and body in the area.
+> * Pick open every locked jail door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death. Don't forget to pick up your chest before leaving.
 
 If it's dark when you exit, you can use the bed in the burning inn to sleep in - it's a lot safer to make the riverwood run in daylight. Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way - stick to the roads and avoid the bandit camp. At the guardian stones - loot the alchemy bag. Check the hunter's stocks on the shore of the river near the ferry, they sometimes have beef.
 
@@ -52,20 +52,20 @@ Once past the fights, pick any herbs or skill a skin critters until you arrive a
 
 As soon as you arrive, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach.
 
-If you are tired, there is a free bed in the outlaw's refuge. Make sure you pick up any herbs around town, Loot all chicken nests and activate the cows for milk.
+If you are tired, there is a free bed in the outlaw's refuge (every city has one). Make sure you pick up any herbs around town, Loot all chicken nests and activate the cows for milk. You should do this at every city you visit.
 
 You can read the skill books in the city. The books are located in the following areas - Grab them as you see them:
 
-    * An Archery book (Black Arrow, The, Part II) on the top shelf behind the counter of the Drunken Huntsman.
-    * An Alchemy book (Herbalist's Guide to Skyrim) on a table through a door to the left of the alchemy lab in Arcadia's Cauldron.
-    * A Speech book (Biography of the Wolf Queen) on the cupboard opposite the entrance at Belethor's General Goods.
-    * An Archery book in Honningbrew Meadery bookshelf to the left when entering (Also in House Clan Battle-Born or House Gray-Mane or in the Temple of Kynareth).
-    * A Restoration book (Withershins) on a bookshelf in the Temple of Kynareth.
-    * A Two-Handed book (Battle of Sancre Tor) in the House of Clan Battleborn.
-    * A Heavy Armor book (Hallgerd's Tale) on an end table in the main hall in Jorrvaskr.
-    * A Two-handed book (Song of Hrormir) in Kodlak Whiteman's room in the Jorrvaskr Living Quarters.
-    * A Smithing book (Armorer's Challenge, The) on the shelf next to the Skyforge .
-    * An Illusion book (Before the Ages of Man) sitting on a table in the Jarl's quarters of Dragonsreach.
+> * An Archery book (Black Arrow, The, Part II) on the top shelf behind the counter of the Drunken Huntsman.
+> * An Alchemy book (Herbalist's Guide to Skyrim) on a table through a door to the left of the alchemy lab in Arcadia's Cauldron.
+> * A Speech book (Biography of the Wolf Queen) on the cupboard opposite the entrance at Belethor's General Goods.
+> * An Archery book in Honningbrew Meadery bookshelf to the left when entering (Also in House Clan Battle-Born or House Gray-Mane or in the Temple of Kynareth).
+> * A Restoration book (Withershins) on a bookshelf in the Temple of Kynareth.
+> * A Two-Handed book (Battle of Sancre Tor) in the House of Clan Battleborn.
+> * A Heavy Armor book (Hallgerd's Tale) on an end table in the main hall in Jorrvaskr.
+> * A Two-handed book (Song of Hrormir) in Kodlak Whiteman's room in the Jorrvaskr Living Quarters.
+> * A Smithing book (Armorer's Challenge, The) on the shelf next to the Skyforge .
+> * An Illusion book (Before the Ages of Man) sitting on a table in the Jarl's quarters of Dragonsreach.
 
 Deliver the sword to Proventus Avenicci. Once delivered, you can take everything not nailed down in Dragonsreach (Specifically the great porch and Jarl's quarters have the most free items). Breakdown all silver and iron and steel you find for easier carry. Lockpick locked chests and display cases. Doing this quest also gives you a free bed in Dragonsreach. You can take a mammoth tusk in the Jarl's quarters storage room and give it to Ysolda to get free speech experience. If you don't plan on joining the companions you can use the dummies at the great porch to train a few hours for safe experience.
 
@@ -97,12 +97,12 @@ Once in Markarth grab the meat from the dog handler to deliver inside (spiced be
 
 Read all the skill books in Markarth: 
 
-    * Alteration book on a table to the right of the Jarl's throne in Understone Keep
-    * Conjuration book on a dresser in the Jarl's bed chamber in Understone Keep (lockpicking required)
-    * Illusion book in the right room in Nepos' House (Nepos won't aggro until you do the Forsworn Conspiracy quest)
-    * Illusion book in the inner sanctum of the Temple of Dibella (lockpicking required and the quest from the drunk to steal the statue)
-    * Light Armor book on a table in the guard tower, along with a One-handed book on a table nearby
-    * Restoration book on a shelf next the priest's bed in the Hall of the Dead; Speech book on a crate behind the counter at Arnleif and Sons Trading Company.
+> * Alteration book on a table to the right of the Jarl's throne in Understone Keep
+> * Conjuration book on a dresser in the Jarl's bed chamber in Understone Keep (lockpicking required)
+> * Illusion book in the right room in Nepos' House (Nepos won't aggro until you do the Forsworn Conspiracy quest)
+> * Illusion book in the inner sanctum of the Temple of Dibella (lockpicking required and the quest from the drunk to steal the statue)
+> * Light Armor book on a table in the guard tower, along with a One-handed book on a table nearby
+> * Restoration book on a shelf next the priest's bed in the Hall of the Dead; Speech book on a crate behind the counter at Arnleif and Sons Trading Company.
 
 For smiths, this is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. 
 
@@ -124,9 +124,9 @@ Use the wagon to Solitude
 
 In Solitude watch the execution scene and then begin reading books: 
 
-     * Archery book on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
-     * Light Armor book on a table in the soldier's quarters of Castle Dour
-     * Light Armor book in the top floor bedroom of the smithy; Speech book on the top floor of the Bard's College in Solitude.
+> * Archery book on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
+> * Light Armor book on a table in the soldier's quarters of Castle Dour
+> * Light Armor book in the top floor bedroom of the smithy; Speech book on the top floor of the Bard's College in Solitude.
 
 If you're brave (enemies unlikely) you can hike over the Solitude Lighthouse and grab an Alteration book on a table in the far side of the room (may require lockpicking).
 
@@ -142,10 +142,10 @@ Use the wagon to Riften
 
 Lots more skill books here:
 
-    * Lockpicking book in Mistveil Keep on the end table of the Jarl's bed chambers
-    * Pickpocket book on a dresser on the second floor of Haelga's bunkhouse
-    * Pickpocket book on the floor between the end table and the bed in the Honorhall Orphanage
-    * Two-handed book on a dresser in front of a bed in the Mistveil Keep Barracks.
+> * Lockpicking book in Mistveil Keep on the end table of the Jarl's bed chambers
+> * Pickpocket book on a dresser on the second floor of Haelga's bunkhouse
+> * Pickpocket book on the floor between the end table and the bed in the Honorhall Orphanage
+> * Two-handed book on a dresser in front of a bed in the Mistveil Keep Barracks.
 
 With very little danger (maybe random wolves or spiders) you can grab the Alteration book in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required). You can also hike it to Largashbur, southwest of Riften, for a Blocking book in the basement. But you run the risk of enemies in the woods and a giant at the scene.
 
@@ -163,12 +163,12 @@ Use the wagon to Windhelm
 
 Read the books: 
 
-    * Alchemy book on a table on the second floor of the New Gnisis Cornerclub
-    * Blocking book in Jarl Ulfric's bedroom in the Palace of the Kings in Windhelm (Requires the quest from Captain Aldis in Solitude)
-    * Conjuration book behind a dresser upstairs in Belyn Hlaalu's house; Destruction book in the Aretino house
-    * Heavy Armor book in the dining area of the Palace of the Kings; Illusion book behind the counter in the White Phial store
-    * Pickpocket book atop a dresser in the Argonian Assemblage (may require you to help the Argonians first); Sneaking book propped between a barrel and the stairwell on the first floor of the New Gnissis Cornerclub; 
-    * Speech book on a shelf behind the counter of Sadr's Used Wares.
+> * Alchemy book on a table on the second floor of the New Gnisis Cornerclub
+> * Blocking book in Jarl Ulfric's bedroom in the Palace of the Kings in Windhelm (Requires the quest from Captain Aldis in Solitude)
+> * Conjuration book behind a dresser upstairs in Belyn Hlaalu's house; Destruction book in the Aretino house
+> * Heavy Armor book in the dining area of the Palace of the Kings; Illusion book behind the counter in the White Phial store
+> * Pickpocket book atop a dresser in the Argonian Assemblage (may require you to help the Argonians first); Sneaking book propped between a barrel and the stairwell on the first floor of the New Gnissis Cornerclub; 
+> * Speech book on a shelf behind the counter of Sadr's Used Wares.
 
 There's also an Archery book on a table at Mixwater Mill, southwest of Windhelm, in Gilfre's house, which you can get with minimal risk. Alternately, one is inside an expert locked display case in Aela's room in Jorrvaskr's private quarters in Whiterun.
 
@@ -182,11 +182,11 @@ Use the wagon to Dawnstar.
 
 Read the Skill books: 
 
-    * Conjuration book behind the sales counter in the Mortar and Pestle Shop; 
-    * Destruction book on a table up the left staircase in White Hall; 
-    * Destruction book in on a barrel in Iron Breaker Mine; 
-    * Lockpicking book in the cell across the entrance of the Dawnstar Jail (A key is on the table to the right); 
-    * Smithing book on the ground in the back of Quicksilver mine.
+> * Conjuration book behind the sales counter in the Mortar and Pestle Shop; 
+> * Destruction book on a table up the left staircase in White Hall; 
+> * Destruction book in on a barrel in Iron Breaker Mine; 
+> * Lockpicking book in the cell across the entrance of the Dawnstar Jail (A key is on the table to the right); 
+> * Smithing book on the ground in the back of Quicksilver mine.
 
 If you're brave, there's an Illusion book at the Shrine of Dibella south of Dawnstar. Wolves and bears and trolls a very real threat.
 
@@ -196,14 +196,14 @@ Wagon to Falkreath
 
 Read the Skill Books:
 
-    * Alchemy book under some baskets in the back right corner of the store Grave Concoctions;
-    * Blocking book on a table in the war room of the Jarl's Longhouse; 
-    * Conjuration book under the left bed in the Hall of the Dead; 
-    * Pickpocket book in an expert locked display case in the Jarl's bedroom in Falkreath; 
-    * Restoration book on a bookshelf inside Corpselight Farm; 
-    * Smithing book atop a barrel in the basement of Lod's house; 
-    * Speech book behind the counter in the Dead Man's Drink tavern; 
-    * Two-handed book upstairs on a chest in front of the bed of the barracks in Falkreath.
+> * Alchemy book under some baskets in the back right corner of the store Grave Concoctions;
+> * Blocking book on a table in the war room of the Jarl's Longhouse; 
+> * Conjuration book under the left bed in the Hall of the Dead; 
+> * Pickpocket book in an expert locked display case in the Jarl's bedroom in Falkreath; 
+> * Restoration book on a bookshelf inside Corpselight Farm; 
+> * Smithing book atop a barrel in the basement of Lod's house; 
+> * Speech book behind the counter in the Dead Man's Drink tavern; 
+> * Two-handed book upstairs on a chest in front of the bed of the barracks in Falkreath.
 
 There are a few simple quests to do, including stealing a private letter for Dengeir (careful, Hod's house is really hard to get into without being seen), and delivering Berit's ashes to Runil (Thadgeir)
 
@@ -215,15 +215,15 @@ Note: Very dangerous to visit because its so cold - make sure you have warm clot
 
 Skill Books:
 
-    * Alteration book in Kraldar's House inside a basket on a shelf; 
-    * Destruction book in Birna's Oddments on a table in the left corner among the beds; 
-    * Enchanting book inside a basket on top of a barrel in the ground-floor room on the right when entering the Jarl's Longhouse
-    * Restoration book in the cellar of the Frozen Hearth in Winterhold, tucked between a crate and a support beam.
+>  * Alteration book in Kraldar's House inside a basket on a shelf; 
+>  * Destruction book in Birna's Oddments on a table in the left corner among the beds; 
+>  * Enchanting book inside a basket on top of a barrel in the ground-floor room on the right when entering the Jarl's Longhouse
+>  * Restoration book in the cellar of the Frozen Hearth in Winterhold, tucked between a crate and a support beam.
 
 If you have the speech, or magic skill to enter
 
-    * The Winterhold College librarian Urag gro-Shub will sell you a Blocking book (A Dance in Fire, Book II) and a Heavy Armor book (Chimarvamidium).
-    * There's an Alchemy book on the Karth River Henge or on some skeletons, both locations south of the College of Winterhold (same book).
+> * The Winterhold College librarian Urag gro-Shub will sell you a Blocking book (A Dance in Fire, Book II) and a Heavy Armor book (Chimarvamidium).
+> * There's an Alchemy book on the Karth River Henge or on some skeletons, both locations south of the College of Winterhold (same book).
 
 While in Winterhold you can steal Arcane Authority for Malur Seloth and also convince Ranmir to pay his debt to Haran
 
@@ -235,11 +235,11 @@ Wagon to Morthal
 
 Skill Books:
 
-      * There's a one-handed book inside the bucket on the barrel to the left of the bed of Jorgen and Lami's House; 
-      * A Heavy Armor book inside the guardhouse; 
-      * An Enchanting book and a Restoration book on a bookshelf in Falion's House;
-      * A Lockpicking book on a bookshelf in Highmoon Hall; 
-      * A Pickpocket book on a shelf under a basket in Thonnir's house
+>  * There's a one-handed book inside the bucket on the barrel to the left of the bed of Jorgen and Lami's House; 
+>  * A Heavy Armor book inside the guardhouse; 
+>  * An Enchanting book and a Restoration book on a bookshelf in Falion's House;
+>  * A Lockpicking book on a bookshelf in Highmoon Hall; 
+>  * A Pickpocket book on a shelf under a basket in Thonnir's house
 
 # Other locations
 
@@ -247,10 +247,10 @@ There are a few other places you can go that aren't too dangerous in the early g
 
 Skill Books:
 
-    * There's a Sneaking book south of Shor's Watchtower in a hollow tree, north of Riften; 
-    * An Enchanting book on a treasure crate above the Eldergleam Sanctuary; 
-    * A One-handed book by the fisherman at the west end of Lake Ilinalta; 
-    * A Sneaking book on a bedside table in the cellar of Nightgate Inn
+> * There's a Sneaking book south of Shor's Watchtower in a hollow tree, north of Riften; 
+> * An Enchanting book on a treasure crate above the Eldergleam Sanctuary; 
+> * A One-handed book by the fisherman at the west end of Lake Ilinalta; 
+> * A Sneaking book on a bedside table in the cellar of Nightgate Inn
 
 If you travel to Rorikstead, you can get speech experience to convince Erik's father Mralki to purchase armor for his son.
 
