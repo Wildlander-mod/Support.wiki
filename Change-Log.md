@@ -9,8 +9,10 @@
 * Crash Fixes
 * Bug fixes
 * Performance Improvements 
-* Streamlined Install Method.
+* Streamlined Install Process (waves a not so fond farewell to elwaps & Moddb).
 * Requiem V5
+* Racemenu Fixes 
+
 
 ## Mod changes
 ### Added Mods
