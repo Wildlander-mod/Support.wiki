@@ -46,13 +46,18 @@ The enchanted clothing you obtained should be kept and sold to Farengar once you
 
 Leave Riverwood and head to whiterun, again picking up herbs & free vegetables from the farm on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area if they start to fight stand on the large rock and be prepared to ranged shoot the survivors. Once again looting/clean/skin any corpses.  Note: If you are a thief, you can avoid this altogether, and steal a low value item - like some wood from one of the woodpiles in riverwood and immediately offer to pay your fine to the guard which will teleport you to Dragonreach. 
 
-Once past the fights, pick any herbs or skill a skin critters until you arrive at the whiterun farms. Use ranged attacks to help out the companions with their giant problem. You can generally loot some or all of the crops in this area. As chests cannot be placed in settled areas, I generally place mine in this area. I place inside any meat I have collected and collect the enchanted gear I plan on selling and alchemy reagents. Once you make it to whiterun proper - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.  
+Once past the fights, pick any herbs or skill a skin critters until you arrive at the whiterun farms. Use ranged attacks to help out the companions with their giant problem. You can generally loot some or all of the crops/barrels in this area. I place inside any meat I have collected and collect the enchanted gear I plan on selling and alchemy reagents. Once you make it to whiterun proper - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.  
 
 # Whiterun
 
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  Located at the rear of the Bannered mare, inside of the animal pens. Manhole in the centre pen.
+</details>
+
 As soon as you arrive, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach.
 
-If you are tired, there is a free bed in the outlaw's refuge (every city has one). Make sure you pick up any herbs around town, Loot all chicken nests and activate the cows for milk. You should do this at every city you visit.
+If you are tired, there is a free bed in the outlaw's refuge (every city has one). Make sure you pick up any herbs around town, Loot all chicken nests and activate the cows for milk. You should do this at every city you visit. Wooden chests can be placed within outlaw refuges for easy access to your stashed stocks while in town.
 
 You can read the skill books in the city. The books are located in the following areas - Grab them as you see them:
 
@@ -83,9 +88,34 @@ Pick all locked doors while in sneak mode. Even if you're not a thief, you'll ge
 
 Shopping list before leaving whiterun:- Backpack, Iron lantern, Tent and a set of harvesting knifes (orcish/elven) for skinning / harvesting dead animals - the harvesting knives should be purchased if the general store or blacksmith has stock - if not ask the blacksmith to craft them for you, the rest you can craft yourself.
 
-If you're feeling brave, head north from Whiterun and collect two treasure chests; one to the east by the river with mudcrabs (watch for wolves and bears and sabre cats) and one by the eastern wall of Whiterun on a hill. Proceed north along the road and let the guards kill the 3 bandits that spawn. Loot their corpses. Continue to Lorius' farm and convince him to help Cicero for free speech experience.
+If you're feeling brave, head north from Whiterun and collect three treasure chests; 
 
-If you're feeling like easy combat, head northwest to a mammoth graveyard and lure the 2 poachers to the Whiterun guard by Cicero's wagon. Loot their corpses. If you didn't take the mammoth tusk from the Jarl's storeroom - this is your easy change to get one, harvest the mammoth (your wooden chest will be useful here, otherwise this may take several trips to take everything and run back to whiterun to sell it). If it gets Dark - place your tent and a campfire and get some camping experience. Check the skills menu on your campfire - you may have perks to invest.
+One to the east by the river with mudcrabs (watch for wolves and bears and sabre cats) 
+|Map|chest|
+|--|--|
+![image](https://user-images.githubusercontent.com/26418143/162266243-1907d03e-ca94-46b3-b8ec-2315ef125160.png) | ![image](https://user-images.githubusercontent.com/26418143/162266335-c37dfb00-2761-4212-88ca-c5448cd9c7d7.png)
+
+
+One by the eastern wall of Whiterun on a hill. 
+|Map|chest|
+|--|--|
+![image](https://user-images.githubusercontent.com/26418143/162266129-d2d32372-5df8-489a-bea8-cf09d7027776.png)| ![image](https://user-images.githubusercontent.com/26418143/162266590-bb2f7603-3116-421e-9968-b75210f2221f.png)
+
+Proceed north along the road and let the guards kill the 3 bandits that spawn. Loot their corpses.
+
+Then proceed up the hill to the west to find the 3rd and final chest. 
+|Map|chest|
+|--|--|
+|![image](https://user-images.githubusercontent.com/26418143/162266891-6a223106-29eb-45c9-aac3-a60cead58813.png)| ![image](https://user-images.githubusercontent.com/26418143/162266816-e66c5209-0c4d-4ef5-aa87-937045dd2737.png)
+
+Continue to Lorius' farm and convince him to help Cicero for free speech experience.
+
+If you're feeling like easy combat, head northwest to a mammoth graveyard (location below)  and lure the 2 poachers to the Whiterun guard by Cicero's wagon. 
+
+![image](https://user-images.githubusercontent.com/26418143/162266992-a2dca0e2-8d89-4034-b398-400284741da7.png)
+
+
+Loot their corpses. If you didn't take the mammoth tusk from the Jarl's storeroom - this is your easy change to get one, harvest the dead mammoth and all of the mammoth skulls (your wooden chest will be useful here, otherwise this may take several trips to take everything and run back to whiterun to sell it). If it gets Dark - place your tent and a campfire and get some camping experience. Check the skills menu on your campfire - you may have perks to invest.
 
 If you meet any slow moving deadly enemies like large mudcrabs or trolls, lure them to Whiterun guards and let them take care of them. Harvest the dead animals.
 
@@ -95,22 +125,28 @@ Once you have cleared whiterun area, get in the wagon and drive to Markarth.
 
 # Markarth
 
-Once in Markarth grab the meat from the dog handler to deliver inside (spiced beef to Voada)
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  If facing the entrace to the temple of dibella, Access is behind 2 stone chairs, and the on of the corridor to your right.
+</details>
+
+Once in Markarth grab the meat from the Dog handler at Markarth stables to deliver inside (spiced beef to Voada). Visit the Hag's cure to collect a potion to deliver to Markarth's Steward.
 
 Read all the skill books in Markarth: 
 
-> * Alteration book on a table to the right of the Jarl's throne in Understone Keep
-> * Conjuration book on a dresser in the Jarl's bed chamber in Understone Keep (lockpicking required)
-> * Illusion book in the right room in Nepos' House (Nepos won't aggro until you do the Forsworn Conspiracy quest)
-> * Illusion book in the inner sanctum of the Temple of Dibella (lockpicking required and the quest from the drunk to steal the statue)
-> * Light Armor book on a table in the guard tower, along with a One-handed book on a table nearby
-> * Restoration book on a shelf next the priest's bed in the Hall of the Dead; Speech book on a crate behind the counter at Arnleif and Sons Trading Company.
+> * Alteration book(Bravil: Daughter of the Niben) on a table to the right of the Jarl's throne in Understone Keep
+> * Conjuration book(The Warrior's Charge)  on a dresser in the Jarl's bed chamber in Understone Keep (lockpicking required)
+> * Illusion book(The mystery of Princess Talara IV) in the right room in Nepos' House  (Nepos won't aggro until you do the Forsworn Conspiracy quest)
+> * Illusion book(2920, Sun's Dawn, v2) in the inner sanctum of the Temple of Dibella (lockpicking required and the quest from the drunk to steal the statue)
+> * Light Armor(Ice and Chitin) book on a table in the guard tower next to the mead keg, along with a One-handed book(The Importance of Where) on a table nearby.
+> * Restoration book(2920, Rain's Hand, v4) on a shelf next the priest's bed in the Hall of the Dead
+> * Speech book on a crate behind the counter at Arnleif and Sons Trading Company.
 
-For smiths, this is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. 
+For smiths, this is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. Buy Orcish book from Ghorza (Markarth Blacksmith near Cindna Mine)
 
 You can talk to Mulush gro-Shugurz for Omluag for free speech experience. While you're at it, if you do the first few parts of the Forsworn Conspiracy you can get another speech check on him.
 
-You can get a speech check from Garvey to get Weylin's key and another one to get the key to Margaret's room. You will likely fail the one at the Treasury House.
+You can get a speech check from Garvey to get Weylin's key and another one to get the key to Margaret's room. You will likely fail the one at the Treasury House. Do not go to Nepos.
 
 In the Understone Keep you can pass an easy speech check to get into the Hall of the Dead where you'll speak to Eola about pursuing the Namira's Ring quest. After the conversation is over you'll get a free Amulet of Arkay.
 
