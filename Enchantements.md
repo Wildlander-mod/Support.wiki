@@ -1,6 +1,6 @@
-Note: Numbers in brackets indicate the base values of the enchant. These can be increased with enchanting skill, and larger soulstones.
-
 # Armor Enchantments
+
+Armor enchantments improve the player's attributes, or provide the player with useful new abilities or resistances. An enchantment's base magnitude is the number shown when you hover over that enchantment (in the enchanting menu) without selecting it. This number specifies the magnitude of the enchantment when a Grand soul is used by a player with level 0 enchanting skill and no enchanting perks.
 
 <table style="text-align:center" width="100%">
 <thead><tr>
@@ -527,11 +527,152 @@ Notes:
 
 
 # Weapon Enchantments
+Base magnitude is the number shown when you hover over an enchantment without selecting it, if you have no perks. It is equivalent to the magnitude with a Grand soul, 0 skill, and no perks. Base uses is defined the same way but cannot be seen directly without the use of the console.
+
+<table class="wikitable sortable jquery-tablesorter" style="text-align:center" width="100%">
+<thead><tr>
+<th colspan="2" class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Weapon Effect</th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">School</th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Base Magnitude</th>
+<th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><span style="white-space:nowrap">Base Cost</span><sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[1]</a></sup></th>
+</tr></thead><tbody>
+<tr>
+<th rowspan="3" width="1">Absorb</th>
+<th width="1"><a href="http://en.uesp.net/wiki/Skyrim:Absorb_Health" title="Skyrim:Absorb Health">Health</a></th>
+<td width="1"><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td width="1">8</td>
+<td width="1">31</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Absorb_Magicka" title="Skyrim:Absorb Magicka">Magicka</a><sup id="cite_ref-DuplicateEffect_6-0" class="reference"><a href="#cite_note-DuplicateEffect-6">[2]</a></sup></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td>10</td>
+<td>40</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Absorb_Stamina" title="Skyrim:Absorb Stamina">Stamina</a><sup id="cite_ref-DuplicateEffect_6-1" class="reference"><a href="#cite_note-DuplicateEffect-6">[2]</a></sup></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td>10</td>
+<td>22</td>
+</tr>
+<tr>
+<th rowspan="6">Damage</th>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Chaos_Damage" title="Skyrim:Chaos Damage">Chaos</a><sup style="line-height:1.0"><a href="http://en.uesp.net/wiki/Skyrim:Dragonborn" title="Skyrim:Dragonborn">DB</a></sup></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td>10</td>
+<td>19</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Fire_Damage" title="Skyrim:Fire Damage">Fire</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td>10</td>
+<td>11</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Frost_Damage" title="Skyrim:Frost Damage">Frost</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td>10<sup id="cite_ref-FrostMagnitude_7-0" class="reference"><a href="#cite_note-FrostMagnitude-7">[3]</a></sup><br>
+50%<sup id="cite_ref-FixedMagnitude_8-0" class="reference"><a href="#cite_note-FixedMagnitude-8">[4]</a></sup> slow for 2 seconds<sup id="cite_ref-FixedDuration_9-0" class="reference"><a href="#cite_note-FixedDuration-9">[5]</a></sup></td>
+<td>13</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Damage_Magicka" title="Skyrim:Damage_Magicka">Magicka</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td>15</td>
+<td>15</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Shock_Damage" title="Skyrim:Shock Damage">Shock</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td>10<sup id="cite_ref-ShockMagnitude_10-0" class="reference"><a href="#cite_note-ShockMagnitude-10">[6]</a></sup></td>
+<td>14</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Damage_Stamina" title="Skyrim:Damage Stamina">Stamina</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td>15</td>
+<td>29</td>
+</tr>
+<tr>
+<th rowspan="3">Repel</th>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Banish" title="Skyrim:Banish">Banish</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Conjuration" title="Skyrim:Conjuration">Conjuration</a></td>
+<td data-sort-value="10">Level 10</td>
+<td>113</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Fear_(effect)" title="Skyrim:Fear (effect)">Fear</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Illusion" title="Skyrim:Illusion">Illusion</a></td>
+<td data-sort-value="10">Level 10, for 30 seconds</td>
+<td>16</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Turn_Undead_(effect)" title="Skyrim:Turn Undead (effect)">Turn Undead</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Restoration" title="Skyrim:Restoration">Restoration</a></td>
+<td data-sort-value="10">Level 10, for 30 seconds</td>
+<td>29</td>
+</tr>
+<tr>
+<th rowspan="2"><span style="white-space:nowrap">Apply Effect</span></th>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Paralyze_(effect)" title="Skyrim:Paralyze (effect)">Paralyze</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Alteration" title="Skyrim:Alteration">Alteration</a></td>
+<td data-sort-value="2">26%<sup id="cite_ref-FixedMagnitude_8-1" class="reference"><a href="#cite_note-FixedMagnitude-8">[4]</a></sup> chance for 2 seconds<sup id="cite_ref-VariableDuration_11-0" class="reference"><a href="#cite_note-VariableDuration-11">[7]</a></sup></td>
+<td>34</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Soul_Trap_(effect)" title="Skyrim:Soul Trap (effect)">Soul Trap</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Conjuration" title="Skyrim:Conjuration">Conjuration</a></td>
+<td data-sort-value="4">4 seconds<sup id="cite_ref-VariableDuration_11-1" class="reference"><a href="#cite_note-VariableDuration-11">[7]</a></sup></td>
+<td>9</td>
+</tr>
+<tr>
+<th rowspan="5">Special</th>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Fiery_Soul_Trap" title="Skyrim:Fiery Soul Trap">Fiery Soul Trap</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Conjuration" title="Skyrim:Conjuration">Conjuration</a></td>
+<td data-sort-value="5">5 seconds<sup id="cite_ref-VariableDuration_11-2" class="reference"><a href="#cite_note-VariableDuration-11">[7]</a></sup><br>
+10 fire damage<sup id="cite_ref-FixedMagnitude_8-2" class="reference"><a href="#cite_note-FixedMagnitude-8">[4]</a></sup></td>
+<td>11</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Huntsman%27s_Prowess" title="Skyrim:Huntsman's Prowess">Huntsman's Prowess</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td data-sort-value="3">+3 damage vs. Animals</td>
+<td>3</td>
+</tr>
+<tr>
+<th><span style="white-space:nowrap"><a href="http://en.uesp.net/wiki/Skyrim:Silent_Moons_Enchant" class="mw-redirect" title="Skyrim:Silent Moons Enchant">Silent Moons Enchant</a></span></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td data-sort-value="10"><span style="white-space:nowrap">+10 damage between 9pm and 5am</span></td>
+<td>5</td>
+</tr>
+<tr>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Smithing_Expertise" title="Skyrim:Smithing Expertise">Smithing Expertise</a></th>
+<td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
+<td data-sort-value="5">5 shock damage<br>
++5 Smithing<sup id="cite_ref-FixedMagnitude_8-3" class="reference"><a href="#cite_note-FixedMagnitude-8">[4]</a></sup></td>
+<td>11</td>
+
+</tr>
+</tbody><tfoot></tfoot></table>
+
+<div class="references references-columns" style="column-count: 1; -moz-column-count: 1; -webkit-column-count: 1;">
+<ol class="references">
+<a name="cite_note-5"></a><li id="cite_note-5"><span class="reference-text">Rounded down.</span></li>
+<a name="cite_note-DuplicateEffect-6"></a><li id="cite_note-DuplicateEffect-6"> <span class="reference-text">There are two versions of this effect, allowing it to be applied twice.</span></li>
+<a name="cite_note-FrostMagnitude-7"></a><li id="cite_note-FrostMagnitude-7"> <span class="reference-text">The magnitude of this effect applies to both damage and stamina damage.</span></li>
+<a name="cite_note-FixedMagnitude-8"></a><li id="cite_note-FixedMagnitude-8"> <span class="reference-text">The magnitude of this part of the effect is fixed regardless of skill, soul used, or perks.</span></li>
+<a name="cite_note-FixedDuration-9""></a><li id="cite_note-FixedDuration-9"> <span class="reference-text">The duration of this part of the effect is fixed regardless of skill, soul used, or perks.</span></li>
+<a name="cite_note-ShockMagnitude-10"></a><li id="cite_note-ShockMagnitude-10"> <span class="reference-text">The magnitude of this effect applies to both damage and, at half value rounding down, magicka damage.</span></li>
+<a name="cite_note-VariableDuration-11"></a><li id="cite_note-VariableDuration-11"> <span class="reference-text">Only the duration is affected by Enchanting level and perks.</span></li>
+</ol>
+</div>
 
 
-# Unique Enchantments gained via enchanting perks. 
+# Unique Enchantments gained via enchanting perks
+Note: Numbers in brackets indicate the base values of the enchant. 
+ 
 * Arcane Power: Deals [5] points of unresistable damage.
-* Flameburst: Causes a firy explosion when hitting a target, dealing [25] fire damage.
+* Flameburst: Causes a fiery explosion when hitting a target, dealing [25] fire damage.
 * Shockburst: Causes a lightning explosion when hitting a target, dealing [25] shock damage.
 * Frostburst: Causes an icy explosion when hitting a target, dealing [25] frost damage.
 * Force (Rank I): Has a chance to deal [10] points of additional damage and to sent the target flying (10% chance).
