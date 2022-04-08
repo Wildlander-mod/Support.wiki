@@ -2,8 +2,6 @@ Vampire lord - check and verify
 
 Requiem Mechanics - The mass System, and all those derived attribute stuff
 
-Available followers - In progress - Lizzy doing
-
 To each perk page - Any "none vanilla" mechanics, standardise Format
 
 To each Magic perk page - the spells in that school
@@ -21,6 +19,7 @@ Various cheat sheets Alchemy & spells themselves
 Deep Dives
 * FLP
 * Iequip
+* Immersive equipment display
 
 
 Class build Guides?
