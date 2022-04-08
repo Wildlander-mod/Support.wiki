@@ -445,7 +445,7 @@ Answer is still no - go straight to horny jail, do not pass go, do not collect 2
 
 ## Can I see a list of Known issues
 
-Sure - Here's a [link](https://github.com/Wildlander-mod/Support/blob/master/Docs/KnownIssues.MD)
+Sure - Here's a [link](https://github.com/Wildlander-mod/Support/wiki/Known-Issues)
 
 ----------
 
