@@ -7,7 +7,7 @@ Note: Numbers in brackets indicate the base values of the enchant. These can be 
 <th colspan="2" rowspan="2"  tabindex="0" role="columnheader button" >Armor Effect</th>
 <th colspan="7">Body Area</th>
 <th rowspan="2"  tabindex="0" role="columnheader button"  width="1">Base Magnitude</th>
-<th rowspan="2"  tabindex="0" role="columnheader button"  width="1"><span style="white-space:nowrap">Base Cost</span><sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup></th>
+<th rowspan="2"  tabindex="0" role="columnheader button"  width="1"><span style="white-space:nowrap">Base Cost</span><sup id="#cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup></th>
 </tr><tr>
 <th  tabindex="0" role="columnheader button"  width="40"><span title="Circlets, Helmets, and Hoods" style="border-bottom:1px dotted">Head</span></th>
 <th  tabindex="0" role="columnheader button"  width="40"><span title="Amulets and Necklaces" style="border-bottom:1px dotted">Neck</span></th>
@@ -81,7 +81,7 @@ Note: Numbers in brackets indicate the base values of the enchant. These can be 
 <td></td>
 <td><span title="Yes"><img alt="☑" src="https://raw.githubusercontent.com/Wildlander-mod/Support/master/Images/Green_Tick.svg" style="vertical-align: middle" width="20" height="20"></span><span style="display:none">Yes</span></td>
 <td>+10% damage blocked</td>
-<td>10076</td>
+<td>100</td>
 <tr>
 
 <th><a href="http://en.uesp.net/wiki/Skyrim:Fortify_Conjuration" title="Skyrim:Fortify Conjuration">Conjuration</a></th>
@@ -519,18 +519,14 @@ Note: Numbers in brackets indicate the base values of the enchant. These can be 
 <th>Base Cost</th>
 </tr></tfoot></table>
 
-<div class="references references-columns" style="column-count: 1; -moz-column-count: 1; -webkit-column-count: 1;">
-<ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1"><span class="cite-accessibility-label">Jump up </span>^</a></span> <span class="reference-text">Rounded down.</span></li>
-<li id="cite_note-Source_and_Target-2"><span class="mw-cite-backlink">^ <sup><i><b><a href="#cite_ref-Source_and_Target_2-0"><span class="cite-accessibility-label">Jump up to: </span>a</a></b></i></sup> <sup><i><b><a href="#cite_ref-Source_and_Target_2-1">b</a></b></i></sup> <sup><i><b><a href="#cite_ref-Source_and_Target_2-2">c</a></b></i></sup></span> <span class="reference-text">Although armors, necklaces and <i>rings</i> can be disenchanted in order to gain the enchantment, armors, necklaces and <i>foot apparel</i> can be enchanted. Therefore you can equip four items (neck, chest, finger, feet) with that enchantment.</span></li>
-<li id="cite_note-FixedMagnitude-3"><span class="mw-cite-backlink">^ <sup><i><b><a href="#cite_ref-FixedMagnitude_3-0"><span class="cite-accessibility-label">Jump up to: </span>a</a></b></i></sup> <sup><i><b><a href="#cite_ref-FixedMagnitude_3-1">b</a></b></i></sup> <sup><i><b><a href="#cite_ref-FixedMagnitude_3-2">c</a></b></i></sup> <sup><i><b><a href="#cite_ref-FixedMagnitude_3-3">d</a></b></i></sup> <sup><i><b><a href="#cite_ref-FixedMagnitude_3-4">e</a></b></i></sup></span> <span class="reference-text">The magnitude of this part of the effect is fixed regardless of skill, soul used, or perks.</span></li>
-<li id="cite_note-TwoVersions-4"><span class="mw-cite-backlink"><a href="#cite_ref-TwoVersions_4-0"><span class="cite-accessibility-label">Jump up </span>^</a></span> <span class="reference-text">There are two versions of this effect, allowing it to be applied twice. The second version is from the <a href="/wiki/Skyrim:Shield_of_Solitude" title="Skyrim:Shield of Solitude">Shield of Solitude</a> and has a base magnitude of 10%.</span>
-<ul>
-<li><span class="reference-text">This issue has been addressed by the <a href="/wiki/Skyrim_Mod:Unofficial_Skyrim_Patch" title="Skyrim Mod:Unofficial Skyrim Patch">Unofficial Skyrim Patch</a>; the shield has been altered to use the normal version of the effect.</span></li>
-</ul>
-</li>
-</ol>
-</div>
+Notes:
+<li id="cite_note-1">[1] <span class="reference-text">Rounded down.</span></li>
+<li id="cite_note-Source_and_Target-2">[2] <span class="reference-text"> Although armors, necklaces and <i>rings</i> can be disenchanted in order to gain the enchantment, armors, necklaces and <i>foot apparel</i> can be enchanted. Therefore you can equip four items (neck, chest, finger, feet) with that enchantment.</span></li>
+<li id="cite_note-FixedMagnitude-3">[3]<span class="reference-text">The magnitude of this part of the effect is fixed regardless of skill, soul used, or perks.</span></li>
+<li id="cite_note-TwoVersions-4">[4]<span class="reference-text">There are two versions of this effect, allowing it to be applied twice. The second version is from the <a href="/wiki/Skyrim:Shield_of_Solitude" title="Skyrim:Shield of Solitude">Shield of Solitude</a> and has a base magnitude of 10%.</span>
+<li>[5] <span class="reference-text"> This issue has been addressed by the <a href="/wiki/Skyrim_Mod:Unofficial_Skyrim_Patch" title="Skyrim Mod:Unofficial Skyrim Patch">Unofficial Skyrim Patch</a>; the shield has been altered to use the normal version of the effect.</span></li>
+
+
 
 
 # Weapon Enchantments
