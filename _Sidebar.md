@@ -28,6 +28,7 @@
 * [The Divines](https://github.com/Wildlander-mod/Support/wiki/The-Divines)
 * [The Quests](https://github.com/Wildlander-mod/Support/wiki/The-Quests)
 * [Trainers](https://github.com/Wildlander-mod/Support/wiki/Trainers)
+* [Derived attribute calculator](https://docs.google.com/spreadsheets/d/10AUNfoiFYwpAHNHgkAmDXLxQdlAVKSJmm5O5fqHXfio/edit#gid=0)
 
 ## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
 
