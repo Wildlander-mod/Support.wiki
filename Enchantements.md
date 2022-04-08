@@ -681,3 +681,26 @@ Note: Numbers in brackets indicate the base values of the enchant.
 * Force (Rank II): Has a chance to deal [50] points of additional damage and to sent the target flying (25% chance).
 * Annihilation: Deals [20] points of unresistable damage and has a small chance to inflict a severe amount of unresistable damage.
 * Toxicity: The weapon is infused with a magical poison, dealing [10] damage to health and stamina for [5] seconds.
+
+# Weapon enchants from Handplaced Items
+* Dawnguard Wax Axe   - Made of a rare silver alloy and enchanted to devastate the undead. (Applies Turn Undead Level 35, for 5 seconds and deals 35 points of unstoppable damage) [ Enchantment can be learned but will be missing the "Silver" component when placed on other Weapons ]
+* Dawnguard Warhammer - Made of a rare silver alloy and enchanted to devastate the undead. (Applies Turn Undead Level 40, for 5 seconds and deals 40 points of unstoppable damage) [ Enchantment can be learned but will be missing the "Silver" component when placed on other Weapons ]
+
+
+# Enchantments the player Cannot learn
+## Campfire
+* Backpack - (Applies Fortify carry weight - 70 points)
+
+##Dawnguard
+* Aetherial Staff - Summon a Dwarven Spider or Sphere for [60] seconds wherever the caster is pointing.
+* Dawnguard Rune Warhammer - It consists of a rare silver alloy and is enchanted to magically inscribe nearby surfaces with exploding runes upon bashing (dealing [33] points of fire damage).
+* Dawnguard Rune War Axe - Made of a rare silver alloy, the power of this sanctified Axe grows in power with each undead soul it sends back to the realms beyond. (for every 10 undead killed -  10 additional sun damage to every undead in 15ft)
+* Harkon's Sword - Lord Harkon's sword drains the life and soul of its foe. - The sword bears a unique enchantment, which will only work if the wielder is a vampire. It causes the screen to go slightly dark with each successful strike. ( Absorb Health/Stam/Magic 50 points, apply soul trap for 5 seconds, and a 1 second Paralyse)
+
+## Hunterborn
+* Alchemist's Crown
+* Amulet of Boethiah
+* Amulet of Hircine
+
+
+
