@@ -691,7 +691,7 @@ Note: Numbers in brackets indicate the base values of the enchant.
 ## Campfire
 * Backpack - (Applies Fortify carry weight - 70 points)
 
-##Dawnguard
+## Dawnguard
 * Aetherial Staff - Summon a Dwarven Spider or Sphere for [60] seconds wherever the caster is pointing.
 * Dawnguard Rune Warhammer - It consists of a rare silver alloy and is enchanted to magically inscribe nearby surfaces with exploding runes upon bashing (dealing [33] points of fire damage).
 * Dawnguard Rune War Axe - Made of a rare silver alloy, the power of this sanctified Axe grows in power with each undead soul it sends back to the realms beyond. (for every 10 undead killed -  10 additional sun damage to every undead in 15ft)
