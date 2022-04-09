@@ -698,9 +698,32 @@ Note: Numbers in brackets indicate the base values of the enchant.
 * Harkon's Sword - Lord Harkon's sword drains the life and soul of its foe. - The sword bears a unique enchantment, which will only work if the wielder is a vampire. It causes the screen to go slightly dark with each successful strike. ( Absorb Health/Stam/Magic 50 points, apply soul trap for 5 seconds, and a 1 second Paralyse)
 
 ## Hunterborn
-* Alchemist's Crown
-* Amulet of Boethiah
-* Amulet of Hircine
+* Alchemist's Crown - you will discern an effect of the first ingredient you consume.
+* Amulet of Boethiah - Agent of Boethiah - Sneaking is 10% better. Prices are 10% better. Decreases Light Armor skill by 15 points. Decreases Heavy Armor skill by 15 points.
+* Amulet of Hircine - Agent of Hircine - Bows do 10% more damage. Sneaking is 10% better. Decreases your health by 25 points.
+* Bone Amulet of the Beaver Moon - Fortify Health - Increases your health by 10 points.
+* Bone Amulet of the Buck Moon - Swiftness - Your movement speed is increased by 5%.
+* Bone Amulet of the Flower Moon - Fortify Restoration - Restoration spells cost 10% less to cast.
+* Bone Amulet of the Full Moon -  Tracking - You are more capable at tracking.
+* Bone Amulet of the Harvest Moon - Foraging - You are more capable at foraging. 
+* Bone Amulet of the Hunter's Moon - Hunter's Cunning - Damage taken from animals is reduced 10%.
+* Bone Amulet of the Long Night - Night Eye - Improved low light vision.
+* Bone Amulet of the Pink Moon - Harvester - Materials harvested from carcasses are unusually bountiful.
+* Bone Amulet of the Snow Moon - Fortify Carry Weight - Carrying capacity increased by 10 points.
+* Bone Amulet of the Strawberry Moon - Fortify Stamina - Increases your stamina by 10 points.
+* Bone Amulet of the Sturgeon Moon - Fortify Illusion - Illusion spells cost 6% less to cast.
+* Bone Amulet of the Wolf Moon - Resist Fire - Increases Fire Resistance by 10%.
+* Bone Amulet of the Worm Moon - Resist Frost - Increases Frost Resistance by 10%.
+* Bone Jagged Ring - Fortify One-Handed - One-handed attacks do 8% more damage.
+* Bone Lucky Ring - Lucky - What exactly it does, only Nocturnal can say.
+* Bone Ring of the Elm Rite - A personal effect worn as part of an ancient rite of Hircine.(Placing the ring on your finger, you are suddenly gripped by a vision)
+* Bone Ring of the Oak Rite - A personal effect worn as part of an ancient rite of Hircine.(Placing the ring on your finger, you are suddenly gripped by a vision)
+* Bone Ring of the Yew Rite - A personal effect worn as part of an ancient rite of Hircine.(Placing the ring on your finger, you are suddenly gripped by a vision)
+* Bone Silvered Ring - A minor boon against the forces of the undead.
+* Bone Smooth Ring - Muffle - ,Wearer is muffled and moves silently.
+* Bone Thorned Ring - Fortify Archery - Bows do 8% more damage.
+* Defective Amulet - Defective Enchantment - Increases your health by 15 points. Restoration spells cost 15% less to cast. Increases your stamina by 25 points. Carrying capacity increased by 15 points. Increases your Magicka by 25 points. Destruction spells cost 15% less to cast. 
+
 
 
 
