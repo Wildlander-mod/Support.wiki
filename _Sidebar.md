@@ -107,6 +107,7 @@
 * Follower Live Package
 * Iequip
 * [Spell Research](https://github.com/Wildlander-mod/Support/wiki/Spell-Research)
+* [Hunterborn](https://github.com/Wildlander-mod/Support/wiki/H-U-N-T-E-R-B-O-R-N---Deep-Dive)
 
 ## Cheat Sheets
 * [Alchemy Recipes (cheat sheet)](https://github.com/Wildlander-mod/Support/wiki/Alchemy-Recipes)
