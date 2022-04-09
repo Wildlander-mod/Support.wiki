@@ -5,7 +5,7 @@ You should not be starting skyrim from steam, you should not be running SKSE, yo
 ![image](https://user-images.githubusercontent.com/26418143/156929221-ffad3b5a-3ff2-4ce8-ab34-051760b33e50.png)
 
 
-## Quality Drop down
+## Graphics Drop down
 
 These are your standard Skyrim parameters. The Graphics dropdown determines the quality of basic graphical elements, such as the draw distance of grass and shadows, the number of effects visible at once, and the quality of distant objects. These elements use a mix of CPU and GPU.
 
