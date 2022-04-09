@@ -130,7 +130,7 @@ Once you have cleared whiterun area, get in the wagon and drive to Markarth.
   If facing the entrace to the temple of dibella, Access is behind 2 stone chairs, and the on of the corridor to your right.
 </details>
 
-Once in Markarth grab the meat from the Dog handler at Markarth stables to deliver inside (spiced beef to Voada). Visit the Hag's cure to collect a potion to deliver to Markarth's Steward.
+Once in Markarth grab the meat from the Dog handler at Markarth stables to deliver inside (spiced beef to Voada). Vist Kayla and pick up a ring to deliver to Calcelmo. Visit the Hag's cure to collect a potion to deliver to Markarth's Steward. 
 
 Read all the skill books in Markarth: 
 
@@ -160,19 +160,28 @@ Use the wagon to Solitude
 
 # Solitude
 
-In Solitude watch the execution scene and then begin reading books: 
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  In betweeen Winking skeever and Angelina's armoatics - next to some mead kegs.
+</details>
 
-> * Archery book on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
-> * Light Armor book on a table in the soldier's quarters of Castle Dour
-> * Light Armor book in the top floor bedroom of the smithy; Speech book on the top floor of the Bard's College in Solitude.
+In Solitude watch the execution scene and the talk to Angelina in Angelina's aromatics and get the quest to find out what heppened to her Daughter. Pick up quest from Taarie in radiant raiment to wear a dress for Elsief.
 
-If you're brave (enemies unlikely) you can hike over the Solitude Lighthouse and grab an Alteration book on a table in the far side of the room (may require lockpicking).
+You can make a delivery from Sorex Vinius - He will either be in the winking skeever or walking around town. Talk to Octieve San, then convince Irnskar Ironhand to forgive Octieve San's gambling debts.
+Speak to Evette San in the market, then Retrieve spices from Vittoria.
 
-There's also a smithing book in the East Empire Company Warehouse in Solitude. Up a ramp to a shelf with a pile of iron ingots on it (lockpicking).
+Skiil Books: 
+> * Archery book(The Gold Ribbon of Merit) on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
+> * Archery book(the Imperial Crossbow Manual) on the table by Legate Rikke & General Tuallis in Castle dour.
+> * Light Armor book (The Rear Guard) on a table in the soldier's quarters of Castle Dour
+> * Light Armor book (The Refugees), in the upstairs bedroom on a wall shelf above some candles in the Blacksmith's house
+> * Speech book(the Buying game) on the top floor of the Bard's College in Solitude, right hand classroom on the top shelf of the bookcase.
 
-Lots of great speech checks here: Get the key to the Pelagius wing from Erdi; convince Irnskar Ironhand to forgive Octieve San's gambling debt; Retrieve spices from Vittoria.
+If you're brave (enemies unlikely), you can talk to Jaree-Ra and pick up the quest to wreck the icerunner, you can hike over the Solitude Lighthouse and grab an Alteration book(The Lunar Lorkhan) on a table in the far side of the room (may require lockpicking) while putting out the lighthouse fire.
 
-You can make a delivery from Sorex to Falk Firebeard for some money. You'll also get a chance to wear clothing from radiant raiment in front of Jarl Elisef. For your reward you can sell the garment.
+Once at Blue palace, deliver the to Falk Firebeard for some money. Wear clothing from radiant raiment in front of Jarl Elisef and ask her opinion. For your reward you can sell the garment.  Get the key to the Pelagius wing from Erdi.
+
+Head down to the docks and loot all the clams/fish/ barrels in the area.
 
 Use the wagon to Riften
 
@@ -180,14 +189,20 @@ Use the wagon to Riften
 
 Lots more skill books here:
 
-> * Lockpicking book in Mistveil Keep on the end table of the Jarl's bed chambers
-> * Pickpocket book on a dresser on the second floor of Haelga's bunkhouse
-> * Pickpocket book on the floor between the end table and the bed in the Honorhall Orphanage
-> * Two-handed book on a dresser in front of a bed in the Mistveil Keep Barracks.
+> * Lockpicking book(Surfeit of Thieves) in Mistveil Keep on the end table of the Jarl's bed chambers
+> * Pickpocket book(Life of Eslaf Erol, The Beggar part I) on a dresser on the second floor of Haelga's bunkhouse
+> * Pickpocket book(Purloined Shadows) door opposite the entrace on the floor between the end table and the bed in the Honorhall Orphanage. 
+> * Two-handed book(Words and Philosophy) on a dresser in the SW corner of the second floor in front of a bed in the Mistveil Keep Barracks (can sometimes fall into the bucket next to the dresser).
 
 With very little danger (maybe random wolves or spiders) you can grab the Alteration book in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required). You can also hike it to Largashbur, southwest of Riften, for a Blocking book in the basement. But you run the risk of enemies in the woods and a giant at the scene.
 
-There are lots of nice quests and speech checks here. Help Wujeeta cure her Skooma addiction and then turn around and grab free speech experience to ask where she gets her skooma; Help Shadr clear his debt (requires high speech check on Sapphire); get info from Ungrien on the meadery. You'll get a speech check trying to get into the jail and also on getting Sibbi Black Briar's key; a speech check on the forcegreet from Maul; And of course the shakedown speech check at the main gate. Don't forget to grab speech experience from Dirge about his name if you head to the Ragged Flagon (requires combat).
+There are lots of nice quests and speech checks here. 
+* Help Wujeeta cure her Skooma addiction and then turn around and grab free speech experience to ask where she gets her skooma
+* Help Shadr clear his debt (requires high speech check on Sapphire)
+* Get info from Ungrien on the meadery. You'll get a speech check trying to get into the jail and also on getting Sibbi Black Briar's key;
+* A speech check on the forcegreet from Maul
+* And of course the shakedown speech check at the main gate. 
+* Don't forget to grab speech experience from Dirge about his name if you head to the Ragged Flagon (requires combat).
 
 Be sure and do the Marks of Dibella quest but be prepared to fail speech checks unless you've been working speechcraft hard.
 
