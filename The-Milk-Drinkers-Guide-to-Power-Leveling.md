@@ -140,7 +140,7 @@ Read all the skill books in Markarth:
 > * Illusion book(2920, Sun's Dawn, v2) in the inner sanctum of the Temple of Dibella (lockpicking required and the quest from the drunk to steal the statue)
 > * Light Armor(Ice and Chitin) book on a table in the guard tower next to the mead keg, along with a One-handed book(The Importance of Where) on a table nearby.
 > * Restoration book(2920, Rain's Hand, v4) on a shelf next the priest's bed in the Hall of the Dead
-> * Speech book on a crate behind the counter at Arnleif and Sons Trading Company.
+> * Speech book(A dance in fire) on a crate behind the counter at Arnleif and Sons Trading Company.
 
 For smiths, this is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. Buy Orcish book from Ghorza (Markarth Blacksmith near Cindna Mine)
 
