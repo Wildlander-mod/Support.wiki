@@ -4,13 +4,22 @@ This guide is designed to get you levels quickly, with very minimal in the way o
 
 Character created must have Lockpicking and Smithing perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft, then Alchemy.
 
+At All points in the guide players should
+1) Loot every herb you come accross
+2) Kill and loot every bunny, fox and deer you can catch.
+3) Lockpick any locked doors / display chests 
+4) Sell any items 1 at a time - this levels speechcraft quicker than selling in bulk.
+5) Collect any vegatables which arent marked steal, Loot all chicken/bird nests(which arent marked steal) and activate the cows for milk.
+6) Loot every chest/barrel/crate not marked steal
+
+
 Should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving, set up you weapon favorites. Also make sure to forage whenever near wooden stumps / Fallen trees with Mushrooms.
 
 If starting at Falkreath Border - then make your way to Helgan, avoid fighting the bandits as they generally have bows.
 
 if starting at Helgen Border - do not enter the abandoned outpost, at the bottom of the first hill where the path veers off the the left, there is a chest to your right near the edge of the mountain. Next to the chest is a skeleton which a iron war-axe to loot (useful for chopping trees). The chest normally contains some expensive goodies. If you exposure meter gets too high - use the axe on trees to build a campfire.
 
-Carefully make your way to Helgan killing deer, bunnies and foxes on the way and looting. Collect all Herbs.
+Carefully make your way to Helgan.
 
 # Helgen
 
@@ -150,11 +159,11 @@ You can get a speech check from Garvey to get Weylin's key and another one to ge
 
 In the Understone Keep you can pass an easy speech check to get into the Hall of the Dead where you'll speak to Eola about pursuing the Namira's Ring quest. After the conversation is over you'll get a free Amulet of Arkay.
 
-If you're crazy you can try running it to Burguk's Longhouse in Dishnikh Yal, located southeast of Markarth where there's a Heavy Armor book in the cellar.
-
 Be sure and loot local ingredients for alchemy like Juniper and Hanging Moss.
 
 If you want, you can grab the easiest to acquire follower in Requiem. Cosnach will follow you if you feed him 1 mead.
+
+If you're crazy you can try running it to Burguk's Longhouse in Dishnikh Yal, located southeast of Markarth where there's a Heavy Armor book in the cellar.
 
 Use the wagon to Solitude
 
@@ -197,18 +206,18 @@ Lots more skill books here:
 With very little danger (maybe random wolves or spiders) you can grab the Alteration book in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required). You can also hike it to Largashbur, southwest of Riften, for a Blocking book in the basement. But you run the risk of enemies in the woods and a giant at the scene.
 
 There are lots of nice quests and speech checks here. 
-* Help Wujeeta cure her Skooma addiction and then turn around and grab free speech experience to ask where she gets her skooma
-* Help Shadr clear his debt (requires high speech check on Sapphire)
-* Get info from Ungrien on the meadery. You'll get a speech check trying to get into the jail and also on getting Sibbi Black Briar's key;
+* The shakedown speech check at the main gate. 
 * A speech check on the forcegreet from Maul
-* And of course the shakedown speech check at the main gate. 
-* Don't forget to grab speech experience from Dirge about his name if you head to the Ragged Flagon (requires combat).
+* Help Shadr clear his debt - grab him on the bridge after speaking to Maul (requires high speech check on Sapphire) 
+* Get info on Maven from Ungrien on the meadery. 
+* Speak to Louis Letrush to get his quest and You'll get a speech check trying to get into the jail and also on getting Sibbi Black Briar's key;
+* Don't forget to grab speech experience from Dirge about his name if you head to the Ragged Flagon (requires combat too access via the Ratway).
+* Speak to Svana Far-Shield and accept the Marks of Dibella quest but be prepared to fail speech checks unless you've been working speechcraft hard.
+* Help Wujeeta cure her Skooma addiction and then turn around and grab free speech experience to ask where she gets her skooma. ( who can be found walking around the Riften docks or inside the Riften Fishery during the day. In the evenings, she will be at Haelga's Bunkhouse, while occasionally she can be seen standing on the porch of Honeyside).
 
-Be sure and do the Marks of Dibella quest but be prepared to fail speech checks unless you've been working speechcraft hard.
+Once you help Wujeeta dont forget to loot the entire Riften docks.
 
-Don't forget to do Alessandra's quest for a free healing spell (Requires going to Whiterun and back).
-
-Once you help Wujeeta you can loot the entire Riften docks and the fishery
+Don't forget to do Priestess Alessandra's quest for a free healing spell (Requires going to Whiterun and back) - She's normally in riften's Hall of the dead.
 
 Use the wagon to Windhelm
 
