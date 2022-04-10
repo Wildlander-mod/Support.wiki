@@ -246,11 +246,11 @@ PRESS F11 IN GAME
    </td>
   </tr>
   <tr>
-   <td>Instincts
+   <td>Survival Vision
    </td>
    <td>Middle Mouse
    </td>
-   <td>Campfire
+   <td>Instincts - Campfire
    </td>
   </tr>
 </table>
