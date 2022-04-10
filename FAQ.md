@@ -26,18 +26,19 @@
   * [Can I just download the graphics only?](#can-i-just-download-the-graphics-only)
   * [Wabbajack fails to download mods or hangs for a long time.](#wabbajack-fails-to-download-mods-or-hangs-for-a-long-time)
   * [Getting a download failed on original Skyrim files](#getting-a-download-failed-on-original-skyrim-files)
-- [**Launcher Issues**](#--launcher-issues--)
+- [**Launcher Issues**](##launcher-issues)
   * [What do the dropdowns mean?](#what-do-the-dropdowns-mean)
+  * [get-cimInstance Error on launch of game](#get-cimInstance-Error-on-launch-of-game)
   * [Game doesn't boot when launching SKSE / Cannot Start SKSE_Loader Error](#game-doesn-t-boot-when-launching-skse---cannot-start-skse-loader-error)
   * [Launcher locks for Skyrimse.exe and immediately unlocks (game doesn't start)](#launcher-locks-for-skyrimseexe-and-immediately-unlocks--game-doesn-t-start-)
   * [Update/Install of launcher is hanging](#update-install-of-launcher-is-hanging)
-- [**Customization Questions**](#--customization-questions--)
+- [**Customization Questions**](#customization-questions)
   * [I'm nosey, There are Errors in mod organizer, why is this stuff disabled](#i-m-nosey--there-are-errors-in-mod-organizer--why-is-this-stuff-disabled)
   * [Mod X has been updated, can I install that](#mod-x-has-been-updated--can-i-install-that)
   * [Can I remove/disable mod X?](#can-i-remove-disable-mod-x)
   * [Can I add additional mods?](#can-i-add-additional-mods)
   * [But I want CBBE/UNP nudes](#but-i-want-cbbe-unp-nudes)
-- [**Gameplay Questions**](#--gameplay-questions--)
+- [**Gameplay Questions**](#gameplay-questions)
   * [Can I see a list of Known issues](#can-i-see-a-list-of-known-issues)
   * [How can I see the keybindings](#how-can-i-see-the-keybindings)
   * [My keybindings don't work](#my-keybindings-don-t-work)
@@ -54,13 +55,13 @@
   * [I contracted Sanguinare Vampiris and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-can-t-sleep-)
   * [Can I remove Quick restore from control](#can-i-remove-quick-restore-from-control)
   * [How Do I Enable Permadeath](#how-do-i-enable-permadeath)
-- [**Questing Questions**](#--questing-questions--)
+- [**Questing Questions**](#questing-questions)
   * [How do I start the main quest](#how-do-i-start-the-main-quest)
   * [Why can't I obtain the Dragonstone](#why-can-t-i-obtain-the-dragonstone)
   * [How do I Become Thane of Whiterun](#how-do-i-become-thane-of-whiterun)
   * [I can't start the Thieves Guild through Brynjolf](#i-can-t-start-the-thieves-guild-through-brynjolf)
   * [How do I start the Dragonborn questline](#how-do-i-start-the-dragonborn-questline)
-- [**Crafting Questions**](#--crafting-questions--)
+- [**Crafting Questions**](#crafting-questions)
   * [How do I craft Snowberry Extract](#how-do-i-craft-snowberry-extract)
   * [How do I craft Healing Poultice](#how-do-i-craft-healing-poultice)
 
@@ -359,7 +360,20 @@ These control the level of ENB Shaders being applied. The Shaders dropdown deter
 - No ENB - Run without shaders at all
 
 ----------
+# Get-cimInstance Error on launch of game
+![image](https://user-images.githubusercontent.com/26418143/162614762-bc1ea263-2e61-4e68-9669-c580f157dac8.png)
 
+This error occurs when the winmgmt service is corrupt or crashed. it can be simply repaired by
+
+Open Command prompt and typing the following 3 commands
+
+```
+net stop winmgmt (and y if prompted)
+Winmgmt /resetrepository 
+Winmgmt /verifyrepository should say it's consistent.
+```
+
+----------
 ## Game doesn't boot when launching SKSE / Cannot Start SKSE_Loader Error
 
 [![image of SKSE Error](https://camo.githubusercontent.com/d1e2036affcaac1d9ca807db293176917ba048b5d0a53ad07c718ddef81618ad/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3334383537393439353533373830333237342f3738343630333430313939353638313739342f436170747572652e504e47)](https://camo.githubusercontent.com/d1e2036affcaac1d9ca807db293176917ba048b5d0a53ad07c718ddef81618ad/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3334383537393439353533373830333237342f3738343630333430313939353638313739342f436170747572652e504e47)
