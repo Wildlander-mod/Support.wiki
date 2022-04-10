@@ -98,6 +98,8 @@ Pick all locked doors while in sneak mode. Even if you're not a thief, you'll ge
 Shopping list before leaving whiterun:- Backpack, Iron lantern, Tent and a set of harvesting knifes (orcish/elven) for skinning / harvesting dead animals - the harvesting knives should be purchased if the general store or blacksmith has stock - if not ask the blacksmith to craft them for you, the rest you can craft yourself.
 
 If you're feeling brave, head north from Whiterun and collect three treasure chests; 
+<details>
+  <summary>Spoiler warning: chest locations </summary>
 
 One to the east by the river with mudcrabs (watch for wolves and bears and sabre cats) 
 |Map|chest|
@@ -116,6 +118,7 @@ Then proceed up the hill to the west to find the 3rd and final chest.
 |Map|chest|
 |--|--|
 |![image](https://user-images.githubusercontent.com/26418143/162266891-6a223106-29eb-45c9-aac3-a60cead58813.png)| ![image](https://user-images.githubusercontent.com/26418143/162266816-e66c5209-0c4d-4ef5-aa87-937045dd2737.png)
+</details>
 
 Continue to Lorius' farm and convince him to help Cicero for free speech experience.
 
@@ -164,6 +167,8 @@ Be sure and loot local ingredients for alchemy like Juniper and Hanging Moss.
 If you want, you can grab the easiest to acquire follower in Requiem. Cosnach will follow you if you feed him 1 mead.
 
 If you're crazy you can try running it to Burguk's Longhouse in Dishnikh Yal, located southeast of Markarth where there's a Heavy Armor book in the cellar.
+![image](https://user-images.githubusercontent.com/26418143/162630557-b247167f-76d0-4eff-81a4-a789d124ee12.png)
+
 
 Use the wagon to Solitude
 
@@ -190,7 +195,7 @@ If you're brave (enemies unlikely), you can talk to Jaree-Ra and pick up the que
 
 Once at Blue palace, deliver the to Falk Firebeard for some money. Wear clothing from radiant raiment in front of Jarl Elisef and ask her opinion. For your reward you can sell the garment.  Get the key to the Pelagius wing from Erdi.
 
-Head down to the docks and loot all the clams/fish/ barrels in the area.
+Head down to the docks and loot all the clams/fish/barrels in the area.
 
 Use the wagon to Riften
 
@@ -203,14 +208,15 @@ Lots more skill books here:
 > * Pickpocket book(Purloined Shadows) door opposite the entrace on the floor between the end table and the bed in the Honorhall Orphanage. 
 > * Two-handed book(Words and Philosophy) on a dresser in the SW corner of the second floor in front of a bed in the Mistveil Keep Barracks (can sometimes fall into the bucket next to the dresser).
 
-With very little danger (maybe random wolves or spiders) you can grab the Alteration book in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required). You can also hike it to Largashbur, southwest of Riften, for a Blocking book in the basement. But you run the risk of enemies in the woods and a giant at the scene.
+With very little danger (maybe random wolves or spiders) you can grab the Alteration book in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required). You can also hike it to Largashbur(red circle), southwest of Riften, for a Blocking book in the basement. But you run the risk of enemies in the woods and a giant at the scene.
+![image](https://user-images.githubusercontent.com/26418143/162630632-a21caf6c-894f-49dd-833e-df31b096c3bd.png)
 
 There are lots of nice quests and speech checks here. 
 * The shakedown speech check at the main gate. 
 * A speech check on the forcegreet from Maul
 * Help Shadr clear his debt - grab him on the bridge after speaking to Maul (requires high speech check on Sapphire) 
 * Get info on Maven from Ungrien on the meadery. 
-* Speak to Louis Letrush to get his quest and You'll get a speech check trying to get into the jail and also on getting Sibbi Black Briar's key;
+* Speak to Louis Letrush to get his quest and You'll get a speech check trying to get into the jail and also on getting Sibbi Black Briar's key.
 * Don't forget to grab speech experience from Dirge about his name if you head to the Ragged Flagon (requires combat too access via the Ratway).
 * Speak to Svana Far-Shield and accept the Marks of Dibella quest but be prepared to fail speech checks unless you've been working speechcraft hard.
 * Help Wujeeta cure her Skooma addiction and then turn around and grab free speech experience to ask where she gets her skooma. ( who can be found walking around the Riften docks or inside the Riften Fishery during the day. In the evenings, she will be at Haelga's Bunkhouse, while occasionally she can be seen standing on the porch of Honeyside).
