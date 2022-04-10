@@ -250,7 +250,7 @@ PRESS F11 IN GAME
    </td>
    <td>Middle Mouse
    </td>
-   <td>Instincts - Campfire
+   <td> Campfire (Instincts )
    </td>
   </tr>
 </table>
