@@ -7,13 +7,13 @@ Character created must have Lockpicking and Smithing perks to make best use of t
 At All points in the guide players should
 1) Loot every herb you come accross
 2) Kill and loot every bunny, fox and deer you can catch.
-3) Lockpick any locked doors / display chests 
+3) Lockpick any locked doors (if your a thief) / display chests (always). If you not a thief you can knock on the door and ask to be let in for speechcraft XP.
 4) Sell any items 1 at a time - this levels speechcraft quicker than selling in bulk.
 5) Collect any vegatables which arent marked steal, Loot all chicken/bird nests(which arent marked steal) and activate the cows for milk.
 6) Loot every chest/barrel/crate not marked steal
+7) Forage whenever near wooden stumps / Fallen trees with Mushrooms
 
-
-Should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving, set up you weapon favorites. Also make sure to forage whenever near wooden stumps / Fallen trees with Mushrooms.
+You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving and set up you weapon favorites.
 
 If starting at Falkreath Border - then make your way to Helgan, avoid fighting the bandits as they generally have bows.
 
