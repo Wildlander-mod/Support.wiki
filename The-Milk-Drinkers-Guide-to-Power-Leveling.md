@@ -167,6 +167,7 @@ Be sure and loot local ingredients for alchemy like Juniper and Hanging Moss.
 If you want, you can grab the easiest to acquire follower in Requiem. Cosnach will follow you if you feed him 1 mead.
 
 If you're crazy you can try running it to Burguk's Longhouse in Dishnikh Yal, located southeast of Markarth where there's a Heavy Armor book in the cellar.
+
 ![image](https://user-images.githubusercontent.com/26418143/162630557-b247167f-76d0-4eff-81a4-a789d124ee12.png)
 
 
@@ -209,6 +210,7 @@ Lots more skill books here:
 > * Two-handed book(Words and Philosophy) on a dresser in the SW corner of the second floor in front of a bed in the Mistveil Keep Barracks (can sometimes fall into the bucket next to the dresser).
 
 With very little danger (maybe random wolves or spiders) you can grab the Alteration book in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required). You can also hike it to Largashbur(red circle), southwest of Riften, for a Blocking book in the basement. But you run the risk of enemies in the woods and a giant at the scene.
+
 ![image](https://user-images.githubusercontent.com/26418143/162630632-a21caf6c-894f-49dd-833e-df31b096c3bd.png)
 
 There are lots of nice quests and speech checks here. 
