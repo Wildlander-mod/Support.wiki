@@ -209,7 +209,7 @@ Lots more skill books here:
 > * Pickpocket book(Purloined Shadows) door opposite the entrace on the floor between the end table and the bed in the Honorhall Orphanage. 
 > * Two-handed book(Words and Philosophy) on a dresser in the SW corner of the second floor in front of a bed in the Mistveil Keep Barracks (can sometimes fall into the bucket next to the dresser).
 
-With very little danger (maybe random wolves or spiders) you can grab the Alteration book in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required). You can also hike it to Largashbur(red circle), southwest of Riften, for a Blocking book in the basement. But you run the risk of enemies in the woods and a giant at the scene.
+With very little danger (maybe random wolves or spiders) you can grab the Alteration book(Reality & Other Falsehoods) in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required and will give you a bounty if sucessful). You can also hike it to Largashbur(red circle), southwest of Riften, for a Blocking book(Battle of Red Mountain) in the basement. But you run the risk of enemies in the woods and a giant at the scene. You may require some creative cliff climbing to gain access.
 
 ![image](https://user-images.githubusercontent.com/26418143/162630632-a21caf6c-894f-49dd-833e-df31b096c3bd.png)
 
