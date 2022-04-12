@@ -160,7 +160,7 @@ You can talk to Mulush gro-Shugurz for Omluag for free speech experience. While 
 
 You can get a speech check from Garvey to get Weylin's key and another one to get the key to Margaret's room. You will likely fail the one at the Treasury House. Do not go to Nepos.
 
-In the Understone Keep you can pass an easy speech check to get into the Hall of the Dead where you'll speak to Eola about pursuing the Namira's Ring quest. After the conversation is over you'll get a free Amulet of Arkay.
+In the Understone Keep you can pass an easy speech check to get into the Hall of the Dead where you'll speak to Eola about pursuing the Namira's Ring quest. After the conversation is over you'll get a free Amulet of Arkay - Hold onto this, its a quest objective in Windhelm.
 
 Be sure and loot local ingredients for alchemy like Juniper and Hanging Moss.
 
@@ -231,20 +231,34 @@ Use the wagon to Windhelm
 
 # Windhelm
 
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  Dark Elf Quarer, near the well there is a staircase with a bristleback at the top. Behind the Bristleback are some hay bales. The entrance is behind these.
+</details>
+
 Read the books: 
 
-> * Alchemy book on a table on the second floor of the New Gnisis Cornerclub
+> * Alchemy book(A Game at Dinner) on a table on the second floor of the New Gnisis Cornerclub
 > * Blocking book in Jarl Ulfric's bedroom in the Palace of the Kings in Windhelm (Requires the quest from Captain Aldis in Solitude)
-> * Conjuration book behind a dresser upstairs in Belyn Hlaalu's house; Destruction book in the Aretino house
-> * Heavy Armor book in the dining area of the Palace of the Kings; Illusion book behind the counter in the White Phial store
-> * Pickpocket book atop a dresser in the Argonian Assemblage (may require you to help the Argonians first); Sneaking book propped between a barrel and the stairwell on the first floor of the New Gnissis Cornerclub; 
-> * Speech book on a shelf behind the counter of Sadr's Used Wares.
+> * Conjuration book(2920, Frostfall, v10) behind a dresser upstairs in Belyn Hlaalu's house; 
+> * Destruction book(A Hypothetical Treachery) in the Aretino house
+> * Heavy Armor book(The Knights of the Nine), Palace of the Kings Upstairs (Windhelm), first room on the left upstairs, top shelf of cupboard
+> * Illusion book(The Black Arts On Trial) behind the counter in the White Phial store
+> * Pickpocket book atop a dresser in the Argonian Assemblage (may require you to help the Argonians first)
+> * Sneaking book(The Red Kitchen Reader) propped between a barrel and the stairwell on the first floor of the New Gnissis Cornerclub 
+> * Speech book(2920, Second Seed, v5) on a shelf behind the counter of Sadr's Used Wares.
 
 There's also an Archery book on a table at Mixwater Mill, southwest of Windhelm, in Gilfre's house, which you can get with minimal risk. Alternately, one is inside an expert locked display case in Aela's room in Jorrvaskr's private quarters in Whiterun.
 
 Be sure and speak to Torbjorn Shatter-Shield for Scouts-Many-Marshes.
 
 Do the necromancer amulet quest if you're a magic user. It's extremely easy and provides an overpowered item. Quickest way to safely trigger is to run between windhelm stables and the farm a bit further down the road and back 3 times, then wait until after 7pm before entering the city - Susanna's body should be in the graveyard to start the quest.
+
+Other easy quests
+
+* Stands-In-Shallows 	- Windhelp docks - Some Light Theft Steal Skooma from the cornerclub - rewards sneak skill.
+* Revyn Sadri 	        - Sadri's Used Wares -	That Was Always There break into a house and plant a ring.
+* Torbjorn Shatter-Shield  - House of Clan Shatter-Shield - Rare Gifts: give him the amulet of Arkay you got from Markarth.
 
 Use the wagon to Dawnstar.
 
