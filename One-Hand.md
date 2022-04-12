@@ -49,7 +49,8 @@ Damage Types implemented by Requiem. Weapons are assigned one damage type, and C
 
 # --Perk Analysis--
 ![image](https://user-images.githubusercontent.com/26418143/157974906-3927905b-d6d6-4615-9f1a-1d76cfce46b6.png)
-** Weapon Mastery **
+
+**Weapon Mastery**
 
 Rank 1 Diligent practice bolsters the damage and ease of your one-handed and unarmed attacks.
 
