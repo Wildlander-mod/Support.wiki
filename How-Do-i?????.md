@@ -12,7 +12,9 @@ You can edit the various Settings inside of the Shift+Enter menu in game
 
 ## How Do I Add Mods?
 
-At present This is unsuported and unrecommended. 
+At present this is unsupported and unrecommended. 
+
+This is primarily because this is the first release of the list and until such time as the first bugfix build has been released and confirmed stable Custom modding will not be permitted to be discussed in any of the Wildlander Community. 
 
 ## is there any way to change the font in letters/journals/books?
 
