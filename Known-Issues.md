@@ -167,7 +167,10 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
    - If you navigate inside that zip to here Rudy ENB CW Zangdar's Edit\Rudy ENB CW Zangdar's Edit  + Reshade\ADDONS\Night Eye Fix\Predator Vision mod\enbseries\
    - Copy those two files into your game-files\stock game\enb series folder
    - Also copy into game-files\launcher\ENB Presets\Preset you are playing\Enbseries
-   
+
+Please note: Nighteye is only a 5% improvement to night vision (this will be improved with next patch)
+
+  
    Unfortunately I still don't have a fix for the No Shaders ENB option.
    
 ---
