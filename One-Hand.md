@@ -96,7 +96,8 @@ _Effect_ :
 
 ---
 
-Dagger Focus
+**Dagger Focus**
+
 Rank I - Your basic dagger skill increases sneak attack damage and expertise.
 
 Rank II - Your advanced dagger skill increases sneak attack damage and expertise.
@@ -109,17 +110,19 @@ Perk Required : Penetrating Strikes / Dagger Focus Rank 1 / Dagger Focus Rank 2
 
 _Effect_ :
 
-Rank I - Irresistable sneak attack damage x 1.25, +10 armor penetration
+Rank I - Irresistible sneak attack damage x 1.25, +10 armor penetration
 
-Rank II - Irresistable sneak attack damage x 1.55, +20 armor penetration
+Rank II - Irresistible sneak attack damage x 1.55, +20 armor penetration
 
-Rank III - Irresistable sneak attack damage x 2, +30 armor penetration
+Rank III - Irresistible sneak attack damage x 2, +30 armor penetration
 
 ---
 **War Axe Focus**
 
 Rank I - Your basic war axe skill increases damage and armor penetration with one-handed chopping weapons.
+
 Rank II - Your advanced war axe skill further increases damage and armor penetration with one-handed chopping weapons.
+
 Rank III - Your masterful skill with one-handed War Axes further enhances your attacks.
 
 Level Required : 25/50/75
