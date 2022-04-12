@@ -540,14 +540,14 @@ Base magnitude is the number shown when you hover over an enchantment without se
 <th rowspan="3" width="1">Absorb</th>
 <th width="1"><a href="http://en.uesp.net/wiki/Skyrim:Absorb_Health" title="Skyrim:Absorb Health">Health</a></th>
 <td width="1"><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
-<td width="1">8</td>
-<td width="1">31</td>
+<td width="1">10</td>
+<td width="1">40</td>
 </tr>
 <tr>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Absorb_Magicka" title="Skyrim:Absorb Magicka">Magicka</a><sup id="cite_ref-DuplicateEffect_6-0" class="reference"><a href="#cite_note-DuplicateEffect-6">[2]</a></sup></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
 <td>10</td>
-<td>40</td>
+<td>21</td>
 </tr>
 <tr>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Absorb_Stamina" title="Skyrim:Absorb Stamina">Stamina</a><sup id="cite_ref-DuplicateEffect_6-1" class="reference"><a href="#cite_note-DuplicateEffect-6">[2]</a></sup></th>
@@ -559,36 +559,36 @@ Base magnitude is the number shown when you hover over an enchantment without se
 <th rowspan="6">Damage</th>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Chaos_Damage" title="Skyrim:Chaos Damage">Chaos</a><sup style="line-height:1.0"><a href="http://en.uesp.net/wiki/Skyrim:Dragonborn" title="Skyrim:Dragonborn">DB</a></sup></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
-<td>10</td>
+<td>12</td>
 <td>19</td>
 </tr>
 <tr>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Fire_Damage" title="Skyrim:Fire Damage">Fire</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
-<td>10</td>
+<td>10 (plus 1/dps for 4 seconds)</td>
 <td>11</td>
 </tr>
 <tr>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Frost_Damage" title="Skyrim:Frost Damage">Frost</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
 <td>10<sup id="cite_ref-FrostMagnitude_7-0" class="reference"><a href="#cite_note-FrostMagnitude-7">[3]</a></sup><br>
-50%<sup id="cite_ref-FixedMagnitude_8-0" class="reference"><a href="#cite_note-FixedMagnitude-8">[4]</a></sup> slow for 2 seconds<sup id="cite_ref-FixedDuration_9-0" class="reference"><a href="#cite_note-FixedDuration-9">[5]</a></sup></td>
+25%<sup id="cite_ref-FixedMagnitude_8-0" class="reference"><a href="#cite_note-FixedMagnitude-8">[4]</a></sup> slow for 2 seconds<sup id="cite_ref-FixedDuration_9-0" class="reference"><a href="#cite_note-FixedDuration-9">[5]</a></sup></td>
 <td>13</td>
 </tr>
 <tr>
-<th><a href="http://en.uesp.net/wiki/Skyrim:Damage_Magicka" title="Skyrim:Damage_Magicka">Magicka</a></th>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Damage_Magicka" title="Skyrim:Damage_Magicka">Spellbane</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
 <td>15</td>
 <td>15</td>
 </tr>
 <tr>
-<th><a href="http://en.uesp.net/wiki/Skyrim:Shock_Damage" title="Skyrim:Shock Damage">Shock</a></th>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Shock_Damage" title="Skyrim:Shock Damage">Lightning (Rank I)</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
 <td>10<sup id="cite_ref-ShockMagnitude_10-0" class="reference"><a href="#cite_note-ShockMagnitude-10">[6]</a></sup></td>
 <td>14</td>
 </tr>
 <tr>
-<th><a href="http://en.uesp.net/wiki/Skyrim:Damage_Stamina" title="Skyrim:Damage Stamina">Stamina</a></th>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Damage_Stamina" title="Skyrim:Damage Stamina">Effeteness</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
 <td>15</td>
 <td>29</td>
@@ -597,30 +597,30 @@ Base magnitude is the number shown when you hover over an enchantment without se
 <th rowspan="3">Repel</th>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Banish" title="Skyrim:Banish">Banish</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Conjuration" title="Skyrim:Conjuration">Conjuration</a></td>
-<td data-sort-value="10">Level 10</td>
-<td>113</td>
+<td data-sort-value="10">Level 10 Plus deals 20 damage to target</td>
+<td>35</td>
 </tr>
 <tr>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Fear_(effect)" title="Skyrim:Fear (effect)">Fear</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Illusion" title="Skyrim:Illusion">Illusion</a></td>
-<td data-sort-value="10">Level 10, for 30 seconds</td>
-<td>16</td>
+<td data-sort-value="10">Level 10, for 3 seconds</td>
+<td>10</td>
 </tr>
 <tr>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Turn_Undead_(effect)" title="Skyrim:Turn Undead (effect)">Turn Undead</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Restoration" title="Skyrim:Restoration">Restoration</a></td>
-<td data-sort-value="10">Level 10, for 30 seconds</td>
-<td>29</td>
+<td data-sort-value="10">Level 10, for 5 seconds, plus 10 damage to target</td>
+<td>20</td>
 </tr>
 <tr>
 <th rowspan="2"><span style="white-space:nowrap">Apply Effect</span></th>
 <th><a href="http://en.uesp.net/wiki/Skyrim:Paralyze_(effect)" title="Skyrim:Paralyze (effect)">Paralyze</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Alteration" title="Skyrim:Alteration">Alteration</a></td>
-<td data-sort-value="2">26%<sup id="cite_ref-FixedMagnitude_8-1" class="reference"><a href="#cite_note-FixedMagnitude-8">[4]</a></sup> chance for 2 seconds<sup id="cite_ref-VariableDuration_11-0" class="reference"><a href="#cite_note-VariableDuration-11">[7]</a></sup></td>
-<td>34</td>
+<td data-sort-value="2">26%<sup id="cite_ref-FixedMagnitude_8-1" class="reference"><a href="#cite_note-FixedMagnitude-8">[4]</a></sup> chance for 1 seconds<sup id="cite_ref-VariableDuration_11-0" class="reference"><a href="#cite_note-VariableDuration-11">[7]</a></sup></td>
+<td>100</td>
 </tr>
 <tr>
-<th><a href="http://en.uesp.net/wiki/Skyrim:Soul_Trap_(effect)" title="Skyrim:Soul Trap (effect)">Soul Trap</a></th>
+<th><a href="http://en.uesp.net/wiki/Skyrim:Soul_Trap_(effect)" title="Skyrim:Soul Trap (effect)">Soulreaping</a></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Conjuration" title="Skyrim:Conjuration">Conjuration</a></td>
 <td data-sort-value="4">4 seconds<sup id="cite_ref-VariableDuration_11-1" class="reference"><a href="#cite_note-VariableDuration-11">[7]</a></sup></td>
 <td>9</td>
