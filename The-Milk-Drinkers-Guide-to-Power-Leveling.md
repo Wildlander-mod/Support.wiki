@@ -256,9 +256,9 @@ Do the necromancer amulet quest if you're a magic user. It's extremely easy and 
 
 Other easy quests
 
-* Stands-In-Shallows 	- Windhelp docks - Some Light Theft Steal Skooma from the cornerclub - rewards sneak skill.
-* Revyn Sadri 	        - Sadri's Used Wares -	That Was Always There break into a house and plant a ring.
-* Torbjorn Shatter-Shield  - House of Clan Shatter-Shield - Rare Gifts: give him the amulet of Arkay you got from Markarth.
+* Stands-In-Shallows 	- Windhelp docks - "Some Light Theft" Steal Skooma from the cornerclub - rewards sneak skill.
+* Revyn Sadri 	        - Sadri's Used Wares -	"That Was Always There" break into a house and plant a ring.
+* Torbjorn Shatter-Shield  - House of Clan Shatter-Shield - "Rare Gifts" give him the amulet of Arkay you got from Markarth.
 
 Use the wagon to Dawnstar.
 
