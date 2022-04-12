@@ -640,7 +640,7 @@ Base magnitude is the number shown when you hover over an enchantment without se
 <td>3</td>
 </tr>
 <tr>
-<th><span style="white-space:nowrap"><a href="http://en.uesp.net/wiki/Skyrim:Silent_Moons_Enchant" class="mw-redirect" title="Skyrim:Silent Moons Enchant">Silent Moons Enchant</a></span></th>
+<th><span style="white-space:nowrap"><a href="http://en.uesp.net/wiki/Skyrim:Silent_Moons_Enchant" class="mw-redirect" title="Skyrim:Silent Moons Enchant">Moonfire</a></span></th>
 <td><a href="http://en.uesp.net/wiki/Skyrim:Destruction" title="Skyrim:Destruction">Destruction</a></td>
 <td data-sort-value="10"><span style="white-space:nowrap">+10 damage between 9pm and 5am</span></td>
 <td>5</td>
