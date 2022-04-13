@@ -15,6 +15,7 @@ This document will contain all of the known gameplay related issues. It excludes
 - [Launcher issues](#launcher-issues)
 - [Character creation issues](#character-creation-issues)
 - [When I equip my Lantern/Backpack I get a pouch/book/holder/carpet appearing at my feet](#when-i-equip-my-lantern-backpack-i-get-a-pouch-book-holder-carpet-appearing-at-my-feet)
+- [Lighting issues](#Lighting-issues)
 - [All forms of nighteye do not work. With ENB, no changes are made, without ENB whole screen goes blue.](#all-forms-of-nighteye-do-not-work-with-enb--no-changes-are-made--without-enb-whole-screen-goes-blue)
 - [Gameplay Issues](#gameplay-issues)
 - [Horse Issues](#horse-issues)
@@ -156,6 +157,15 @@ Installing this mod https://www.nexusmods.com/skyrimspecialedition/mods/62413/ a
 # When I equip my Lantern/Backpack I get a pouch/book/holder/carpet appearing at my feet
 
 You can possibly solve it by either dropping and buying a new item OR by dropping your item and using console commands help "item" and Player.Additem <itemid> 1
+
+---
+# Lighting issues
+**Lights are flickering on and off**
+Most noticeable in Breezehome but can happen everywhere.
+
+This is caused by Skyrim's engine limitation of 4 light sources in a area. when you look in a area with more than 4 light sources they alternate/cycle and turn on and off. This includes your torches and/or lantern.
+
+There is nothing we can do to correct this, bug reports on this topic will be deleted.
 
 ---
 # All forms of nighteye do not work. With ENB, no changes are made, without ENB whole screen goes blue.
