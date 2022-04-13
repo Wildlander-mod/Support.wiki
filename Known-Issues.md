@@ -160,10 +160,12 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 
 ---
 # Lighting issues
-**Lights are flickering on and off**
-Most noticeable in Breezehome but can happen everywhere.
 
-This is caused by Skyrim's engine limitation of 4 light sources in a area. when you look in a area with more than 4 light sources they alternate/cycle and turn on and off. This includes your torches and/or lantern.
+**Lights are flickering on and off**
+
+Most noticeable in Breezehome's basement and entrance to riverwood but can happen everywhere.
+
+This is caused by Skyrim's engine limitation of 4 light sources in a 30ft radius of the player. When you move the cameria in a area with more than 4 light sources they alternate/cycle and turn on and off. This includes your torches and/or lantern.
 
 There is nothing we can do to correct this, bug reports on this topic will be deleted.
 
