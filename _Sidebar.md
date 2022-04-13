@@ -125,6 +125,7 @@
 * [Wildlander Change Log](https://github.com/Wildlander-mod/Support/wiki/Change-Log)
 * [Launcher Change log](https://github.com/Wildlander-mod/Launcher/blob/main/CHANGELOG.md)
 * [Useful Resources](https://github.com/Wildlander-mod/Support/wiki/Useful-Resources)
+* [UESP Interactive Skyrim Map](https://srmap.uesp.net/)
 
 ## Modlists
 * [V1.0.0](https://github.com/Wildlander-mod/Support/wiki/V1.0.0)
