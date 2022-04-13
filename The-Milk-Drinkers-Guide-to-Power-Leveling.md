@@ -78,8 +78,10 @@ You can read the skill books in the city. The books are located in the following
 > * A Two-Handed book (Battle of Sancre Tor) in the House of Clan Battleborn.
 > * A Heavy Armor book (Hallgerd's Tale) on an end table in the main hall in Jorrvaskr.
 > * A Two-handed book (Song of Hrormir) in Kodlak Whiteman's room in the Jorrvaskr Living Quarters.
+> * A Archery book(The Marksmanship Lesson) in a expert locked display cabinet in Aela's Quarters. This book is also available at Mixwater mill in Windhelm if you cannot pick the lock.
 > * A Smithing book (Armorer's Challenge, The) on the shelf next to the Skyforge .
 > * An Illusion book (Before the Ages of Man) sitting on a table in the Jarl's quarters of Dragonsreach.
+> * A Enchanting book(Enchanter's Primer) Carlotta Valentia's House, on the bedroom floor
 
 Deliver the sword to Proventus Avenicci. Once delivered, you can take everything not nailed down in Dragonsreach (Specifically the great porch and Jarl's quarters have the most free items). Breakdown all silver and iron and steel you find for easier carry. Lockpick locked chests and display cases. Doing this quest also gives you a free bed in Dragonsreach. You can take a mammoth tusk in the Jarl's quarters storage room and give it to Ysolda to get free speech experience. If you don't plan on joining the companions you can use the dummies at the great porch to train a few hours for safe experience.
 
@@ -183,7 +185,7 @@ Use the wagon to Solitude
 In Solitude watch the execution scene and the talk to Angelina in Angelina's aromatics and get the quest to find out what heppened to her Daughter. Pick up quest from Taarie in radiant raiment to wear a dress for Elsief.
 
 You can make a delivery from Sorex Vinius - He will either be in the winking skeever or walking around town. Talk to Octieve San, then convince Irnskar Ironhand to forgive Octieve San's gambling debts.
-Speak to Evette San in the market, then Retrieve spices from Vittoria.
+Speak to Evette San in the market, then Retrieve spices from Vittoria. Final;ly talk to Captain Aldis and accept rare gifts - you'll need this when you get to Windhelm. 
 
 Skiil Books: 
 > * Archery book(The Gold Ribbon of Merit) on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
@@ -197,6 +199,9 @@ If you're brave (enemies unlikely), you can talk to Jaree-Ra and pick up the que
 Once at Blue palace, deliver the to Falk Firebeard for some money. Wear clothing from radiant raiment in front of Jarl Elisef and ask her opinion. For your reward you can sell the garment.  Get the key to the Pelagius wing from Erdi.
 
 Head down to the docks and loot all the clams/fish/barrels in the area.
+
+If you're brave, There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge or on some skeletons near Winterhold, The Winterhold (same book) copy is more risky to obtain due to Ice bears, Trolls and wolves in the area, but closer to winterhold itself.
+![image](https://user-images.githubusercontent.com/26418143/163252569-161f67ce-745b-4b7c-a163-741a6a7121d6.png)
 
 Use the wagon to Riften
 
@@ -239,40 +244,94 @@ Use the wagon to Windhelm
 Read the books: 
 
 > * Alchemy book(A Game at Dinner) on a table on the second floor of the New Gnisis Cornerclub
-> * Blocking book in Jarl Ulfric's bedroom in the Palace of the Kings in Windhelm (Requires the quest from Captain Aldis in Solitude)
+> * Blocking book(The Mirror) in Jarl Ulfric's bedroom in the Palace of the Kings in Windhelm (Requires the quest from Captain Aldis in Solitude)
 > * Conjuration book(2920, Frostfall, v10) behind a dresser upstairs in Belyn Hlaalu's house; 
 > * Destruction book(A Hypothetical Treachery) in the Aretino house
 > * Heavy Armor book(The Knights of the Nine), Palace of the Kings Upstairs (Windhelm), first room on the left upstairs, top shelf of cupboard
 > * Illusion book(The Black Arts On Trial) behind the counter in the White Phial store
-> * Pickpocket book atop a dresser in the Argonian Assemblage (may require you to help the Argonians first)
+> * Pickpocket book atop a dresser in the Argonian Assemblage - requires you to help the Argonians first.
 > * Sneaking book(The Red Kitchen Reader) propped between a barrel and the stairwell on the first floor of the New Gnissis Cornerclub 
 > * Speech book(2920, Second Seed, v5) on a shelf behind the counter of Sadr's Used Wares.
 
-There's also an Archery book on a table at Mixwater Mill, southwest of Windhelm, in Gilfre's house, which you can get with minimal risk. Alternately, one is inside an expert locked display case in Aela's room in Jorrvaskr's private quarters in Whiterun.
+There's also an Archery book(The Marksmanship Lesson) on a table at Mixwater Mill, southwest of Windhelm, in Gilfre's house, which you can get with minimal risk. Alternately, one is inside an expert locked display case in Aela's room in Jorrvaskr's private quarters in Whiterun.
 
-Be sure and speak to Torbjorn Shatter-Shield for Scouts-Many-Marshes.
+Do the necromancer amulet quest. It's extremely easy and provides an overpowered item (or a lot of gold). Quickest way to safely trigger is to run between windhelm stables and the farm a bit further down the road and back 3 times, then wait until after 7pm before entering the city - Susanna's body should be in the graveyard to start the quest.
 
-Do the necromancer amulet quest if you're a magic user. It's extremely easy and provides an overpowered item. Quickest way to safely trigger is to run between windhelm stables and the farm a bit further down the road and back 3 times, then wait until after 7pm before entering the city - Susanna's body should be in the graveyard to start the quest.
+**Other easy quests**
 
-Other easy quests
+Stands-In-Shallows 	 - Windhelp docks - "Some Light Theft" Steal Skooma from the cornerclub - rewards sneak skill.
 
-* Stands-In-Shallows 	- Windhelp docks - "Some Light Theft" Steal Skooma from the cornerclub - rewards sneak skill.
-* Revyn Sadri 	        - Sadri's Used Wares -	"That Was Always There" break into a house and plant a ring.
-* Torbjorn Shatter-Shield  - House of Clan Shatter-Shield - "Rare Gifts" give him the amulet of Arkay you got from Markarth.
+Torbjorn Shatter-Shield  - House of Clan Shatter-Shield - "Rare Gifts" give him the amulet of Arkay you got from Markarth. (do this before "A Few Words with You").
+
+Scouts-Many-Marshes      - Windhelp docks - "A Few Words with You"  pursuade Torbjorn Shatter-Shield to increase wages. Rewards potions.
+
+<details>
+  <summary>Revyn Sadri 	        - Sadri's Used Wares -	"That Was Always There" break into a house and plant a ring. (expand to see rewards) </summary>
+
+Option 1: Return the Ring - difficult leveled lock (Expert or Master level). Alternatively, you can opt to pickpocket the key from Viola. Reward: Revyn's disposition towards you will increase. The most immediate implication is that you will be able to freely take all low-cost items in the store and sleep in his bed for free. You will also be able to buy training in Speech to level 50. He is the only Speech trainer that you can trade with (which you can do to get the gold back) without joining the Volkihar vampires.
+
+Option 2: Tell Viola - Reward: Gold, Her disposition towards you will increase, one implication being that you can freely take all low-cost items in her house. This is also the only way to be able to marry her. On the other hand, Revyn's disposition will decrease. This will result in negative comments every time you enter his store, but he will still trade with you (and his other dialogue will be as friendly as otherwise).
+
+</details>
 
 Use the wagon to Dawnstar.
 
 # Dawnstar
 
+Note: Very dangerous to visit because its so cold - make sure you have warm clothing!
+
 Read the Skill books: 
 
-> * Conjuration book behind the sales counter in the Mortar and Pestle Shop; 
-> * Destruction book on a table up the left staircase in White Hall; 
-> * Destruction book in on a barrel in Iron Breaker Mine; 
-> * Lockpicking book in the cell across the entrance of the Dawnstar Jail (A key is on the table to the right); 
-> * Smithing book on the ground in the back of Quicksilver mine.
+> * Conjuration book(2920, Hearth Fire, v9) behind the sales counter in the Mortar and Pestle Shop 
+> * Destruction book(The Art of War Magic) on a table up the left staircase in White Hall
+> * Destruction book(Response to Bero's Speech) in on a barrel in Iron Breaker Mine; 
+> * Lockpicking book(The Wolf Queen, v1) in the cell across the entrance of the Dawnstar Jail (A key is on the table to the right); 
+> * Smithing book(Cherim's Heart) on the ground in the back of Quicksilver mine.
 
-If you're brave, there's an Illusion book at the Shrine of Dibella south of Dawnstar. Wolves and bears and trolls a very real threat.
+If you're brave, there's an Illusion book(Incident at Necrom) at the Shrine of Dibella south of Dawnstar. Wolves and bears and trolls a very real threat.
+
+![image](https://user-images.githubusercontent.com/26418143/163244925-195e908a-40df-48ca-92a5-9c048cf41ea5.png)
+
+Dawnstar doesnt have any "easy quests" So Wagon to Winterhold.
+
+# Winterhold
+
+Note: Very dangerous to visit because its so cold - make sure you have warm clothing!
+
+While in Winterhold you can steal Arcane Authority for Malur Seloth(Jarl's Longhouse) and also convince Ranmir to pay his debt to Haran(The Frozen Hearth)
+
+Skill Books:
+
+>  * Alteration book(Breathing Water) in Kraldar's House inside a basket on a shelf; 
+>  * Destruction book(Mystery of Talara, v3) in Birna's Oddments on a table in the left corner among the beds; 
+>  * Enchanting book(Twin Secrets) inside a basket on top of a barrel in the ground-floor room on the right when entering the Jarl's Longhouse
+>  * Restoration book(The Exodus) in the cellar of the Frozen Hearth in Winterhold, tucked between a crate and a support beam.
+
+If you have the speech, or magic skill to enter
+
+> * The Winterhold College librarian Urag gro-Shub will sell you a Blocking book (A Dance in Fire, Book II) and a Heavy Armor book (Chimarvamidium).
+
+There are a bunch of Winterhold College quests that can be done without leaving town, again assuming you can enter the college and have completed "Under Saarthal".
+* Help Tolfdir find his missing alembic. 
+* Brelyna's Practice: Help Brelyna Maryon by allowing her to practice her spells on you.
+* J'zargo's Experiment: Help a student test out a fiery new spell.
+* Out Of balance: Drevis Neloren wants you to purify the focus points for magical energy around the College of Winterhold.
+
+If you're brave(Ice wolves, bears and trolls possible), There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge near Solitude or on some skeletons at Rundi's Alter.
+
+![image](https://user-images.githubusercontent.com/26418143/163252299-5bbe5765-4c53-4b07-a230-1d4b51d6d665.png)
+
+Wagon to Morthal
+
+# Morthal
+
+Skill Books:
+
+>  * There's a one-handed book inside the bucket on the barrel to the left of the bed of Jorgen and Lami's House; 
+>  * A Heavy Armor book inside the guardhouse; 
+>  * An Enchanting book and a Restoration book on a bookshelf in Falion's House;
+>  * A Lockpicking book on a bookshelf in Highmoon Hall; 
+>  * A Pickpocket book on a shelf under a basket in Thonnir's house
 
 Wagon to Falkreath
 
@@ -291,39 +350,6 @@ Read the Skill Books:
 
 There are a few simple quests to do, including stealing a private letter for Dengeir (careful, Hod's house is really hard to get into without being seen), and delivering Berit's ashes to Runil (Thadgeir)
 
-Wagon to Winterhold
-
-# Winterhold
-
-Note: Very dangerous to visit because its so cold - make sure you have warm clothing!
-
-Skill Books:
-
->  * Alteration book in Kraldar's House inside a basket on a shelf; 
->  * Destruction book in Birna's Oddments on a table in the left corner among the beds; 
->  * Enchanting book inside a basket on top of a barrel in the ground-floor room on the right when entering the Jarl's Longhouse
->  * Restoration book in the cellar of the Frozen Hearth in Winterhold, tucked between a crate and a support beam.
-
-If you have the speech, or magic skill to enter
-
-> * The Winterhold College librarian Urag gro-Shub will sell you a Blocking book (A Dance in Fire, Book II) and a Heavy Armor book (Chimarvamidium).
-> * There's an Alchemy book on the Karth River Henge or on some skeletons, both locations south of the College of Winterhold (same book).
-
-While in Winterhold you can steal Arcane Authority for Malur Seloth and also convince Ranmir to pay his debt to Haran
-
-There are a bunch of Winterhold College quests that can be done without leaving town, again assuming you can enter the college.
-
-Wagon to Morthal
-
-# Morthal
-
-Skill Books:
-
->  * There's a one-handed book inside the bucket on the barrel to the left of the bed of Jorgen and Lami's House; 
->  * A Heavy Armor book inside the guardhouse; 
->  * An Enchanting book and a Restoration book on a bookshelf in Falion's House;
->  * A Lockpicking book on a bookshelf in Highmoon Hall; 
->  * A Pickpocket book on a shelf under a basket in Thonnir's house
 
 # Other locations
 
