@@ -1,4 +1,26 @@
+# Introduction
+
 Enchanting is the arcane art of infusing matter permanently with magic energy.
+
+I could rant about this at length, but I'll try to get to the point -- I think Enchanting is relativly under powered in comparisons to other perk trees. Thats not to say its not useful, but if you dont intend on going "all in" its a waste of perks.
+
+**The balance of found gear vs crafted gear**
+
+In Vanilla Skyrim, there was no reason not to take Enchanting, as it resulted in powerful bonuses that were applicable to every single build. In Wildlander, there are unique items that are much more powerful than anything you could possibly enchant, but they are hard to get. The fact that the random-drop Peerless enchantments are stronger than anything the player can enchant adds extra incentive to dungeon-crawling and a far greater sense of excitement when you come across one.
+
+Because of this you cannot simply lock yourself in whiterun and grind your way to the best gear in the game -- you have to go out and fight for it -- but if you want a full set of decently strong gear, Enchanting would get your there more quickly, however - court mages can do 95% of the enchants that the player can - the benefits to this tree all come from the top end of the perk trees - which requires a heavy investment of perks.
+
+**Benefits of enchanting**
+
+The right branch of the tree - you can craft staves (up to Expert Destruction level at 100) and get some pretty OP unique enchantments, like the one giving you up 70 points of unresistable damage, dispelling all spells on hit, AOE elemental damage (I wouldn't recommend putting those on melee weapons, they are really annoying when they trigger all the time in your face). One specific enchantement makes this perk tree worth it - Spellbreaking (75 in enchanting right branch). This one can be put on any weapon and when combined with fire burst enchantement (50 in enchanting right branch), you will destroy DP with it.
+
+**Character build synergy**
+
+Depending on how you build your character, Enchanting has different levels of usefulness. A pure mage may be able to find better robes/helms/amulets/rings than they could ever enchant, but their options for gloves and boots are minimal. If you are a very high-level mage with extra skill points, Enchanting gives you a way to add extra strength to your character, even if it's only in a couple of gear slots. As a hybrid character, At max skill, with the Enchantment Mastery perk, Enchanting gets even more value, as it allows you to combine skill bonuses that are optimized to your build that you don't see in any of the random-drop or artifact items.
+
+Overall, Enchanting is not as good as in vanilla, characters benefitting from Enchanting are those of hybrid Warrior/Archer/Paladin types. Mages/thieves/and their subclasses (nightblades etc) may easily ignore the skill. You absolutely can't beat TGM, Nightingale, Ancient Shrouded Armor or the Arch Mage outfit.
+
+
 # _Perk Trees_
 
 ![image](https://user-images.githubusercontent.com/26418143/157918096-60bda5e9-bf93-429e-84ec-ab2eabd5742f.png)
