@@ -28,13 +28,13 @@ These control the level of ENB Shaders being applied. The Shaders dropdown deter
 
 ## Suggestions for various GFX cards
 
-960 GTX or lower, potato/low Graphics No shaders.
+GEFORCE® GTX 9 SERIES or Equivalent cards, potato/low Graphics No shaders. Depending on Ram and CPU Can push this to a Medium graphics.
 
-1070 GTX or Worse, Medium graphics, No shaders. Depending on Ram and CPU Can push this to a high graphics.
+GEFORCE® GTX 10 SERIES or Equivalent cards, Medium graphics, No shaders. Depending on Ram and CPU Can push this to a high graphics.
 
-2060 GTX or worse, High Graphics, Low shaders.
+GEFORCE® GTX 20 SERIES or Equivalent cards, High Graphics, Low shaders.
 
-3060 GTX or worse, Ultra Graphics, Low shaders.  Depending on Ram and CPU Can push this to a high shaders.
+GEFORCE® GTX 30 SERIES up to 3060 GTX or Equivalent cards, Ultra Graphics, Low shaders.  Depending on Ram and CPU Can push this to a high shaders.
 
-Anything higher than a 3060 GTX - Knock yourself out with whatever takes your fancy.
+Anything better than a 3060 GTX - Knock yourself out with whatever takes your fancy.
 
