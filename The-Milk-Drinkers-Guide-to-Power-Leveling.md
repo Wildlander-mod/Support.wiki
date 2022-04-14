@@ -1,17 +1,20 @@
 # Intro
 
-This guide is designed to get you levels quickly, with very minimal in the way of danger.
+A lot of people who are new to Requiem don't know what to do in the early game to gain levels, and even experienced users who want to play Dead is Dead might powergame a bit more before venturing forth. Here is a primer to help survive the first 10-15 levels without even entering dangerous combat.
 
-Character created must have Lockpicking and Smithing perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft, then Alchemy.
+Character created must have Lockpicking and Smithing perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft, then optionally Alchemy. If you don't plan on taking alchemy, then you can still sell any herbs you forage.
 
-At All points in the guide players should
-1) Loot every herb you come accross
+At all points in the guide players should
+1) Loot every herb you come across
 2) Kill and loot every bunny, fox and deer you can catch.
 3) Lockpick any locked doors (if your a thief) / display chests (always). If you not a thief you can knock on the door and ask to be let in for speechcraft XP.
-4) Sell any items 1 at a time - this levels speechcraft quicker than selling in bulk.
-5) Collect any vegatables which arent marked steal, Loot all chicken/bird nests(which arent marked steal) and activate the cows for milk.
-6) Loot every chest/barrel/crate not marked steal
-7) Forage whenever near wooden stumps / Fallen trees with Mushrooms
+4) Take a bath before selling anything, you get gold and speechcraft penalties if you are dirty.
+5) Sell any items 1 at a time - this levels speechcraft quicker than selling in bulk.
+6) Collect any vegetables which are not marked steal, Loot all chicken/bird nests(which are not marked steal) and activate the cows for milk.
+7) Loot every chest/barrel/crate not marked steal
+8) Forage whenever near wooden stumps / Fallen trees with Mushrooms.
+9) Whenever you complete a quest for someone, you can usually take low value items from their home or store without being a thief.
+10) Whenever you are in a town, locate and train with the training dummies for a hour or two, or study one of the skill books.
 
 You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving and set up you weapon favorites.
 
@@ -40,6 +43,11 @@ After that, if you are capable of picking the locks - into the fort proper. Use 
 > * Pick open every locked jail door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death. Don't forget to pick up your chest before leaving.
 
 If it's dark when you exit, you can use the bed in the burning inn to sleep in - it's a lot safer to make the riverwood run in daylight. Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way - stick to the roads and avoid the bandit camp. At the guardian stones - loot the alchemy bag. Check the hunter's stocks on the shore of the river near the ferry, they sometimes have beef.
+
+If you are feeling brave, you can take a detour to the the unmarked shrine of Talos, there is  2 free Amulets of Talos on the worshippers, Elven Sword, Elven Dagger, and random enchanted item.
+
+![image](https://user-images.githubusercontent.com/26418143/163391300-aea2c046-41ac-4e63-a5dd-5509bfbcb9a8.png)
+
 
 Cross the river and go to Anise's Cabin and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot (including her veggie patch outside). You can either walk down to riverwood looting herbs (safer if you are already overburdened) on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts). 
 
@@ -135,75 +143,8 @@ If you meet any slow moving deadly enemies like large mudcrabs or trolls, lure t
 
 If you have collected Unusual gems and don't intend on joining the thieves guild - the Khajiit caravans will purchase them from you.
 
-Once you have cleared whiterun area, get in the wagon and drive to Markarth.
+Once you have cleared whiterun area, get in the wagon and drive to Riften.
 
-# Markarth
-
-<details>
-  <summary>Spoiler warning: Outlaw Refuge location</summary>
-  If facing the entrace to the temple of dibella, Access is behind 2 stone chairs, and the on of the corridor to your right.
-</details>
-
-Once in Markarth grab the meat from the Dog handler at Markarth stables to deliver inside (spiced beef to Voada). Vist Kayla and pick up a ring to deliver to Calcelmo. Visit the Hag's cure to collect a potion to deliver to Markarth's Steward. 
-
-Read all the skill books in Markarth: 
-
-> * Alteration book(Bravil: Daughter of the Niben) on a table to the right of the Jarl's throne in Understone Keep
-> * Conjuration book(The Warrior's Charge)  on a dresser in the Jarl's bed chamber in Understone Keep (lockpicking required)
-> * Illusion book(The mystery of Princess Talara IV) in the right room in Nepos' House  (Nepos won't aggro until you do the Forsworn Conspiracy quest)
-> * Illusion book(2920, Sun's Dawn, v2) in the inner sanctum of the Temple of Dibella (lockpicking required and the quest from the drunk to steal the statue)
-> * Light Armor(Ice and Chitin) book on a table in the guard tower next to the mead keg, along with a One-handed book(The Importance of Where) on a table nearby.
-> * Restoration book(2920, Rain's Hand, v4) on a shelf next the priest's bed in the Hall of the Dead
-> * Speech book(A dance in fire) on a crate behind the counter at Arnleif and Sons Trading Company.
-
-For smiths, this is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. Buy Orcish book from Ghorza (Markarth Blacksmith near Cindna Mine)
-
-You can talk to Mulush gro-Shugurz for Omluag for free speech experience. While you're at it, if you do the first few parts of the Forsworn Conspiracy you can get another speech check on him.
-
-You can get a speech check from Garvey to get Weylin's key and another one to get the key to Margaret's room. You will likely fail the one at the Treasury House. Do not go to Nepos.
-
-In the Understone Keep you can pass an easy speech check to get into the Hall of the Dead where you'll speak to Eola about pursuing the Namira's Ring quest. After the conversation is over you'll get a free Amulet of Arkay - Hold onto this, its a quest objective in Windhelm.
-
-Be sure and loot local ingredients for alchemy like Juniper and Hanging Moss.
-
-If you want, you can grab the easiest to acquire follower in Requiem. Cosnach will follow you if you feed him 1 mead.
-
-If you're crazy you can try running it to Burguk's Longhouse in Dishnikh Yal, located southeast of Markarth where there's a Heavy Armor book in the cellar.
-
-![image](https://user-images.githubusercontent.com/26418143/162630557-b247167f-76d0-4eff-81a4-a789d124ee12.png)
-
-
-Use the wagon to Solitude
-
-# Solitude
-
-<details>
-  <summary>Spoiler warning: Outlaw Refuge location</summary>
-  In betweeen Winking skeever and Angelina's armoatics - next to some mead kegs.
-</details>
-
-In Solitude watch the execution scene and the talk to Angelina in Angelina's aromatics and get the quest to find out what heppened to her Daughter. Pick up quest from Taarie in radiant raiment to wear a dress for Elsief.
-
-You can make a delivery from Sorex Vinius - He will either be in the winking skeever or walking around town. Talk to Octieve San, then convince Irnskar Ironhand to forgive Octieve San's gambling debts.
-Speak to Evette San in the market, then Retrieve spices from Vittoria. Final;ly talk to Captain Aldis and accept rare gifts - you'll need this when you get to Windhelm. 
-
-Skiil Books: 
-> * Archery book(The Gold Ribbon of Merit) on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
-> * Archery book(the Imperial Crossbow Manual) on the table by Legate Rikke & General Tuallis in Castle dour.
-> * Light Armor book (The Rear Guard) on a table in the soldier's quarters of Castle Dour
-> * Light Armor book (The Refugees), in the upstairs bedroom on a wall shelf above some candles in the Blacksmith's house
-> * Speech book(the Buying game) on the top floor of the Bard's College in Solitude, right hand classroom on the top shelf of the bookcase.
-
-If you're brave (enemies unlikely), you can talk to Jaree-Ra and pick up the quest to wreck the icerunner, you can hike over the Solitude Lighthouse and grab an Alteration book(The Lunar Lorkhan) on a table in the far side of the room (may require lockpicking) while putting out the lighthouse fire.
-
-Once at Blue palace, deliver the to Falk Firebeard for some money. Wear clothing from radiant raiment in front of Jarl Elisef and ask her opinion. For your reward you can sell the garment.  Get the key to the Pelagius wing from Erdi.
-
-Head down to the docks and loot all the clams/fish/barrels in the area.
-
-If you're brave, There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge or on some skeletons near Winterhold, The Winterhold (same book) copy is more risky to obtain due to Ice bears, Trolls and wolves in the area, but closer to winterhold itself.
-![image](https://user-images.githubusercontent.com/26418143/163252569-161f67ce-745b-4b7c-a163-741a6a7121d6.png)
-
-Use the wagon to Riften
 
 # Riften
 
@@ -227,10 +168,82 @@ There are lots of nice quests and speech checks here.
 * Don't forget to grab speech experience from Dirge about his name if you head to the Ragged Flagon (requires combat too access via the Ratway).
 * Speak to Svana Far-Shield and accept the Marks of Dibella quest but be prepared to fail speech checks unless you've been working speechcraft hard.
 * Help Wujeeta cure her Skooma addiction and then turn around and grab free speech experience to ask where she gets her skooma. ( who can be found walking around the Riften docks or inside the Riften Fishery during the day. In the evenings, she will be at Haelga's Bunkhouse, while occasionally she can be seen standing on the porch of Honeyside).
+* Help Wylandriah find her missing items .
 
-Once you help Wujeeta dont forget to loot the entire Riften docks.
+Once you help Wujeeta don't forget to loot the entire Riften docks.
 
-Don't forget to do Priestess Alessandra's quest for a free healing spell (Requires going to Whiterun and back) - She's normally in riften's Hall of the dead.
+Don't forget to do Priestess Alessandra's quest for a free healing spell (Requires going to Whiterun and back) - She's normally in Riften's Hall of the dead.
+
+If you are feeling brave - you can start the "book of love" quest from Dinya Balu (Requires going to Ivarstead and back) - you may encounter Bears, trolls and wolves on route. The next step sends you to Markarth. You can also pick up Wylandriah's Spoon from Fellstar Farm while in Ivarstead, Fellstar Farm is locked during the day, so you may want to enter at night while the owners are at home, if you don't want to risk getting caught trespassing.
+
+Use the wagon to Markarth
+
+# Markarth
+
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  If facing the entrance to the temple of dibella, Access is behind 2 stone chairs, and the on of the corridor to your right.
+</details>
+
+Once in Markarth grab the meat from the Dog handler at Markarth stables to deliver inside (spiced beef to Voada). Vist Kayla and pick up a ring to deliver to Calcelmo. Visit the Hag's cure to collect a potion to deliver to Markarth's Steward. 
+
+Read all the skill books in Markarth: 
+
+> * Alteration book(Bravil: Daughter of the Niben) on a table to the right of the Jarl's throne in Understone Keep
+> * Conjuration book(The Warrior's Charge)  on a dresser in the Jarl's bed chamber in Understone Keep (lockpicking required)
+> * Illusion book(The mystery of Princess Talara IV) in the right room in Nepos' House  (Nepos won't aggro until you do the Forsworn Conspiracy quest)
+> * Illusion book(2920, Sun's Dawn, v2) in the inner sanctum of the Temple of Dibella (lockpicking required and the quest from the drunk to steal the statue)
+> * Light Armor(Ice and Chitin) book on a table in the guard tower next to the mead keg, along with a One-handed book(The Importance of Where) on a table nearby.
+> * Restoration book(2920, Rain's Hand, v4) on a shelf next the priest's bed in the Hall of the Dead
+> * Speech book(A dance in fire) on a crate behind the counter at Arnleif and Sons Trading Company.
+
+For Smiths, this is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. Buy Orcish book from Ghorza (Markarth Blacksmith near Cindna Mine)
+
+You can talk to Mulush gro-Shugurz for Omluag for free speech experience. While you're at it, if you do the first few parts of the Forsworn Conspiracy you can get another speech check on him.
+
+You can get a speech check from Garvey to get Weylin's key and another one to get the key to Margaret's room. You will likely fail the one at the Treasury House. Do not go to Nepos.
+
+In the Understone Keep you can pass an easy speech check to get into the Hall of the Dead where you'll speak to Eola about pursuing the Namira's Ring quest. After the conversation is over you'll get a free Amulet of Arkay - Hold onto this, its a quest objective in Windhelm.
+
+Be sure and loot local ingredients for alchemy like Juniper and Hanging Moss.
+
+If you want, you can grab the easiest to acquire follower in Requiem. Cosnach will follow you if you feed him 1 mead.
+
+If you're crazy you can try running it to Burguk's Longhouse in Dishnikh Yal, located southeast of Markarth where there's a Heavy Armor book in the cellar.
+
+![image](https://user-images.githubusercontent.com/26418143/162630557-b247167f-76d0-4eff-81a4-a789d124ee12.png)
+
+
+Use the wagon to Solitude
+
+# Solitude
+
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  In between Winking skeever and Angelina's aromatics - next to some mead kegs.
+</details>
+
+In Solitude watch the execution scene and the talk to Angelina in Angelina's aromatics and get the quest to find out what happened to her Daughter. Pick up quest from Taarie in radiant raiment to wear a dress for Elsief.
+
+You can make a delivery from Sorex Vinius - He will either be in the winking skeever or walking around town. Talk to Octieve San, then convince Irnskar Ironhand to forgive Octieve San's gambling debts.
+
+Speak to Evette San in the market, then Retrieve spices from Vittoria. Finally talk to Captain Aldis and accept rare gifts - you'll need this when you get to Windhelm. 
+
+Skill Books: 
+> * Archery book(The Gold Ribbon of Merit) on a table in the Fletcher's Shop in Solitude, immediately to the left upon entry; 
+> * Archery book(the Imperial Crossbow Manual) on the table by Legate Rikke & General Tuallis in Castle dour.
+> * Light Armor book (The Rear Guard) on a table in the soldier's quarters of Castle Dour
+> * Light Armor book (The Refugees), in the upstairs bedroom on a wall shelf above some candles in the Blacksmith's house
+> * Speech book(the Buying game) on the top floor of the Bard's College in Solitude, right hand classroom on the top shelf of the bookcase.
+
+If you're brave (enemies unlikely), you can talk to Jaree-Ra and pick up the quest to wreck the icerunner, you can hike over the Solitude Lighthouse and grab an Alteration book(The Lunar Lorkhan) on a table in the far side of the room (may require lockpicking) while putting out the lighthouse fire. Many alchemy ingredients, including Nirnroot, surround the lighthouse to make sure to pick all of those.
+
+Once at Blue palace, deliver the to Falk Firebeard for some money. Wear clothing from radiant raiment in front of Jarl Elisef and ask her opinion. For your reward you can sell the garment.  Get the key to the Pelagius wing from Erdi.
+
+Head down to the docks and loot all the clams/fish/barrels in the area.
+
+If you're brave, There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge or on some skeletons near Winterhold, The Winterhold (same book) copy is more risky to obtain due to Ice bears, Trolls and wolves in the area, but closer to winterhold itself.
+![image](https://user-images.githubusercontent.com/26418143/163252569-161f67ce-745b-4b7c-a163-741a6a7121d6.png)
 
 Use the wagon to Windhelm
 
@@ -238,7 +251,7 @@ Use the wagon to Windhelm
 
 <details>
   <summary>Spoiler warning: Outlaw Refuge location</summary>
-  Dark Elf Quarer, near the well there is a staircase with a bristleback at the top. Behind the Bristleback are some hay bales. The entrance is behind these.
+  Dark Elf Quarter, near the well there is a staircase with a bristleback at the top. Behind the Bristleback are some hay bales. The entrance is behind these.
 </details>
 
 Read the books: 
@@ -248,7 +261,7 @@ Read the books:
 > * Conjuration book(2920, Frostfall, v10) behind a dresser upstairs in Belyn Hlaalu's house; 
 > * Destruction book(A Hypothetical Treachery) in the Aretino house
 > * Heavy Armor book(The Knights of the Nine), Palace of the Kings Upstairs (Windhelm), first room on the left upstairs, top shelf of cupboard
-> * Illusion book(The Black Arts On Trial) behind the counter in the White Phial store
+> * Illusion book(The Black Arts On Trial) behind the counter in the White Phial store. while in this store, don't forget to pick up Wylandriah's Soul Gem.
 > * Pickpocket book atop a dresser in the Argonian Assemblage - requires you to help the Argonians first.
 > * Sneaking book(The Red Kitchen Reader) propped between a barrel and the stairwell on the first floor of the New Gnissis Cornerclub 
 > * Speech book(2920, Second Seed, v5) on a shelf behind the counter of Sadr's Used Wares.
@@ -259,11 +272,11 @@ Do the necromancer amulet quest. It's extremely easy and provides an overpowered
 
 **Other easy quests**
 
-Stands-In-Shallows 	 - Windhelp docks - "Some Light Theft" Steal Skooma from the cornerclub - rewards sneak skill.
+Stands-In-Shallows 	 - Windhelm docks - "Some Light Theft" Steal Skooma from the cornerclub - rewards sneak skill.
 
 Torbjorn Shatter-Shield  - House of Clan Shatter-Shield - "Rare Gifts" give him the amulet of Arkay you got from Markarth. (do this before "A Few Words with You").
 
-Scouts-Many-Marshes      - Windhelp docks - "A Few Words with You"  pursuade Torbjorn Shatter-Shield to increase wages. Rewards potions.
+Scouts-Many-Marshes      - Windhelm docks - "A Few Words with You"  persuade Torbjorn Shatter-Shield to increase wages. Rewards potions.
 
 <details>
   <summary>Revyn Sadri 	        - Sadri's Used Wares -	"That Was Always There" break into a house and plant a ring. (expand to see rewards) </summary>
@@ -274,7 +287,18 @@ Option 2: Tell Viola - Reward: Gold, Her disposition towards you will increase, 
 
 </details>
 
-Use the wagon to Dawnstar.
+Visit the docks talk to Gjalund, ask him to take you to Solstheim.
+
+# Raven Rock
+
+Read the Book
+* > * A Heavy Armor book (Hallgerd's Tale) in Alor House in Raven Rock in the basement on a shelf (another copy is in Jorrvaskr in Whiterun) 
+
+If you hug the shore West of town you can pick up 3 Nirnroot. If you swim to the island offshore there is another Nirnroot. Go through the main gate to the South you can follow the shore to pick up a fifth Nirnroot. Don't forget to search every Clam/Pearl Oyster along the way as the amount of pearls, small pearls that can be found adds up. When traveling West do not go past the "herd" of Netch and when traveling South outside the gates do not get too close to the shipwreck as you will agro the Bandits. Once you have your Nirnroot you can go past the Raven Rock Mine to the North and pick up at least five Ashen Creeper. Just North of the first group of Ashen Creeper is two Gold Veins and a dead miner (with pick) with five Gold Ore and a couple of Geode rocks. Mine all of these for Gold Ore and Emeralds. Just North of there is an abandoned house and along the East side is a Satchel, but be careful as there is a loaded Bear Trap.
+
+If you are brave and quick you can go out the South Gate to where Captain Veleth is fighting the three Ash Spawn. besides him is a dead soldier with a full set of high end Bonemold HA armor and usually some high end Elven weapons: Crossbow, Bolts, Sword, Dagger. These initial three Ash Spawn are slow and can easily be kited around without getting too close, they also do not seem to have the ranged attack that the other Ash Spawn have. For a little risk you can get a full set of HA and some decent weapons.
+
+Visit the docks and pay for a return trip to Windhelm, Use the wagon to Dawnstar.
 
 # Dawnstar
 
@@ -305,7 +329,7 @@ Skill Books:
 >  * Alteration book(Breathing Water) in Kraldar's House inside a basket on a shelf; 
 >  * Destruction book(Mystery of Talara, v3) in Birna's Oddments on a table in the left corner among the beds; 
 >  * Enchanting book(Twin Secrets) inside a basket on top of a barrel in the ground-floor room on the right when entering the Jarl's Longhouse
->  * Restoration book(The Exodus) in the cellar of the Frozen Hearth in Winterhold, tucked between a crate and a support beam.
+>  * Restoration book(The Exodus) in the cellar of the Frozen Hearth in Winterhold, tucked between a crate and a support beam. Pick up Orichalcum Ingot for Wylandriah while in here.
 
 If you have the speech, or magic skill to enter
 
@@ -366,4 +390,9 @@ If you travel to Rorikstead, you can get speech experience to convince Erik's fa
 
 
 
+# Unverified Info
+
+There's a ton (250+) of Hanging Moss in the Hall of the Dead in Solitude, protected only by two weak skeletons and an apprentice lock.
+
+There's another chest one on top of the Western Watchtower (up the ramp, jump left).
 
