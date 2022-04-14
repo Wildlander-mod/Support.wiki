@@ -291,10 +291,20 @@ Visit the docks talk to Gjalund, ask him to take you to Solstheim.
 
 # Raven Rock
 
-Read the Book
+Read the Book:
 * > * A Heavy Armor book (Hallgerd's Tale) in Alor House in Raven Rock in the basement on a shelf (another copy is in Jorrvaskr in Whiterun) 
 
-If you hug the shore West of town you can pick up 3 Nirnroot. If you swim to the island offshore there is another Nirnroot. Go through the main gate to the South you can follow the shore to pick up a fifth Nirnroot. Don't forget to search every Clam/Pearl Oyster along the way as the amount of pearls, small pearls that can be found adds up. When traveling West do not go past the "herd" of Netch and when traveling South outside the gates do not get too close to the shipwreck as you will agro the Bandits. Once you have your Nirnroot you can go past the Raven Rock Mine to the North and pick up at least five Ashen Creeper. Just North of the first group of Ashen Creeper is two Gold Veins and a dead miner (with pick) with five Gold Ore and a couple of Geode rocks. Mine all of these for Gold Ore and Emeralds. Just North of there is an abandoned house and along the East side is a Satchel, but be careful as there is a loaded Bear Trap.
+Quests:-
+* Take the Ancient Nordic mining pick quest from Glover mallory (Blacksmith), go to Crescius Caerellius. He will Offer a quest to go deeper into the mine. Should you choose to proceed further, there are spiders and Skeevers in the first section, and dragur in the second. Otherwise you ask for the pick back.
+* Geldis Sadri in The Retching Netch - It's All In The Taste - Simple delivery quest in Ravens rock
+* Captain Veleth - Recipe for Distraction 
+
+
+If you hug the shore West of town you can pick up bonemeld helment and gloves from the boats (Green Dot), 4 Nirnroot (red marks) and a chest containing Skooma (blue mark).  Don't forget to search every Clam/Pearl Oyster along the way as the amount of pearls, small pearls that can be found adds up. If you swim to the island offshore (yellow Circle) there is dead soliders, but also some ash hoppers guarding them If you are fast you can grab the gear and run. When traveling West do not go past the "herd" of Netch (black Line) Else you will agro the bandits at the tower.
+
+![image](https://user-images.githubusercontent.com/26418143/163483921-2ec5635d-be93-40ee-bd4b-1bb8aa165b31.png)
+
+Go through the main gate to the South you can follow the shore to pick up a fifth Nirnroot. When traveling when traveling South outside the gates do not get too close to the shipwreck as you will agro the Bandits. Once you have your Nirnroot you can go past the Raven Rock Mine to the North and pick up at least five Ashen Creeper. Just North of the first group of Ashen Creeper is two Gold Veins and a dead miner (with pick) with five Gold Ore and a couple of Geode rocks. Mine all of these for Gold Ore and Emeralds. Just North of there is an abandoned house and along the East side is a Satchel, but be careful as there is a loaded Bear Trap.
 
 If you are brave and quick you can go out the South Gate to where Captain Veleth is fighting the three Ash Spawn. besides him is a dead soldier with a full set of high end Bonemold HA armor and usually some high end Elven weapons: Crossbow, Bolts, Sword, Dagger. These initial three Ash Spawn are slow and can easily be kited around without getting too close, they also do not seem to have the ranged attack that the other Ash Spawn have. For a little risk you can get a full set of HA and some decent weapons.
 
