@@ -300,7 +300,7 @@ Quests:-
 * Captain Veleth - Recipe for Distraction 
 
 
-If you hug the shore West of town you can pick up bonemeld helment and gloves from the boats (Green Dot), 4 Nirnroot (red marks) and a chest containing Skooma (blue mark).  Don't forget to search every Clam/Pearl Oyster along the way as the amount of pearls, small pearls that can be found adds up. If you swim to the island offshore (yellow Circle) there is dead soliders, but also some ash hoppers guarding them If you are fast you can grab the gear and run. When traveling West do not go past the "herd" of Netch (black Line) Else you will agro the bandits at the tower.
+If you hug the shore West of town you can pick up bonemeld helment and gloves from the boats (Green Dot), 4 Nirnroot (red marks) and a chest containing Skooma (blue mark).  Don't forget to search every Clam/Pearl Oyster along the way as the amount of pearls, small pearls that can be found adds up. If you swim to the island offshore (yellow Circle) there are dead soliders, but also some ash hoppers guarding them if you are fast you can grab the gear and run. When traveling West do not go past the "herd" of Netch (black Line) Else you will agro the bandits at the tower.
 
 ![image](https://user-images.githubusercontent.com/26418143/163483921-2ec5635d-be93-40ee-bd4b-1bb8aa165b31.png)
 
