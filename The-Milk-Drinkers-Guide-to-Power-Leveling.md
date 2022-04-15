@@ -291,6 +291,11 @@ Visit the docks talk to Gjalund, ask him to take you to Solstheim.
 
 # Raven Rock
 
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  Trapdoor - Under some scathclaw between Alor's House and the retching Netch.
+</details>
+
 Read the Book:
 * > * A Heavy Armor book (Hallgerd's Tale) in Alor House in Raven Rock in the basement on a shelf (another copy is in Jorrvaskr in Whiterun) 
 
@@ -304,9 +309,21 @@ If you hug the shore West of town you can pick up bonemeld helment and gloves fr
 
 ![image](https://user-images.githubusercontent.com/26418143/163483921-2ec5635d-be93-40ee-bd4b-1bb8aa165b31.png)
 
-Go through the main gate to the South you can follow the shore to pick up a fifth Nirnroot. When traveling when traveling South outside the gates do not get too close to the shipwreck as you will agro the Bandits. Once you have your Nirnroot you can go past the Raven Rock Mine to the North and pick up at least five Ashen Creeper. Just North of the first group of Ashen Creeper is two Gold Veins and a dead miner (with pick) with five Gold Ore and a couple of Geode rocks. Mine all of these for Gold Ore and Emeralds. Just North of there is an abandoned house and along the East side is a Satchel, but be careful as there is a loaded Bear Trap.
+There is a 5th Nirnroot on a Island out to the sea to the north - only attempt this if you have snowberry extract to survive the swim.
 
-If you are brave and quick you can go out the South Gate to where Captain Veleth is fighting the three Ash Spawn. besides him is a dead soldier with a full set of high end Bonemold HA armor and usually some high end Elven weapons: Crossbow, Bolts, Sword, Dagger. These initial three Ash Spawn are slow and can easily be kited around without getting too close, they also do not seem to have the ranged attack that the other Ash Spawn have. For a little risk you can get a full set of HA and some decent weapons.
+![image](https://user-images.githubusercontent.com/26418143/163568097-ed0869e8-8f74-4d20-9901-b44acf5e515e.png)
+
+
+Go through the main gate to the South you can follow the shore to pick up more perl Oysters and Clams. When traveling when traveling South outside the gates do not get too close to the shipwreck as you will agro the Bandits. If you are brave and quick you can go out the Old Attius Farm where Captain Veleth is fighting the three Ash Spawn, besides him is a dead soldier with a full set of high end Bonemold HA armor and usually some high end Elven weapons: Crossbow, Bolts, Sword, Dagger. These initial three Ash Spawn are not as fast as regualr ashspawn and can easily be kited around without getting too close, they also do not seem to have the ranged attack that the other Ash Spawn have. A few silver Crossbow bolts from range will put these down fairly easy. For a little risk you can get a full set of HA and some decent weapons.
+
+
+You can go past the Raven Rock Mine to the North and pick up at least five Ashen Creeper (first cross). You can cliff climb (second image at fallen treestump looking west) to a Gold Vein and emerald geode to the west (Second cross).  Just North of the first group of Ashen Creeper is two Gold Veins and a dead miner (with pick) with five Gold Ore and a couple of Geode rocks (Third cross). Mine all of these for Gold Ore and Emeralds. Just North of there is an abandoned house (4th cross) and along the East side is a Satchel, but be careful as there is a loaded Bear Trap.
+
+![image](https://user-images.githubusercontent.com/26418143/163567372-0f37e8cc-0434-4668-9d0f-3afe8f36825d.png)
+
+![image](https://user-images.githubusercontent.com/26418143/163567223-ee4d2bb7-6e94-4adf-91e0-b2f63a89b103.png)
+
+
 
 Visit the docks and pay for a return trip to Windhelm, Use the wagon to Dawnstar.
 
