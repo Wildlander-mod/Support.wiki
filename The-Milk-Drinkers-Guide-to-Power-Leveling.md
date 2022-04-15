@@ -397,17 +397,29 @@ Wagon to Morthal
 
 # Morthal
 
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  Next to the brazier at the entrance to the graveyard. 
+
+  Note: this refuge doesnt have a bed for the player.
+</details>
+
 Skill Books:
 
->  * There's a one-handed book inside the bucket on the barrel to the left of the bed of Jorgen and Lami's House; 
->  * A Heavy Armor book inside the guardhouse; 
->  * An Enchanting book and a Restoration book on a bookshelf in Falion's House;
->  * A Lockpicking book on a bookshelf in Highmoon Hall; 
->  * A Pickpocket book on a shelf under a basket in Thonnir's house
+>  * There's a one-handed book(2920, Morning Star, v1) inside the bucket on the barrel to the left of the bed of Jorgen and Lami's House; 
+>  * A Heavy Armor book(920, MidYear, v6) inside the guardhouse, behind the barrel to the right of the fireplace 
+>  * An Enchanting book(Catalogue of Armor Enchantments) on a bookshelf and a Restoration(2920, Rain's Hand, v4) book on a table, both in Falion's House.
+>  * A Lockpicking book(The Locked Room) on a bookshelf, Upstairs room on the right in Highmoon Hall; 
+>  * A Pickpocket book(Aevar Stone-Singer) on a shelf under a basket in Thonnir's house
 
 Wagon to Falkreath
 
 # Falkreath
+
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  Shack on the hill at the rear of the graveyard.
+</details>
 
 Read the Skill Books:
 
