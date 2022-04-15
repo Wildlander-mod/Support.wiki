@@ -7,6 +7,7 @@
 - [Do I need to uninstall Ultsky?](#do-i-need-to-uninstall-ultsky)
 - [What version of Special Edition is needed?](#what-version-of-special-edition-is-needed)
 - [Do I need to buy the Anniversary Edition DLC?](#do-i-need-to-buy-the-anniversary-edition-dlc)
+- [Can I use the Creation Club content / Anniversary Edition DLC?](can-i-use-the-creation-club-content--anniversary-edition-dlc)
 - [I already have the Legendary Edition of Skyrim, why do I need to buy Special Edition?](#i-already-have-legendary-edition-of-skyrim--why-do-i-need-to-buy-special)
 - [When is Ultimate Skyrim returning?](#when-is-ultimate-skyrim-returning)
 - [How long will it take to download without Nexus Premium?](#how-long-to-download-without-nexus-premium)
@@ -181,7 +182,7 @@ No and if you try then SKSE crashes from Mod Organizer. You will need to install
 
 ----------
 
-# Does this pack support Ultrawide resolutions
+# Does this pack support ultrawide resolutions
 
 Unfortunately, the Wildlander is not capable of supporting Full screen Ultrawide resolutions. The end result from our testing is as below.
 
@@ -197,21 +198,23 @@ The launcher has therefore disabled any resolution known to cause the above issu
 
 ----------
 
-# How do I update to the Current Version
+# How do I update to the current version
 
-To update a Mod list, simply run Wabbajack again and get the newest list file from the "Browse Modlists" section. Select the same Download and Install folders you chose previously, and select the "Overwrite" option on the bottom right. Backup any changes you have made to the modlist since your original install as these will be lost. If you want to keep any mods you've added to your personal install, rename those mods to start with `[NoDelete]` to force Wabbajack to skip those files. Note that support still won't be officially provided; use this feature at your own discretion. [here](https://www.wildlandermod.com/download)
+To update a Mod list, simply run Wabbajack again and get the newest list file from the "Browse Modlists" section. Select the same Download and Install folders you chose previously, and select the "Overwrite" option on the bottom right. Backup any changes you have made to the modlist since your original install as these will be lost. If you want to keep any mods you've added to your personal install, rename those mods to start with `[NoDelete]` to force Wabbajack to skip those files. Note that support still won't be officially provided; use this feature at your own discretion. 
+
+The latest version will always be available [here](https://www.wildlandermod.com/download)
 
 Please Note: Some updates will require a brand new game and are not save compatible.
 
 ----------
 
-# Do I have to Update
+# Do I have to update
 
 No, All updates require you to manually run wabbajack to download and install the latest mods for the new build.
 
 ----------
 
-# How do I Uninstall
+# How do I uninstall
 
 We're sorry to see you leave!
 
