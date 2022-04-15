@@ -130,6 +130,12 @@ Nope. But if you already have it - we wont use it and its safe to install withou
 
 ----------
 
+# Can I use the Creation Club content / Anniversary Edition DLC?
+
+No, The this content counts as customisation. It is Unsupported and Untested.
+
+----------
+
 # I already have Legendary Edition of Skyrim, why do I need to buy Special Edition?
 
 Special edition is a completely different version of game engine (64 bit instead of 32 bit). This list requires the 64 bit game engine,  with mods which require the 64bit version of SKSE. Therefore cannot be installed on legendary edition.
