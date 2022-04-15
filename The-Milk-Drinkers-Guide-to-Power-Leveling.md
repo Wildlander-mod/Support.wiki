@@ -423,14 +423,14 @@ Wagon to Falkreath
 
 Read the Skill Books:
 
-> * Alchemy book under some baskets in the back right corner of the store Grave Concoctions;
-> * Blocking book on a table in the war room of the Jarl's Longhouse; 
-> * Conjuration book under the left bed in the Hall of the Dead; 
-> * Pickpocket book in an expert locked display case in the Jarl's bedroom in Falkreath; 
-> * Restoration book on a bookshelf inside Corpselight Farm; 
-> * Smithing book atop a barrel in the basement of Lod's house; 
-> * Speech book behind the counter in the Dead Man's Drink tavern; 
-> * Two-handed book upstairs on a chest in front of the bed of the barracks in Falkreath.
+> * Alchemy book(De Rerum Dirennis) behind some baskets in the back right corner of the store Grave Concoctions.
+> * Blocking book(Death Blow of Abernanit) on a table in the war room of the Jarl's Longhouse; 
+> * Conjuration book(The Doors of Oblivion) under the left bed in the Hall of the Dead; 
+> * Pickpocket book(Guide to Better Thieving) in an expert locked display case in the Jarl's bedroom in Falkreath; 
+> * Restoration book(Racial Phylogeny) on a bookshelf inside Corpselight Farm; 
+> * Smithing book(Light Armor Forging) atop a barrel in the basement of Lod's house; 
+> * Speech book(A Dance in Fire, v6) behind the counter in the Dead Man's Drink tavern; 
+> * Two-handed book(The Legendary Sancre Tor) upstairs on a chest in front of the bed of the barracks in Falkreath.
 
 There are a few simple quests to do, including stealing a private letter for Dengeir (careful, Hod's house is really hard to get into without being seen), and delivering Berit's ashes to Runil (Thadgeir)
 
