@@ -385,9 +385,13 @@ There are a bunch of Winterhold College quests that can be done without leaving 
 * J'zargo's Experiment: Help a student test out a fiery new spell.
 * Out Of balance: Drevis Neloren wants you to purify the focus points for magical energy around the College of Winterhold.
 
-If you're brave(Ice wolves, bears and trolls possible), There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge near Solitude or on some skeletons on the winterhold coast , or in a bowl at at Rundi's Alter (the alter itself is mined with frost traps so go around behind it).
+If you're brave (Ice wolves, bears and frost trolls possible), There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge near Solitude or in a apohtacary satchel, next to some skeletons on the winterhold coast (downhill from Rundi's Alter) , or in a bowl at at Rundi's Alter (the alter itself is mined with frost traps so go around behind it).
 
 ![image](https://user-images.githubusercontent.com/26418143/163252299-5bbe5765-4c53-4b07-a230-1d4b51d6d665.png)
+
+<a href="https://user-images.githubusercontent.com/26418143/163623646-afc2c735-80f6-44f8-8027-3f459c4db397.png"><img src="https://user-images.githubusercontent.com/26418143/163623646-afc2c735-80f6-44f8-8027-3f459c4db397.png" width="648"> </a>
+<a href="https://user-images.githubusercontent.com/26418143/163623668-8901dcbc-6534-48a6-9d07-116aa2341c38.png"><img src="https://user-images.githubusercontent.com/26418143/163623668-8901dcbc-6534-48a6-9d07-116aa2341c38.png" width="648"> </a>
+
 
 Wagon to Morthal
 
