@@ -15,6 +15,7 @@ At all points in the guide players should
 8) Forage whenever near wooden stumps / Fallen trees with Mushrooms.
 9) Whenever you complete a quest for someone, you can usually take low value items from their home or store without being a thief.
 10) Whenever you are in a town, locate and train with the training dummies for a hour or two, or study one of the skill books.
+11) Mine any Ore nodes you come accross.
 
 You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving and set up you weapon favorites.
 
@@ -314,20 +315,27 @@ There is a 5th Nirnroot on a Island out to the sea to the north - only attempt t
 ![image](https://user-images.githubusercontent.com/26418143/163568097-ed0869e8-8f74-4d20-9901-b44acf5e515e.png)
 
 
-Go through the main gate to the South you can follow the shore to pick up more perl Oysters and Clams. When traveling when traveling South outside the gates do not get too close to the shipwreck as you will agro the Bandits. If you are brave and quick you can go out the Old Attius Farm where Captain Veleth is fighting the three Ash Spawn, besides him is a dead soldier with a full set of high end Bonemold HA armor and usually some high end Elven weapons: Crossbow, Bolts, Sword, Dagger. These initial three Ash Spawn are not as fast as regualr ashspawn and can easily be kited around without getting too close, they also do not seem to have the ranged attack that the other Ash Spawn have. A few silver Crossbow bolts from range will put these down fairly easy. For a little risk you can get a full set of HA and some decent weapons.
+Go through the main gate to the South you can follow the shore to pick up more perl Oysters and Clams.If you are brave and quick you can go out the Old Attius Farm where Captain Veleth is fighting the three Ash Spawn, besides him is a dead soldier (red cross) with a full set of high end Bonemold HA armor and usually some high end Elven weapons: Crossbow, Bolts, Sword, Dagger. These initial three Ash Spawn are not as fast as regualr ashspawn and can easily be kited around without getting too close, they also do not seem to have the ranged attack that the other Ash Spawn have. A few silver Crossbow bolts from range will put these down fairly easy. For a little risk you can get a full set of HA and some decent weapons.   When traveling when traveling South outside the gates do not get too close (Blue Line) to the shipwreck as you will agro the Bandits. 
 
+![image](https://user-images.githubusercontent.com/26418143/163570340-466e0966-b0b7-4648-875c-0e883ba935be.png)
 
-You can go past the Raven Rock Mine to the North and pick up at least five Ashen Creeper (first cross). You can cliff climb (second image at fallen treestump looking west) to a Gold Vein and emerald geode to the west (Second cross).  Just North of the first group of Ashen Creeper is two Gold Veins and a dead miner (with pick) with five Gold Ore and a couple of Geode rocks (Third cross). Mine all of these for Gold Ore and Emeralds. Just North of there is an abandoned house (4th cross) and along the East side is a Satchel, but be careful as there is a loaded Bear Trap.
+You can go past the Raven Rock Mine to the North and pick up at least five Ashen Creeper (first cross). You can cliff climb (second image at fallen treestump looking west) to a Gold Vein and emerald geode to the west (Second cross).  Just North of the first group of Ashen Creeper is two Gold Veins and a dead miner (with pick) with five Gold Ore and a couple of Geode rocks (Third cross). Mine all of these for Gold Ore and Emeralds. Just North of there is an abandoned house (4th cross) and along the East side is a Satchel, but be careful as there is a loaded Bear Trap (3rd image).
 
 ![image](https://user-images.githubusercontent.com/26418143/163567372-0f37e8cc-0434-4668-9d0f-3afe8f36825d.png)
 
 ![image](https://user-images.githubusercontent.com/26418143/163567223-ee4d2bb7-6e94-4adf-91e0-b2f63a89b103.png)
 
+![image](https://user-images.githubusercontent.com/26418143/163570140-51cecad4-bc42-4f76-b333-931c3af23ef7.png)
 
 
 Visit the docks and pay for a return trip to Windhelm, Use the wagon to Dawnstar.
 
 # Dawnstar
+
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+  Behind Hale bales at the rear of Windpeak Inn.
+</details>
 
 Note: Very dangerous to visit because its so cold - make sure you have warm clothing!
 
@@ -337,7 +345,7 @@ Read the Skill books:
 > * Destruction book(The Art of War Magic) on a table up the left staircase in White Hall
 > * Destruction book(Response to Bero's Speech) in on a barrel in Iron Breaker Mine; 
 > * Lockpicking book(The Wolf Queen, v1) in the cell across the entrance of the Dawnstar Jail (A key is on the table to the right); 
-> * Smithing book(Cherim's Heart) on the ground in the back of Quicksilver mine.
+> * Smithing book(Cherim's Heart) in a wooden box with carpets, in the back of Quicksilver mine on the ground floor.
 
 If you're brave, there's an Illusion book(Incident at Necrom) at the Shrine of Dibella south of Dawnstar. Wolves and bears and trolls a very real threat.
 
@@ -347,18 +355,27 @@ Dawnstar doesnt have any "easy quests" So Wagon to Winterhold.
 
 # Winterhold
 
+<details>
+  <summary>Spoiler warning: Outlaw Refuge location</summary>
+
+  At the rear on the frozen hearth, in the ruined part of town. Well near a wall overlooking the sea.
+  
+  ![enb2022_4_15_18_43_37](https://user-images.githubusercontent.com/26418143/163603544-bc42dd69-364a-4147-8169-0bb663eb7252.png)
+
+</details>
+
 Note: Very dangerous to visit because its so cold - make sure you have warm clothing!
 
 While in Winterhold you can steal Arcane Authority for Malur Seloth(Jarl's Longhouse) and also convince Ranmir to pay his debt to Haran(The Frozen Hearth)
 
 Skill Books:
 
->  * Alteration book(Breathing Water) in Kraldar's House inside a basket on a shelf; 
->  * Destruction book(Mystery of Talara, v3) in Birna's Oddments on a table in the left corner among the beds; 
->  * Enchanting book(Twin Secrets) inside a basket on top of a barrel in the ground-floor room on the right when entering the Jarl's Longhouse
->  * Restoration book(The Exodus) in the cellar of the Frozen Hearth in Winterhold, tucked between a crate and a support beam. Pick up Orichalcum Ingot for Wylandriah while in here.
+>  * Alteration book(Breathing Water) in Kraldar's House inside a basket on a shelf, opposite the door as you enter. 
+>  * Destruction book(Mystery of Talara, v3) in Birna's Oddments, upstairs, on a table in the left corner among the beds. 
+>  * Enchanting book(Twin Secrets) inside a basket on top of a barrel in the Jarl's bedroom (on the right when entering the Jarl's Longhouse). The barrel and basket are immidiatly to your left after entering the room.
+>  * Restoration book(The Exodus) in the cellar of the Frozen Hearth in Winterhold, At the back of the pile of crates opposite the dining table, tucked between a crate and a support beam. Pick up Orichalcum Ingot for Wylandriah, its in the satchel on the top shelf of the display cabinet next to the bath's trapdoor. 
 
-If you have the speech, or magic skill to enter
+If you have the speech (100), or magic skill to enter
 
 > * The Winterhold College librarian Urag gro-Shub will sell you a Blocking book (A Dance in Fire, Book II) and a Heavy Armor book (Chimarvamidium).
 
@@ -368,7 +385,7 @@ There are a bunch of Winterhold College quests that can be done without leaving 
 * J'zargo's Experiment: Help a student test out a fiery new spell.
 * Out Of balance: Drevis Neloren wants you to purify the focus points for magical energy around the College of Winterhold.
 
-If you're brave(Ice wolves, bears and trolls possible), There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge near Solitude or on some skeletons at Rundi's Alter.
+If you're brave(Ice wolves, bears and trolls possible), There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge near Solitude or on some skeletons on the winterhold coast , or in a bowl at at Rundi's Alter (the alter itself is mined with frost traps so go around behind it).
 
 ![image](https://user-images.githubusercontent.com/26418143/163252299-5bbe5765-4c53-4b07-a230-1d4b51d6d665.png)
 
