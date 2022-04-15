@@ -133,7 +133,7 @@ Nope. But if you already have it - we wont use it and its safe to install withou
 
 # Can I use the Creation Club content / Anniversary Edition DLC?
 
-No, The this content counts as customisation. It is Unsupported and Untested.
+No, This content counts as customisation. It is Unsupported and Untested.
 
 ----------
 
