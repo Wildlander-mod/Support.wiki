@@ -7,7 +7,7 @@
 - [Do I need to uninstall Ultsky?](#do-i-need-to-uninstall-ultsky)
 - [What version of Special Edition is needed?](#what-version-of-special-edition-is-needed)
 - [Do I need to buy the Anniversary Edition DLC?](#do-i-need-to-buy-the-anniversary-edition-dlc)
-- [Can I use the Creation Club content / Anniversary Edition DLC?](can-i-use-the-creation-club-content--anniversary-edition-dlc)
+- [Can I use the Creation Club content / Anniversary Edition DLC?](#can-i-use-the-creation-club-content--anniversary-edition-dlc)
 - [I already have the Legendary Edition of Skyrim, why do I need to buy Special Edition?](#i-already-have-legendary-edition-of-skyrim--why-do-i-need-to-buy-special)
 - [When is Ultimate Skyrim returning?](#when-is-ultimate-skyrim-returning)
 - [How long will it take to download without Nexus Premium?](#how-long-to-download-without-nexus-premium)
