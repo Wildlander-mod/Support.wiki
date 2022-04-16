@@ -6,7 +6,9 @@
 * [Known Issues](https://github.com/Wildlander-mod/Support/wiki/Known-Issues)
 * [Mod List Summary](https://github.com/Wildlander-mod/Support/wiki/The-Mods)
 
-## Getting Started - Recommended Reading
+## Getting Started - The Basics
+
+### Recommended Reading
 * [Before you Begin](https://github.com/Wildlander-mod/Support/wiki/Before-you-Begin)
 * [Stability Test - Recommended before Starting Playing](https://github.com/Wildlander-mod/Support/wiki/Stability-Test)
 * [The UI](https://github.com/Wildlander-mod/Support/wiki/The-UI)
@@ -14,7 +16,7 @@
 * [Changes From Vanilla](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Vanilla)
 * [Changes from Ultsky](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Ultsky)
 
-## [Your First Character](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character)
+### Your First Character
 * [Choosing Race / Class/ Stones](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-skills-and-attributes)
 * [Starting your first day](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-your-first-day)
 * [Leveling Your Character](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#leveling-your-character)
@@ -22,9 +24,8 @@
 * [Stamina Management](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#stamina-management)
 * [Health Management](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#health-management)
 * [Basic Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#basic-combat-mechanics)
-* [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
 
-## Wildlander World
+### Wildlander World
 * [Tempering your Equipment](https://github.com/Wildlander-mod/Support/wiki/Tempering)
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
 * [Essential Travel Gear](https://github.com/Wildlander-mod/Support/wiki/Essential-adventuring-and-travel-gear)
@@ -33,7 +34,17 @@
 * [Trainers](https://github.com/Wildlander-mod/Support/wiki/Trainers)
 * [Available Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers)
  
-## Mechanic Analysis 
+### Hints and Tips
+* [Before Moving your character]( moving your character)
+* [Do's & Dont's](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#dos-and-donts)
+* [Hints & Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#hints--tips)
+* [Horses](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#horses)
+* [Opening locks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#how-to-open-locks)
+* [The Milk Drinkers Guide to Power Leveling](https://github.com/Wildlander-mod/Support/wiki/The-Milk-Drinkers-Guide-to-Power-Leveling)
+
+## Advanced Analysis
+
+### Mechanic Analysis 
 * [Derived attribute calculator](https://docs.google.com/spreadsheets/d/10AUNfoiFYwpAHNHgkAmDXLxQdlAVKSJmm5O5fqHXfio/edit#gid=0)
 * [Advanced Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
     * [Resistances](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#resistances-list)
@@ -41,16 +52,13 @@
     * [Damage types](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#damage-types)
     * [Enemies & Creatures](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#about-these-guides)
 * [Magic Mechanics](https://github.com/Wildlander-mod/Support/wiki/Magic-Mechanics)
-* [Lycanthropy](https://github.com/Wildlander-mod/Support/wiki/Lycanthropy)
-* [Vampirism](https://github.com/Wildlander-mod/Support/wiki/Vampirsm)
 * [Shouts](https://github.com/Wildlander-mod/Support/wiki/Shouts)
 * [Enchantments](https://github.com/Wildlander-mod/Support/wiki/Enchantements)
 * [Weapons](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit?usp=sharing)
 * [Unique Weapons & Daedric Artifacts Effects](https://github.com/Wildlander-mod/Support/wiki/Unique-Weapons-&-Daedric-Artifacts)
 * [Armor](https://docs.google.com/spreadsheets/d/1zGVErJigPePGmMetQRBgdFgfFEbFU2R_ymiNzGP9Y78/edit?usp=sharing)
 
-
-##  Skill Analysis
+###  Skill Analysis
 * [Alchemy](https://github.com/Wildlander-mod/Support/wiki/Alchemy)
 * [Alteration](https://github.com/Wildlander-mod/Support/wiki/Alteration)
 * [Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
@@ -69,8 +77,8 @@
 * [Smithing](https://github.com/Wildlander-mod/Support/wiki/Smithing)
 * [Sneak](https://github.com/Wildlander-mod/Support/wiki/Sneak)
 * [Two-Handed](https://github.com/Wildlander-mod/Support/wiki/Two-Handed)
-
-## Special Perk Trees
+* [Lycanthropy](https://github.com/Wildlander-mod/Support/wiki/Lycanthropy)
+* [Vampirism](https://github.com/Wildlander-mod/Support/wiki/Vampirsm)
 * [Vampire Lord](https://github.com/Wildlander-mod/Support/wiki/Vampire-Lord)
 
 ## How Do i?????
@@ -116,7 +124,6 @@
 * [Smithing Book Locations](https://github.com/Wildlander-mod/Support/wiki/Smithing-Book-Locations)
 * [UESP Skill Book locations](https://en.uesp.net/wiki/Skyrim:Skill_Books)
 * [Mine Locations & Contents](https://github.com/Wildlander-mod/Support/wiki/Mine-locations-and-contents.)
-* [The Milk Drinkers Guide to Power Leveling](https://github.com/Wildlander-mod/Support/wiki/The-Milk-Drinkers-Guide-to-Power-Leveling)
 
 ## Class Guides
 * [Template](https://github.com/Wildlander-mod/Support/wiki/Class-Guide-Template)
