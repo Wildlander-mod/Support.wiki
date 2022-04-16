@@ -116,6 +116,7 @@
 * [Spell Research Cheat Sheet (Alchemy)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Alchemy))
 * [Spell Research Cheat Sheet (Spells)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Spells))
 * [Smithing Book Locations](https://github.com/Wildlander-mod/Support/wiki/Smithing-Book-Locations)
+* [The Milk Drinkers Guide to Power Leveling](https://github.com/Wildlander-mod/Support/wiki/The-Milk-Drinkers-Guide-to-Power-Leveling)
 
 ## Class Guides
 * [Template](https://github.com/Wildlander-mod/Support/wiki/Class-Guide-Template)
