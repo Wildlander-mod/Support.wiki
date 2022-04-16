@@ -1,4 +1,4 @@
-SHould you wish to submit a page or some corrections for a page, this can be done using the github issues.
+Should you wish to submit a page or some corrections for a page, this can be done using the github issues.
 
 1) Select issues
 
