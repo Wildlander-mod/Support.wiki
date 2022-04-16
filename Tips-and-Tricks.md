@@ -5,20 +5,22 @@
 
 # Do's and Dont's
 ## Do's
-* Each major hold has a Missive board for quests ranging from simple deliveries to clear caves. For beginners, the delivery quests are a good source of gold. Picking up the vampire quests will allow you to claim the reward even if the guards killed it.
-* Plan what you want your character to be, and allocate your perks accordingly. Perks are precious - don't use them for the sake of using them. 
+* Do check the Missive board for quests ranging from simple deliveries to clear caves. For beginners, the delivery quests are a good source of gold. Picking up the vampire quests will allow you to claim the reward even if the guards killed it.
+* Do plan what you want your character to be, and allocate your perks accordingly. Perks are precious - don't use them for the sake of using them. 
 * If you're planning to play a smith - keep your eyes peeled for books with titles like “the Craftsman Manual’ these are listed in your smithing tree. You will need these books in your inventory to learn the perk, but once you’ve learned that perk you no longer need the book.
 * Make sure you are clean and clothed before you try to buy from or sell to shop-keepers as they will severely overcharge you if you're dirty and/or naked. In addition, certain soaps also give skill bonuses, so make sure you use the correct soap for what you want to do.
 * Craft yourself a chest or barrel. If you're setting up a permanent camp, give yourself somewhere to store excess stuff you don't need to carry with you while exploring.
-* To preserve Stamina - you can toggle between walking and running using the “Caps lock” key.
 * Use the “L” to toggle off your lantern in daylight or brightly lit interiors - this will save your oil.
+* Build campfire's regularly to check the skills menu, campfire perks are exceptionally useful!
+* Make sure you always have a stew buff as it provides stamina over time - nothing will kill you quicker than being disarmed when you run out of Stamina.
 
 ## Dont's
-* Don't rely on 1 save, you don't want to hit a game breaking bug due to skyrim being skyrim and lose all your progress.  It's recommended to have a minimum of the 10 most recent saves (the more the better). 
+* Don't rely on 1 save, you don't want to hit a game breaking bug due to skyrim being skyrim and lose all your progress. It's recommended to have a minimum of the 10 most recent saves (the more the better). 
 * Don’t expect to be tackling bleak falls barrow at level 1 - you wouldn't expect to be killing a bandit horde within 5 minutes of picking up a sword for the first time in real life. You need to train up first.
 * Don't expect to be good at a skill if you don't invest perk points in it - This is best illustrated by the heavy armor skill. You can have 100 in heavy armor, but without perks, all that does is give your armor rating a minimal increase (with a full set of legendary steel plate armor it has 505 armor at (skill) level 6 and 550 at level 100). Without spending points on heavy armor skills, you lose stamina even while standing completely still, and when you are moving it’s at a snail’s pace! With the right perks, however, you can regenerate stamina while walking and move at normal speeds.
-* If you're outnumbered - don't be afraid to run - but be aware, some enemies can use doors just as well as you can!
-* **Never** go north without a tent, kindling, tinder, and wood.
+* Dont run around like a madman if you dont need to - you can toggle between walking and running using the “Caps lock” key.
+* Don't be afraid to run if you're outnumbered - but be aware, some enemies can use doors just as well as you can!
+* **Never** go north without some way to keep warm in case of snowstorm. A tent, kindling, tinder, and wood should always be in your backpack/horse.
 
 # Hints & Tips
 ## Hints
@@ -29,7 +31,6 @@
 * Wildlander has completely reworked skill books, while they still give you an immediate 1-up in a skill you can also study them you can study the book over and over for the experience.
 * Skills in Archery will allow you to hunt more effectively, which is a great source of food and cash, selling pelts and reagents to vendors is great early game money. With the Craftsman skill, you can even fashion hides into armor and clothing. This is also a great way to practice marksmanship and gain experience if you are short of a skill you need to level.
 * The Bestiary of Skyrim is your best friend, it describes in detail ways of effectively dealing with some creatures which require specific methods of killing.
-* Make sure you always have a stew buff as it provides stamina over time - nothing will kill you quicker than being disarmed when you run out of Stamina.
 * As a stealth character, you should use shadows to your advantage and bathe regularly, this will ensure NPCs have a harder time detecting you - it’s not hard to find someone who smells like a bag of day-old slaughter fish standing beside a brazier.
 * As a mage, the more “weight” you are wearing the more your spells cost until you get enchantments, wear as little as possible. 
 * If you pick up a disease, alchemists offer a potion of cure disease (you can also use shrines), If you get cursed by grime covered items alchemists offer a potion of cleansing. 
@@ -48,6 +49,8 @@
 * A horse is one of the best early investments in the game as it's essentially a mobile chest. It's always worth having a 12-hour fire’s worth of wood and a tent store inside in case of an emergency blizzard. There are a few you don't have to pay for a horse if you can find them. Horses can be adopted by stealth next to them, activate and select adopt. If the ‘adopt’ option is not available, ride the horse approximately 100 meters and try again. 
     * There's occasionally a horse(or group of horses) in the wilderness - typically with a dead NPC by it. 
     * Midnight is in a cave underneath Dragonsreach guarded by bandits - taking this one counts as stealing(although you almost never get a bounty for doing so).
+
+Note: There are several [known issues](https://github.com/Wildlander-mod/Support/wiki/Known-Issues#horse-issues) with horses, so if you plan on keeping one, make sure that you keep all of your loot in a crafted chest and you place this outside of any dungeon you plan on entering (as your horse can be killed while you are inside)
 
 ## How to open locks
 *  Spells Knock, Knock  II and Knock III can be used to unlock any item. Knock III empowered can open master chests.
