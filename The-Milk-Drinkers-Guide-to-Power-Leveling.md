@@ -137,7 +137,6 @@ If you're feeling like easy combat, head northwest to a mammoth graveyard (locat
 
 ![image](https://user-images.githubusercontent.com/26418143/162266992-a2dca0e2-8d89-4034-b398-400284741da7.png)
 
-
 Loot their corpses. If you didn't take the mammoth tusk from the Jarl's storeroom - this is your easy change to get one, harvest the dead mammoth and all of the mammoth skulls (your wooden chest will be useful here, otherwise this may take several trips to take everything and run back to whiterun to sell it). If it gets Dark - place your tent and a campfire and get some camping experience. Check the skills menu on your campfire - you may have perks to invest.
 
 If you meet any slow moving deadly enemies like large mudcrabs or trolls, lure them to Whiterun guards and let them take care of them. Harvest the dead animals.
@@ -155,10 +154,14 @@ Lots more skill books here:
 > * Pickpocket book(Life of Eslaf Erol, The Beggar part I) on a dresser on the second floor of Haelga's bunkhouse
 > * Pickpocket book(Purloined Shadows) door opposite the entrace on the floor between the end table and the bed in the Honorhall Orphanage. 
 > * Two-handed book(Words and Philosophy) on a dresser in the SW corner of the second floor in front of a bed in the Mistveil Keep Barracks (can sometimes fall into the bucket next to the dresser).
+> * Lockpicking skill book (Advances in Lockpicking) In the sewers, entered through an opening south of the Riften docks . on a barrel behind a grille. 
+> * Fire and Darkness(Fire and Darkness) The Ratway Warrens (Riften), in Esbern's room **Combat Likely**, a Safer copy is in the tent of the fisherman at Lake Ilnanta by Falkreath.
 
-With very little danger (maybe random wolves or spiders) you can grab the Alteration book(Reality & Other Falsehoods) in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required and will give you a bounty if sucessful). You can also hike it to Largashbur(red circle), southwest of Riften, for a Blocking book(Battle of Red Mountain) in the basement. But you run the risk of enemies in the woods and a giant at the scene. You may require some creative cliff climbing to gain access.
+With very little danger (maybe random wolves or spiders) you can grab the Alteration book(Reality & Other Falsehoods) in the basement of Snow-Shod Farm, located southwest of Riften (lockpicking novice required and will give you a bounty if sucessful). You can also hike it to Largashbur(red circle), southwest of Riften, for a Blocking book(Battle of Red Mountain) in the basement. But you run the risk of enemies in the woods and a giant at the scene. You may require some creative cliff climbing to gain access. 
 
 ![image](https://user-images.githubusercontent.com/26418143/162630632-a21caf6c-894f-49dd-833e-df31b096c3bd.png)
+
+You can grab the Smithing books(Last Scabbard of Akrash) located south of Black-Briar Lodge 
 
 There are lots of nice quests and speech checks here. 
 * The shakedown speech check at the main gate. 
@@ -197,6 +200,8 @@ Read all the skill books in Markarth:
 > * Light Armor(Ice and Chitin) book on a table in the guard tower next to the mead keg, along with a One-handed book(The Importance of Where) on a table nearby.
 > * Restoration book(2920, Rain's Hand, v4) on a shelf next the priest's bed in the Hall of the Dead
 > * Speech book(A dance in fire) on a crate behind the counter at Arnleif and Sons Trading Company.
+> * Archery Book(Vernaccus and Bourlor) on a circular ledge with a pot on the west side of the main room in the treasury house.
+> * Lockpicking book(Proper Lock Design) Cidhna Mine, next to the Evidence Chest
 
 For Smiths, this is a good time to pick up the Dwarven crafting book next to Calcelmo in Understone Keep (might be marked as stolen, be careful). While you're at it, buy Elven crafting from Calcelmo. Buy Orcish book from Ghorza (Markarth Blacksmith near Cindna Mine)
 
@@ -243,8 +248,11 @@ Once at Blue palace, deliver the to Falk Firebeard for some money. Wear clothing
 
 Head down to the docks and loot all the clams/fish/barrels in the area.
 
-If you're brave, There's an Alchemy book(Mannimarco, King of Worms) on the Karth River Henge or on some skeletons near Winterhold, The Winterhold (same book) copy is more risky to obtain due to Ice bears, Trolls and wolves in the area, but closer to winterhold itself.
+If you're brave, There's an Alchemy book(Mannimarco, King of Worms) and a Block book (Warrior) on the Karth River Henge. Two copies of the alchemy book are also near Winterhold, The Winterhold copies are more risky to obtain due to Ice bears, Trolls and wolves in the area, but closer to winterhold itself.
+
 ![image](https://user-images.githubusercontent.com/26418143/163252569-161f67ce-745b-4b7c-a163-741a6a7121d6.png)
+
+![image](https://user-images.githubusercontent.com/26418143/163671097-e7c10408-96c0-4e3f-82b3-90c748c34ac4.png)
 
 Use the wagon to Windhelm
 
@@ -267,7 +275,7 @@ Read the books:
 > * Sneaking book(The Red Kitchen Reader) propped between a barrel and the stairwell on the first floor of the New Gnissis Cornerclub 
 > * Speech book(2920, Second Seed, v5) on a shelf behind the counter of Sadr's Used Wares.
 
-There's also an Archery book(The Marksmanship Lesson) on a table at Mixwater Mill, southwest of Windhelm, in Gilfre's house, which you can get with minimal risk. Alternately, one is inside an expert locked display case in Aela's room in Jorrvaskr's private quarters in Whiterun.
+There's also an Archery book(The Marksmanship Lesson) on a table at Mixwater Mill, southwest of Windhelm, in Gilfre's house, which you can get with minimal risk. Alternately, one is inside an expert locked display case in Aela's room in Jorrvaskr's private quarters in Whiterun. Theres a Light Armor book (Rislav The Righteous) in the riverside shack guarded by a wolf or a bear - these can be picked off at range from opposite side of river.
 
 Do the necromancer amulet quest. It's extremely easy and provides an overpowered item (or a lot of gold). Quickest way to safely trigger is to run between windhelm stables and the farm a bit further down the road and back 3 times, then wait until after 7pm before entering the city - Susanna's body should be in the graveyard to start the quest.
 
@@ -351,6 +359,8 @@ If you're brave, there's an Illusion book(Incident at Necrom) at the Shrine of D
 
 ![image](https://user-images.githubusercontent.com/26418143/163244925-195e908a-40df-48ca-92a5-9c048cf41ea5.png)
 
+Empty the mines: There are two in this town - Quicksilver and iron.
+
 Dawnstar doesnt have any "easy quests" So Wagon to Winterhold.
 
 # Winterhold
@@ -391,6 +401,8 @@ If you're brave (Ice wolves, bears and frost trolls possible), There's an Alchem
 
 <a href="https://user-images.githubusercontent.com/26418143/163623646-afc2c735-80f6-44f8-8027-3f459c4db397.png"><img src="https://user-images.githubusercontent.com/26418143/163623646-afc2c735-80f6-44f8-8027-3f459c4db397.png" width="648"> </a>
 <a href="https://user-images.githubusercontent.com/26418143/163623668-8901dcbc-6534-48a6-9d07-116aa2341c38.png"><img src="https://user-images.githubusercontent.com/26418143/163623668-8901dcbc-6534-48a6-9d07-116aa2341c38.png" width="648"> </a>
+
+Further along the smithing book (Heavy Armor Forging) is located inside Whistling Mine.
 
 
 Wagon to Morthal
@@ -434,6 +446,9 @@ Read the Skill Books:
 
 There are a few simple quests to do, including stealing a private letter for Dengeir (careful, Hod's house is really hard to get into without being seen), and delivering Berit's ashes to Runil (Thadgeir)
 
+There is also a Archery Book(Father Of The Niben) at hunter's rest - West of halfmoon hill.
+
+
 
 # Other locations
 
@@ -442,8 +457,8 @@ There are a few other places you can go that aren't too dangerous in the early g
 Skill Books:
 
 > * There's a Sneaking book south of Shor's Watchtower in a hollow tree, north of Riften; 
-> * An Enchanting book on a treasure crate above the Eldergleam Sanctuary; 
-> * A One-handed book by the fisherman at the west end of Lake Ilinalta; 
+> * An Enchanting book(A Tragedy in Black) on a treasure crate above the Eldergleam Sanctuary. 
+> * A One-handed book(Fire and Darkness) by the fisherman at the west end of Lake Ilinalta 
 > * A Sneaking book on a bedside table in the cellar of Nightgate Inn
 
 If you travel to Rorikstead, you can get speech experience to convince Erik's father Mralki to purchase armor for his son.
@@ -455,4 +470,7 @@ If you travel to Rorikstead, you can get speech experience to convince Erik's fa
 There's a ton (250+) of Hanging Moss in the Hall of the Dead in Solitude, protected only by two weak skeletons and an apprentice lock.
 
 There's another chest one on top of the Western Watchtower (up the ramp, jump left).
+
+Narzulbur - East of Kynesgrive has a load of ebony you can mine for free.
+
 
