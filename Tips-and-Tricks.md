@@ -1,8 +1,9 @@
-## Before moving your character
+# Before moving your character
 * Make sure you set up the “Q” Favorites menu with your weapon sets to make switching spells or ranged/melee weapons quickly. You can do this by Favoriting your spells/weapons and then, open the Q menu. Click the weapon and assign it a hotkey.
 * Make sure to rebind your drink key in sunhelm, and setup keybindings to your liking.
 * Review the f11 keybindings.
 
+# Do's and Dont's
 ## Do's
 * Each major hold has a Missive board for quests ranging from simple deliveries to clear caves. For beginners, the delivery quests are a good source of gold. Picking up the vampire quests will allow you to claim the reward even if the guards killed it.
 * Plan what you want your character to be, and allocate your perks accordingly. Perks are precious - don't use them for the sake of using them. 
@@ -19,6 +20,7 @@
 * If you're outnumbered - don't be afraid to run - but be aware, some enemies can use doors just as well as you can!
 * **Never** go north without a tent, kindling, tinder, and wood.
 
+# Hints & Tips
 ## Hints
 * Mudcrabs on both north and south shores of lake Ilinalta are where I usually train block to 20, be careful swimming near the Lady Stone in the center as there's a giant slaughterfish nearby. 
 * Any damage you take will not heal on its own so having a way to heal yourself reliably is HUGE in Wildlander. I use the alchemy perk that allows constant healing over time - it basically functions as a (slower) always-on healing aura (though both work just fine). Other options are health drain weapons (very reliable) or potions (generally not fast enough unless you can make sure you're not taking much damage through heavy armor or the like). You can also use a Poultice and wait for an hour which will heal you when not in combat.
@@ -34,12 +36,6 @@
 * There are also hidden hideouts in locations all around Skyrim which you can use for safe storage - sleeping and some even have alchemy/cooking stations if you can find them.
 * Don’t try to go into Windhelm if you are a beast race without some bribe money or high speechcraft or you won’t be let in. This can lead you to freeze to death!
 
-
-## Horses
-* A horse is one of the best early investments in the game as it's essentially a mobile chest. It's always worth having a 12-hour fire’s worth of wood and a tent store inside in case of an emergency blizzard. There are a few you don't have to pay for a horse if you can find them. Horses can be adopted by stealth next to them, activate and select adopt. If the ‘adopt’ option is not available, ride the horse approximately 100 meters and try again. 
-    * There's occasionally a horse(or group of horses) in the wilderness - typically with a dead NPC by it. 
-    * Midnight is in a cave underneath Dragonsreach guarded by bandits - taking this one counts as stealing(although you almost never get a bounty for doing so).
-
 ## Tips
 * The main quest cannot be started until you have killed a dragon and absorbed its soul - depending on your MCM settings this will either be time-delayed or when you reach a certain level. Do note however you can still travel to Solstheim but you cannot complete the ‘main quest’ there, Dawnguard can be done as per normal.
 * Wildlander allows you to recruit an army of followers - if you are finding the game too challenging don't be afraid to recruit any you encounter! 
@@ -47,6 +43,11 @@
 * Use all of your senses - some animals sneaking around can be identified by the sounds they make. The Survivial ability from the center mouse button(v1) or "[" keybind(V1.1) also gives visual indicators of paths enemies have taken (white light), plants to harvest (white or green light), and corpses to loot(purple light).
 * If you are an enchanter or mage - keep an eye out for Enchanted weapon handles, filled soul gem fragments or Imbued bones, they can be used for spell research.
 * Join companions if you're a warrior or College if you're a mage(note you need to pass a skills test to join), they'll be an excellent source of experience if you care to do those quests, and the Companions require quite a lot of questing to actually advance in. Winterhold would be the perfect place to learn magic if it wasn't freezing. However, the college itself is plenty warm as it has a training dummy in the basement – but be aware  - he fights back!
+
+## Horses
+* A horse is one of the best early investments in the game as it's essentially a mobile chest. It's always worth having a 12-hour fire’s worth of wood and a tent store inside in case of an emergency blizzard. There are a few you don't have to pay for a horse if you can find them. Horses can be adopted by stealth next to them, activate and select adopt. If the ‘adopt’ option is not available, ride the horse approximately 100 meters and try again. 
+    * There's occasionally a horse(or group of horses) in the wilderness - typically with a dead NPC by it. 
+    * Midnight is in a cave underneath Dragonsreach guarded by bandits - taking this one counts as stealing(although you almost never get a bounty for doing so).
 
 ## How to open locks
 *  Spells Knock, Knock  II and Knock III can be used to unlock any item. Knock III empowered can open master chests.
