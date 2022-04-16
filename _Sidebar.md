@@ -116,6 +116,8 @@
 * [Spell Research Cheat Sheet (Alchemy)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Alchemy))
 * [Spell Research Cheat Sheet (Spells)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Spells))
 * [Smithing Book Locations](https://github.com/Wildlander-mod/Support/wiki/Smithing-Book-Locations)
+* [UESP Skill Book locations](https://en.uesp.net/wiki/Skyrim:Skill_Books)
+* [Mine Locations & Contents](https://github.com/Wildlander-mod/Support/wiki/Mine-locations-and-contents.)
 * [The Milk Drinkers Guide to Power Leveling](https://github.com/Wildlander-mod/Support/wiki/The-Milk-Drinkers-Guide-to-Power-Leveling)
 
 ## Class Guides
@@ -125,7 +127,10 @@
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
 * [Wildlander Change Log](https://github.com/Wildlander-mod/Support/wiki/Change-Log)
 * [Launcher Change log](https://github.com/Wildlander-mod/Launcher/blob/main/CHANGELOG.md)
-* [Useful Resources](https://github.com/Wildlander-mod/Support/wiki/Useful-Resources)
+* [Requiem WIKI](https://www.reddit.com/r/skyrimrequiem/wiki/index)
+* [UESP Interactive Skyrim Map](https://srmap.uesp.net/)
+* [UESP Interactive Solsthiem Map](https://dbmap.uesp.net/)
+
 
 ## Modlists
 * [V1.0.0](https://github.com/Wildlander-mod/Support/wiki/V1.0.0)
