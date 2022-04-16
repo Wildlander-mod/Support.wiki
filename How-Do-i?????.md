@@ -14,7 +14,11 @@ You can edit the various Settings inside of the Shift+Enter menu in game
 
 At present this is unsupported and unrecommended. 
 
-This is primarily because this is the first release of the list and until such time as the first bugfix build has been released and confirmed stable Custom modding will not be permitted to be discussed in any of the Wildlander Community. 
+Some facts before you start complaining:
+- Staff are modders too, we enjoy tweaking things, a lot of the UltSky customization was done by Support staff (BMX, Anna, Lizzy and Resident Thievul). It's a given we'd have to spend some focus and time in customization channel(s) making sure the correct infomation is being shared.
+- In terms of supporting the list itself, it's basically impossible to support every iteration of additions/subtractions in people's customizations - as such, support is 100% focused on unedited lists so we can identify genuine errors and not user generated ones.
+- *There's not a forever ban on customizing the list* We just ask for some time in getting the list itself in a better state, and for the initial support burden to lessen. No official customization of anything for now allows more focus on that.
+- Finally, Setting up Reqtificator on 4.0.2 Requiem is a bloody nightmare, requiem 5 is scheduled to be included in 1.1, and will come pre-setup as standard.
 
 ## is there any way to change the font in letters/journals/books?
 
