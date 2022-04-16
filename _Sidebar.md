@@ -14,7 +14,7 @@
 * [Changes From Vanilla](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Vanilla)
 * [Changes from Ultsky](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Ultsky)
 
-## Your First Character
+## [Your First Character](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character)
 * [Choosing Race / Class/ Stones](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-skills-and-attributes)
 * [Starting your first day](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-your-first-day)
 * [Leveling Your Character](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#leveling-your-character)
@@ -22,48 +22,19 @@
 * [Stamina Management](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#stamina-management)
 * [Health Management](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#health-management)
 * [Basic Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#basic-combat-mechanics)
+* [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
+
+## Wildlander World
 * [Tempering your Equipment](https://github.com/Wildlander-mod/Support/wiki/Tempering)
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
 * [Essential Travel Gear](https://github.com/Wildlander-mod/Support/wiki/Essential-adventuring-and-travel-gear)
 * [The Divines](https://github.com/Wildlander-mod/Support/wiki/The-Divines)
 * [The Quests](https://github.com/Wildlander-mod/Support/wiki/The-Quests)
 * [Trainers](https://github.com/Wildlander-mod/Support/wiki/Trainers)
-* [Derived attribute calculator](https://docs.google.com/spreadsheets/d/10AUNfoiFYwpAHNHgkAmDXLxQdlAVKSJmm5O5fqHXfio/edit#gid=0)
-
-## [Tips and Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
-
-## Followers
-  * [Available Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers)
-  * Follower Live Package
+* [Available Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers)
  
-## How Do i?????
-  * [How Do I tweak the difficulty??](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-tweak-the-difficulty)
-  * [How Do I Change The ENB Settings?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-change-the-enb-settings)
-  * [How Do I Add Mods?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-add-mods)
-  * [is there any way to change the font in letters/journals/books?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#is-there-any-way-to-change-the-font-in-lettersjournalsbooks)
-  * [Breakdown Armor](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#break-down-armor)
-
-## Crafting
-  * [Player Crafting - Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
-  * [Player Crafting - Advanced](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting---With-Perks-Required)
-  * [Tanning](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tanning-Rack)
-  * [Smelting](https://github.com/Wildlander-mod/Support/wiki/Crafting-Smelting)
-  * [Spinning Wheel](https://github.com/Wildlander-mod/Support/wiki/Spinning-Wheel)
-  * Weapons
-       * [Staff Enchanter](https://github.com/Wildlander-mod/Support/wiki/Staff-Enchanter)
-       * [SkyForge](https://github.com/Wildlander-mod/Support/wiki/SkyForged---Weapons)
-       * [Forge](https://github.com/Wildlander-mod/Support/wiki/Crafting---Weapons-(Forge))
-  * Armor
-       * [Skyforge](https://github.com/Wildlander-mod/Support/wiki/Skyforged---Armor)
-       * [Forged Armor and saddles](https://github.com/Wildlander-mod/Support/wiki/Forged-Armor-&-Saddles)
-  * [Jewellry, Cloaks, Hoods and Circlets(Forged)](https://github.com/Wildlander-mod/Support/wiki/Cloaks,-Jewellry,-Hoods,-Circlets-%5BForged%5D)
-  * [Tempering](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tempering)
-  * [Cookpot Cooking](https://github.com/Wildlander-mod/Support/wiki/Crafting---Cookpot)
-  * Other (Portable crafting stations ect.)
-       * [Cooking](https://github.com/Wildlander-mod/Support/wiki/Cooking-Other)
-       * [Other Forge Crafting](https://github.com/Wildlander-mod/Support/wiki/Other-Forged-Crafting)
-
 ## Mechanic Analysis 
+* [Derived attribute calculator](https://docs.google.com/spreadsheets/d/10AUNfoiFYwpAHNHgkAmDXLxQdlAVKSJmm5O5fqHXfio/edit#gid=0)
 * [Advanced Combat Mechanics](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics)
     * [Resistances](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#resistances-list)
     * [Diseases](https://github.com/Wildlander-mod/Support/wiki/Advanced-Combat-Mechanics#diseases)
@@ -101,6 +72,33 @@
 
 ## Special Perk Trees
 * [Vampire Lord](https://github.com/Wildlander-mod/Support/wiki/Vampire-Lord)
+
+## How Do i?????
+  * [How Do I tweak the difficulty??](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-tweak-the-difficulty)
+  * [How Do I Change The ENB Settings?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-change-the-enb-settings)
+  * [How Do I Add Mods?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-add-mods)
+  * [is there any way to change the font in letters/journals/books?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#is-there-any-way-to-change-the-font-in-lettersjournalsbooks)
+  * [Breakdown Armor](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#break-down-armor)
+
+## Crafting
+  * [Player Crafting - Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
+  * [Player Crafting - Advanced](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting---With-Perks-Required)
+  * [Tanning](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tanning-Rack)
+  * [Smelting](https://github.com/Wildlander-mod/Support/wiki/Crafting-Smelting)
+  * [Spinning Wheel](https://github.com/Wildlander-mod/Support/wiki/Spinning-Wheel)
+  * Weapons
+       * [Staff Enchanter](https://github.com/Wildlander-mod/Support/wiki/Staff-Enchanter)
+       * [SkyForge](https://github.com/Wildlander-mod/Support/wiki/SkyForged---Weapons)
+       * [Forge](https://github.com/Wildlander-mod/Support/wiki/Crafting---Weapons-(Forge))
+  * Armor
+       * [Skyforge](https://github.com/Wildlander-mod/Support/wiki/Skyforged---Armor)
+       * [Forged Armor and saddles](https://github.com/Wildlander-mod/Support/wiki/Forged-Armor-&-Saddles)
+  * [Jewellry, Cloaks, Hoods and Circlets(Forged)](https://github.com/Wildlander-mod/Support/wiki/Cloaks,-Jewellry,-Hoods,-Circlets-%5BForged%5D)
+  * [Tempering](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tempering)
+  * [Cookpot Cooking](https://github.com/Wildlander-mod/Support/wiki/Crafting---Cookpot)
+  * Other (Portable crafting stations ect.)
+       * [Cooking](https://github.com/Wildlander-mod/Support/wiki/Cooking-Other)
+       * [Other Forge Crafting](https://github.com/Wildlander-mod/Support/wiki/Other-Forged-Crafting)
 
 ## Mod Deep Dives
 * [Properties Without Pestering](https://github.com/Wildlander-mod/Support/wiki/Properties-Without-Pestering)
