@@ -35,7 +35,7 @@
 * [Available Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers)
  
 ### Hints and Tips
-* [Before Moving your character]( moving your character)
+* [Before Moving your character](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
 * [Do's & Dont's](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#dos-and-donts)
 * [Hints & Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#hints--tips)
 * [Horses](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#horses)
