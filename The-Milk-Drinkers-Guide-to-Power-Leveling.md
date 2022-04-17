@@ -108,7 +108,7 @@ Pick all locked doors while in sneak mode. Even if you're not a thief, you'll ge
 
 Shopping list before leaving whiterun:- Backpack, Iron lantern, Tent and a set of harvesting knifes (orcish/elven) for skinning / harvesting dead animals - the harvesting knives should be purchased if the general store or blacksmith has stock - if not ask the blacksmith to craft them for you, the rest you can craft yourself.
 
-If you're feeling brave, head north from Whiterun and collect three treasure chests; 
+If you're feeling brave, head north from Whiterun and collect Four treasure chests; 
 <details>
   <summary>Spoiler warning: chest locations </summary>
 
@@ -125,7 +125,13 @@ One by the eastern wall of Whiterun on a hill.
 
 Proceed north along the road and let the guards kill the 3 bandits that spawn. Loot their corpses.
 
-Then proceed up the hill to the west to find the 3rd and final chest. 
+One right at top of watchtower, run up the ramp, jump down onto the archway, then acrosss to the other tower. for Thieves there is also a locked chest next to the ramp near the archway (but best grab this while guards are distracted by the bandits)
+|Map|chest|
+|--|--|
+![enb2022_4_17_11_29_30](https://user-images.githubusercontent.com/26418143/163710750-2647dd80-6d2b-4594-be51-5092f55a63a8.png)| ![enb2022_4_17_11_29_26](https://user-images.githubusercontent.com/26418143/163710737-d552862a-b744-4019-a3ac-8a773d72fc29.png)
+
+
+Then proceed up the hill to the west to find the 4th and final chest. 
 |Map|chest|
 |--|--|
 |![image](https://user-images.githubusercontent.com/26418143/162266891-6a223106-29eb-45c9-aac3-a60cead58813.png)| ![image](https://user-images.githubusercontent.com/26418143/162266816-e66c5209-0c4d-4ef5-aa87-937045dd2737.png)
@@ -468,8 +474,6 @@ If you travel to Rorikstead, you can get speech experience to convince Erik's fa
 # Unverified Info
 
 There's a ton (250+) of Hanging Moss in the Hall of the Dead in Solitude, protected only by two weak skeletons and an apprentice lock.
-
-There's another chest one on top of the Western Watchtower (up the ramp, jump left).
 
 Narzulbur - East of Kynesgrive has a load of ebony you can mine for free.
 
