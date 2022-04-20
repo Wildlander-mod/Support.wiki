@@ -30,9 +30,9 @@ The Enchantment Branch consists of perks that improve the strength of your Encha
 
 **Enchanter's Insight** (Rank 1/2)
 
-(Rank 1) You've acquired fundamental insights into how matter and magic intertwine. Thus, you can now infuse items with arcane energy at an enchanter and use soul gems to recharge enchanted items of all kinds.
+(Rank 1) You can apply basic enchantments and recharge enchanted items with filled Soul Gems.
 
-(Rank 2) Your advanced knowledge of arcane energy allows you to improve all your enchantments even more.
+(Rank 2) Your advanced knowledge of arcane energy allows you to further improve your enchantments by 35%.
 
 Level Required : 0 / 20
 
@@ -48,7 +48,7 @@ _Effect_ :
 
 **Elemental Lore**
 
-You've learned how to tame the elements most efficiently. Thus, all elemental enchantments are stronger.
+You've learned how to tame the elements most efficiently.<br> Offensive and defensive elemental enchantments are twice as strong.
 
 Level Required : 25
 
@@ -61,7 +61,8 @@ New enchantments with Fire Damage, Frost Damage, Shock Damage, Fire Resistance, 
 ---
 
 **Corpus Lore**
-You've become skilled in using enchantments to strengthen mind and body. Thus, all such enchantments are stronger.
+
+Your enchantments nourish body and soul. <br>All attribute and regen enchantments are 75% stronger.
 
 Level Required : 50
 
@@ -69,14 +70,14 @@ Perk Required : Elemental Lore
 
 _Effect_ :
 
-New enchantments with Magicka, Health, Stamina, Magicka Regen, Health Regen, Stamina Regen are 1.75x stronger.
+New enchantments with Magicka, Health, Stamina, Magicka Regen, Health Regen, Stamina Regen are 75% stronger.
 
 New enchantments with Restore Health are 1.5x stronger. (This effect is only applied to the enchantment that Konahrik has, which is already pre-enchanted - thus this effect doesn't really do anything yet)
 
 ---
 
 **Skill Lore**
-You've become a master of infusing enchantments that transfer knowledge and skill to the user, making all such ones stronger.
+All Fortify Skill enchantments are 75% more potent.
 
 Level Required : 75
 
@@ -84,7 +85,7 @@ Perk Required : Corpus Lore
 
 _Effect_ :
 
-New enchantments with Fortify Skill effect are 1.75x stronger. (Stoneskin enchantment also counts for this effect)
+New enchantments with 'Fortify Skill' effect are 75% stronger. (Stoneskin enchantment also counts for this effect)
 
 ---
 
@@ -100,7 +101,7 @@ _Effect_ :
 
 New toggle-able lesser power called 'Bend the Law of Firsts' is added. When the power is active, you can apply two enchantments (can't apply same effect twice) on a single item, but each effect are 75% as strong. 
 
-Enchantments on weapons and staves consume 15% less charges. 
+Enchantments on weapons and staves consume 15% less charge per use. 
 
 Allows you to craft Daedric Staves at the Forge.
 
@@ -113,7 +114,7 @@ The Experiment Branch consists of perks that allow crafting more magical items a
 
 **Soul Gem Mastery**
 
-You've learned how to draw more energy from soul gems and are now able to craft them at a smelter by transmuting and melting certain minerals.
+Your advanced understanding of soul gems bolsters their charge yield by 25%.<br>You can craft soul gems at a forge.
 
 Level Required : 25
 
@@ -123,7 +124,7 @@ _Effect_ :
 
 Allows you to craft Soul Gems at the Smelter.
 
-Soul Gems give 1.25x charges when recharging.
+Soul Gems give 125% charges when recharging.
 
 ---
 
@@ -139,7 +140,7 @@ _Effect_ :
 
 New lesser power called 'Arcane Experimentation' is added. Activating the power converts 5 Iron Daggers and 3 Grand Soul Gems (filled) into five enchanted Iron Daggers with unique effects - Arcane Power, Fireburst, Frostburst, Shockburst, Force (Rank I). The daggers can be disenchanted to learn the enchantments.
 
-New enchantments are 1.15x stronger.
+New enchantments are an additional 15% stronger.
 
 Allows you to craft Glass Staves at the Forge.
 
@@ -147,7 +148,7 @@ Allows you to craft Glass Staves at the Forge.
 
 **Artificer's Insight**
 
-You could fill grimoires with your newfound knowledge that allows you to create even better enchantments and staves.
+Your newfound knowledge makes your enchantments 15% stronger, and allows you to acquire unique ones with the Artificer's Insight power. <br>You can craft Ebony staves at a crafting table.
 
 Level Required : 75
 
@@ -157,7 +158,7 @@ _Effect_ :
 
 New lesser power called 'Artificer's Insight' is added. Activating the power converts 5 Iron Daggers and 3 Grand Soul Gems (filled) into five enchanted Iron Daggers with unique effects - Annihilation, Elemental Fury, Spellbreaking, Toxicity, Force (Rank II). The daggers can be disenchanted to learn the enchantments.
 
-New enchantments are 1.15x stronger.
+New enchantments are an additional 15% stronger.
 
 Allows you to craft Ebony Staves at the Forge.
 
