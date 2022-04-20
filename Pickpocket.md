@@ -13,7 +13,9 @@ These perks will improve your effectiveness as a pickpocket.
 
 **Nimble Fingers**
 
-Your basic pickpocketing skill allows you to pickpocket low value items without getting caught, provided you are not wearing any heavy armor. Chance of success depends on item value and type./Your fingers have become very nimble. Pickpocketing is 40% easier, and you are able to apply poisons to unaware targets. 
+Rank 1: Your basic pickpocketing skill allows you to pickpocket low value items without getting caught,<br>provided you are not wearing any heavy armor. Chance of success depends on item value and type. 
+
+Rank 2: Your fingers have become very nimble. Pickpocketing is 40% easier, <br>and you are able to apply poisons to unaware targets. 
 
 Level Required : 0/0
 
@@ -21,15 +23,25 @@ Perk Required : None/Nimble Fingers (Rank I)
 
 _Note_: Without the first rank of this perk, pickpocketing is nearly impossible.
 
+_Effect_ :
+
+Rank 1: Picking pockets is 20% easier. Wearing heavy armor removes this effect.
+
+Rank 2: Picking pockets is 40% easier. Wearing heavy armor removes this effect. Placing a poison in the inventory of your target applies the poison. (Replaces rank 1)
+
 ---
 
 **Cutpurse**
 
-Your trained eye makes it easier to pickpocket keys (+40%) and gold (+125%), provided you are not wearing any heavy armor.
+Your trained eye makes it easier to pickpocket keys and gold , provided you are not wearing any heavy armor.
 
 Level Required : 25
 
 Perk Required : Nimble Fingers
+
+_Effect_ :
+
+Ability to pickpocket gold is 40% easier, ability to pickpocket keys is doubled. Wearing heavy armor removes this effect.
 
 ---
 
@@ -41,6 +53,10 @@ Level Required : 25
 
 Perk Required : Cutpurse
 
+_Effect_ :
+
+Grants the Extra pockets active effect, which increases carry weight permanently by 25%
+
 ---
 
 **Nightly Thief**
@@ -51,6 +67,9 @@ Level Required : 50
 
 Perk Required : Cutpurse
 
+_Effect_ :
+
+Increases Pickpocket chance on sleeping targets to 100%. Wearing heavy armor removes this effect.
 ---
 
 **Misdirection**
@@ -60,6 +79,10 @@ Practice has honed your pickpocketing to perfection. You can steal weapons & jew
 Level Required : 75
 
 Perk Required : Nightly Thief
+
+_Effect_ :
+
+Allows pickpocket of equipped Weapons and Jewelry. 
 
 ---
 
@@ -71,6 +94,10 @@ Level Required : 100
 
 Perk Required : Misdirection
 
-_Note_: No penalty for wearing heavy armor, being detected negates the effects of this perk.
+_Effect_ :
+
+Increases pickpocket chance to 100% provided player remains undetected.
+
+_Note_: No penalty for wearing heavy armor.
 
 ---
