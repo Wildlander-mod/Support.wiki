@@ -17,9 +17,9 @@ Perk Required : None/Great Weapon Mastery (Rank I)
 
 _Effect_ :
 
-Rank 1: Damage x 120%, -50% weapon weight penalties.
+Rank 1: Damage +20%, -50% weapon weight penalties.
 
-Rank 2: Damage x 140%, -50% weapon weight penalties.
+Rank 2: Damage +40%, -50% weapon weight penalties. (replaces Rank 1)
 
 ---
 
@@ -60,7 +60,7 @@ Perk Required : Barbaric Might
 
 _Effect_ :
 
-Power attack damage x 1.25
+Power attack damage +25%
 
 ---
 
@@ -102,7 +102,7 @@ Perk Required : Devastating Cleave
 
 _Effect_ :
 
-Damage x 125%, +20 armor penetration
+Damage +25%, +20 armor penetration
 
 ---
 
@@ -122,11 +122,11 @@ Perk Required : Barbaric Might/Battle Axe Focus (Rank I)/Battle Axe Focus (Rank 
 
 _Effect_ :
 
-Rank 1: Damage x 10%5, +10 armor penetration
+Rank 1: Damage +5%, +10 armor penetration
 
-Rank 2: Damage x 115%, +20 armor penetration
+Rank 2: Damage +15%, +20 armor penetration (replaces rank 1)
 
-Rank 3: Damage x 130%, +30 armor penetration
+Rank 3: Damage +30%, +30 armor penetration  (replaces rank 2)
 
 ---
 
@@ -139,11 +139,11 @@ Perk Required : Barbaric Might/Greatsword Focus (Rank I)/Greatsword Focus (Rank 
 
 _Effect_ :
 
-Rank 1: Attack speed with bladed two-handers x 110%, +7 armor penetration
+Rank 1: Attack speed with bladed two-handers +10%, +7 armor penetration
 
-Rank 2: Attack speed with bladed two-handers x 120%, +14 armor penetration
+Rank 2: Attack speed with bladed two-handers +20%, +14 armor penetration  (replaces rank 1)
 
-Rank 3: Attack speed with bladed two-handers x 130%, +21 armor penetration
+Rank 3: Attack speed with bladed two-handers +30%, +21 armor penetration  (replaces rank 2)
 
 ---
 
@@ -157,10 +157,10 @@ Perk Required : Barbaric Might/Warhammer Focus (Rank I)/Warhammer Focus (Rank II
 
 _Effect_ :
 
-Rank 1: Power attack damage x 105%, +15 armor penetration
+Rank 1: Power attack damage +5%, +15 armor penetration
 
-Rank 2: Power attack damage x 110%, +30 armor penetration
+Rank 2: Power attack damage +10%, +30 armor penetration  (replaces rank 1)
 
-Rank 3: Power attack damage x 115%, +45 armor penetration
+Rank 3: Power attack damage +15%, +45 armor penetration  (replaces rank 2)
 
 ---
