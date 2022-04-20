@@ -34,6 +34,7 @@ Perk Required : Great Weapon Mastery (Rank I)
 _Effect_ :
 
 -50% power attack stamina cost, +5 armor penetration
+
 ---
 
 **Devastating Charge**
