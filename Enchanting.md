@@ -90,7 +90,7 @@ New enchantments with Fortify Skill effect are 1.75x stronger. (Stoneskin enchan
 
 **Enchantment Mastery**
 
-You've found a way to bind even more energy into inanimate matter. Thus, you can bend the Law of Firsts to an extent and even create Daedric staves. Additionally, all enchanted items also consume less energy.
+You've found a way to bind two enchantments, each at 75% strength, using the Bend the Law of Firsts power.<br>Enchanted weapons consume 15% less energy, and you can craft Daedric Staves at a crafting table.
 
 Level Required : 100
 
@@ -98,9 +98,9 @@ Perk Required : Skill Lore, Artificer's Insight
 
 _Effect_ :
 
-New toggle-able lesser power called 'Bend the Law of Firsts' is added. When the power is active, you can apply two enchantments (can't apply same effect twice) on a single item, but each effect are 55% as strong. (0.55x mult)
+New toggle-able lesser power called 'Bend the Law of Firsts' is added. When the power is active, you can apply two enchantments (can't apply same effect twice) on a single item, but each effect are 75% as strong. 
 
-Enchantments on weapons and staves consume 15% less charges. (0.85x mult)
+Enchantments on weapons and staves consume 15% less charges. 
 
 Allows you to craft Daedric Staves at the Forge.
 
