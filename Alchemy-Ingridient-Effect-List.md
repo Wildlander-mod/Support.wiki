@@ -269,13 +269,13 @@ Source: Ash Hopper Jelly, Blisterwort, Blue Dartwing, Blue Mountain Flower, Mona
  
 ## Restore Magicka
 
-Restores <mag> Stamina for <dur> seconds.
+Restores <mag> Magicka for <dur> seconds.
  
 Source: Bear Tooth, Briar Heart, Creep Cluster, Cremated Remains, Daedra Heart, Dwarven Oil, Ectoplasm, Elves Ear, Fire Salts, Frost Salts, Giant Lichen, Grass Pod, Human Flesh, Moon Sugar, Mora Tapinella, Panacea, Pearl, Red Glitterdust, Red Mountain Flower, Sabre cat claws, Taproot, White Cap
  
 ## Restore Stamina
 
-Restores <mag> points of Magicka for <dur> seconds.
+Restores <mag> points of Stamina for <dur> seconds.
  
 Source: Bear Claws, Buck Antlers, Charred Skeever Hide, Daedra Heart, Hawk Beak, Histcarp, Honeycomb, Large Antlers, Mudcrab Chitin, Orange Dartwing, Panacea, Pearl, Pine Thrush Egg, Powdered Mammoth Tusk, Purple Mountain Flower, Sabre Cat Eye, Sabre Cat Tooth, Salmon Roe, Silverside Perch, Small Pearl, Torchbug Abdomen, Troll Eye(Polished)
  
