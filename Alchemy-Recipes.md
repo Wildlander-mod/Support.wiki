@@ -5,7 +5,6 @@
 Result: Paralysis for 6sec, Damage Health Target 61pts, Damage Target Health 6pts for 60sec, Damage Target Stamina for 6pts for 60sec.
 
 
-
 # *Super Potions*
 
 ### Daedra Heart + Pearl + Swamp Fungal Pod
@@ -62,11 +61,11 @@ Result: Restore Stam and Magicka by 9 per sec for 20 sec
 
 Result: Restore Health by 3 for 20sec, Fortify by health by 12 for 60sec.
 
-###  Butterfly Wing + Blue Mountain Flower + Giants Toe
+###  Monarch Wing + Blue Mountain Flower + Giants Toe
 
 Result: Health Fortified by 24 for 300sec, Restore Health by 6 for 20sec.
 
-###  Blue Moutain Flower + Butterfly Wing 
+###  Blue Moutain Flower + Monarch Wing 
 
 Result: Restore 6pts health for 20sec.
 
@@ -114,3 +113,84 @@ Result: Stam Regen 30% for 300sec, Two-handed Expertise 12 for 60sec, Fire resis
 ###  Mammoth Heart + Large Mudcrab Chitin + Giant's Toe
 
 Result: Health Increased by 61 pts for 180 sec, Stamina increased by 30 for 300 sec, Armor increased by 61 for 60 sec. Fortify Carry Weight by 18 for 600sec
+
+# Money Potions
+
+**Early game**
+
+
+_Safe places to collect_
+
+Collect RMF, BMF, Lavender, Thistle Branch on roads around Whiterun and Riverwood
+
+Also, Collect RMF, BMF Lavender, Thistle Branch on roads around Solitude
+
+RMF, BMF is available in the cold regions, too (You'll need lots)
+
+Collect Hanging Moss around Markarth, especially on roads heading east (you'll get encounters if you go place the shrine of Dibella and if you head north towards Kolkegger Mine, so be careful)
+
+Collect Spider Eggs in Helgen
+
+Hawk Feathers from shooting hawks in Solitude
+
+Collect and obsess wildly over Garlic in every town (though Whiterun and Solitude are probably the best). You can steal it without it being a crime if you are hidden and it's hanging in a bundle, don't take the individual one's on the ground.) Houses in Solitude have a lot of stealable garlic in the houses and low-level locks on the doors. If you become friendly with anyone (say Sven) get into their house and take all their Garlic
+
+Salt you can find in bags, but I usually buy it
+
+Slaughterfish Eggs are available in large quantity on the north coast between Dawnstar in the water.
+
+---
+
+_Group (1)_
+
+    Blue Mountain Flower + Lavender or Hawk Feathers + ( Hanging Moss or Spider Eggs if you have them)
+
+Damage magic regeneration + reduce conjouration cost
+
+
+_Group (2)_ Make sure you have the level 25 Elixir perk before making this group.
+
+    Garlic +  Salt +  Slaughterfish Eggs or Thistle Branch
+
+Fortify Magicka Regen + resist poison.
+
+**Mid game onwards**
+
+_Group (3)_
+ 
+	Salmon Roe + Briar Heart + Sapphire Dust
+
+Water Breathing & Fortify Magicka
+
+_Group (4)_
+
+	Chaurus Egg + Ice wraith teeth + Torchbug thorax
+	Chaurus Egg + Nirnroot + Torchbug thorax
+
+Invisibility & Fortify Stamina
+
+_Group (5)_
+
+	Troll Fat + PineThrush Egg + Falmer Ear
+
+Resist Poison & Fortify Lockpicking Expertise
+
+_Group (6)_
+
+	Troll Heart + Troll Eye + Giants toe
+
+Tardiness & Damage Stamina
+
+_Group (7)_
+
+	Red Glitterdust + Nirnroot + Creep cluster
+	Red Glitterdust + Nirnroot + Giants Toe
+
+Fortify Carry Weight, drain health, drain Stamina
+
+_Group (8)_
+
+	Red Glitterdust + Red Mountain Flower + Giants Toe
+	Red Glitterdust + Red Mountain Flower + Creep cluster
+
+Fortify Carry Weight, drain health, restore Magika
