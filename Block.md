@@ -9,26 +9,95 @@ Holding your shield or weapon up to block a attack will inflict a stamina drain.
 
 ## Basic Perks
 
-Improved Blocking - Your honed blocking technique mitigates 25% more damage.
+**Improved Blocking** 
 
-Experienced Blocking (20 Block required) - You block 50% more damage with weapon or shield. Each successful block restores 12 points of stamina. 
+Your honed blocking technique mitigates 25% more damage.
+
+Level Required : 0
+
+Perk Required : None
+
+---
+
+**Experienced Blocking** 
+
+You block 50% more damage with weapon or shield. Each successful block restores 12 points of stamina. 
+
+Level Required : 20
+
+Perk Required : Improved Blocking
+
 
 ## Defensive Branch
 
-Strong Grip (15 Block required) - Blocking with shield or weapon is 40% more effective. Your equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+**Strong Grip**
 
-Elemental Protection (50 Block required) - Your raised shield negates 50% of all incoming elemental damage.
+Blocking with shield or weapon is 40% more effective. Your equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
 
-Defensive Stance (75 Block required) - Blocking no longer slows you down.
+Level Required : 15
+
+Perk Required : Improved Blocking
+
+---
+
+**Elemental Protection**
+
+Your raised shield negates 50% of all incoming elemental damage.
+
+Level Required : 50
+
+Perk Required : Strong Grip
+
+---
+
+**Defensive Stance**
+
+Blocking no longer slows you down.
+
+Level Required : 75
+
+Perk Required : Elemental Protection
+
 
 ## Offensive Branch
 
-Powerful Bashes (25 Block required) - Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+Powerful Bashes 
 
-Overpowering Bashes (50 Block required) - Power bashing with your shield will sometimes knock your opponent over. Wearing heavier gear improves the chance of success.
+Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
 
-Disarming Bash (75 Block required) - Your precise bashes have a chance to disarm opponents. [25% chance with a shield, 6% chance with a weapon.]
+Level Required : 25
+
+Perk Required : Improved Blocking
+
+---
+
+**Overpowering Bashes** 
+
+Power bashing with your shield will sometimes knock your opponent over. Wearing heavier gear improves the chance of success.
+
+Level Required : 50
+
+Perk Required : Powerful Bashes
+
+---
+
+**Disarming Bash** 
+
+Your precise bashes have a chance to disarm opponents. [25% chance with a shield, 6% chance with a weapon.]
+
+Level Required : 75
+
+Perk Required : Overpowered Bashes
+
+---
 
 ## Mastery Branch
 
-Unstoppable Charge (100 Block required) - You can now sprint with your shield raised, knocking down enemies in your path. Wearing heavier gear increases the damage inflicted on the target.
+**Unstoppable Charge**
+
+You can now sprint with your shield raised, knocking down enemies in your path. Wearing heavier gear increases the damage inflicted on the target.
+
+Level Required : 100
+
+Perk Required : Disarming Bash / Defensive Stance
+
