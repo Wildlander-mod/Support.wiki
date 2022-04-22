@@ -16,28 +16,31 @@ Perk Required : None
 _Effect_ :
 
 Buy and sell prices are improved 1% per your Speech level.
+
 ---
 
 ### Silver Tongue
 
+You sure know how to pose an argument. Prices are 10% better with the opposite gender,<br>and you're 3x more intimidating in conversation.
 
-Level Required : 0
+Level Required : 25
 
-Perk Required : None
+Perk Required : Haggling
 
 _Effect_ :
 
-Player intimidation multiplied by 3.
-
-Sell/buy prices improved by 10% when you&#39;re trading with opposide gender.
+* Player intimidation multiplied by 3.
+* Sell/buy prices improved by 10% when you're trading with opposite gender.
 
 ---
 
 ### Merchant
 
-Level Required : 0
+You're a natural trader! Merchants will buy anything from you except stolen goods.<br>Selling prices are 15% better, and you can invest in shops to permanently increase their available gold.
 
-Perk Required : None
+Level Required : 50
+
+Perk Required : Haggling
 
 _Effect_ :
 
@@ -58,20 +61,21 @@ Perk Required : Merchant
 
 _Effect_ :
 
-Stolen items can be sold to any merchant.
+* Stolen items can be sold to any merchant.
 
 ---
 
 ### Leadership
 
-Level Required : 0
+You inspire those who fight by your side. Followers deal 20% more damage, block 75% more damage, and cast spells for 15% less magicka.<br> Their magicka and stamina are increased by 100 and regenerate 50% faster. Carry weight is increased by 50.
 
-Perk Required : None
+Level Required : 75
+
+Perk Required : Silver Tongue
 
 _Effect_ :
 
 Your followers gain following bonuses:
-
 * Damage with all weapons increased by 20%.
 * Conjuration, Alteration, Restoration, Destruction spells cost 15% less mana. 
 * Amount of blocking damage increased by 75%.
@@ -81,13 +85,19 @@ Your followers gain following bonuses:
 
 ### Masquerade
 
-Level Required : 0
+Rank 1: You can wear faction-specific armor to try to blend in and become undetectable. Success depends on the number of enemies near you. <br>Works for Forsworn (Breton PC only), Imperials, Necromancers, Stormcloaks, Thalmor (Altmer PC only), and Warlock factions.
 
-Perk Required : None
+Rank 2: There is no role you cannot play. Enemies are less suspicious now<br> and don't check your affiliation every few seconds.
+
+Level Required : 50/100
+
+Perk Required : Silver tongue / Masquerade 1
 
 _Effect_ :
 
-Allows the Player to wear other faction armor to become undetected. Second rank of the perk improves the effect.
+Rank 1: Allows the Player to wear other faction armor to become undetected. 
+
+Rank 2: Improves Success chance
 
 <li>Exact mechanics are hidden in the scripts, but I found that following factions are referenced: Forsworn, Imperial, Necromancer, Stormcloak, Thalmor, Warlock.</li>
 <li>Found that for Thalmor there are referenced only body and head items, so wearing chest piece and headgear could count as disguise (this is a speculation though).</li>
@@ -97,9 +107,11 @@ Allows the Player to wear other faction armor to become undetected. Second rank 
 
 ### Lore of the Thu'um
 
+Your diligent study of the Thu'um reduces shout cooldown by 10%.
+
 Level Required : 0
 
-Perk Required : None
+Perk Required : None however requires 'The Way of the Voice' to be completed.
 
 _Effect_ :
 
@@ -115,18 +127,20 @@ Perk Required : Lore of the Thu'um
 
 _Effect_ :
 
-As long as you meditate on the 'Yol' word, all your shouts have magnitude increased by 15%. If you change the word you meditate on, effect won't be applied. The same goes for other perks concerning word meditation.
+All your shouts have magnitude increased by 15%.
 
 ---
 
 ### Indomitable Force
 
+Damage from enemy shouts is reduced by 50%.
+
 Level Required : 0
 
-Perk Required : None
+Perk Required : Lore of the Thu'um, Requires "The Horn of Jurgen Windcaller" completing
 
 _Effect_ :
-As long as you meditate on 'Fus', you receive 50% damage from enemy shouts. Also, duration of enemy shouts is reduced by 50%.
+You receive 50% damage from enemy shouts. Also, duration of enemy shouts is reduced by 50%.
 
 ---
 
@@ -134,11 +148,11 @@ As long as you meditate on 'Fus', you receive 50% damage from enemy shouts. Also
 
 Level Required : 0
 
-Perk Required : None
+Perk Required : Lore of the Thu'um, Requires "Throat of the world" completing
 
 _Effect_ :
 
-As long as you meditate on 'Feim', duration of your shouts is improved by 15%.
+Duration of your shouts is improved by 15%.
 
 ---
 
@@ -146,7 +160,7 @@ As long as you meditate on 'Feim', duration of your shouts is improved by 15%.
 
 Level Required : 0
 
-Perk Required : None
+Perk Required : Lore of the Thu'um, Requires "Throat of the world" completing
 
 _Effect_ :
 
@@ -159,7 +173,7 @@ _Effect_ :
 
 Level Required : 0
 
-Perk Required : None
+Perk Required : Lore of the Thu'um
 
 _Effect_ :
 
