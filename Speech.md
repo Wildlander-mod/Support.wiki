@@ -7,11 +7,25 @@
 
 ### Haggling
 
-Buy and sell prices are improved 1% per your Speech level.
+Your convincing appraisals net you better prices for goods.
 
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
+
+Buy and sell prices are improved 1% per your Speech level.
 ---
 
 ### Silver Tongue
+
+
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
 
 Player intimidation multiplied by 3.
 
@@ -20,6 +34,12 @@ Sell/buy prices improved by 10% when you&#39;re trading with opposide gender.
 ---
 
 ### Merchant
+
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
 
 * Sell prices increased by 15%.
 * Player now can give 500 gold to merchant to increase his gold.
@@ -30,11 +50,25 @@ Sell/buy prices improved by 10% when you&#39;re trading with opposide gender.
 
 ### Fence
 
+It's all about who you know. You can sell stolen goods to almost any merchant.
+
+Level Required : 100
+
+Perk Required : Merchant
+
+_Effect_ :
+
 Stolen items can be sold to any merchant.
 
 ---
 
 ### Leadership
+
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
 
 Your followers gain following bonuses:
 
@@ -47,6 +81,12 @@ Your followers gain following bonuses:
 
 ### Masquerade
 
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
+
 Allows the Player to wear other faction armor to become undetected. Second rank of the perk improves the effect.
 
 <li>Exact mechanics are hidden in the scripts, but I found that following factions are referenced: Forsworn, Imperial, Necromancer, Stormcloak, Thalmor, Warlock.</li>
@@ -57,29 +97,58 @@ Allows the Player to wear other faction armor to become undetected. Second rank 
 
 ### Lore of the Thu'um
 
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
+
 Improves Shout recovery by 10%.
 
 ---
 
 ### Destructive Urge
 
-As long as you meditate on the &quot;Yol&quot; word, all your shouts have magnitude increased by 15%. If you change the word you meditate on, effect won't be applied. The same goes for other perks concerning word meditation.
+Level Required : 0
+
+Perk Required : Lore of the Thu'um
+
+_Effect_ :
+
+As long as you meditate on the 'Yol' word, all your shouts have magnitude increased by 15%. If you change the word you meditate on, effect won't be applied. The same goes for other perks concerning word meditation.
 
 ---
 
 ### Indomitable Force
 
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
 As long as you meditate on 'Fus', you receive 50% damage from enemy shouts. Also, duration of enemy shouts is reduced by 50%.
 
 ---
 
 ### Spiritual Equilibrium
 
-As long as you meditate on &quot;Feim&quot;, duration of your shouts is improved by 15%.
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
+
+As long as you meditate on 'Feim', duration of your shouts is improved by 15%.
 
 ---
 
 ### The Way of the Voice
+
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
 
 <li>Gives you the power, which allows you once a day to shout without cooldown. The power lasts 5 seconds.</li>
 <li>As the power is identical to the Nord racial, if you&#39;re a Nord it seems that this perk will double the duration of your racial. So it would mean 10 seconds of shouting without cooldown.</li>
@@ -87,6 +156,12 @@ As long as you meditate on &quot;Feim&quot;, duration of your shouts is improved
 --- 
 
 ### Tongue's Insight
+
+Level Required : 0
+
+Perk Required : None
+
+_Effect_ :
 
 By taking this perk, you exchange it for free Dragon Soul. You can repeat the process as long as you have perk points to spend.
 
