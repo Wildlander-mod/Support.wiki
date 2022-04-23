@@ -118,7 +118,8 @@ absorb 25 health.
 ### Halldir's Staff (1H Staff) 
 60 secs calm on "less powerful opponents", plus soul trap.
 
-### Harkon's Sword (1H Sword) - drains 50 health, stamina, and magicka, as well as soul trapping the target for 5 seconds. Will paralyse Vampires under level 20 (provided they have under 33% magic resist) for 1 second. It has an average amount of charges. Will go pretty fast if you're melee heavy, but you should be able to burn through twenty or thirty enemies before you have to recharge it.
+### Harkon's Sword (1H Sword) 
+drains 50 health, stamina, and magicka, as well as soul trapping the target for 5 seconds. Will paralyse Vampires under level 20 (provided they have under 33% magic resist) for 1 second. It has an average amount of charges. Will go pretty fast if you're melee heavy, but you should be able to burn through twenty or thirty enemies before you have to recharge it.
 
 ### Aetherium Armor Set (See Below) , extremely powerful for a battlemage, the armor is 150% better than EBONY. The whole thing has fantastic mage enchants.
 
