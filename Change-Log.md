@@ -5,14 +5,18 @@
 # V1.1.0 - Coming Soon
 
 ## Highlights
-* Crafting Overhaul
-* Crash Fixes
-* Bug fixes
-* Performance Improvements 
+* Crafting Overhaul / Toolkits
+* Crash Fixes (Coffin crash, Nobles with Bodyguard crash, Rise in The East Quest crash, Equiping crossbow in combat for first time) 
+* Bug fixes (various)
+* Various ENB Improvements (Fire's no longer tank FPS, Nighteye works and raining reflections reduced) 
 * Streamlined Install Process (waves a not so fond farewell to elwaps & Moddb).
-* Requiem V5
-* Racemenu Fixes 
+* updated to Requiem V5
+* Racemenu Fixes to allow sliders to function. 
 
+## Balance fixes
+* Gold levels of various NPC's have been reduced to prevent them hitting gold caps so quickly.
+* Stock levels of alchemy ingridients at vendors have been reduced drastically.
+* Sunhelm "unyielding" carry weight perks have been reduced from 50/100 to 15/30.
 
 ## Mod changes
 ### Added Mods
