@@ -15,6 +15,7 @@
 * [New Abilities](https://github.com/Wildlander-mod/Support/wiki/New-Abilities)
 * [Changes From Vanilla](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Vanilla)
 * [Changes from Ultsky](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Ultsky)
+* [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
 
 ### Your First Character
 * [Choosing Race / Class/ Stones](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#starting-skills-and-attributes)
@@ -129,7 +130,6 @@
 * [Template](https://github.com/Wildlander-mod/Support/wiki/Class-Guide-Template)
 
 ## Other Resources
-* [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
 * [Wildlander Change Log](https://github.com/Wildlander-mod/Support/wiki/Change-Log)
 * [Launcher Change log](https://github.com/Wildlander-mod/Launcher/blob/main/CHANGELOG.md)
 * [Requiem WIKI](https://www.reddit.com/r/skyrimrequiem/wiki/index)
