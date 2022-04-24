@@ -30,7 +30,7 @@
 * [Tempering your Equipment](https://github.com/Wildlander-mod/Support/wiki/Tempering)
 * [The Economy](https://github.com/Wildlander-mod/Support/wiki/The-Economy)
 * [Essential Travel Gear](https://github.com/Wildlander-mod/Support/wiki/Essential-adventuring-and-travel-gear)
-* [The Divines](https://github.com/Wildlander-mod/Support/wiki/The-Divines)
+* [Religion & The Divines](https://github.com/Wildlander-mod/Support/wiki/The-Divines)
 * [The Quests](https://github.com/Wildlander-mod/Support/wiki/The-Quests)
 * [Trainers](https://github.com/Wildlander-mod/Support/wiki/Trainers)
 * [Available Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers)
