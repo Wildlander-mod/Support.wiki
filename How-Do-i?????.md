@@ -6,9 +6,13 @@ If the survival elements are getting to you, Sunhelm and/or Frostfall can be adj
 
 If you are finding the survival aspect too easy - you can increase the difficulty by increasing your exposure within frostfall 
 
+---
+
 ## How Do I Change The ENB Settings?
 
 You can edit the various Settings inside of the Shift+Enter menu in game
+
+---
 
 ## How Do I Add Mods?
 
@@ -24,6 +28,22 @@ Some facts before you start complaining:
 
 Thats being fixed in the bugfix patch coming soon but - it cant be edited in the current build without installing a additional mod to do so - and that will remove your right to support
 
+--- 
+
 ## Break Down Armor
 
 Use the Breakdown keybind "?"
+
+---
+
+## Turn on Autosaves
+
+The problem in a heavily modded set up is that it has a ton of script heavy mods. Sometimes a script will get paused for saving, and that script won't be able to recover properly from it's paused state. This leads to a corrupted save. Another possibility is that your computer is already under so much strain from the scripts that the save function can actually cause a ctd when trying to save, usually during some script-intensive moment.
+
+The point being that not using autosave can help with avoiding ctds (if you've been experiencing them on loading Screens) and hence corrupted save files when you try to load one after a CTD. In addition Auto-saves increase cell loading times by 500%, so its preferable to manually save once inside of a cell, rather than have it integrated into the loading screen.
+
+Autosaves are not bad intrinsically (in and of themselves), it's that there are an insufficient number of them if something goes wrong, leading to the possibility of many lost hours of gameplay progress. You would be forced to use a previous 'hard save.'.
+
+TL;DR Autosaves are ok, but timing is what determines if they're safe or more likely to corrupt. Having multiple saves to use limits the amount of play lost to script-death.
+
+Should you want to turn them on against advice - they can be re-enabled in the ingame settings menu.
