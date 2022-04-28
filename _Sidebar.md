@@ -88,6 +88,8 @@
   * [How Do I Add Mods?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#how-do-i-add-mods)
   * [is there any way to change the font in letters/journals/books?](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#is-there-any-way-to-change-the-font-in-lettersjournalsbooks)
   * [Breakdown Armor](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#break-down-armor)
+  * [Turn on Autosaves](https://github.com/Wildlander-mod/Support/wiki/How-Do-i%3F%3F%3F%3F%3F#turn-on-autosaves)
+
 
 ## Crafting
   * [Player Crafting - Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
