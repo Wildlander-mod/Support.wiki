@@ -343,5 +343,5 @@ Work around: don't take a bath in cold water ;)
 - Several immersion breaking issues during battle for Whiterun (Vendors in market are trying to make a living, The carriage driver be vibing as explosions happen all around him)
 - Lights within Korvanjund Hall beyond the sealed door are lit (should be dark)
 
-If you are having a issue for a civiil war quest - please check https://en.uesp.net/wiki/Main_Page - there maybe a work around here.
+If you are having a issue for a civil war quest - please check https://en.uesp.net/wiki/Main_Page - there maybe a work around here.
 
