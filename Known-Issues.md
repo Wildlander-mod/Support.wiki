@@ -215,7 +215,7 @@ If you are having a issue for a vanilla quest - please check https://en.uesp.net
 - Missives send you to Cedric in Rorikstead (who is inaccessible) and the courier
 - Hired muscle can send you to Cedric in Rorikstead (who is inaccessible) (His PRID is 6200418A. You can use this and moveto to bring him to you.>)
 - I have "requiem for a better times" is stuck installing. This will not affect your gameplay - ignore it. (Will be hotfixed)
-- Thieves guild despite meeting the requirements (Will be hotfixed)
+- Thieves guild not progressing despite meeting the requirements (Will be hotfixed)
 
 ---
 ## Cannot progress Companions
