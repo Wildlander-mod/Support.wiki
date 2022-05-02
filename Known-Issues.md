@@ -140,8 +140,34 @@ Installing this mod https://www.nexusmods.com/skyrimspecialedition/mods/62413/ a
 
 ---
 # Launcher issues
-1) "Launcher locks and unlocks" - This is because you didn't install all the pre-requirements. Please make sure you download and install all 3 requirements from the "Before we begin" section of the install section & are logged into the steam account which owns skyrim Special edition. 
-2) "Launcher shows a screen which says Skyrim is running but its not - so I click the close Skyrim button then get a error message". This message shows on the launcher as soon as you click the launcher button. The message says Skyrim is STARTING/running. On slower PC's it can take several minutes before the Skyrim process actually starts. You should only hit the "Close Skyrim" button if Skyrim is visible in your task manager, but not visible in windows.
+## "Launcher locks and unlocks" 
+
+This is because you didn't install all the pre-requirements. Please make sure you download and install all 3 requirements from the "Before we begin" section of the install section & are logged into the steam account which owns skyrim Special edition. 
+
+##  "Launcher shows a screen which says Skyrim is running but its not".
+
+This message shows on the launcher as soon as you click the launcher button. The message says Skyrim is STARTING/running. On slower PC's it can take several minutes before the Skyrim process actually starts. You should only hit the "Close Skyrim" button if Skyrim is visible in your task manager, but not visible in windows.
+
+## A JavaScript error in spawning the main process 
+
+![image](https://user-images.githubusercontent.com/26418143/166228493-43f26798-a7d4-4d04-84e1-e1a8a5ce0c47.png)
+
+Generally thats a Enviroment variable fault with powershell not in the "System Variables" 'PSmodulePath' or the 'Path' Environment variables (it needs to be in both).
+
+type "envir" in the "Search the web and Windows" box and selected "Edit environment variables for your account" under the "Best Match".
+
+Path should contain a entry for your equivilent of "C:\windows\System32\WindowsPowerShell\v1.0\"
+
+PSmodulePath should contain a entry for "%SystemRoot%\system32\WindowsPowerShell\v1.0\Modules" and "%ProgramFiles%\WindowsPowerShell\Modules"
+
+##  'Get-CimInstance -className win32_process | select Name,ProcessId,ParentProcessId,CommandLine,ExecutablePath' terminated with code: 1
+
+![image](https://user-images.githubusercontent.com/26418143/166230804-eb9716c8-91aa-4d6c-a05f-c95a3c0cb9c9.png)
+
+The issue is caused by users having a corrupt Windows management repository. Apparently this can happen when migrating from Windows 7 to 10.
+
+In a Administrator command prompt Run `net stop winmgmt` (and y if prompted), `Winmgmt /resetrepository` and then `Winmgmt /verifyrepository` should say it's consistent.
+
 
 ---
 # Character creation issues
