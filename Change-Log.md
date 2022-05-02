@@ -5,13 +5,14 @@
 # V1.1.0 - Coming Soon
 
 ## Highlights
-* Crafting Overhaul / Toolkits
-* Crash Fixes (Coffin crash, Nobles with Bodyguard crash, Rise in The East Quest crash, Equiping crossbow in combat for first time) 
-* Bug fixes (various)
-* Various ENB Improvements (Fire's no longer tank FPS, Nighteye works and raining reflections reduced) 
-* Streamlined Install Process (waves a not so fond farewell to elwaps & Moddb).
-* updated to Requiem V5
-* Racemenu Fixes to allow sliders to function. 
+    The new crafting tools system vastly improves the cluttered crafting experience
+    We now use the Special Edition version of Requiem (Requiem 5.0.2, to be precise)
+    Fishing is back, baby
+    The return of first person horse riding and first person visible body
+    Reworked / upgraded loot for dungeon boss chests
+    Improved merchant inventories; merchants now a wider variety of useful goods
+    Mods causing installation issues/inconsistency have been replaced or removed
+    A massive host of bugfixes and other improvements, including fixes for the infamous aggressive Thalmor, despawning horses, fleeing followers, and so much more. 
 
 ## Balance fixes
 * Gold levels of various NPC's have been reduced to prevent them hitting gold caps so quickly.
