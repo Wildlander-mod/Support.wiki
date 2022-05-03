@@ -30,6 +30,7 @@
 - [**Launcher Issues**](##launcher-issues)
   * [What do the dropdowns mean?](#what-do-the-dropdowns-mean)
   * [get-cimInstance Error on launch of game](#get-cimInstance-Error-on-launch-of-game)
+  * [A JavaScript error in spawning the main process](#A-JavaScript-error-in-spawning-the-main-process)
   * [Game doesn't boot when launching SKSE / Cannot Start SKSE_Loader Error](#game-doesn-t-boot-when-launching-skse---cannot-start-skse-loader-error)
   * [Launcher locks for Skyrimse.exe and immediately unlocks (game doesn't start)](#launcher-locks-for-skyrimseexe-and-immediately-unlocks--game-doesn-t-start-)
   * [Update/Install of launcher is hanging](#update-install-of-launcher-is-hanging)
@@ -382,7 +383,18 @@ net stop winmgmt (and y if prompted)
 Winmgmt /resetrepository 
 Winmgmt /verifyrepository should say it's consistent.
 ```
+----------
+## A JavaScript error in spawning the main process
 
+![image](https://user-images.githubusercontent.com/26418143/166228493-43f26798-a7d4-4d04-84e1-e1a8a5ce0c47.png)
+
+Generally this is caused by a Environment variable fault with powershell not in the "System Variables" 'PSmodulePath' or the 'Path' Environment variables (it needs to be in both).
+
+type "envir" in the "Search the web and Windows" box and selected "Edit environment variables for your account" under the "Best Match".
+
+Path should contain a entry for your equivalent of "C:\windows\System32\WindowsPowerShell\v1.0\"
+
+PSmodulePath should contain a entry for "%SystemRoot%\system32\WindowsPowerShell\v1.0\Modules" and "%ProgramFiles%\WindowsPowerShell\Modules"
 ----------
 ## Game doesn't boot when launching SKSE / Cannot Start SKSE_Loader Error
 
