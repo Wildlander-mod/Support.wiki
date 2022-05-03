@@ -53,9 +53,10 @@
   * [Why can't I fast travel?](#why-can-t-i-fast-travel)
   * [My game freezes during loading screens.](#my-game-freezes-during-loading-screens)
   * [How do I change the difficulty?](#how-do-i-change-the-difficulty)
-  * [I contracted Sanguinare Vampiris and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-can-t-sleep-)
+  * [I contracted Sanguinare Vampiris and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-can-t-sleep)
   * [Can I remove Quick restore from control](#can-i-remove-quick-restore-from-control)
   * [How Do I Enable Permadeath](#how-do-i-enable-permadeath)
+  * [Why are Killmoves disabled?](#Why-are-Killmoves-disabled)
 - [**Questing Questions**](#questing-questions)
   * [How do I start the main quest](#how-do-i-start-the-main-quest)
   * [Why can't I obtain the Dragonstone](#why-can-t-i-obtain-the-dragonstone)
@@ -589,6 +590,22 @@ Instead of a 'permadeath mod' the player, upon dying is presented with the Requi
 NOTE: Creating a new character without restarting skyrim is known to cause script issues in several mods, several options during character creation maybe missing, spells and gear during the start-up will not be correctly assigned and you may get pop-up's from Trade and Barter due to it not initialising correctly.
 
 ------
+---
+## Why are Killmoves disabled?
+
+Requiem kill moves have been edited from vanilla settings. 
+
+To name a few problems:
+
+* You are attacked by a melee opponent. You plan to block the attack and will survive it, but the game engine decides otherwise and plays a kill move - as under requiem, killmoves can be performed on the player. The result:- you are dead. (the same if you plan to evade the attack)
+* You are sneaking and aim an arrow on a mage. This will one-shot the mage. The kill move plays, the mage becomes aware of you, suddenly it's no longer a sneak attack, the mage lives and kills you.
+* You sneak behind a bandit, you plan to one-shot him with a dagger attack. The attack succeeds, the kill move plays, nobody detects you but the bandit didn't die, is still full health turns around and kills you (this can still happen under wildlander as for whatever reason one-hand kill moves don't get disabled)
+* You are sniping with a bow. Every arrow will kill a bandit. Every time you loose the arrow, a kill-move plays. But thanks to the kill move, every arrow lands on the ground before it reaches the bandit, therefore the bandit didn't die.
+* You are attacking a group of enemies with a 2-handed Axe and mid fight a kill move fires (as in requiem they can happen on any enemy) - his friends kill you while the cinematic plays
+
+Kill moves literally mean that when such a move plays, 90% of the time it kills you, the other 10% of the time nothing happens.
+
+---
 
 # **Questing Questions**
 
@@ -614,7 +631,7 @@ Note: You can buy Breezehome before this at a much more expensive price, but unl
 
 ## I can't start the Thieves Guild through Brynjolf
 
-**Thieves Guild Requirements** is included in the list, which requires a certain amount of pockets picked/items stolen.
+**Thieves Guild Requirements** is included in the list, which requires a certain amount of 25 pockets picked and 250 items stolen.
 
 ----------
 
@@ -640,3 +657,4 @@ Requires 5 "Medicinal Salve" and 1 "Bandage". Requires Alchemy Lore Perk or Craf
 "Medicinal Salve" can be crafted from Blue Mountain Flower, or any ingredient with Restore Health. Requires Alchemy Lore Perk or Craftmanship Perk.
 
 Bandage are the Linen Wrap item from Vanilla. They can be crafted from any cotton or linen cloth.
+
