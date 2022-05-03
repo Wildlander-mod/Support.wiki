@@ -395,6 +395,7 @@ type "envir" in the "Search the web and Windows" box and selected "Edit environm
 Path should contain a entry for your equivalent of "C:\windows\System32\WindowsPowerShell\v1.0\"
 
 PSmodulePath should contain a entry for "%SystemRoot%\system32\WindowsPowerShell\v1.0\Modules" and "%ProgramFiles%\WindowsPowerShell\Modules"
+
 ----------
 ## Game doesn't boot when launching SKSE / Cannot Start SKSE_Loader Error
 
