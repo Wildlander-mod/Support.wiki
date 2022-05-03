@@ -631,7 +631,7 @@ Note: You can buy Breezehome before this at a much more expensive price, but unl
 
 ## I can't start the Thieves Guild through Brynjolf
 
-**Thieves Guild Requirements** is included in the list, which requires a certain amount of 25 pockets picked and 250 items stolen.
+**Thieves Guild Requirements** is included in the list, which requires 25 pockets picked and 250 items stolen.
 
 ----------
 
