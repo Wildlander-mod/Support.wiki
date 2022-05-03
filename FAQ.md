@@ -602,6 +602,7 @@ To name a few problems:
 * You sneak behind a bandit, you plan to one-shot him with a dagger attack. The attack succeeds, the kill move plays, nobody detects you but the bandit didn't die, is still full health turns around and kills you (this can still happen under wildlander as for whatever reason one-hand kill moves don't get disabled)
 * You are sniping with a bow. Every arrow will kill a bandit. Every time you loose the arrow, a kill-move plays. But thanks to the kill move, every arrow lands on the ground before it reaches the bandit, therefore the bandit didn't die.
 * You are attacking a group of enemies with a 2-handed Axe and mid fight a kill move fires (as in requiem they can happen on any enemy) - his friends kill you while the cinematic plays
+* You are on a ridge and shoot arrows to something below you. All arrows hit, except the one from the kill move, which collides with the invisible barrier of the ridge
 
 Kill moves literally mean that when such a move plays, 90% of the time it kills you, the other 10% of the time nothing happens.
 
