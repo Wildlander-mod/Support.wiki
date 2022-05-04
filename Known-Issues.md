@@ -156,7 +156,7 @@ Generally thats a Enviroment variable fault with powershell not in the "System V
 
 type "envir" in the "Search the web and Windows" box and selected "Edit environment variables for your account" under the "Best Match".
 
-Path should contain a entry for your equivilent of "C:\windows\System32\WindowsPowerShell\v1.0\"
+Path should contain a entry for your equivalent of "C:\windows\System32\WindowsPowerShell\v1.0\"
 
 PSmodulePath should contain a entry for "%SystemRoot%\system32\WindowsPowerShell\v1.0\Modules" and "%ProgramFiles%\WindowsPowerShell\Modules"
 
