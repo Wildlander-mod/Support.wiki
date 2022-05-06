@@ -2,17 +2,18 @@
 
 |Race |Abilities | Power | Skill Bonuses |H/M/S |Carry Weight |
 |--|--|--|--|--|--|
-|Argonian | * Resist Disease  * Resist Poison * Waterbreathing * Strong Stomach| Histskin|  +10 Light Armor +5 Pickpocket +10 Lockpicking +5 Sneak +5 Alteration +5 Restoration| 105/90/120 | 85 |
-|Breton | Magic Resistance | Dragonskin | +5 Alchemy +5 Speech +5 Alteration +15 Conjuration +5 Illusion +5 Restoration | 90/120/70 | 70|
-|Dark Elf| Fire Resistance | Ancestor’s Wrath| +10 One-Handed +5 Light Armor +5 Sneak  +5 Alteration +10 Destruction +5 Illusion| 100/100/100 | 75|
-|High Elf | Resist Disease Weakness to Magic | Highborn | +5 Alteration +5 Conjuration +10 Destruction +10 Illusion +Restoration +5 Enchanting |90/130/80 | 70 |
-|Imperial| Imperial Discipline| Voice of the Emperor | +5 One-Handed +5 Block +5 Heavy Armor +10 Speech +5 Destruction +10 Restoration | 110/100/110 | 80 |
-|Khajiit| Claws  Strong Stomach | Night Eye| +5 One-Handed +5 Archery +5 Pickpocket +5 Lockpicking +15 Sneak +5 Alchemy| 90/90/120 | 75|
-|Nord| Resist Frost  Resist Shock | Tongue’s Trance|  +5 One-Handed  +10 Two-Handed +5 Block +10 Smithing +5 Heavy Armor +5 Light Armor|  120/80/120| 85|
-|Orc| Strong Stomach | Berserker Rage | +5 One-Handed +5 Two-Handed +5 Block +10 Smithing +10 Heavy Armor +5 Light Armor| 130/60/110| 90|
-|Redguard| Resist Disease Resist Poison | Adrenaline Rush | +15 One-Handed +5 Archery +5 Block +5 Smithing +5 Alteration +5 Destruction|  100/70/120| 80|
-|Wood Elf| Resist Disease Strong Stomach| Command Animal |  +15 Archery +5 Light Armor +5 Pickpocket +5 Lockpicking +5 Sneak +5 Alchemy| 90/110/120| 70|
+|Argonian | 75% Resist Disease <br> 90% Resist Poison <br> Waterbreathing <br> Strong Stomach* <br> Claws - Your sharp Argonian claws deal <15> additional unarmed damage.| Histskin - Some Argonians can consciously alter their metabolism to speed their regeneration for a short while. restore 1hp/Sec for a hour, and 10hp/Sec for 60 seconds|  +10 Light Armor +5 Pickpocket +10 Lockpicking +5 Sneak +5 Alteration +5 Restoration| 105/90/120 | 85 |
+|Breton | 20% Magic Resistance | Dragonskin - Breton blood allows you to absorb 100% of the Magicka from hostile spells for 8 seconds. | +5 Alchemy +5 Speech +5 Alteration +15 Conjuration +5 Illusion +5 Restoration | 90/120/70 | 70|
+|Dark Elf| 65% Fire Resistance | Ancestor’s Wrath - Caster ignores 95% of all physical damage for 30 seconds. | +10 One-Handed +5 Light Armor +5 Sneak  +5 Alteration +10 Destruction +5 Illusion| 100/100/100 | 75|
+|High Elf | 75% Resist Disease <br> 40% Weakness to Magic  <br> +50 Fortify Magicka | Highborn Restore 100 Magicka /s for 30 seconds | +5 Alteration +5 Conjuration +10 Destruction +10 Illusion +Restoration +5 Enchanting |90/130/80 | 70 |
+|Imperial| Imperial Discipline| Voice of the Emperor +25 fortify speechcraft for 30 seconds. | +5 One-Handed +5 Block +5 Heavy Armor +10 Speech +5 Destruction +10 Restoration | 110/100/110 | 80 |
+|Khajiit| Claws - Your sharp Khajiit claws deal 25 additional unarmed damage. <br> Strong Stomach* | Night Eye - Your Khajiit eyes allow you to see in the dark at will. | +5 One-Handed +5 Archery +5 Pickpocket +5 Lockpicking +15 Sneak +5 Alchemy| 90/90/120 | 75|
+|Nord| 50% Resist Frost <br> 25% Resist Shock | Tongue’s Trance - Your Thu'um can be used more often.|  +5 One-Handed  +10 Two-Handed +5 Block +10 Smithing +5 Heavy Armor +5 Light Armor|  120/80/120| 85|
+|Orc| Strong Stomach* | Berserker Rage - Orcs can fall into a wild rage that stops their ability to feel pain and greatly increases dealt physical damage and Stamina for 30 seconds. | +5 One-Handed +5 Two-Handed +5 Block +10 Smithing +10 Heavy Armor +5 Light Armor| 130/60/110| 90|
+|Redguard| 75% Resist Disease <br> 75% Resist Poison | Adrenaline Rush -  increases stamina regeneration greatly for 30 seconds, and also allows to act much faster than normal and renders immune to most paralysis effects in this time. | +15 One-Handed +5 Archery +5 Block +5 Smithing +5 Alteration +5 Destruction|  100/70/120| 80|
+|Wood Elf| 75% Resist Disease <br> Strong Stomach*| Command Animal - All animals around you will become your allies for the next day, however they will not follow you on your way. |  +15 Archery +5 Light Armor +5 Pickpocket +5 Lockpicking +5 Sneak +5 Alchemy| 90/110/120| 70|
 
+* Some Foods require a strong stomach to be able to get the benefits from consumption.
 
 ***
 
