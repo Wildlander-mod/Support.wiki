@@ -2,6 +2,8 @@
 
 A lot of people who are new to Requiem don't know what to do in the early game to gain levels, and even experienced users who want to play Dead is Dead might powergame a bit more before venturing forth. Here is a primer to help survive the first 10-15 levels without even entering dangerous combat.
 
+I should warn you that this guide uses more cheese tactics than a mcdonald's uses in a month!
+
 Character created must have Lockpicking and Smithing perks to make best use of this guide. First perks from level ups if not chosen at character create should be allocated into Speechcraft, then optionally Alchemy. If you don't plan on taking alchemy, then you can still sell any herbs you forage.
 
 At all points in the guide players should
@@ -17,7 +19,9 @@ At all points in the guide players should
 10) Whenever you are in a town, locate and train with the training dummies for a hour or two, or study one of the skill books.
 11) Mine any Ore nodes you come accross.
 
-You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife). Make sure you allocate your perks before leaving and set up you weapon favorites.
+You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife).
+ 
+Make sure you allocate your perks before leaving and set up you weapon favorites.
 
 If starting at Falkreath Border - then make your way to Helgan, avoid fighting the bandits as they generally have bows.
 
@@ -29,7 +33,7 @@ Carefully make your way to Helgan.
 
 I recommend looting Helgen first before doing anything else - 3 days after game starts it fills with bandits. 
 
-Head first to the big burning Inn type structure as lots of tankards and iron items you can break down for fragments. You can use the fallen tree to access the upper level which has more items / mead bottles. 
+Head first to the big burning inn type structure as lots of tankards and iron items you can break down for fragments. You can use the fallen tree to access the upper level which has more items / mead bottles. 
 
 After that, if you are capable of picking the locks - into the fort proper. Use the left hand door to the barracks area.
 
@@ -45,7 +49,7 @@ After that, if you are capable of picking the locks - into the fort proper. Use 
 
 If it's dark when you exit, you can use the bed in the burning inn to sleep in - it's a lot safer to make the riverwood run in daylight. Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way - stick to the roads and avoid the bandit camp. At the guardian stones - loot the alchemy bag. Check the hunter's stocks on the shore of the river near the ferry, they sometimes have beef.
 
-If you are feeling brave, you can take a detour to the the unmarked shrine of Talos, there is  2 free Amulets of Talos on the worshippers, Elven Sword, Elven Dagger, and random enchanted item.
+If you are feeling brave, you can take a detour to the the unmarked shrine of Talos, there is at least 2 free Amulets of Talos on the worshippers, Elven Sword, Elven Dagger, and random enchanted item. Again - Loot everything.
 
 ![image](https://user-images.githubusercontent.com/26418143/163391300-aea2c046-41ac-4e63-a5dd-5509bfbcb9a8.png)
 
@@ -54,17 +58,17 @@ Cross the river and go to Anise's Cabin and take everything not nailed down, Rea
 
 Once you arrive at riverwood go to the campsite outside of the town and place your chest, empty it with the exception to your alchemy stocks and the enchanted clothing items.
 
-Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to to level smithing (Don't use player crafting - it won't count for the quest) - if you didn't perk into Smithing in character create, you may need to purchase the smithing toolkit from him. Make sure you craft some more lockpicks with you looted materiels, you will need them in Dragonreach. Also recommend crafting a Alchemist and Chef's toolkit. 
+Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to to level smithing (Don't use player crafting - it won't count for the quest) - if you didn't perk into Smithing in character create, you may need to purchase the smithing toolkit from him. 
 
 Run around riverwood looting any vegetables or chicken nests which aren't marked as steal, click the cows for their milk. empty and fill water bottles at the river. Then use the cooking pot & chefs toolkit to craft any stews you can make. Surplus ingredients go back in your chest.  
 
-Keep a bow and some arrows or the crossbow & bolts if you are a physical fighter(it's safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant). Break everything metal/hide/leather down and re-smelt into ingots. Use these to temper your weapons. You can use the wood chopping blocks at the lumber mill to get yourself some more wood and craft yourself some arrows or bolts if you are a archer. With any extra ingots/leather continue to craft, smelt, breakdown until you run out of materiel. The unenchanted clothing can be broken down and converted to bandages at the forge, while any healing alchemy reagent (e.g Blue mountain flowers) can be made into medical paste. Both these items should be combined to give you healing poultices (I suggest carrying 1-3 at all times unless you are perked into restoration). By this point you should have leveled up at least once, so make sure to invest that point into Speechcraft (and alchemy if you have two perks available)
+Keep a bow and some arrows or the crossbow & bolts if you are a physical fighter(it's safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant). Break everything metal/hide/leather down and re-smelt into ingots. Make sure you craft some more lockpicks with your broken down materials, you will need them in Dragonreach. Also recommend crafting a Alchemist and Chef's toolkit, anything additional you can use to temper your weapons. You can use the wood chopping blocks at the lumber mill to get yourself some more wood and craft yourself some arrows or bolts if you are a archer. With any extra ingots/leather continue to craft, smelt, breakdown until you run out of materiel. The unenchanted clothing can be broken down and converted to bandages at the forge, while any healing alchemy reagent (e.g Blue mountain flowers) can be made into medical paste. Both these items should be combined to give you healing poultices (I suggest carrying 1-3 at all times unless you are perked into restoration). By this point you should have leveled up at least once, so make sure to invest that point into Speechcraft (and alchemy if you have two perks available)
 
 The enchanted clothing you obtained should be kept and sold to Farengar once you arrive in whiterun(if you don't intend on wearing it yourself). Hold on to your alchemy supplies - Arcadia has better prices than the riverwood alchemist. Anything else you are carrying which can't be broken down should be sold to the riverwood trader. Finally pick up your chest.
 
 Leave Riverwood and head to whiterun, again picking up herbs & free vegetables from the farm on the way - be careful at the river - there is 4 mudcrabs and two wolves in the area if they start to fight stand on the large rock and be prepared to ranged shoot the survivors. Once again looting/clean/skin any corpses.  Note: If you are a thief, you can avoid this altogether, and steal a low value item - like some wood from one of the woodpiles in riverwood and immediately offer to pay your fine to the guard which will teleport you to Dragonreach. 
 
-Once past the fights, pick any herbs or skill a skin critters until you arrive at the whiterun farms. Use ranged attacks to help out the companions with their giant problem. You can generally loot some or all of the crops/barrels in this area. I place inside any meat I have collected and collect the enchanted gear I plan on selling and alchemy reagents. Once you make it to whiterun proper - check the chests and barrels outside the gates - they normally contain items which can be broken down or sold.  
+Once past the fights, pick any herbs or skill a skin critters until you arrive at the whiterun farms. Use ranged attacks to help out the companions with their giant problem. You can generally loot some or all of the crops/barrels in this area. Once you make it to whiterun proper - check the chests and barrels outside the gates - they normally contain items which can be broken down, food or items which can be sold.  
 
 # Whiterun
 
@@ -75,7 +79,7 @@ Once past the fights, pick any herbs or skill a skin critters until you arrive a
 
 As soon as you arrive, speak with Adrienne and get the quest to deliver a sword to Proventus Avenicci in Dragonsreach.
 
-If you are tired, there is a free bed in the outlaw's refuge (every city has one). Make sure you pick up any herbs around town, Loot all chicken nests and activate the cows for milk. You should do this at every city you visit. Wooden chests can be placed within outlaw refuges for easy access to your stashed stocks while in town.
+If you are tired, there is a free bed in the outlaw's refuge (every city has one). Make sure you pick up any herbs around town, Loot all chicken nests and activate the cows for milk. You should do this at every city you visit. Wooden chests can be placed within outlaw refuges/sewers for easy access to your stashed stocks while in town.
 
 You can read the skill books in the city. The books are located in the following areas - Grab them as you see them:
 
