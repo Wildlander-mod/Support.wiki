@@ -99,11 +99,13 @@ Perk Required : Skill Lore, Artificer's Insight
 
 _Effect_ :
 
-New toggle-able lesser power called 'Bend the Law of Firsts' is added. When the power is active, you can apply two enchantments (can't apply same effect twice) on a single item, but each effect are 75% as strong. 
+New toggle-able lesser power called 'Bend the Law of Firsts' is added. When the power is active, you can apply two enchantments (can't apply same effect twice) on a single item, but each effect are 55% as strong. (0.55x mult)
 
-Enchantments on weapons and staves consume 15% less charge per use. 
+Enchantments on weapons and staves consume 15% less charges. (0.85x mult)
 
 Allows you to craft Daedric Staves at the Forge.
+
+
 
 
 ## [ Experimentation Branch ]
