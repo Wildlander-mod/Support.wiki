@@ -2,15 +2,15 @@
 
 ## Wildlander Stability Test
 
-_As the great quote goes: “Better be Safe than 15hours in-sorry”_ 😝
+_As the great quote goes: “Better be Safe than 15 hours in-sorry”_ 😝
 
 _This guide has been created for new users in mind that want to stress test the stability of their game after downloading **base** Wildlander._
 
 **Steps For Initial Stress Test**
 
 1) Start a New Game Skip through all the options.
-2) Open MCM Menu
-3) Find “Sunhelm” and **Disable **
+2) Open MCM Menu (press Escape, Scroll down to mod configuration)
+3) Find “Sunhelm” and **Disable**
 4) Find “Frostfall” and **Disable**
 5) Open Console by pressing '~' “Tilde” Key is below ESC*
 6) type: tgm   (Enter)  *  This Enables "The God Mode"
