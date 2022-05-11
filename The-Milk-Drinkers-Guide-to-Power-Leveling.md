@@ -11,13 +11,13 @@ At all points in the guide players should
 2) Kill and loot every bunny, fox and deer you can catch.
 3) Lockpick any locked doors (if your a thief) / display chests (always). If you not a thief you can knock on the door and ask to be let in for speechcraft XP.
 4) Take a bath before selling anything, you get gold and speechcraft penalties if you are dirty.
-5) Sell any items 1 at a time - this levels speechcraft quicker than selling in bulk.
-6) Collect any vegetables which are not marked steal, Loot all chicken/bird nests(which are not marked steal) and activate the cows for milk.
-7) Loot every chest/barrel/crate not marked steal
-8) Forage whenever near wooden stumps / Fallen trees with Mushrooms.
-9) Whenever you complete a quest for someone, you can usually take low value items from their home or store without being a thief.
-10) Whenever you are in a town, locate and train with the training dummies for a hour or two, or study one of the skill books.
-11) Mine any Ore nodes you come accross.
+5) Collect any vegetables which are not marked steal, Loot all chicken/bird nests(which are not marked steal) and activate the cows for milk.
+6) Loot every chest/barrel/crate not marked steal
+7) Forage whenever near wooden stumps / Fallen trees with Mushrooms.
+8) Whenever you complete a quest for someone, you can usually take low value items from their home or store without being a thief.
+9) Whenever you are in a town, locate and train with the training dummies for a hour or two, or study one of the skill books.
+10) Mine any Ore nodes you come accross.
+11) Sell things to appropriate vendors, Potions/Reagents to alchemists, Weapons/Armor to blacksmiths, Magical items and Clothing to wizards, Meat to Innkeepers, General goods stores should be last resort for clutter you cant sell anywhere else.
 
 You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife).
  
