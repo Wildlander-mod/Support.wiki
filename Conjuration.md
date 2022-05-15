@@ -125,7 +125,7 @@ Teleport Vitals | 500 | 1 | 15s | The caster attempts to teleport a living human
 
 | **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-Conjure Shelter (Rank II) | 985 | - | 24h | Creates a magic field with robust provisions that repels cold and rain for 24 hours. | Includes and Arcane Enchanter. |
+Conjure Shelter (Rank II) | 985 | - | 24h | Creates a magic field with robust provisions that repels cold and rain for 24 hours. | Includes an Arcane Enchanter. |
 Raise Dead (Rank V) | 1000 | 100 | 3600s | The caster reanimates a dead body for a long time. The spell is powerful enough to raise about anything, though sometimes, weird side effects might be the result of invoking this spell. | |
 Summon Dremora Archer | 1000 | - | 5s | The caster summons a mighty Dremora Archer for \<dur> seconds. | |
 Summon Dremora Archmage | 1000 | - | 5s | The caster summons a mighty Dremora Archmage for \<dur> seconds. | |
