@@ -62,6 +62,7 @@ Raise Dead (Rank I) | 200 | 6 | 60s | The caster reanimates a weak dead body for
 Summon Skeletal Soldier | 125 | - | 12s | The caster summons the skeletal remains of a common soldier from the realms of the deceased for \<dur> seconds. | |
 Summon Spirit Wolf | 125 | - | 12s | The caster summons the spirit of a feral wolf for \<dur> seconds. | |
 Summon Swarm (Rank I) | 40/s | 5 | Concentration | The caster summons a swarm of insects from the realm of Hircine which burrows into the target's flesh and deals \<mag> poison damage and \<mag> physical damage for \<dur> seconds. | |
+
 <br><br><br>
 
 | **Apprentice Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
@@ -81,6 +82,7 @@ Summon Skeletal Warlock | 200 | - | 10s | The caster summons the skeletal remain
 Summon Spectral Warhound | 200 | - | 10s | The caster summons the ghost of a feral hound for \<dur> seconds. | |
 Summon Spirit Mudcrab | 200 | - | 10s | The caster summons the spirit of a mudcrab for \<dur> seconds. | |
 Summon Swarm (Rank II) | 40/s | 6 | Concentration | The caster summons a swarm of even more ferocious insects from the realm of Hircine that burrow into the target's flesh, dealing \<mag> poison damage and \<mag> physical damage for \<dur> seconds. | |
+
 <br><br><br>
 
 | **Adept Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
@@ -98,6 +100,7 @@ Summon Spectral Archer | 400 | - | 8s | The caster summons the ghost of an arche
 Summon Spectral Warrior | 400 | - | 8s | The caster summons the ghost of a warrior for \<dur> seconds. | |
 Summon Spirit Bear | 400 | - | 8s | The caster summons the spirit of a furious bear for \<dur> seconds. | |
 Summon Spirit Troll | 500 | - | 8s | The caster summons the spirit of a rampaging troll for \<dur> seconds. | |
+
 <br><br><br>
 
 | **Expert Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
@@ -116,6 +119,7 @@ Summon Ice Spirit | 200 | - | 8s | The caster summons the spirit of a ravaging i
 Summon Spirit Sabrecat | 400 | - | 8s | The caster summons the spirit of a vicious sabrecat for \<dur> seconds. | |
 Summon Storm Atronach | 675 | - | 6s | The caster summons a Storm Atronach for \<dur> seconds. | |
 Teleport Vitals | 500 | 1 | 15s | The caster attempts to teleport a living humanoid's heart out of its body. If the spell is not successful, it still ruptures the victim's vitals, dealing \<mag> points of unresistable damage for \<dur> seconds. | |
+
 <br><br><br>
 
 | **Master Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
