@@ -50,7 +50,6 @@ Rune Mastery (50 Destruction required, must have Apprentice Destruction and Fire
 
 # --Spells--
 
-
 ## Novice
 
 | **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
