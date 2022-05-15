@@ -154,345 +154,66 @@ Perk Required : Power of Life
 
 ---
 
-# Spell List
+# --Spells--
 
-### Arcane Disjunction (Rank I)
-| Type | Value  |
-|--|--|
-|**Level**  | Adept|
-|**Base cost** | 400 |
-|**Cast type**  | Fire and Forget |
-|**Effect**| The caster evokes a mystic energy that decreases the target's magic resistance by {mag} for {dur} seconds. |
-|**Magnitude**| 5% |
-|**Duration**| 7 |
+## Novice
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Arcane Ward (Rank I) | 50/s| 20 | Concentration | The caster creates a protective shield that negates a moderate amount of physical damage and negates up to \<mag> points of spell damage. |  |
+| Healing Aura on Self | 150 | .25 | 1200s | The recipient is surrounded by an aura that slowly restores health for \<dur> seconds. |  |
+| Healing Aura on Target | 150 | .25 | 1200s | The recipient is surrounded by an aura that slowly restores health for \<dur> seconds. |  |
 
+## Apprentice
 
-### Arcane Disjunction (Rank II)
-| Type | Value  |
-|--|--|
-|**Level**  | Expert|
-|**Base cost** | 80/s |
-|**Cast type**  | Concentration |
-|**Effect**| The caster evokes a mystic energy that decreases the target's magic resistance by {mag}.  |
-|**Magnitude**| 15%|
-|**Duration**| as long as channeled |
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Arcane Ward (Rank II) | 70/s | 40 | Concentration | The caster creates a protective shield that negates a great amount of physical damage and negates up to \<mag> points of spell damage. |  |
+| Dispel Soulgems | 150 | 100 | - | The caster sets free all souls currently captured in carried soul gems. |  |
+| Heal Self (Rank I) | 40/s | 10 | Concentration | Heals the caster by \<mag> points per second. |  |
+| Heal Self (Rank II) | 100 | 20 | - | Heals the caster by \<mag> points. The spell does not affect undead, atronachs and automatons. |  |
+| Healing Hands (Rank I) | 25/s | 5 | Concentration | Heals the target by \<mag> points per second, but not the undead, atronachs or constructs. |  |
+| Protection from Poison on Self | 150 | 20 | 3600s | The caster's body becomes protected by positive energies that weaken the effects of poison by \<mag> percent for one hour. |  |
+| Protection from Poison on Target | 200 | 20 | 3600s | The touched target's body becomes protected by positive energies that weaken the effects of poison by \<mag> percent for one hour. |  |
+| Sunfire | 75 | 50 | - | The caster evokes a ball of searing sunlight that deals \<mag> points of sun damage to any undead. |  |
+| Turn Undead (Rank I) | 84 | 6 | 30s | The caster causes Undead up to level \<mag> to flee for \<dur> seconds. |  |
 
+## Adept 
 
-### Arcane Ward (Rank I)
-| Type | Value  |
-|--|--|
-|**Level**  | Novice |
-|**Base cost** | 50/s |
-|**Cast type**  | Concentration |
-|**Effect**| The caster creates a protective shield that negates a moderate amount of physical damage and negates up to {mag} points of spell damage.  |
-|**Magnitude**| 20 |
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Arcane Disjunction (Rank I) | 400 | 5 | 7s | The caster evokes a mystic energy that decreases the target's magic resistance by \<mag>% for \<dur> seconds. |  |
+| Arcane Ward (Rank III) | 100/s | 60 | Concentration | The caster creates a protective shield that negates a great amount of physical damage and negates up to \<mag> points of spell damage and has a chance to reflect a fraction of absorbed spells. Also renders the caster immune to most paralyzing effects. |  |
+| Dispel on Self | 480 | - | - | All magical effects and poisons are removed from the caster. |  |
+| Heal Self (Rank III) | 150 | 40 | - | Heals the caster by \<mag> points. The spell does not affect undead, atronachs and automatons. |  |
+| Healing Hands (Rank II) | 80 | 30 | - | Heals the target by \<mag> points, but not undead, atronachs or machines. |  |
+| Healing Ray | 125/s | 60 | Concentration | The caster evokes a ray of healing energy, restoring \<mag> health to the target each second. | Does not work on the Undead.  |
+| Kindle | 214 | 20 | - | Consumes one firewood from the caster to restore \<mag> points of exposure. |  |
+| Repel Undead (Rank I) | 115 | 8 | 30s | The caster causes Undead up to level \<mag> to flee for \<dur> seconds. |  |
+| Sunburst | 325 | 100 | - | The caster evokes a searing explosion of sunlight that deals \<mag> points of sun damage any hit undead. |  |
+| Sunfire Cloak | 248 | 12 | 60s | The caster enshrouds himself in bright, almost searing light. For \<dur> seconds, undead in its range take \<mag> points of sun damage per second. |  |
+| Turn Undead (Rank II) | 168 | 13 | 30s | The caster causes Undead up to level \<mag> to flee for \<dur> seconds. |  |
 
-### Arcane Ward (Rank II)
-| Type | Value  |
-|--|--|
-|**Level**  | Apperentice |
-|**Base cost** | 70/s |
-|**Cast type**  | Concentration  |
-|**Effect**| The caster creates a protective shield that negates a moderate amount of physical damage and negates up to {mag} points of spell damage.  |
-|**Magnitude**| 40 |
+## Expert
 
-### Arcane Ward (Rank III)
-| Type | Value  |
-|--|--|
-|**Level**  | Adept|
-|**Base cost** | 100/s |
-|**Cast type**  | Concentration |
-|**Effect**| The caster creates a protective shield that negates a great amount of physical damage and negates up to {Mag} points of spell damage and has a chance to reflect a fraction of absorbed spells. Also renders the caster immune to most paralyzing effects., |
-|**Magnitude**| 60 |
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Arcane Disjunction (Rank II) | 80/s | 15 | Concentration | The caster evokes a mystic energy that decreases the target's magic resistance by \<mag>% for as long as the spell is channeled. |  |
+| Arcane Ward (Rank IV) | 150/s | 80 | Concentration | The caster creates a protective shield that negates a great amount of physical damage and negates up to \<mag> points of spell damage and always reflects a fraction of absorbed spells. It also renders the caster immune to most paralyzing and life-draining effects. |  |
+| Circle of Protection | 171 | 20 | 30s | Undead up to level \<mag> entering the circle will flee. |  |
+| Healing Hands (Rank III) | 250 | 50 | - | Heals everyone close to the caster by \<mag> points. The spell does not affect undead, atronachs and automatons. | |
+| Power Healing Aura on Self | 400 | 1 | 3600s | The recipient is surrounded by a powerful aura that restores health and protects from almost all magical drain effects for \<dur> seconds. |  |
+| Powerful Healing Aura on Target | 400 | 1 | 3600s | The recipient is surrounded by a powerful aura that restores health and protects from almost all magical drain effects for \<dur> seconds. |  |
+| Repel Undead (Rank II) | 353 | 16 | 30s | The caster causes Undead up to level \<mag> to flee for \<dur> seconds. |  |
+| Turn Undead (Rank III) | 266 | 21 | 30s | The caster causes Undead up to level \<mag> to flee for \<dur> seconds. |  |
 
+## Master 
 
-### Arcane Ward (Rank IV)
-| Type | Value  |
-|--|--|
-|**Level**  | Expert|
-|**Base cost** | 150/s |
-|**Cast type**  | Concentration  |
-|**Effect**| The caster creates a protective shield that negates a great amount of physical damage and negates up to  {Mag} points of spell damage and always reflects a fraction of absorbed spells. It also renders the caster immune to most paralyzing and life-draining effects.  |
-|**Magnitude**| 80|
-
-### Circle of Palladium
-| Type | Value  |
-|--|--|
-|**Level**  | Master |
-|**Base cost** | 700 |
-|**Cast type**  | Fire and Forget |
-|**Effect**| Undead up to level 25 entering the circle will flee. Caster heals {mag} health per second inside it. Circle lasts {dur} seconds. |
-|**Magnitude**| 20 |
-|**Duration**| 120 |
-
-### Circle of Protection
-| Type | Value  |
-|--|--|
-|**Level**  | Expert |
-|**Base cost** | 171 |
-|**Cast type**  |  Fire and Forget  |
-|**Effect**| Undead up to level {mag} entering the circle will flee. Circle lasts {dur} seconds.|
-|**Magnitude**| 20 |
-|**Duration**| 120|
-
-
-### Dispel on Self
-| Type | Value  |
-|--|--|
-|**Level**  | Adept|
-|**Base cost** | 480 |
-|**Cast type**  |  Fire and Forget  |
-|**Effect**| All magical effects and poisons are removed from the caster. |
-
-### Dispel on Target
-| Type | Value  |
-|--|--|
-|**Level**  | Master |
-|**Base cost** | 800 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The caster removes all magical effects and poisons from the target. However, wielding this energy also causes the caster to suffer the same. The spell also deals {mag} points of damage to constructs powered by magic.|
-|**Magnitude**| 25 |
-
-
-### Dispel Soul Gems
-| Type | Value  |
-|--|--|
-|**Level**  | Apprentice |
-|**Base cost** | 150 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The caster sets free all souls currently captured in carried soul gems. |
-
-
-### Heal Self (Rank I)
-| Type | Value  |
-|--|--|
-|**Level**  | Novice |
-|**Base cost** | 40 |
-|**Cast type**  | Concentration |
-|**Effect**| Heals the caster by {Mag} points per second |
-|**Magnitude**| 10 |
-
-### Heal Self (Rank II)
-| Type | Value  |
-|--|--|
-|**Level**  | Apprentice|
-|**Base cost** | 100 |
-|**Cast type**  | Concentration |
-|**Effect**| Heals the caster by {Mag} points per second |
-|**Magnitude**| 20 |
-
-### Heal Self (Rank III)
-| Type | Value  |
-|--|--|
-|**Level**  | Adept |
-|**Base cost** | 150 |
-|**Cast type**  | Concentration |
-|**Effect**| Heals the caster by {Mag} points per second |
-|**Magnitude**| 40 |
-
-### Healing Aura on Self
-| Type | Value  |
-|--|--|
-|**Level**  | Novice |
-|**Base cost** | 150 |
-|**Cast type**  | Fire and Forget |
-|**Effect**| The Caster is surrounded by an aura that slowly restores health for {Dur} seconds. |
-|**Duration**| 1200 |
-
-
-### Healing Aura on Target
-| Type | Value  |
-|--|--|
-|**Level**  | Novice |
-|**Base cost** | 150 |
-|**Cast type**  | Fire and Forget |
-|**Effect**| The Target is surrounded by an aura that slowly restores health for {Dur} seconds. |
-|**Duration**| 1200 ||
-
-### Healing Hands (Rank I)
-| Type | Value  |
-|--|--|
-|**Level**  | Apprentice |
-|**Base cost** | 25 |
-|**Cast type**  | Concentration |
-|**Effect**| Heals the target by {mag} points, Will not heal undead, atronachs or machines. |
-|**Magnitude**| 5 |
-
-
-### Healing Hands (Rank II)
-| Type | Value  |
-|--|--|
-|**Level**  | Adept|
-|**Base cost** | 80 |
-|**Cast type**  | Fire and Forget |
-|**Effect**| Heals the target by {mag} points, Will not heal undead, atronachs or machines. |
-|**Magnitude**| 30 |
-
-
-### Healing Hands (Rank III)
-| Type | Value  |
-|--|--|
-|**Level**  | Expert|
-|**Base cost** | 250 |
-|**Cast type**  | Fire and Forget|
-|**Effect**| Heals everyone close to the caster by {mag} points, Will not heal undead, atronachs or machines. |
-|**Magnitude**| 50 |
-
-
-### Healing Ray
-| Type | Value  |
-|--|--|
-|**Level**  | Adept|
-|**Base cost** | 125 |
-|**Cast type**  Concentration  |
-|**Effect**| The caster evokes a ray of healing energy, restoring {mag} health to the target each second |
-|**Magnitude**| 60 |
-
-
-### Powerful Healing Aura on Self
-| Type | Value  |
-|--|--|
-|**Level**  | Expert |
-|**Base cost** | 400 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**|  The Caster is surrounded by a powerful aura that restores health and protects from almost all magical drain effects for {dur} seconds.|
-|**Duration**| 3600  |
-
-
-### Powerful Healing Aura on Target
-| Type | Value  |
-|--|--|
-|**Level**  | Expert |
-|**Base cost** | 400 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The recipient is surrounded by a powerful aura that restores health and protects from almost all magical drain effects for {dur} seconds., |
-|**Duration**| 3600 |
-
-
-### Protection from Poison on Self
-| Type | Value  |
-|--|--|
-|**Level**  | Apprentice |
-|**Base cost** | 150 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The caster's body becomes protected by positive energies that weaken the effects of poison by 20 percent for one hour. |
-|**Magnitude**| 20% |
-|**Duration**| 60 Mins |
-
-
-### Protection from Poison on Target
-| Type | Value  |
-|--|--|
-|**Level**  | Apprentice |
-|**Base cost** | 200 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The touched target's body becomes protected by positive energies that weaken the effects of poison by 20 percent for one hour.|
-|**Magnitude**| 20% |
-|**Duration**| 60 Mins |
-
-### Repel Undead (Rank I)
-| Type | Value  |
-|--|--|
-|**Level**  | Adept |
-|**Base cost** | 115 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The caster causes Undead up to level {mag} to flee for {dur} seconds. |
-|**Magnitude**| 8 |
-|**Duration**| 30 Seconds |
-
-
-### Repel Undead (Rank II)
-| Type | Value  |
-|--|--|
-|**Level**  | Expert |
-|**Base cost** | 353 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The caster causes Undead up to level {mag} to flee for {dur} seconds. |
-|**Magnitude**| 16 |
-|**Duration**| 30 Seconds |
-
-### Repel Undead (Rank III)
-| Type | Value  |
-|--|--|
-|**Level**  | Master |
-|**Base cost** | 800 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The caster causes Undead up to level {mag} to flee for {dur} seconds. |
-|**Magnitude**| 25 |
-|**Duration**| 30 Seconds |
-
-### Shalidor's Mirror
-| Type | Value  |
-|--|--|
-|**Level**  | Master |
-|**Base cost** | 20 |
-|**Cast type**  | Concentration  |
-|**Effect**| By turning the surrounding air into a deflecting ward, the thaumaturge has the ability to reflect hostile spells of up to {mag} magnitude. |
-|**Magnitude**| 200|
-
-
-### Sunburst
-| Type | Value  |
-|--|--|
-|**Level**  | Adept|
-|**Base cost** | 325 |
-|**Cast type**  | Fire & Forget |
-|**Effect**| The caster evokes a searing explosion of sunlight that deals {mag} points of sun damage any hit undead. |
-|**Magnitude**| 100 |
-|**Immunities**| Does not hurt the living|
-
-### Sunfire
-| Type | Value  |
-|--|--|
-|**Level**  | Apprentice |
-|**Base cost** | 75 |
-|**Cast type**  | Fire & Forget |
-|**Effect**| The caster evokes a ball of searing sunlight that deals {mag} points of sun damage to any undead. |
-|**Magnitude**| 50 |
-|**Immunities**| Does not hurt the living |
-
-### Sunfire Cloak
-| Type | Value  |
-|--|--|
-|**Level**  | Adept |
-|**Base cost** | 248|
-|**Cast type**  | Fire & Forget |
-|**Effect**| The caster enshrouds himself in bright, almost searing light. For {dur} seconds, undead in its range take {mag} points of sun damage per second. |
-|**Magnitude**| 30 |
-|**Duration**| 60 |
-|**Immunities**| Does not hurt the living |
-
-### Turn Undead (Rank I)
-| Type | Value  |
-|--|--|
-|**Level**  | Apprentice|
-|**Base cost** | 84 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The caster causes Undead up to level {mag} to flee for {dur} seconds. |
-|**Magnitude**| 6|
-|**Duration** | 30 |
-
-
-### Turn Undead (Rank II)
-| Type | Value  |
-|--|--|
-|**Level**  | Adept|
-|**Base cost** | 168 |
-|**Cast type**  |  Fire and Forget  |
-|**Effect**| The caster causes Undead up to level {mag} to flee for {dur} seconds. |
-|**Magnitude**| 13|
-|**Duration**| 30 |
-
-
-### Turn Undead (Rank III)
-| Type | Value  |
-|--|--|
-|**Level**  | Expert |
-|**Base cost** | 266 |
-|**Cast type**  | Fire and Forget  |
-|**Effect**| The caster causes Undead up to level {mag} to flee for {dur} seconds. |
-|**Magnitude**| 21|
-|**Duration**| 30 |
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Circle of Palladium | 700 | 25 | 120s | Undead up to level \<mag> entering the circle will flee. Caster heals <20> health per second inside it. | Unlike other healing spells, Guardian Circle's healing effect cannot be altered by any perks, it always remains static at 20 health points per second with no effect on stamina. Casting it as a Vampire with Necromage will only affect its duration and heighten the max level at which undead will flee. |
+| Dispel on Target | 800 | 35 | - | The caster removes all magical effects and poisons from the target. However, wielding this energy also causes the caster to suffer the same. The spell also deals \<mag> points of damage to constructs powered by magic. |  |
+| Repel Undead (Rank III) | 800 | 25 | 30s | The caster sets undead up to level \<mag> on fire and makes them flee for \<dur> seconds. |  |
+| Shalidor's Mirror | 20/s | 200 | Concentration | By turning the surrounding air into a deflecting ward, the thaumaturge has the ability to reflect hostile spells of up to \<mag> magnitude. |  |
 
 
 
