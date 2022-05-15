@@ -53,7 +53,8 @@ Master Conjuration (100 Conjuration required) - You've acquired one Conjuration 
 
 # --Spells--
 
-| **Novice Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+## Novice 
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 Bound Dagger | 180 | - | 120s | Creates a magic dagger for \<dur> seconds. Sheathe it to dispel. | |
 Bound Hunting Knife | 106 | - | 120s | The more advanced the caster the better the hunting knife | Quality improves with Conjuration skill. 0-24 {Steel equivalent), 25-49, 50-74, 75-99, 100 (Dragonbone equivalent) |
@@ -63,9 +64,10 @@ Summon Skeletal Soldier | 125 | - | 12s | The caster summons the skeletal remain
 Summon Spirit Wolf | 125 | - | 12s | The caster summons the spirit of a feral wolf for \<dur> seconds. | |
 Summon Swarm (Rank I) | 40/s | 5 | Concentration | The caster summons a swarm of insects from the realm of Hircine which burrows into the target's flesh and deals \<mag> poison damage and \<mag> physical damage for \<dur> seconds. | |
 
-<br><br><br>
 
-| **Apprentice Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+## Apprentice 
+
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 Bound Axe | 250 | - | 120s | The caster binds an axe-shaped daedra for \<dur> seconds. Sheathing it will cancel the spell. |
 Bound Cloak (Rank I) | 176 | - | 150s | Create a magic cloak for \<dur> seconds. Unequip to dispel. | |
@@ -83,9 +85,9 @@ Summon Spectral Warhound | 200 | - | 10s | The caster summons the ghost of a fer
 Summon Spirit Mudcrab | 200 | - | 10s | The caster summons the spirit of a mudcrab for \<dur> seconds. | |
 Summon Swarm (Rank II) | 40/s | 6 | Concentration | The caster summons a swarm of even more ferocious insects from the realm of Hircine that burrow into the target's flesh, dealing \<mag> poison damage and \<mag> physical damage for \<dur> seconds. | |
 
-<br><br><br>
+## Adept 
 
-| **Adept Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 Banish Daedra (Rank I) | 196 | 20 | - | The caster sends weaker summoned daedric creatures back to the realms of Oblivion. | |
 Bound Cloak (Rank II) | 268 | - | 150s | Create a fine magic cloak for \<dur> seconds. Unequip to dispel. | |
@@ -101,9 +103,8 @@ Summon Spectral Warrior | 400 | - | 8s | The caster summons the ghost of a warri
 Summon Spirit Bear | 400 | - | 8s | The caster summons the spirit of a furious bear for \<dur> seconds. | |
 Summon Spirit Troll | 500 | - | 8s | The caster summons the spirit of a rampaging troll for \<dur> seconds. | |
 
-<br><br><br>
-
-| **Expert Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+## Expert 
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 Banish Daedra (Rank II) | 215 | 30 | - | The caster sends even powerful creatures back to the realms of Oblivion. | |
 Bound Bow | 300 | - | 120s | The caster binds a bow-shaped daedra and a lot of spectral arrows for \<dur> seconds. Sheathing the weapon will cancel the spell. | |
@@ -120,9 +121,9 @@ Summon Spirit Sabrecat | 400 | - | 8s | The caster summons the spirit of a vicio
 Summon Storm Atronach | 675 | - | 6s | The caster summons a Storm Atronach for \<dur> seconds. | |
 Teleport Vitals | 500 | 1 | 15s | The caster attempts to teleport a living humanoid's heart out of its body. If the spell is not successful, it still ruptures the victim's vitals, dealing \<mag> points of unresistable damage for \<dur> seconds. | |
 
-<br><br><br>
+## Master
 
-| **Master Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 Conjure Shelter (Rank II) | 985 | - | 24h | Creates a magic field with robust provisions that repels cold and rain for <24> hours. | |
 Raise Dead (Rank V) | 1000 | 100 | 3600s | The caster reanimates a dead body for a long time. The spell is powerful enough to raise about anything, though sometimes, weird side effects might be the result of invoking this spell. | |
