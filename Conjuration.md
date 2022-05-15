@@ -51,6 +51,8 @@ Expert Conjuration (75 Conjuration required) - You've acquired two Conjuration s
 Master Conjuration (100 Conjuration required) - You've acquired one Conjuration spell from the Master tier. Master spells cost 55% less magicka, and improve 5% per skill level.
 
 
+# --Spells--
+
 | **Novice Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 Bound Dagger | 180 | - | 120s | Creates a magic dagger for \<dur> seconds. Sheathe it to dispel. | |
@@ -60,8 +62,9 @@ Raise Dead (Rank I) | 200 | 6 | 60s | The caster reanimates a weak dead body for
 Summon Skeletal Soldier | 125 | - | 12s | The caster summons the skeletal remains of a common soldier from the realms of the deceased for \<dur> seconds. | |
 Summon Spirit Wolf | 125 | - | 12s | The caster summons the spirit of a feral wolf for \<dur> seconds. | |
 Summon Swarm (Rank I) | 40/s | 5 | Concentration | The caster summons a swarm of insects from the realm of Hircine which burrows into the target's flesh and deals \<mag> poison damage and \<mag> physical damage for \<dur> seconds. | |
-| | | | | |
+
 | **Apprentice Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 Bound Axe | 250 | - | 120s | The caster binds an axe-shaped daedra for \<dur> seconds. Sheathing it will cancel the spell. |
 Bound Cloak (Rank I) | 176 | - | 150s | Create a magic cloak for \<dur> seconds. Unequip to dispel. | |
 Necromantic Empowerment on Target | 100 | 50 | - | The caster heals the undead target by \<mag> health points. | |
@@ -77,8 +80,9 @@ Summon Skeletal Warlock | 200 | - | 10s | The caster summons the skeletal remain
 Summon Spectral Warhound | 200 | - | 10s | The caster summons the ghost of a feral hound for \<dur> seconds. | |
 Summon Spirit Mudcrab | 200 | - | 10s | The caster summons the spirit of a mudcrab for \<dur> seconds. | |
 Summon Swarm (Rank II) | 40/s | 6 | Concentration | The caster summons a swarm of even more ferocious insects from the realm of Hircine that burrow into the target's flesh, dealing \<mag> poison damage and \<mag> physical damage for \<dur> seconds. | |
-| | | | | |
+
 | **Adept Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 Banish Daedra (Rank I) | 196 | 20 | - | The caster sends weaker summoned daedric creatures back to the realms of Oblivion. | |
 Bound Cloak (Rank II) | 268 | - | 150s | Create a fine magic cloak for \<dur> seconds. Unequip to dispel. | |
 Conjure Ash Spawn | 186 | - | 60s | Summons an Ash Spawn for \<dur> seconds wherever the caster is pointing. | |
@@ -92,8 +96,9 @@ Summon Spectral Archer | 400 | - | 8s | The caster summons the ghost of an arche
 Summon Spectral Warrior | 400 | - | 8s | The caster summons the ghost of a warrior for \<dur> seconds. | |
 Summon Spirit Bear | 400 | - | 8s | The caster summons the spirit of a furious bear for \<dur> seconds. | |
 Summon Spirit Troll | 500 | - | 8s | The caster summons the spirit of a rampaging troll for \<dur> seconds. | |
-| | | | | |
+
 | **Expert Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 Banish Daedra (Rank II) | 215 | 30 | - | The caster sends even powerful creatures back to the realms of Oblivion. | |
 Bound Bow | 300 | - | 120s | The caster binds a bow-shaped daedra and a lot of spectral arrows for \<dur> seconds. Sheathing the weapon will cancel the spell. | |
 Command Daedra | 242 | 20 | - | The caster takes over the control of the target summoned or raised creature. | |
@@ -108,8 +113,9 @@ Summon Ice Spirit | 200 | - | 8s | The caster summons the spirit of a ravaging i
 Summon Spirit Sabrecat | 400 | - | 8s | The caster summons the spirit of a vicious sabrecat for \<dur> seconds. | |
 Summon Storm Atronach | 675 | - | 6s | The caster summons a Storm Atronach for \<dur> seconds. | |
 Teleport Vitals | 500 | 1 | 15s | The caster attempts to teleport a living humanoid's heart out of its body. If the spell is not successful, it still ruptures the victim's vitals, dealing \<mag> points of unresistable damage for \<dur> seconds. | |
-| | | | | |
+
 | **Master Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 Conjure Shelter (Rank II) | 985 | - | 24h | Creates a magic field with robust provisions that repels cold and rain for <24> hours. | |
 Raise Dead (Rank V) | 1000 | 100 | 3600s | The caster reanimates a dead body for a long time. The spell is powerful enough to raise about anything, though sometimes, weird side effects might be the result of invoking this spell. | |
 Summon Dremora Archer | 1000 | - | 5s | The caster summons a mighty Dremora Archer for \<dur> seconds. | |
