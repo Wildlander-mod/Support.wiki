@@ -82,7 +82,7 @@ Master Alteration (100 Alteration required)  -  You've acquired one Alteration s
 | Polymorph | 600 | - | 30s | The caster attempts to turn the target into a harmless animal for \<dur> seconds. Although potent, the spell is rumored to be very unstable, and various side-effects have been reknown to be the consequence of its casting... |  |
 | Telekinetic Disarray | 500 | - | - | The caster magically removes all worn equipment from the target, though one should beware. Unpredictable side-effects like cloth-phobia might occur. |  |
 | Telekinetic Nova | 500 | - | - | The caster evokes an explosion of telekinetic forces, maiming all nearby targets and sending them flying through the air. |  |
-| Thermal Vision | 421 | - | 300s | Predator Vision for \<dur> minutes. | Get to the choppa! Extended Edition. |
+| Thermal Vision | 421 | - | 300s | Predator Vision for \<dur> seconds. | Get to the choppa! Extended Edition. |
 | Transmute: Wood | 380 | - | - | Transmutes one branch to deadwood, or one deadwood to firewood. |  |
 
 ## Master 
