@@ -73,7 +73,7 @@ Bound Axe | 250 | - | 120s | The caster binds an axe-shaped daedra for \<dur> se
 Bound Cloak (Rank I) | 176 | - | 150s | Create a magic cloak for \<dur> seconds. Unequip to dispel. | |
 Necromantic Empowerment on Target | 100 | 50 | - | The caster heals the undead target by \<mag> health points. | |
 Raise Dead (Rank II) | 336 | 13 | 60s | The caster reanimates a more powerful dead body for \<dur> seconds. | |
-Soul Trap | 107 | - | 60s | The caster makes the target vulnerable to soul gems for \<dur> seconds. If it dies within this duration, a part of its soul can be captured in a gem of an appropriate size. | |
+Soul Trap | 107 | - | 60s | The caster makes the target vulnerable to soul gems for \<dur> seconds. <br/>If it dies within this duration, a part of its soul can be captured in a gem of an appropriate size. | |
 Soulcairn Summoning (Rank I) | 250 | - | 24s | Summons a Boneman Archer from the Soul Cairn for \<dur> seconds wherever the caster is pointing. | |
 Summon Arvak | 136 | - | 60s | Summons the ghostly horse Arvak. | Obtained as a reward at the end of the "Find Arvak's Skull" miscellaneous quest. |
 Summon Flaming Familiar | 57 | - | 6s | Summons a familiar that will charge the nearest enemy and explode. | |
@@ -94,8 +94,8 @@ Bound Cloak (Rank II) | 268 | - | 150s | Create a fine magic cloak for \<dur> se
 Conjure Ash Spawn | 186 | - | 60s | Summons an Ash Spawn for \<dur> seconds wherever the caster is pointing. | |
 Necromantic Empowerment on Self | 40/s | 10 | Concentration | Heals the caster by \<mag> points per second. Only affects undead targets. | |
 Raise Dead (Rank III) | 450 | 21 | 60s | The caster reanimates a powerful dead body for \<dur> seconds. | |
-Soulcairn Summoning <br/> (Rank II) | 400 | - | 8s | Summons a Mistman from the Soul Cairn for \<dur> seconds wherever the caster is pointing. | |
-Spectral Arrow | 200 | 25 | - | The caster calls forth a lesser daedric entity shaped like an arrow and fires it at his target. If it hits, it deals \<mag> points of irresistible damage. <br/>The arrow will also hinder the target and reduce his attack speed by \<mag>% for \<dur> seconds. | |
+Soulcairn Summoning (Rank II) | 400 | - | 8s | Summons a Mistman from the Soul Cairn for \<dur> seconds wherever the caster is pointing. | |
+Spectral Arrow | 200 | 25 | - | The caster calls forth a lesser daedric entity shaped like an arrow and fires it at his target. If it hits, it deals \<mag> points of irresistible damage. The arrow will also hinder the target and reduce his attack speed by \<mag>% for \<dur> seconds. | |
 Summon Flame Atronach | 400 | - | 8s | The caster summons a Flame Atronach for \<dur> seconds. | |
 Summon Gargoyle Brute | 220 | - | 60s | Summons a Gargoyle Brute for \<dur> seconds. | |
 Summon Spectral Archer | 400 | - | 8s | The caster summons the ghost of an archer for \<dur> seconds. | |
@@ -109,23 +109,23 @@ Summon Spirit Troll | 500 | - | 8s | The caster summons the spirit of a rampagin
 Banish Daedra (Rank II) | 215 | 30 | - | The caster sends even powerful creatures back to the realms of Oblivion. | |
 Bound Bow | 300 | - | 120s | The caster binds a bow-shaped daedra and a lot of spectral arrows for \<dur> seconds. Sheathing the weapon will cancel the spell. | |
 Command Daedra | 242 | 20 | - | The caster takes over the control of the target summoned or raised creature. | |
-Conjure Ash Guardian | 340 | - | 2s | Creates an Ash Guardian that guards that location until destroyed. Consumes a heart stone from your inventory, without which it will be hostile. | |
-Conjure Shelter (Rank I) | 353 | - | 24h | Creates a magic field with basic provisions that repels cold and rain for <24> hours. | |
-Mark & Recall | 1000 | - | 1s | A conjurer first weaves an extraplanar mark while facing down on the ground. Subsequent castings will then be recalling the caster to the mark, and swap the mark to the caster's old location. | |
+Conjure Ash Guardian | 340 | - | 2s | Creates an Ash Guardian that guards that location until destroyed. <br/>Consumes a heart stone from your inventory, without which it will be hostile. | |
+Conjure Shelter (Rank I) | 353 | - | 24h | Creates a magic field with basic provisions that repels cold and rain for 24 hours. | |
+Mark & Recall | 1000 | - | 1s | A conjurer first weaves an extraplanar mark while facing down on the ground. <br/>Subsequent castings will then be recalling the caster to the mark, and swap the mark to the caster's old location. | |
 Raise Dead (Rank IV) | 675 | 30 | 60s | The caster reanimates a very powerful dead body for \<dur> seconds. | |
-Soulcairn Summoning <br/>(Rank III) | 600 | - | 6s | Summons a Wrathman from the Soul Cairn for \<dur> seconds wherever the caster is pointing. | |
+Soulcairn Summoning (Rank III) | 600 | - | 6s | Summons a Wrathman from the Soul Cairn for \<dur> seconds wherever the caster is pointing. | |
 Summon Frost Atronach | 600 | - | 6s | The caster summons a Frost Atronach for \<dur> seconds. | |
 Summon Gargoyle Sentinel | 520 | - | 60s | Summons a Gargoyle Sentinel for \<dur> seconds. | |
 Summon Ice Spirit | 200 | - | 8s | The caster summons the spirit of a ravaging ice wraith for \<dur> seconds. | |
 Summon Spirit Sabrecat | 400 | - | 8s | The caster summons the spirit of a vicious sabrecat for \<dur> seconds. | |
 Summon Storm Atronach | 675 | - | 6s | The caster summons a Storm Atronach for \<dur> seconds. | |
-Teleport Vitals | 500 | 1 | 15s | The caster attempts to teleport a living humanoid's heart out of its body. If the spell is not successful, it still ruptures the victim's vitals, dealing \<mag> points of unresistable damage for \<dur> seconds. | |
+Teleport Vitals | 500 | 1 | 15s | The caster attempts to teleport a living humanoid's heart out of its body. <br/>If the spell is not successful, it still ruptures the victim's vitals, dealing \<mag> points of unresistable damage for \<dur> seconds. | |
 
 ## Master
 
 | **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-Conjure Shelter (Rank II) | 985 | - | 24h | Creates a magic field with robust provisions that repels cold and rain for <24> hours. | |
+Conjure Shelter (Rank II) | 985 | - | 24h | Creates a magic field with robust provisions that repels cold and rain for 24 hours. | Includes and Arcane Enchanter. |
 Raise Dead (Rank V) | 1000 | 100 | 3600s | The caster reanimates a dead body for a long time. The spell is powerful enough to raise about anything, though sometimes, weird side effects might be the result of invoking this spell. | |
 Summon Dremora Archer | 1000 | - | 5s | The caster summons a mighty Dremora Archer for \<dur> seconds. | |
 Summon Dremora Archmage | 1000 | - | 5s | The caster summons a mighty Dremora Archmage for \<dur> seconds. | |
@@ -134,7 +134,7 @@ Summon Flame Thrall | 1400 | - | 300s | The caster summons an exceptionally stro
 Summon Frost Thrall | 1500 | - | 300s | The caster summons an exceptionally strong Frost Atronach that shatters any foe in its way with the lethal ice of Oblivion. | |
 Summon Ghostly Dragonpriest | 1000 | - | 5s | The caster binds the ghost of a terrifying Dragon Priest that brings cold death for \<dur> seconds. | |
 Summon Seeker | 650 | - | 6s | Summons a Seeker for \<dur> seconds wherever the caster is pointing. | |
-Summon Spirit Steed | 500 | - | 86400s | The caster summons the spirit of a noble steed. | |
+Summon Spirit Steed | 500 | - | 86400s | The caster summons the spirit of a noble steed. | While mounted you can neither attack nor be attacked, though enemies still notice you and attempt to do so. Horse dispels upon dismount. |
 Summon Spirit Werewolf | 1000 | - | 5s | The caster summons the spirit of a bloodthirsty werewolf for \<dur> seconds. | |
 Summon Storm Thrall | 1600 | - | 300s | The caster summons an exceptionally strong Storm Atronach that brings the devastating havoc of Oblivion's storms upon its foes. | |
 Teleport | 600 | - | - | The caster casts his body through the fabric of space itself and instantaneously appears at the target location. | |
