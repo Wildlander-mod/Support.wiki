@@ -13,7 +13,7 @@ As with all requiem perk trees, potions produced without perks will next next to
 
 Rank 1: You understand basic alchemy well enough to create simple potions and poisons. 
 
-Rank 2: Through practice and study, you can now enhance your mixtures by 25% and can craft alchemical powders at a smelter. Your sensory organs allow you to reveal all 4 properties of consumed ingidients.
+Rank 2: Through practice and study, you can now enhance your mixtures by 25% and can craft alchemical powders at a smelter. Your sensory organs allow you to reveal all 4 properties of consumed ingredients.
 
 Level Required : 0 
 
