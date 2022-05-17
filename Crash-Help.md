@@ -1,6 +1,6 @@
-## Launcher Issues
+# Launcher Issues
 
-### **Launcher locks for Skyrim and immediately unlocks**
+## **Launcher locks for Skyrim and immediately unlocks**
 
 You *may* see a dialog popup saying preparing VFS and/or a command window.
 
@@ -8,9 +8,10 @@ Firstly - Make sure you are logged into the steam account which owns skyrim.
 
 If you are - You are most likely missing a prerequisite from the install guide. <https://www.wildlandermod.com/download#before-we-begin>
 
-Download https://aka.ms/vs/16/release/vc_redist.x64.exe
-AND https://download.visualstudio.microsoft.com/download/pr/bf058765-6f71-4971-aee1-15229d8bfb3e/c3366e6b74bec066487cd643f915274d/windowsdesktop-runtime-6.0.1-win-x64.exe
-AND https://download.visualstudio.microsoft.com/download/pr/fccf43d2-3e62-4ede-b5a5-592a7ccded7b/6339f1fdfe3317df5b09adf65f0261ab/dotnet-runtime-5.0.13-win-x64.exe
+Download 
+1) https://aka.ms/vs/16/release/vc_redist.x64.exe
+2) https://download.visualstudio.microsoft.com/download/pr/bf058765-6f71-4971-aee1-15229d8bfb3e/c3366e6b74bec066487cd643f915274d/windowsdesktop-runtime-6.0.1-win-x64.exe
+3) https://download.visualstudio.microsoft.com/download/pr/fccf43d2-3e62-4ede-b5a5-592a7ccded7b/6339f1fdfe3317df5b09adf65f0261ab/dotnet-runtime-5.0.13-win-x64.exe
 
 Install ALL THREE. Yes, even the one which says consoles. Yes, we are SURE you need it. 
 
@@ -18,9 +19,11 @@ if you have them - repair them anyway. Make sure you reboot.
 
 IMPORTANT NOTE: Webroot Antivirus is completely incompatible with the .net Crash logging mod we use in the pack. It will cause a crash on Startup. To Play you need to shut down the antivirus completely from the system tray. There are no options you can tick, and no exclusions you can apply to make this antivirus play nice.
 
-https://media.discordapp.net/attachments/881254575640838254/937500500360851466/unknown.png
+![image](https://media.discordapp.net/attachments/881254575640838254/937500500360851466/unknown.png)
 
-## A JavaScript error in spawning the main process 
+## Launcher Errors
+
+### A JavaScript error in spawning the main process 
 
 ![image](https://user-images.githubusercontent.com/26418143/166228493-43f26798-a7d4-4d04-84e1-e1a8a5ce0c47.png)
 
@@ -32,7 +35,7 @@ Path should contain a entry for your equivalent of "C:\windows\System32\WindowsP
 
 PSmodulePath should contain a entry for "%SystemRoot%\system32\WindowsPowerShell\v1.0\Modules" and "%ProgramFiles%\WindowsPowerShell\Modules"
 
-## 'Get-CimInstance -className win32_process | select Name,ProcessId,ParentProcessId,CommandLine,ExecutablePath' terminated with code: 1
+### 'Get-CimInstance -className win32_process | select Name,ProcessId,ParentProcessId,CommandLine,ExecutablePath' terminated with code: 1
 
 ![image](https://user-images.githubusercontent.com/26418143/166230804-eb9716c8-91aa-4d6c-a05f-c95a3c0cb9c9.png)
 
@@ -40,7 +43,7 @@ The issue is caused by users having a corrupt Windows management repository. App
 
 In a Administrator command prompt Run `net stop winmgmt` (and y if prompted), `Winmgmt /resetrepository` and then `Winmgmt /verifyrepository` should say it's consistent.
 
-## Crashing while Playing
+# Crashing while Playing
 
 ## Crash to Desktop on save when using the BitDefender Antivirus.
 
