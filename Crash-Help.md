@@ -1,5 +1,13 @@
 # Launcher Issues
 
+##  Update/startup of launcher is Hanging  
+
+Firstly - try a PC reboot. 
+
+if that doesn't work Uninstall the launcher from Add-remove programs, then download and manually install the most recent from https://github.com/Wildlander-mod/Launcher/releases/
+
+if using Norton and it blocks the launcher for intrusive activity (During startup - while its checking for updates) you may want to configure these settings https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/
+
 ## **Launcher locks for Skyrim and immediately unlocks**
 
 You *may* see a dialog popup saying preparing VFS and/or a command window.
