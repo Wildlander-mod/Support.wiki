@@ -210,7 +210,7 @@ Perk Required : Power of Life
 
 | **Spells** | **Base Cost** | **Magnitude** | **Duration** | **Effect** | **Notes** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Circle of Palladium | 700 | 25 | 120s | Undead up to level \<mag> entering the circle will flee. Caster heals <20> health per second inside it. | Unlike other healing spells, Guardian Circle's healing effect cannot be altered by any perks, it always remains static at 20 health points per second with no effect on stamina. Casting it as a Vampire with Necromage will only affect its duration and heighten the max level at which undead will flee. |
+| Circle of Palladium | 700 | 25 | 120s | Undead up to level \<mag> entering the circle will flee. Caster heals <20> health per second inside it. | Unlike other healing spells, Guardian Circle's healing effect cannot be altered by any perks, it always remains static at 20 health points per second with no effect on stamina. Casting it as a Vampire with Mysticism will only affect its duration and heighten the max level at which undead will flee. |
 | Dispel on Target | 800 | 35 | - | The caster removes all magical effects and poisons from the target. However, wielding this energy also causes the caster to suffer the same. The spell also deals \<mag> points of damage to constructs powered by magic. |  |
 | Repel Undead (Rank III) | 800 | 25 | 30s | The caster sets undead up to level \<mag> on fire and makes them flee for \<dur> seconds. |  |
 | Shalidor's Mirror | 20/s | 200 | Concentration | By turning the surrounding air into a deflecting ward, the thaumaturge has the ability to reflect hostile spells of up to \<mag> magnitude. |  |
