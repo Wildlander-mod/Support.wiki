@@ -1,544 +1,796 @@
 # Daedric Artifacts 
 
-### Dawnbreaker (1H sword) 
-does a additional 50 points of fire damage + turn undead(Undead up to level 35 flee for 3 seconds.) with a small chance to do a massive AoE (penetrating enemies & walls) that does 2500 Damage and generally one-shots all draugr in range. Typically triggers once or twice in an average-sized crypt or ruin. (about a 2% chance) Counts as a silver weapon.
 
-### Spellbreaker (Dwarven Shield) 
-Adds a 275 damage ward every time you block.
+| **Azura's Star/The Black Star** \| (Soul Gem) |
+| :--- |
+| - *Acts as a refillable Grand Soul Gem or Black Soul Gem. <br/>- Will not disappear upon use.* |
 
-### Ebony Blade (Daedric Greatsword) 
-Absorb Health 10pts, unlimited charges. Increased by 10 points every time you have murdered two NPCs who consider you a friend, up to the maximum of 60 points after murdering 10 NPCs. Friendly NPCs do not treat an attack with this weapon as assault
+| **Dawnbreaker** \| (Sword; Daedric) |
+| :--- |
+| - *Fire Damage 50 points. <br/>- Fear Undead up to Lv35 flee for 3 seconds.<br/>- Approximately 2% chance to do a massive AoE that does 2500 damage.<br/>- Counts as Silver.*|
 
-### Volendrung (2H Warhammer)
-has a massive stamina absorb effect(80 points) combined with a 80% chance to knockdown of almost everything in the game for 6 seconds. Very easily staggers dragons, giants, centurions, and other stuff immune to magic stagger effects. IMO the most powerful weapon in the game.
+| **Ebony Blade** \| (Greatsword; Daedric) |
+| :--- |
+| - *Absorb Health 10 points.<br/>- Unlimited charges. <br/>- Damage increased by 10 points every time you have murdered two NPCs who consider you a friend, up to the maximum of 60 points after murdering 10 NPCs. <br/>- Friendly NPCs do not treat an attack with this weapon as assault.* |
 
-### Ebony Mail (Heavy/Light Torso) 
-has 50% Fire resist, 10% Magicka resist, 100% Poison, and the Vanilla Muffle effects when in combat. I do know that you can actually hope to sneak somewhat close to enemies, even in full plate, without perks in the tree. Never utilized it too much. AoE poison damage in combat, goes through walls.
+| **Ebony Mail** \| (Light/Heavy Armor; Daedric) |
+| :--- |
+| - *Fire Resist 50%. <br/>- Magic Resist 10%. <br/>- Poison Resist 100%. <br/>- Muffle 1 points when sneaking. Poison Cloak Damage 5 points per second when sneaking. (Poison effect goes through walls.)* |
 
-### Gauldur Amulet (Necklace) 
-buffs +50 of every stat, as well as the strongest secondary effect of each stat-boosting enchant.
+| **Mace of Molag Bal** \| (Mace; Daedric) |
+| :--- |
+| - *Absorb Stamina 75 points. <br/>- Absorb Magicka 125 points. <br/>- Soul Trap on target for 7 seconds.* |
 
-### Savior's Hide (Light Torso) 
-Increases magic resistance by 25%. Increases poison resistance by 100%. Increases disease resistance by 100%.
+| **Masque of Clavicus Vile** \| (Cloth Helm) |
+| :--- |
+| - *Fortify Barter 20%. <br/>- Fortify Magicka Regen 5%. <br/>- Increase Speech skill by 10 points.* |
 
-### Ring of Hircine 
-Provides additional transformations for werewolves
+| **Mehrune's Razor** \| (Dagger; Daedric) |
+| :--- |
+| - *Approximately 2% chance per hit to instantly kill your target. (Deals 600 damage.)* |
 
-### Ring of Namira (Ring) 
-Gives +250 Stamina, pretty solid health foritifcation (50 points) for 5 Minuites when you feed on someone. 
+| **Ring of Hircine** \| (Ring) |
+| :--- |
+| - *Provides additional transformations for werewolves.* |
 
-### Masque of Clavicus Vile (Heavy? Helm) 
-Gives some decent bonuses: fortify barter 20%, fortify speech 5% magicka regeneration.
+| **Ring of Namira** \| (Ring) |
+| :--- |
+| - *Fortify Stamina 250 points. <br/>- Adds the ability to feed on corpses: Fortify Health and Stamina by 50 points each for 300 seconds.* |
 
-### Mehrune's Razor (Dagger) 
-Chance to cause instant kill (Does ~600 damage)
+| **Rueful Axe** \| (Battleaxe; Ebony) |
+| :--- |
+| - *Absorb Health 25 points. <br/>- Counts as Silver.* |
 
-### Sanguine's Rose (1H Staff) 
-Need to drink "Nord Mead" and be completely naked (nothing in helmet, chest, gloves, boots, or off-hand weapon slot; rings, amulets, lanterns and backpacks are okay) in order for it to work. The staff will summon a Dremora. It should be noted that the Sanguine Rose also works with alcohol (I got it to work with Alto Wine). However, summoning the dremora cost the entire charge of the staff for one summon, and it only lasted 20 seconds. 
+| **Sanguine's Rose** \| (Staff) |
+| :--- |
+| - *Summon Dremora for 20 seconds. <br/>- Requires you to be under the influence of alcohol/skooma, have 100 Nord Mead in your inventory, and wearing no Clothing, Armor, or Shields.* |
 
-### Staff of Corruption (2h Staff) 
-20 points damage, increases to 50 if powered with dreams collected from sleeping people:
-   - Dreamsteal, 10 pts for 43200 secs in 5 ft
-   - Waking Nightmare, 666 pts in 15 ft
-   - Psychic Agony, 66 pts
+| **Savior's Hide** \| (Light Armor) |
+| :--- |
+| - *Magic Resist 25%. <br/>- Poison Resist 100%. <br/>- Disease Resist 100%.* |
 
-### Rueful Axe (Ebony Battleaxe) Absorb Health 25 points. Has Silver keyword
+| **Skull of Corruption** \| (Staff) |
+| :--- |
+| - *Staff casts Psychic Agony when used, dealing 66 points of damage. <br/>- If the Skull contains dreams it instead casts Waking Nightmare in a 15 foot radius, dealing 666 points of damage. <br/>- To obtain dreams you must use the staff on sleeping targets, an act that is neither hostile nor damaging.* |
 
-### Mace of Molag Bal
-has slightly better stats from vanilla: absorbs 75 stamina, 125 magicka, and soul trap for 7 seconds. Either has infinite charges or refills charges when enemy target dies.
+| **Spellbreaker** \| (Shield; Dwarven) |
+| :--- |
+| - *Creates 275 point ward when blocking.* |
 
-### Wabbajack (1H Staff) 
-As far as I can tell it functions identically to vanilla, and is capable of one-shotting dragon priests (as well as "boss" NPC's).  When in inventory you can transform tomatoes to soul tomatoes which act like black soul gems with 0.1 weight
+| **Volendrung** \| (Warhammer; Daedric) |
+| :--- |
+| - *Absorb Stamina 75 points. <br/>- 80%(?) chance to knock down target almost any target for 6 seconds.* |
+
+| **Wabbajack** \| (Staff) |
+| :--- |
+| - *Use in your inventory to turn tomatoes into Soul Tomatoes. (Black Soulgem equivalents.) <br/>- Use on targets for random effects including, but not limited to:<br/><sup>~  Damaging them with a number of offensive spells! <br/>~ Healing them! <br/>~ Turn your foe invisible! <br/>~ Turn them into cheese! <br/>~ Make them run in fear or throw them into a fit of Fury! <br/>~ Summmon a Dremora to attack them or just kill them outright! <br/>~ Step on up and take your chances! <sup/><br/><sub>- Note: Sheogorath not responsible for any adverse side effects from eating cheese made from your enemies, or responsibility for anything in general, really.* <sub/>|
 
 # Dragonpriest Masks (in order of price; least to most) 
+| **Ahzidal** |
+|:---|
+|- *Fire Resistance 50%.<br/>- Fortify Fire Damage 25%.* |
+  
+| **Dukaan** |
+|:---|
+|- *Frost Resistance 50%.<br/>- Fortify Frost Damage 25%.*  |
+  
+| **Hevnoraak** |
+|:---|
+|- *Resist Disease 100%<br/>- Resist Poison 100%.* |
+  
+| **Konahrik** |
+|:---|
+|- *Fortify Health, Magicka, and Stamina 100 points each.<br/>- Restore Health 75 points per second.<br/>- Restore Magicka and Stamina 3 points per second each.<br/>- Decrease Shout cooldown 20%.* |
+  
+| **Krosis** |
+|:---|
+|- *Fortify Lockpicking 21 points.<br/>- Fortify Lockpicking Expertise 20 points.<br/>- Fortify Marksman 25 points.<br/>- Fortify Sneak 25 points.* |
+  
+| **Miraak** |
+|:---|
+|- *Fortify Health 50 points and renders you immune to almost all magical draining effects.<br/>- Fortify Magicka 200 points and allows you to keep your focus while running and even when hit.<br/>- Fortify Stamina 50 points and renders you immune to most paralysis effects.<br/>- Restore Health 25 points when taking elemental damage.<br/>- Fortify Carry Weight 25 points.<br/>- Resist Disease and Poison 100%.<br/>- Decrease Shout cooldown 20%.* |
+  
+| **Morokei** |
+|:---|
+|- *Fortify Magicka Regen 450%.* |
+  
+| **Nahkriin** |
+|:---|
+|- *Fortify Magicka 100 points.<br/>- Decrease Destruction spell cost 20%.<br/>- Decrease Restoration spell cost 20%.* |
+  
+| **Otar** |
+|:---|
+|- *Resist Fire 30%<br/>- Resist Frost 30%.<br/>- Resist Shock 30%.* |
+  
+| **Rahgot** |
+|:---|
+|- *Fortify Stamina 150 points.<br/>- Fortify Stamina Regen 200%.* |
+  
+| **Vokun** |
+|:---|
+|- *Decrease Alteration spell cost 20%.<br/>- Decrease Conjuration spell cost 20%.<br/>- Decrease Illusion spell cost 20%.* |
+  
+| **Volsung** |
+|:---|
+|- *Fortify Carry Weight 50 points.<br/>- Grants Underwater Breathing.<br/>- No stamina penalties when swimming, even in heavy armor.* |
+  
+| **Zahkriisos** |
+|:---|
+|- *Shock Resistance 50%.<br/>- Fortify Shock Damage 25%.* |
 
-### Morokei 
-Magicka regenerates 450% faster
-
-### Hevnoraak 
-Complete resistance to poison and disease (same as vanilla)
-
-### Otar 
-30% resistance to Fire, Frost and Shock.
-
-### Krosis 
-21% Lockpicking buff, 20% locpicking Expertise buff, 25% Sneak buff and 25% ranged damage buff.
-
-### Vokun 
-Illusion, Conjuration and Alteration spells cost 20% less.
-
-### Rahgot 
-Stamina increased by 150 points, regenerates 200% faster.
-
-### Nahkriin 
-Restoration and Destruction spells cost 20% less to cost, +100 magicka.
-
-### Volsung 
-Can breathe underwater, no stamina penalties when swimming, even in heavy armor, +50 carryweight 
-
-### Konahrik
-Restores 3 magicka and stamina per second, restores 75 health per second, inflicted wounds healed almost instantly, increase stamina by 100 points, wearer's Thu'um can be used more often, increases magicka by 100 points and allows you to keep focus while running, increases health by 100 points.
 
 # Miscellaneous Uniques
 
-## One-handed Weapons
-
-### Axe of Hjaalmarch  (Honed Ancient Nordic Axe) 
-Unique enchantment: "the weapon is infused with a magical poison, dealing 10 damage to health and stamina for 5 seconds". Good News - It's received from becoming the thane of morthal, Bad news - You have to go though Morvath to get it.
-
-### Axe of Whiterun ( Honed Ancient Nordic Axe)
-Fire Damage 20 points, burns for 1dps for 4 seconds.
-
-### Axe of Winterhold   ( Honed Ancient Nordic Axe) 
-Frost Damage 20 points, Slow 50 points for 3 seconds
-
-### Blade of Haafingar  (Honed Ancient Nordic sword) 
-Absorb Health 15 points
-
-### Blade of Markarth   (Honed Ancient Nordic sword) 
-Shock Damage 25 points, deals 50 points of additional unresistable damage to Dwarven Automatons
-
-### Blade of Sacrifice  (Ebony Dagger) 
-Unenchanted - but has Unique model.
-
-### Blade of the Pale  (Honed Ancient Nordic sword) 
-Fire Damage 20 points
-
-### Blade of the Rift   (Honed Ancient Nordic sword) 
-Absorb Stamina 20 points
-
-### Blade of Woe   (Steel Dagger) 
-Absorb 25 points of Health
-
-### Bloodthorn (Steel Dagger) 
-Soul Trap for 3 seconds, Absorb 10 points of Health
-
-### Bolar's Oathblade (Blades Sword) 
-25 stamina damage and fear up to level 12 for 30 secs.
-
-### Bouncer (Orcish Mace) 
-Has a chance to deal 20 points of additional damage and to send the target flying.
-
-### Briarheart Geis  (Steel Waraxe) 
-Does 5 points of additional damage against Nords
-
-### Chillrend (Glass Sword) 
-almost as powerful as a Daedric sword, with 38 Frost damage + a chance to paralyze
-
-### Dragonpriest Dagger (Ancient Nordic Dagger)
-Unenchanted
-
-### Dragonbane (Blades Sword) 
-a higher-magnitude version of its Vanilla effects . Very useful for dragons, (probably not ivy-league ones however, and certainly not Alduin). Major downside is it has a paltry amount of charges (3000).
-
-### Eduj  (Honed Ancient Nordic sword) 
-Frost Damage 10 pts, Slow 35 pts for 3 seconds
-
-### Gauldur Blackblade (Honed Ancient Nordic sword) 
-absorb 25 health.
-
-### General Tullius' Longsword (Ebony Sword) 
-Fire, Shock and Frost damage, 20 pts each
-
-### Ghostblade (Sword - Has no materiel)
-Does 3 points of extra damage, ignoring armor. Weights only one unit
-
-### Gorak's Troll Gutting Knife (Steel Dagger) 
-fear to trolls, also does fire damage.
-
-### Harkon's Sword (Steel Sword) 
-drains 50 health, stamina, and magicka, as well as soul trapping the target for 5 seconds. Will paralyse Vampires under level 20 (provided they have under 33% magic resist) for 1 second. It has an average amount of charges. Will go pretty fast if you're melee heavy, but you should be able to burn through twenty or thirty enemies before you have to recharge it.
-
-### Hoarfrost (Steel Waraxe)
-30 Frost Damage 10 pts, Slow 40 pts for 3 seconds, Paralyse for 5 seconds
-
-### Honorblade of Whiterun (Steel Sword)
-Unenchanted, but does more damage than standard steel swords
-
-### Keening (Dwarven Dagger)
-Absorb 25 points of Health, Stamina and Magicka
-
-### Nettlebane (Ebony Dagger)
-Ebony Dagger required to gather the Eldergleam's sap.
-
-### Nightingale Blade (Ebony Sword) 
-Absorb 15 points of health and stamina. Classified as Daedric so does bonus damage to daedra.
-
-### Notched Pickaxe (Iron Waraxe) 
-Raises the wielder's Smithing abilities by 5%, and does 5 points of shock damage to enemies on hit
-
-### Okin   (Honed Ancient Nordic Waraxe) 
-Frost Damage 10 pts, Slow 35 pts for 3 seconds
-
-### Poacher's Axe   (Iron Waraxe) 
-Animals receive 3 points of additional damage
-
-### Ragnok's Toothpick   (Steel Sword) 
-Frost Damage 30 points, Slow 50 points for 3 seconds
-
-### Red Eagle's Bane   (Honed Ancient Nordic sword) 
-Fire Damage 35 points, Turn Undead up to level 13 for 30 seconds
-
-### Red Eagle's Fury   (Honed Ancient Nordic sword) 
-Fire Damage 25 pts. Can be upgraded to Red Eagle's Bane
-
-### Rusty Mace(Daedric mace)
-Cannot be enchanted.
-
-### The Pale Blade   (Honed Ancient Nordic sword) 
-Frost Damage 25 points. Stamina Damge 50 points. Creatures and people up to level 16 flee for 30 seconds
-
-### Windshear (Steel Sword)
-Bash attacks made with this weapon have a chance of knocking enemies down.
-
-### Valdr's Lucky Dagger   () 
-25% chance of a critical hit. Windshear Bash attacks made with this weapon have a chance of knocking enemies down
-
-
-## Two-handed Weapons
-
-### Aegisbane   (Iron WarHammer) 
-Frost Damage 20 pts, Slow 50 pts for 3 seconds
-
-### Axe of Eastmarch (Honed Ancient Nordic Axe)
-Frost Damage 25 points, Slow 50 points for 3 seconds
-
-### Balgruuf's Greatsword (Steel Greatsword)
-Unenchanted 
-
-### Blade of Falkreath  (Honed Ancient Nordic Greatsword) 
-Shock Damage 20 points
-
-### Grimsever  (Glass Greatsword)
-Does 15 points of Frost Damage, and slows enemies for 3 seconds
-
-### The Longhammer  (Orcish Warhammer) 
-Unenchanted, Faster and significantly lighter Orcish Warhammer, does slightly less damage.
-
-### The Warhammer of Inebriation   (Ancient Nordic Warhammer)  
-Absorbs 30 points of Stamina when wielded under the influence of alcohol
-
-### Trollsbane  (Steel Warhammer) 
-Fire Damage 15 points to trolls for 3 seconds
-
-### Tyranus' Greatsword   (Silver Greatsword) 
-Summoned Daedra up to level 30 are sent back to Oblivion, and deals 60 points of unresistable damage to Daedra.
-
-### Woodman's Friend (Iron Battleaxe)
-Unenchanted, Slightly higher base damage, slower speed than Iron Battleaxe
-
-### Wuuthrad (Ebony Battleaxe)
-Demolishes elves, end of story. Also counts as daedric, so it damages ghosts, undead, etc. Pretty good, although its primary effect won't find too much use outside Falmer dens. Very good for mid-lategame.
-
-
-## Bows
-
-### Auriel's Bow   (Elven Lightbow) 
-Sun Damage 20 pts, additional 77 pts to Undead
-
-### Bow of the Hunt  (Wooden Breakable Lightbow) 
-Animals receive 20 points of additional damage
-
-### Firiniel's End   (Heavy Elven) 
-Frost Damage 20 points, Slow 50 points for 3 seconds
-
-### Froki's Bow   (Unbreakable Heavy Iron) 
-Damage Stamina 10 points
-
-### Gauldur Blackbow  (Heavy Nordic) 
-Absorb Magicka 35 points
-
-### Nightingale Bow  (Heavy Ebony) 
-Frost Damage 15 pts, Shock Damage 15 pts, Slows target's movement by 25 pts for 3 seconds. Classified as Daedric so does bonus damage to daedra.
-
-### Zephyr (Dwarven bow)
-Dwarven bow you get during the Aetherium quest. Same deal as vanilla, decent base damage, +30% draw speed. 
-
-## Shields
-
-### Aetherium Shield (Dwarven Heavy)
-Enemies struck by this shield become ethereal for 15 seconds, making them unable to attack or be attacked.
-
-### Shield of Ysgramor (Ebony Heavy) 
-gives +50 health and 20% magicka resist. Fantastic midlevel shield.
-
-###  Shield of Solitude (Iron Light) 
-30% magic resist and 30% fortify block, which is better than Ysgramor's Shield
-
-### Targe of the Blooded (Steel Light) 
-Bashing causes 12 points of damage for 5 seconds
-
-## Staves & Staffs
-
-### Aetherial Staff  
-Summon a Dwarven Spider or Sphere for 60 seconds wherever the caster is pointing. Charges = 1000
-
-### Eye of Melka  
-Fireball 80 pts. Charges = 1000
-
-### Gadnor's Staff of Charming   
-Creatures and people up to level 10 will attack anything nearby for 30 seconds, while having additional health and stamina. Charges = 500
-
-### Halldir's Staff  
-Calm opponents up to level 12 for 60 seconds, Soul Trap for 60 seconds. Charges = 1000
-
-### Sild's Staff  
-Summon Subjugated Ghost for 60 seconds. Charges = 1000
-
-### Staff of Arcane Authority   
-Opponents up to level 15 flee for 5 seconds. Charges = 1000
-
-### Staff of Hag's Wrath 
-Sprayed on the ground, it creates a wall of fire that does 50 points of fire damage per second. Charges = 3000
-
-### Staff of Jyrik Gauldurson  
-Target takes 25 points of damage, and twice as much Magicka damage. Charges = 1000 
-
-### Staff of Magnus 
-Drain Magicka 230 pts, Drain Health 100 pts, Absorb Magicka 20pts for 2 sec, Absorb Health 500 pts when opponent has less than 200 Magicka. Charges = 50000
-
-### Staff of Ruunvald   
-Calm opponents up to level 10 for 30 seconds. Charges = 3000
-
-## Dragon priest Staves 
-
-### Hevnoraak's Staff  
-Sprayed on the ground, it creates a wall of storms that does 50 points of shock damage per second. Charges = 5000
-
-### Nahkriin's Dragon Priest Staff 
-Sprayed on the ground, it creates a wall of storms that does 50 points of shock damage per second. Charges = 5000
-
-### Rahgot's Dragon Priest Staff 
-Sprayed on the ground, it creates a wall of fire that does 50 points of fire damage per second. Charges = 5000
-
-
-## Heavy Armor
-
-### Aetherium Armor Set (Dwarven) , extremely powerful for a battlemage, the armor is 150% better than EBONY. The whole thing has fantastic mage enchants.
-- Aetherium Helmet- +5 Magic resist, +50 magicka keeping focus while hit, +20% damage with ranged weapons, allows you to see in the dark. (Similar to khajiit's night vision. It is always active while equipped but if you don't want the effect you can equip it, unequip it, and equip it again in rapid succession to have the effect off but helm equipped.)
-- Aetherium Gauntlets- Increases 2h damage by +20%, increases 1h damage by +20%, increases amount of blockable damage by +25%.
-- Aetherium Boots- +5% Magic resist, restore 2 stamina per second, +50 stamina with paralyze immunity, +50 carry weight.
-- Aetherium Cuirass- +15% Magic resist, +100% poison resist, +75 to health, stamina, and magicka plus strongest secondary effects.
-
-### Ahzidal's Armor Set (Honed Ancient Nordic)
-Despite being identical to ancient Nord armor in appearance, it has a higher base armor rating and weighs more. Ahzidal's armor matches steel plate armor in terms of armor rating. 
-- Ahzidal's Helmet - Your Conjuration and Rune spells can be cast at greater range.
-- Ahzidal's curiass - If Unearthed hasnt been completed - Fortify health 40 Points, Fortify Magic regeneration 200 points, reflect blows 50%. If it has - Fortify health 80 Points, Fortify Magic regeneration 300 points, Reflect blows 100%
-- Ahzidal's Gauntlets - If Unearthed hasnt been completed - Fortify Magicka 40 Points, Your wards absorb 50% of the magicka from incoming spells, and spell magnitude increases by 10% for all of your spells. If it has - Fortify Magika 80 Points, Your wards absorb 50% of the magicka from incoming spells, and spell magnitude increases by 15% for all of your spells.
-- Ahzidal's Boots - Waterwalking, If Unearthed hasnt been completed - Fortify Stamina 40 Points, All spells cost 10% less to cast. If it has - Fortify Stamina 80 Points, All spells cost 15% less to cast
-
-### Galmar's Armor Set (Nordic)
-- Galmar's Helmet Health Regenerates 100% faster
-- Galmar's Cuirass Resist Magic 20%
-- Galmar's Gauntlets Increases damage dealt with two-handers by 30%
-- Galmar's Stompers Resist Magic 18%
-
-### Ironhand Gauntlets  (Steel)
-Increases damage dealt with two-handers by 5%
-
-### Helm of Yngol  (Ancient Nordic)
-Resist Frost 20%
-
-### Ancient Helmet of the Unburned  (Ancient Nordic - No Temper)
-Resist Fire 30%
-
-### Light Armor
-
-### Alain's Armor Set (Scaled Hide)
-- Alain's Helment  Fortify Lockpicking by 6 points, and expertise by 5.
-- Alain's Armor Resist Magic 14%
-- Alain's Gauntlets Increases damage dealt with fists by 10 points
-- Alain's Boots Stamina is increased by 60 points and renders you immune to most paralysis effects
-
-### Ancient Shrouded Armor Set - 25 Armor Bonus  (Dark Leather)
-- Ancient Shrouded Cowl Illusion spells cost 15% less, Increases damage dealt with ranged weapons by 20%, Prices are 15% better
-- Ancient Shrouded Armor Resist Magic 20%, Poison Resist 100%, Disease Resist 100%
-- Ancient Shrouded Gloves Increases damage dealt with one-handers by 25%, Increases damage dealt with ranged weapons by 25%, Unarmed Damage increased by 25 points
-- Ancient Shrouded Boots Increases Stamina by 50 points and renders you immune to most paralysis effects, Stamina Regenerates 50% faster, Muffle 0.5 pts
-
-### BlackGuards Armor set (Leather)
-- Blackguard's Hood - Fortify Barter, 25 pts
-- Blackguard's Armor - Fortify Carry Weight, 50 pts
-- Blackguard's Gloves - Fortify Lockpicking, 40 pts
-- Blackguard's Boots - Pickpocket success is 40% better.
-
-### Guild Master's Armor Set  (Dark Leather)
-- Guild Master's Hood Prices are 35% better, Resist Magic 10%
-- Guild Master's Armor Resist Magic 20%, Resist Poison 100%, Increases carrying capacity by 75 points
-- Guild Master's Gauntlets Lockpicking is 150% easier and you can pick up to Adept locks, Increases damage dealt with ranged weapons by 25%, Increases damage dealt with one-handers by 25%
-- Guild Master's Boots Increases Stamina by 150 points and renders you immune to most paralysis effects, Pickpocketing is 100% easier, Muffle 1 pts
-
-### Hammerfell Armor Set  (Leather)
-- Linen Alik'r Hood of Trueshot - Blue  - Fortify Marksman by 15
-- Linen Alik'r Garb of Stamina - White - Stamina is increased by 60 points and renders you immune to most paralysis effects
-- Linen Alik'r Boots of Frostshield - Tan -  Fortify Frost reists by 30
-
-### Linwe's Armor Set  (Leather)
-- Linwe's Hood Increases damage dealt with ranged weapons by 15%
-- Linwe's Armor Increases Stamina by 15 points
-- Linwe's Gauntlets Increases damage dealt with one-handers by 15%
-- Linwe's Boots Sneaking is improved by 15%
-
-### Nightingale Armor Set  (Void Salts) - 25 Armor Bonus 
-- Nightingale Armor (Light Torso) - +75 Stamina, +15% Magic Resistance, +25% Sneak
-- Nightingale Hood (Light Head) - -15% Illusion Spell cost, +20% Ranged Damage, +15% Bartering
-- Nightingale Gloves (Light Gloves) - +75% Lockpicking, can open up to Adept locks (I assume without perks), +20% One-handed damage, +25% Pickpocketing chance
-- Nightingale Boots (Light Boots) - Muffle (I believe this to be around 50% reduction in noise - I can run-sneak at ~60 sneak and not be heard), +50 Stamina, Protects against Paralysis, +50% Stamina Regeneration
-
-### Old Gods Armor Set ( Leather)
-- Helmet of the Old Gods Increases Magicka by 30 points and allows you to keep your focus while running
-- Armor of the Old Gods Destruction spells cost 12% less to cast
-- Gauntlets of the Old Gods Increases damage dealt with ranged weapons by 10%
-- Boots of the Old Gods Sneaking is improved by 20%
-
-### Shrouded Armor Set (Red Leather) - 25 Armor Bonus
-- Shrouded Cowl Increases damage dealt with ranged weapons by 10%
-- Shrouded Armor Poison Resist 50%
-- Shrouded Gloves Increases damage dealt with one-handers by 10%
-- Shrouded Boots Increases Stamina by 60 points and renders you immune to most paralysis effects
-
-### Thieves Guild Armor Set  (Leather )
-- Thieves Guild Hood Prices are 10% better. (25% when upgraded)
-- Thieves Guild Armor Increases carrying capacity by 20 pts. (Can be upgraded to 35 pts after completing "Scoundrel’s Folly" quest)
-- Thieves Guild Gauntlets Lockpicking is 15% easier and the bearer can pick Novice locks. (25% when upgraded)
-- Thieves Guild Boots Pickpocketing is 15% easier. (25% when upgraded)
-
-### General Tullius Cuirass (Steel)
-Increases Health by 70 points and renders you immune to almost all magical draining effects
-
-### Tumblerbane Gloves  (Red Leather)
-Lockpicking is 30% easier and the bearer can pick everything up to Apprentice locks
-
-### Gloves of the Pugilist  (Leather)
-Increases Unarmed Damage by 10 points
-
-### Hide Boots - Movarth's  (Leather)
-Sneaking is improved by 15%
-
-### Predator's Grace (Leather Boots) 
-Sneaking is improved by 35%, Stamina Regenerates 1% faster
-
-
-
-## Clothes
-
-### Ancano's Robes 
-Resist Magic 20%
-
-### Ancano's Gloves 
-Increases Magicka by 70 points and allows you to keep your focus while running
-Adds a spell "Arcane Storm", costs 0 magicka to cast. "The caster instantaneously fires a missile of pure magic energy that deals 30 damage and penetrates common magical resistances"
-
-### Arch-Mage Robes 
-All spells cost 15% less, Magicka Regenerates 250% faster, Resist Magic 15%
-Increases Magicka by 200 pts and allows you to keep your focus while running and when hit, Increases Health by 25 pts and immunity to most magical draining effects, Increases Stamina by 25 pts and immunity to most paralysis effects
-Increases carrying capacity by 35pts, Resist Poison 100%, Resist Disease 100%
-
-### Arch-Mage Boots 
-Resist Fire 25%, Resist Frost 25%, Resist Shock 25%
-
-### Cicero's Hat 
-Sneaking is improved by 25%
-
-### Cicero's Clothes 
-Increases damage dealt with one-handers by 15%
-
-### Cicero's Gloves 
-Increases damage dealt with one-handers by 10%
-
-### Cicero's Boots 
-Muffle 0.5 pts
-
-### Shrouded Hood 
-Sneaking is improved by 25%
-
-### Shrouded Robes 
-Destruction and Illusion spells cost 15% less to cast
-
-### Shrouded Hand Wraps 
-Increases damage dealt with one-handers by 10%
-
-### Shrouded Shoes 
-Muffle 0.5 pts
-
-### Greybeard Robes The wearer's Thu'um can be used more often
-
-## Jewelry
-
-### Aetherial Crown (Circlet) 
-The crown can store the power of an additional Standing Stone.
-
-### Ahzidal's Ring of Arcana (Ring) 
-Ahzidal's Ring of Arcana passively restores magicka and bolsters Destruction. It also allows you to cast the spells "Ignite" and "Freeze".
-- If Unearthed hasn't been completed - restores magicka 2% and Fortify Destruction 12 points
-- If Unearthed has been completed - restores magicka 3% and Fortify Destruction 20 points
-
-### Ahzidal's Ring of Necromancy (Ring)
-Ahzidal's Ring of Necromancy improves magicka regeneration, and bolsters reanimated creatures with greater damage resistance.
-- If Unearthed hasn't been completed - restores magicka Regeneration 120 and Fortify Conjouration 12 points
-- If Unearthed has been completed - restores magicka Regeneration  175 and Fortify Conjouration 20 points
-
-### Amulet of Articulation (Necklace)
-Increases Speech skill by 35 points, reduces difficulty of some speech checks.
-
-###  Diadem of the Savant (Circlet) 
-Spells of all magic schools cost 5% less
-
-###  Gauldur Amulet (Necklace)
-Increases Health, Stamina and Magicka by 50 points. Renders you immune to almost all magical draining effects and most paralysis effects. Allows you to keep your focus while running and even when hit
-
-###  Kyne's Token (Necklace)
-Damage taken from animals is reduced by 10%, Ranged weapons do 10% more damage
-
-### Locket of Saint Jiub (Necklace)
-Increases Stamina by 50 pts, Increases carrying capacity by 50 pts
-
-###  Mage's Circlet (Circlet) 
-Magicka Regenerates 200% faster
-
-### Muiri's Ring 
-Increases alchemy efficiency by 6%
-
-### Necromancer's Amulet (Necklace)
-Increases Magicka by 200pts, Conjuration spells cost 30% less, Health and Stamina regenerate 75% slower. If base magicka is lower than 150, wearing the amulet kills you quickly
-
-### Nightweaver's Band (Ring) 
-Sneaking is improved by 10%, Destruction spells cost 10% less
-
-### Saarthal Amulet (Necklace) 
-Spells of all magic schools cost 3% less
-
-### Savos Aren's Amulet (Necklace) 
-Increases Magicka by 50 points, and allows you to keep your focus while running
-
-### Silver-Blood Family Ring
-Increases smithing efficiency by 6%
+# Light Armor
+| **Alain's Armor Set** \| (Scaled Hide) |
+|:---|
+| *Helmet:<br/>- Fortify Lockpicking 6 points.<br/>- Fortify Lockpicking Expertise 5 points.* |
+| *Cuirass:<br/>- Magic Resist 14%.* |
+| *Gloves:<br/>- Fortify Unarmed Damage 10 points.* |
+| *Boots:<br/>- Fortify Stamina 60 points and renders you immune to most paralysis effects.* |
+ 
+| **Ancient Shrouded Armor Set** \| (Dark Leather) |
+|:---|
+| *Hood:<br/>- Fortify Marksman Damage 20%.<br/>- Decrease Illusion spell cost 15%.<br/>- Fortify Barter 15%.* |
+| *Cuirass:<br/>- Magic Resist 20%.<br/>- Disease Resist 100%.<br/>- Poison Resist 100%.* |
+| *Gloves:<br/>- Fortify 1H Damage 25%.<br/>- Fortify Marksman Damage 25%.<br/>- Fortify Unarmed Damage 25 points.* |
+| *Boots:<br/>- Fortify Stamina 50 points and renders you immune to most paralysis effects.<br/>- Fortify Stamina Regen 50%.<br/>- Muffle 0.5 points.* |
+| *Full Set Bonus:<br/>- Fortify Armor 25 points.* |
+ 
+| **BlackGuards Armor Set** \| (Leather) |
+|:---|
+| *Hood:<br/>- Fortify Barter 25 points.* |
+| *Cuirass:<br/>- Fortify Carry Weight 50 points.* |
+| *Gloves:<br/>- Fortify Lockpicking 40 points.* |
+| *Boots:<br/>- Pickpocket success rate is 40% better.* |
+ 
+| **Deathbrand Armor Set** \| () |
+|:---|
+| *Helmet:<br/>- Fortify Armor 15-60 points.<br/>- Magic Resist 5-15%.<br/>- Waterbreathing.<br/>- Negates stamina penalties when swimming in even heavy armor.* |
+| *Cuirass:<br/>- Fortify Health 15-60 points and renders you immune to almost all magical draining effects.<br/>- Fortify Stamina 15-60 points and renders you immune to most paralysis effects.* |
+| *Gloves:<br/>- Fortify 1H Damage 5-20% points.<br/>- Fortify Blockable Damage 5-20%.* |
+| *Boots:<br/>- Fire Resist 5-10%.<br/>- Frost Resist 5-10%.<br/>- Shock Resist 5-10%.<br/>- Restore Stamina 1-4 points per second.* |
+| *Set Bonus:<br/>- Bonuses increase with more Deathbrand Armor pieces worn.|
+ 
+| **Gloves of the Pugilist** \| (Leather) |
+|:---|
+|- *Fortify Unarmed Damage 10 points.* |
+ 
+| **Hammerfell Armor Set (Linen Alik'r)** \| (Leather) |
+|:---|
+| *Hood:<br/>- Fortify Marksman 15 points.* |
+| *Cuirass:<br/>- Fortify Stamina 60 points and renders you immune to most paralysis effects.* |
+| *Boots:<br/>- Frost Resist 30%.* |
+ 
+| **Linwe's Armor Set** \| (Leather) |
+|:---|
+| *Hood:<br/>- Fortify Marksman Damage 15%.* |
+| *Cuirass:<br/>- Fortify Stamina 15 points.* |
+| *Gloves:<br/>- Fortify 1H Damage 15%.* |
+| *Boots:<br/>- Fortify Sneak 15%.* |
+ 
+| **Movarth's Hide Boots** \| (Leather) |
+|:---|
+|- *Fortify Sneak 15%.* |
+ 
+| **Nightingale Armor Set** \| (Leather?) |
+|:---|
+| *Hood:<br/>- Fortify Marksman Damage 20%.<br/>- Fortify Barter 15%.<br/>- Decrease Illusion spell cost 15%.* |
+| *Cuirass:<br/>- Fortify Stamina 75 points.<br/>- Fortify Sneak 25%.<br/>- Magic Resist 15%.* |
+| *Gloves:<br/>- Fortify 1H Damage 20%.<br/>- Fortify Lockpicking 18 points.<br/>- Fortify Lockpicking Expertise 20 points.<br/>- Pickpocket success rate is 25% better.* |
+| *Boots:<br/>- Fortify Stamina 50 points and renders you immune to most paralysis effects.<br/>- Fortify Stamina Regen 50%.<br/>- Muffle 0.5 points.* |
+| *Full Set Bonus:<br/>- Fortify Armor 30 points.* |
+ 
+| **Old Gods Armor Set ** \| (Leather) |
+|:---|
+| *Helmet:<br/>- Fortify Magicka 30 points and allows you to keep your focus while running.* |
+| *Cuirass:<br/>- Decrease Destruction spell cost 12%.* |
+| *Gloves:<br/>- Fortify Marksman Damage 10%.* |
+| *Boots:<br/>- Fortify Sneaking 20%.* |
+ 
+| **Predator's Grace** \| (Leather) |
+|:---|
+|- *Fortify Sneak 35%.<br/>- Fortify Stamina Regen 1%.* |
+ 
+| **Shrouded Armor Set** \| (Red Leather) |
+|:---|
+| *Hood:<br/>- Fortify Marksman Damage 10%.* |
+| *Cuirass:<br/>- Poison Resist 50%.* |
+| *Gloves:<br/>- Fortify 1H Damage 10%.* |
+| *Boots:<br/>- Fortify Stamina 60 points and renders you immune to most paralysis effects.* |
+ 
+| **Thieves Guild Armor Set** \| (Leather) |
+|:---|
+| **BEFORE "Scoundrel's Folly" has been completed.** |
+| *Hood:<br/>- Fortify Barter 10%.* |
+| *Cuirass:<br/>- Fortify  Carry Weight 20 points.* |
+| *Gloves:<br/>- Fortify Lockpicking 3 points.<br/>- Fortify Lockpicking Expertise 5 points.* |
+| *Boots:<br/>- Pickpocketing is 15% easier.* |
+| **AFTER "Scoundrel's Folly" has been completed. (Supposedly, though failure to upgrade may be due to consoling the quest to completion.)** |
+| *Hood:<br/>- Fortify Barter 25%.* |
+| *Cuirass:<br/>- Fortify  Carry Weight 35 points.* |
+| *Gloves:<br/>- Fortify Lockpicking 9 points.<br/>- Fortify Lockpicking Expertise 10 points.* |
+| *Boots:<br/>- Pickpocketing is 25% easier.* |
+ 
+| **Thieves Guild Master's Armor Set** \| (Dark Leather) |
+|:---|
+| *Hood:<br/>- Fortify Barter 35%.<br/>- Magic Resist 10%.* |
+| *Cuirass:<br/>- Magic Resist 20%.<br/>- Poison Resist 100%.<br/>- Fortify Carry Weight 75 points.* |
+| *Gloves:<br/>- Fortify Marksman Damage 25%.<br/>- Fortify 1H Damage 25%.<br/>- Fortify Lockpicking 15 points.<br/>- Fortify Lockpicking Expertise 20 points.* |
+| *Boots:<br/>- Fortify Stamina 150 points and renders you immune to most paralysis effects.<br/>- Pickpocketing is 100% easier.<br/>- Muffle 1 point.* |
+ 
+| **Tumblerbane Gloves** \| (Red Leather) |
+|:---|
+|- *Fortify Lockpicking 12 points.<br/>- Fortify Lockpicking Expertise 10 points.* |
+
+# Heavy Armor
+| **Aetherium Armor Set** \| (Dwarven) |
+|:---|
+| *Helmet:<br/>- Fortify Magicka 50 points and keep your focus while running and even when hit.<br/>- Magic Resist 5%.<br/>- Fortify Damage with Ranged Weapons 20%.<br/>- Constant Nightetye (If not desired rapidly equip and unequip until helmet is on but Nighteye is off).*|
+| *Cuirass:<br/>- Fortify Health 75 points and renders you immune to almost all magical draining effects.<br/>- Fortify Magicka 75 points and allows you to keep your focus while running and even when hit.<br/>- Fortify Stamina 75 points and renders you immune to most paralysis effects.<br/>- Magic Resist 15%.<br/>- Poison Resist 100%.*|
+| *Gauntlets:<br/>- Fortify 1H Damage 20%.<br/>- Fortify 2H Damage 20%.<br/>- Fortify Blockable Damage 25%.*|
+| *Boots:<br/>- Fortify Stamina 50 points and renders you immune to most paralysis effects.<br/>- Restore Stamina 2 points per second.<br/>- Magic Resist 5%.<br/>- Fortify Carry Weight 50 points.* |
+| *Bonus:<br/>- Armor Rating is approximately 50% stronger than Ebony.* |
+ 
+| **Ahzidal's Armor Set** \| (Honed Ancient Nordic) |
+|:---|
+| **BEFORE "Unearthed" has been completed.** |
+| *Helmet:<br/>- Your Conjuration and Rune spells have greater range.<br/>- Fortify Magicka 40 points and allows you to keep your focus while running and even when hit.<br/>- Restore Magicka 2 points per second.* |
+| *Cuirass:<br/>- Fortify Health 40 points and renders you immune to almost all magical draining effects.<br/>- Fortify Magicka Regen 200%.<br/>- Reflect Physical Damage 50%.* |
+| *Gauntlets:<br/>- Fortify Magicka 40 points and allows you to keep your focus while running and even when hit.<br/>- Fortify Magnitude of all spells 10%.<br/>- Your Wards absorb 50% of the Magicka from incoming spells.* |
+| *Boots:<br/>- Fortify Stamina 40 points and renders you immune to most paralysis effects.<br/> Decrease cost of all spells by 10%.<br/>- Waterwalking.* |
+| *Bonus:<br/>- Magic Resist 15% when wearing any three pieces of Ahzidal's Armor Set plus either Ahzidal's Ring of Arcana or Ahzidal's Ring of Necromancy.* |
+| **AFTER "Unearthed" has been been completed.** |
+| *Helmet:<br/>- Your Conjuration and Rune spells have greater range.<br/>- Fortify Magicka 40 points and allows you to keep your focus while running and even when hit.<br/>- Restore Magicka 2 points per second.* |
+| *Cuirass:<br/>- Fortify Health 80 points and renders you immune to almost all magical draining effects.<br/>- Fortify Magicka Regen 300%.<br/>- Reflect Physical Damage 100%.* |
+| *Gauntlets:<br/>- Fortify Magicka 80 points and allows you to keep your focus while running and even when hit.<br/>- Fortify Magnitude of all spells 15%.<br/>- Your Wards absorb 50% of the Magicka from incoming spells.* |
+| *Boots:<br/>- Fortify Stamina 80 points and renders you immune to most paralysis effects.<br/>- Decrease all spell cost by 15%.<br/>- Waterwalking.* |
+| *Bonus:<br/>- Magic Resist 25% when wearing any three pieces of Ahzidal's Armor Set plus either Ahzidal's Ring of Arcana or Ahzidal's Ring of Necromancy.* |
+ 
+| **Ancient Helmet of the Unburned** \| (Ancient Nordic) |
+|:---|
+|- *Fire Resist 30%.* |
+ 
+| **Galmar's Armor Set** \| (Nordic) |
+|:---|
+| *Helmet:<br/>- Fortify Health Regen 100%* |
+| *Cuirass:<br/>- Magic Resist 20%.* |
+| *Gauntlets:<br/>- Fortify 2H Damage 30%.* |
+| *Boots:<br/>- Magic Resist 18%* |
+ 
+| **General Tullius Set** \| (Steel) |
+|:---|
+| *Cuirass:<br/>- Fortify Health 60 points and renders you immune to all magical draining effects.* |
+| *Gauntlets:<br/>- Fortify 1H Damage 30%.* |
+| *Boots:<br/>- Fortify Stamina 70 points and renders you immune to most paralysis effects.* |
+ 
+| **Helm of Yngol** \| (Ancient Nordic) |
+|:---|
+|- *Frost Resist 20%* |
+ 
+| **Ironhand Gauntlets** \| (Steel) |
+|:---|
+|- *Fortify 2H Damage 5%.* |
+ 
+| **Visage of Mzund** \| (Dwarven) |
+|:---|
+|- *Fortify Stamina 60 points and renders you immune to most paralysis effects.<br/>- Grants 'Breath of Nchuak' Power: Draw upon stamina to release a scorching blast of steam that deals 60 points of damage per second.* |
+
+# Shields
+| **Aetherium Shield** \| (Heavy; Dwarven) |
+|:---|
+|- *Enemies struck by this shield become ethereal for 15 seconds, making them unable to attack or be attacked.* |
+ 
+| **Auriel's Shield** \| (Light; Elven) |
+|:---|
+|- *Stores energy of blocked attacks.<br/>- Power Bash to release stored energy.<br/>- 5 blocked attacks equal 1 charge.<br/>- 3 levels of charge, higher levels deal more damage.* |
+ 
+| **Dawnguard Rune Shield** \| (Heavy; Silver?) |
+|:---|
+|- *Fortify Health 70 points and renders you immune to almost all magical draining effects.<br/>- Blocking creates a 'Sun Cloak' effect of sorts.* |
+ 
+| **Shield of Solitude** \| (Light; Iron) |
+|:---|
+|- *Fortify Block 30 points.<br/>- Magic Resist 30%.* |
+ 
+| **Targe of the Blooded** \| (Light; Steel) |
+|:---|
+|- *Bashing causes damage 12 points for 5 seconds.* |
+ 
+| **Shield of Ysgramor** \| (Heavy; Ebony) |
+|:---|
+|- *Fortify Health 50 points.<br/>- Magic Resist 20%.* |
+
+
+# Clothing
+| **Ancano's Gloves** |
+|:---|
+|- *Fortify Magicka 70 points and allows you to keeps your focus while running.<br/>- Allows you to cast the Destruction spell "Arcane Storm".* |
+  
+| **Ancano's Robes** |
+|:---|
+|- *Magic Resist 20%.* |
+  
+| **Arch-Mage Boots** |
+|:---|
+|- *Fire Resist 25%.<br/>- Frost Resist 25%.<br/>- Shock Resist 25%.* |
+  
+| **Arch-Mage Robes** |
+|:---|
+|- *Fortify Health 25 points and renders you immune to almost all magical draining effects.<br>- Fortify Stamina 25 points and renders you immune to most paralysis effects.<br>- Fortify Magicka 200 points and allows you to keep your focus while running and even when hit.<br>- Fortify Magicka Regen 250%.<br>- Fortify Carry Weight 35 points.<br>- Resist Magic 15%.<br>- Resist Disease and Poison 100%.<br>- Decrease all spell cost 15%.* |
+  
+| **Cicero's Outfit** |
+|:---|
+| *Hat:<br/>- Fortify Sneak 25%.* |
+| *Clothes:<br/>- Fortify 1H Damage 15%.* |
+| *Gloves:<br/>- Fortify 1H Damage 10%.* |
+| *Boots:<br/>- Muffle 0.5 points.* |
+  
+| **Greybeard Outfit** |
+|:---|
+| *Hood:<br/>- Decrease Shout cooldown 10%.* |
+| *Robes:<br/>- Decrease Shout cooldown 10%.* |
+| *Boots:<br/>- Decrease Shout cooldown 10%.* |
+  
+| **Miraak's Set** |
+|:---|
+| *Robes:<br/>- Fortify Health 25 points and renders you immune to almost all magical draining effects.<br/>- Fortify Magicka 200 points and allows you to keep your focus while running and even when hit.<br/>- Fortify Stamina 25 points and renders you immune to most paralysis effects.<br/>- Fortify Carry Weight 35 points.<br/>- Magic Resist 25%.<br/>- Disease and Poison Resist 100%.* |
+| *Gloves:<br/>- Adds 5% Magicka Absorption from dragon breath and spells to the Robes.<br/>- Fundamentally useless as the robes no longer possess this effect.* |
+| *Boots:<br/>- Adds 5% Magicka Absorption from dragon breath and spells to the Robes.<br/>- Fundamentally useless as the robes no longer possess this effect.* |
+  
+| **Shrouded Outfit** |
+|:---|
+| *Hat:<br/>- Fortify Sneaking 25%.* |
+| *Clothes:<br/>- Decrease Destruction spell cost 15%.<br/>- Decrease Illusion spell cost 15%.* |
+| *Gloves:<br/>- Fortify 1H Damage 10%.* |
+| *Boots:<br/>- Muffle 0.5 points.* |
+
+#Amulets
+| **Amulet of Articulation** |
+|:---|
+|- *Fortify Speechcraft 35 points.<br/>- Persuasion checks almost always succeed* |
+  
+| **Amulet of Bats** |
+|:---|
+|- *While in Vampire Lord Form, your Bats ability drains the life of those around you.* |
+  
+| **Amulet of the Gargoyle** |
+|:---|
+|- *When in Vampire Lord Form, your Summon Gargoyle spells summons an additional gargoyle for a brief time.* |
+  
+| **Charmed Necklace** |
+|:---|
+|- *Keeps your vision straight even when you're dead drunk.* |
+  
+| **Gauldur Amulet** |
+|:---|
+|- *Fortify Health 50 points and renders you immune to almost all magical draining effects.<br/>- Fortify Magicka 50 points and allows you to keep your focus while running.<br/>- Fortify Stamina 50 points and renders you immune to most paralysis effects.* |
+  
+| **Kyne's Token** |
+|:---|
+|- *Fortify Marksman Damage 10%.<br/>- Reduce damage from Animals 10%.* |
+  
+| **Locket of Saint Jiub** |
+|:---|
+|- *Fortify Stamina 50 points.<br/>- Fortify Carry Weight 50 points.* |
+  
+| **Necromancer's Amulet** |
+|:---|
+|- *Fortify Magicka 200 points.<br/>- Decrease Conjuration spell cost 30%.<br/>- Decrease Health and Stamina Regen 75%.<br/>- Wearing the Amulet with less than 150 BASE Magicka will quickly kill you.* |
+  
+| **Saarthal Amulet** |
+|:---|
+|- *Decrease all spell cost 3%.* |
+  
+| **Savos Aren's Amulet** |
+|:---|
+|- *Fortify Magicka 50 points and allows you to keep your focus while running.* |
+
+# Circlets
+| **Aetherial Crown** |
+|:---|
+|- *The crown can store the power of an additional Standing Stone.* |
+  
+| **Diadem of the Savant** |
+|:---|
+|- *Decrease all spell cost 5%.* |
+  
+| **Mage's Circlet** |
+|:---|
+|- *Fortify Magicka Regen 200%.* |
+
+# Rings
+| **Ahzidal's Ring of Arcana** |
+|:---|
+| **BEFORE "Unearthed" has been completed.** |
+|- *Restore Magicka 2 points per second.<br/>- Decrease Destruction spell cost 12%.<br/>- Allows you to cast the Desctruction spells "Ignite" and "Freeze".* |
+| **AFTER "Unearthed" has been completed.** |
+|- *Restore Magicka 3 points per second.<br/>- Decrease Destruction spell cost 20%.<br/>- Allows you to cast the Desctruction spells "Ignite" and "Freeze".* |
+  
+| **Ahzidal's Ring of Necromancy** |
+|:---|
+| **BEFORE "Unearthed" has been completed.** |
+|- *Fortify Magicka Regen 130%.<br/>- Decrease Conjuration spell cost 12%.<br/>- Bolster reanimated creatures with greater damage resistance.* |
+| **AFTER "Unearthed" has been completed.** |
+|- *Fortify Magicka Regen 175%.<br/>- Decrease Conjuration spell cost 20%.<br/>- Bolster reanimated creatures with greater damage resistance.* |
+  
+| **Bond of Matrimony** |
+|:---|
+|- *Decrease Restoration spell cost 7%.* |
+  
+| **Muiri's Ring** |
+|:---|
+|- *Fortify Alchemy 6 points.* |
+  
+| **Nightweaver's Band** |
+|:---|
+|- *Fortify Sneak 10%.<br/>- Decrease Destruction spell cost 10%.* |
+  
+| **Ring of Bloodlust** |
+|:---|
+|- *While in Beast Form, your attacks deal 100% more damage.* |
+  
+| **Ring of Instinct** |
+|:---|
+|- *When you enter Beast Form, the world around you seems to slow for 60 seconds.* |
+  
+| **Ring of the Beast** |
+|:---|
+|- *Fortify Health 100 points.<br/>- Fortify Unarmed 25 points. (description says 20, effect says 25)* |
+  
+| **Ring of the Erudite** |
+|:---|
+|- *Fortify Magicka 100 points.<br/>- Fortify Magicka Regen 150%.* |
+  
+| **Ring of the Hunt** |
+|:---|
+|- *While in Beast Form, your Health regenerates.* |
+  
+| **Ring of the Moon** |
+|:---|
+|- *Increase the duration of your howls by 100%.* |
+  
+| **Silver-Blood Family Ring** |
+|:---|
+|- *Fortify Smithing 6 points.* |
+
+# 1H Weapons
+| **Axe of Whiterun**  \|  (Waraxe; Honed Ancient Nordic) |
+|:---|
+|- *Fire Damage 20 points.<br/>- Fire Damage 1 point for 4 seconds.* |
+  
+| **Axe of Winterhold**  \|  (Waraxe; Honed Nordic Ancient) |
+|:---|
+| - *Frost Damage 20 points.<br/>- Slow 50 points for 3 seconds.* |
+  
+| **Blade of Haafingar** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Absorb Health 15 points.* |
+  
+| **Blade of Markarth** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Shock Damage 20 points.* |
+  
+| **Blade of Sacrifice** \| (Dagger; Ebony) |
+|:---|
+| - *Unenchanted.* |
+  
+| **Blade of The Pale** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Fire Damage 20 points.* |
+  
+| **Blade of The Rift** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Absorb Stamina 20 points.* |
+  
+| **Blade of Woe** \| (Dagger; Steel) |
+|:---|
+| - *Absorb Health 25 points.* |
+  
+| **Bloodscythe** \| (Sword; Ebony) |
+|:---|
+|- *Absorb Health 50 points.<br/>- Absorb Stamina 10 points.<br/>- Damage Armor 150 points for 30 seconds.<br/>- No effect if not wielded with Soulrender.* |
+  
+| **Bloodthorn** \| (Dagger; Steel) |
+|:---|
+| - *Absorb Health 10 points.<br/>- Soul Trap for 3 seconds.* |
+  
+| **Bolar's Oathblade** \| (Sword; Blades/Steel) |
+|:---|
+| - *Damage Stamina 25 points.<br/>- Fear targets up to Lv12 for 30 seconds.* |
+  
+| **Bouncer** \| (Mace; Orcish) |
+|:---|
+| - *Approximately 10% chance to deal Extra Damage 20 points and send targets flying.* |
+  
+| **Briarheart Geis** \| (Waraxe; Steel) |
+|:---|
+| - *Extra Damage 5 points of Damage against Nords.* |
+  
+| **Chillrend** \| (Sword; Glass) |
+|:---|
+| - *Frost Damage 30 points.<br/>- Approximately 3% chance to Paralyze for 1 second on targets with 25% Magic Resist or lower.* |
+  
+| **Dawnguard Rune War Axe** \| (Waraxe, Silver) |
+|:---|
+|- *Sun Damage 10 points in 15ft area.<br/>- Every 10 undead killed with weapon increases damage by 10 points, to a maximum of 100 points.*|
+  
+| **Dragonbane** \| (Sword; Blades/Steel) |
+|:---|
+| - *Extra Damage 150 points to Dragons.<br/>- Shock Damage 20 points to other targets.* |
+  
+| **Dragonpriest Dagger** \| (Dagger; Honed Ancient Nordic) |
+|:---|
+| - *Unenchanted.* |
+  
+| **Eduj** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Frost Damage 10 pts.<br/>- Slow 35 pts for 3 seconds.* |
+  
+| **Galdur Blackblade** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Absorb Health 25 points.* |
+  
+| **General Tullius' Longsword** \| (Sword; Ebony) |
+|:---|
+| - *Fire Damage 20 points.<br/>- Shock Damage 20 points.<br/>- Frost Damage 20 points.* |
+  
+| **Ghostblade** \| (Sword; No material) |
+|:---|
+| - *Extra Damage 18 points.<br/>- Ignores Armor.<br/>- Weightless.* |
+  
+| **Gorak's Troll Gutting Knife** \| (Dagger; Steel) |
+|:---|
+| - *Fire Damage 30 points.<br/>- Fears Trolls.* |
+  
+| **Harkon's Sword** \| (Sword; Steel) |
+|:---|
+| - *Absorb Health 50 points,<br/>- Absorb Magicka 50 points.<br/>- Absorb Stamina 50 points.<br/>- Soul Trap for 5 seconds.<br/>- Vampires up to Lv20 with less than 33% Magic Resist are Paralyzed for 1 second.* |
+  
+| **Hoarfrost** \| (Waraxe; Steel) |
+|:---|
+| - *Frost Damage 30 points.<br/>- Slow 40 points for 3 seconds.<br/>- Approximately 3% chance to Paralyze for 5 seconds.* |
+  
+| **Honorblade of Whiterun** \| (Sword; Steel) |
+|:---|
+| - *Unenchanted.<br/>- Does more damage than normal.* |
+  
+| **Keening** \| (Dagger; Dwarven) |
+|:---|
+| - *Absorb Health 25 points.<br/>- Absorb Magicka 25 points.<br/>- Absorb Stamina 25 points.* |
+  
+| **Miraak's Sword** \| (Sword; Daedric) |
+|:---|
+|- *Absorb Stamina 40 points.* |
+  
+| **Nettlebane** \| (Dagger; Ebony) |
+|:---|
+| - *Required to gather the Eldergleam's sap.* |
+  
+| **Nightingale Blade** \| (Sword; Ebony) |
+|:---|
+| - *Absorb Health 15 points.<br/>- Absorb Stamina 15 points.<br/>- Counts as Daedric.* |
+  
+| **Notched Pickaxe** \| (Waraxe; Iron) |
+|:---|
+| - *Shock Damage 5 points.<br/>- Raises the wielder's Smithing abilities by 5%.* |
+  
+| **Okin** \| (Waraxe; Honed Ancient Nordic) |
+|:---|
+| - *Frost Damage 10 points.<br/>- Slow 35 points for 3 seconds.* |
+  
+| **The Pale Blade** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Frost Damage 25 points.<br/>- Stamina Damge 50 points.<br/>- Creatures and people up to Lv16 flee for 30 seconds.* |
+  
+| **Poachers Axe** \| (Waraxe; Iron) |
+|:---|
+| - *Extra Damage 3 points to animals.* |
+  
+| **Ragnok's Toothpick** \| (Sword; Steel) |
+|:---|
+| - *Frost Damage 30 points.<br/>- Slow 50 points for 3 seconds.* |
+  
+| **Red Eagle's Bane** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Fire Damage 35 points.<br/>- Turn Undead up to Lv13 for 30 seconds.* |
+  
+| **Red Eagle's Fury** \| (Sword; Honed Ancient Nordic) |
+|:---|
+| - *Fire Damage 25 points.<br/>- Can be upgraded to Red Eagle's Bane.* |
+  
+| **Rust Mace** \| (Mace; Daedric) |
+|:---|
+| - *Cannot be enchanted.* |
+  
+| **Soulrender** \| (Sword; Ebony) |
+|:---|
+| - *Absorb Magicka 50 points.<br/>- Absorb Stamina 10 points.<br/>- Dispel on target.<br/>- No effect if not wielded with Bloodscythe.* |
+  
+| **Valdur's Lucky Dagger** \| (Dagger; Steel) |
+|:---|
+| - *25% chance of a critical hit.* |
+  
+| **Windshear** \| (Sword; Steel) |
+|:---|
+| - *Bash attacks made with this weapon have a chance of knocking enemies down.* |
+
+# 2H Weapons
+| **Aegisbane** \| (Warhammer; Iron) |
+|:---|
+| - *Frost Damage 20 points.<br/>- Slow 50 points for 3 seconds.* |
+  
+| **Axe of Eastmarch** \| (Battleaxe; Honed Ancient Nordic) |
+|:---|
+| - *Frost Damage 25 points.<br/>- Slow 50 points for 3 seconds.* |
+  
+| **Axe of Hjaalmach** \| (Battleaxe; Honed Ancient Nordic) |
+|:---|
+| - *Damage Health 10 points for 5 seconds.<br/>- Damage Stamina 10 points for 5 seconds.* |
+  
+| **Balgruuf's Greatsword** \| (Greatsword; Steel) |
+|:---|
+| - *Unenchanted.* |
+  
+| **Blade of Falkreath** \| (Greatsword; Honed Ancient Nordic) |
+|:---|
+| - *Shock Damage 20 points.* |
+  
+| **Bloodskaal Blade** \| (Greatsword; Silver) |
+|:---|
+|- *Power Attack releases energy wave to deal 80 points of damage.* |
+  
+| **Champion's Cudgel** \| (Warhammer; Steel) |
+|:---|
+|- *50% chance Fire Damage 30 points.<br/>- 50% chance Frost Damage 30 points.<br/>- 50% chance Shock Damage 30 points.* |
+  
+| **Dawnguard Rune Warhammer** \| (Warhammer; Silver) |
+|:---|
+|- *Bashing causes explosive runes to appear on nearby targeted surface.* |
+  
+| **Grimsever** \| (Greatsword; Glass) |
+|:---|
+| - *Frost Damage 15 points.<br/>- Slow 50 points for 3 seconds.* |
+  
+| **Longhammer** \| (Warhammer; Orchish) |
+|:---|
+| - *Unenchanted.<br/>- Faster and lighter than normal.<br/>- Deals slightly less damage than normal.* |
+  
+| **Steel Battleaxe of Fiery Souls** \| (Battleaxe; Steel)  
+|:---| 
+|- *Fire Damage 10 points.<br/>- Soul Trap for 5 seconds.*|
+  
+| **Stormfang** \| (Greatsword; Steel) |
+|:---|
+|- *Shock Damage 45 points. Unresistable Damage 90 points to Constructs.* |
+  
+| **Trollsbane** \| (Warhammer; Steel) |
+|:---|
+| - *Fire Damage 15 points to Trolls.* |
+  
+| **Tyranus' Greatsword** \| (Greatsword; Silver) |
+|:---|
+| - *Unresitable Damage 60 points to Daedra.<br/>- Banish summoned Daedra up to Lv30.* |
+  
+| **Warhammer of Inebriation** \| (Warhammer; Ancient Nordic) |
+| - *Absorb Stamina 30 points when wielded under the influence of alcohol.* |
+  
+| **Woodsman's Friend** \| (Battleaxe; Iron) |
+|:---|
+| - *Unenchanted.<br/>- Higher damage than normal.<br/>- Slower speed than normal.* |
+  
+| **Wuuthrad** \| (Battleaxe; Ebony) |
+|:---|
+|- *Extra Damage 20%(?) to Elves.<br/>- Counts as Daedric.* |
+
+# Ranged
+| **Auriel's Bows** \| (Light Bow; Elven) |
+|:---|
+| - *Sun Damage 20 points.<br/>- Extra Damage 77 points to Undead.* |
+  
+| **Bow of the Hunt** \| (Light Bow; Wooden) |
+|:---|
+| - *Extra Damage 20 points to Animals.* |
+  
+| **Dwarven Black Bow of Fate** \| (Heavy; Ebony) |
+|:---|
+|- *50% chance for Absorb Health 100 points.<br/>- 50% chance for Absorb Magicka 100 points.<br/>- 50% chance for Absorb Stamina 100 points.* |
+  
+| **Firiniel's Bow** \| (Heavy Bow; Elven) |
+|:---|
+| - *Frost Damage 20 points.<br/>- Slow 50 points for 3 seconds.* |
+  
+| **Froki's Bow** \| (Heavy Bow; Iron) |
+|:---|
+| - *Damage Stamina 10 points.<br/>- Unbreakable.* |
+  
+| **Gauldur Blackbow** \| (Heavy Bow; Nordic) |
+|:---|
+| - *Absorb Magicka 35 points.* |
+  
+| **Glass Bow of the Stag Prince** \| (Light; Glass) |
+|:---|
+|- *Fortify Health and Stamina 5 points each.<br/>- Increase Fortify effect by 5 points for every 20 animals killed.<br/>- Fortify effect caps at 25 points, or 80 Animals slain.* |
+  
+| **Nightingale Bow** \| (Heavy Bow; Ebony) |
+|:---|
+| - *Frost Damage 15 points.<br/>- Shock Damage 15 points.<br/>- Slow 25 points for 3 seconds.<br/>- Counts as Daedric.* |
+  
+| **Zephyr** \| (Heavy Bow; Dwarven) |
+|:---|
+| - *30% Faster draw speed.* |
+
+# Staves
+
+| **Aetherial Staff** |
+|:---|
+|- *Summon Dwarven Spider or Dwarven Sphere for 60 seconds where the caster is pointing.* |
+  
+| **Eye of Melka** |
+|:---|
+|- *Fireball for 80 points.* |
+  
+| **Gadnor's Staff of Charming** |
+|:---|
+|- *Fury up to Lv10 for 30 seconds.<br/>- Grants targets additional health and stamina.*  |
+  
+| **Halldir's Staff** |
+|:---|
+|- *Calm up to Lv12 for 60 seconds.<br/>- Soul Trap for 60 seconds.* |
+  
+| **Hevnoraak's Staff** |
+|:---|
+|- *Sprayed on the ground, creating a Wall of Lightning.<br/>- Shock Damage 50 points per second.* |
+  
+| **Staff of Arcane Authority** |
+|:---|
+|- *Fear up to Lv15 for 5 seconds.*  |
+  
+| **Staff of Hag's Wrath** |
+|:---|
+|- *Sprayed on the ground, creating a Wall of Fire.<br/>- Fire Damage 50 points per second.* |
+  
+| **Staff of Jyrik Gauldurson** |
+|:---|
+|- *Deals damage 25 points.<br/>- Damage Magicka twice as much.* |
+  
+| **Staff of Magnus** |
+|:---|
+|- *Drain Magicka 230 points.<br/>- Drain Health 100 points.<br/>- Absorb Magicka 20 points for 2 seconds.<br/>- Absorb Health 500 points when opponent has less than 200 Magicka.<br/>-  Massive 50,000 charge capacity!* |
+  
+| **Staff of Ruunvald** |
+|:---|
+|- *Calm up to Lv10 for 30 seconds.* |
+  
+| **Miraak's Staff** |
+|:---|
+|- *Sprays writhing tentacles on the ground that stagger and poison foes that enter them.*|
+  
+| **Nahkriin's Dragon Priest Staff** |
+|:---|
+|- *Sprayed on the ground, creating a Wall of Lightning.<br/>- Shock Damage 50 points per second.* |
+  
+| **Rahgot's Dragon Priest Staff** |
+|:---|
+|- *Sprayed on the ground, creating a Wall of Fire.<br/>- Fire Damage 50 points per second.* |
+  
+| **Sild's Staff** |
+|:---|
+|- *Summon Subjugated Ghost for 60 seconds where the caster is pointing.* |
 
 
 ## Miscellaneous
+| **Bag of Holding** \| (Misc Item) |
+|:---|
+|- *Increases carrying capacity by 60 points.* |
 
-### The White Phial (Potion)
+| **The White Phial** \| (Potion) |
+|:---|
+|- *Drinking The White Phial (Full) moves it to Misc section as The White Phial (Empty) and will refill after 24 hours.<br/>- Effect of The White Phial differs based on decisions made during "Repairing the Phial".*<br/><sup>~ "I'd like it to have the power of healing." (Restores Health 500 points.)<br/>~ "I want to be tougher in battle." (Fortify Stamina 500 points for 300 seconds.)<br/>~ "I want to strengthen my magical skills." (Fortify Magicka 500 points for 300 seconds.)<br/>~ "I want to resist the forces of magic." (Magic Resist 100% for 60 seconds.)<br/>~ "I want to deal more damage in battle." (Fortify 1H, 2H, and Marksman Damage 100% for 30 seconds.)<br/>~ "I want to be better hidden in the shadows." (Fortify Sneaking 20% for 3600 seconds.)<sup/>|
 
-Taken from Unofficial Elder Scrolls Pages:
-
-Drinking The White Phial (Full) moves it to your Miscellaneous section as The White Phial (Empty). After 24 hours the potion inside the White Phial will regenerate and the potion will be drinkable once again. Depending on the choice you make during the quest "Repairing the Phial", the phial will have a different effect:
-
-    "I'd like it to have the power of healing." Restores 500 pts of Health
-
-    "I want to be tougher in battle." Increases Stamina by 500 pts for 300 seconds
-
-    "I want to strengthen my magical skills." Increases Magicka by 500 pts for 300 seconds.
-
-    "I want to resist the forces of magic." Resist Magic 100% for 60 seconds
-
-    "I want to deal more damage in battle." Fortify One-Handed, Two-Handed and Archery 100% for 30 seconds
-
-    "I want to be better hidden in the shadows." Sneaking is improved by 20% for 3600 seconds
-
-
-### Bag of Holding (Misc. item)
-
-    Increases carrying capacity by 100 points
+| **Bloodstone Chalice** |
+|:---|
+|- *Activatiing the chalice grants "Blood of the Ancients" for 1-9 days.<br/>- Blood of the Ancients: Your Vampiric Drain spell now absorbs Health, Magicka, and Stamina.<br/>- Duration can be increased by completing "Ancient Power".*|
 
 
 ## Powers, Abilities, Passive Effects
