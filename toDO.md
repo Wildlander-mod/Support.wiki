@@ -4,8 +4,6 @@ To each perk page - Any "none vanilla" mechanics, Standardise Format
 
 Summons guide - kinda like the enemy guide but for player cast summons (or NPC cast summons)
 
-Unique Weapons & Daedric Artifacts Effects - Dragonborn, Frostfall.
-
 Crafting guide - Remake for 1.1
 
 Food & Drink Guide
