@@ -65,7 +65,7 @@
 | :--- |
 | - *Use in your inventory to turn tomatoes into Soul Tomatoes. (Black Soulgem equivalents.) <br/>- Use on targets for random effects including, but not limited to:<br/><sup>~  Damaging them with a number of offensive spells! <br/>~ Healing them! <br/>~ Turn your foe invisible! <br/>~ Turn them into cheese! <br/>~ Make them run in fear or throw them into a fit of Fury! <br/>~ Summmon a Dremora to attack them or just kill them outright! <br/>~ Step on up and take your chances! <sup/><br/><sub>- Note: Sheogorath not responsible for any adverse side effects from eating cheese made from your enemies, or responsibility for anything in general, really.* <sub/>|
 
-# Dragonpriest Masks (in order of price; least to most) 
+# Dragonpriest Masks 
 | **Ahzidal** |
 |:---|
 |- *Fire Resistance 50%.<br/>- Fortify Fire Damage 25%.* |
@@ -121,7 +121,7 @@
 
 # Miscellaneous Uniques
 
-# Light Armor
+## Light Armor
 | **Alain's Armor Set** \| (Scaled Hide) |
 |:---|
 | *Helmet:<br/>- Fortify Lockpicking 6 points.<br/>- Fortify Lockpicking Expertise 5 points.* |
@@ -223,7 +223,7 @@
 |:---|
 |- *Fortify Lockpicking 12 points.<br/>- Fortify Lockpicking Expertise 10 points.* |
 
-# Heavy Armor
+## Heavy Armor
 | **Aetherium Armor Set** \| (Dwarven) |
 |:---|
 | *Helmet:<br/>- Fortify Magicka 50 points and keep your focus while running and even when hit.<br/>- Magic Resist 5%.<br/>- Fortify Damage with Ranged Weapons 20%.<br/>- Constant Nightetye (If not desired rapidly equip and unequip until helmet is on but Nighteye is off).*|
@@ -276,7 +276,7 @@
 |:---|
 |- *Fortify Stamina 60 points and renders you immune to most paralysis effects.<br/>- Grants 'Breath of Nchuak' Power: Draw upon stamina to release a scorching blast of steam that deals 60 points of damage per second.* |
 
-# Shields
+## Shields
 | **Aetherium Shield** \| (Heavy; Dwarven) |
 |:---|
 |- *Enemies struck by this shield become ethereal for 15 seconds, making them unable to attack or be attacked.* |
@@ -302,7 +302,7 @@
 |- *Fortify Health 50 points.<br/>- Magic Resist 20%.* |
 
 
-# Clothing
+## Clothing
 | **Ancano's Gloves** |
 |:---|
 |- *Fortify Magicka 70 points and allows you to keeps your focus while running.<br/>- Allows you to cast the Destruction spell "Arcane Storm".* |
@@ -345,7 +345,7 @@
 | *Gloves:<br/>- Fortify 1H Damage 10%.* |
 | *Boots:<br/>- Muffle 0.5 points.* |
 
-#Amulets
+## Amulets
 | **Amulet of Articulation** |
 |:---|
 |- *Fortify Speechcraft 35 points.<br/>- Persuasion checks almost always succeed* |
@@ -386,7 +386,7 @@
 |:---|
 |- *Fortify Magicka 50 points and allows you to keep your focus while running.* |
 
-# Circlets
+## Circlets
 | **Aetherial Crown** |
 |:---|
 |- *The crown can store the power of an additional Standing Stone.* |
@@ -399,7 +399,7 @@
 |:---|
 |- *Fortify Magicka Regen 200%.* |
 
-# Rings
+## Rings
 | **Ahzidal's Ring of Arcana** |
 |:---|
 | **BEFORE "Unearthed" has been completed.** |
@@ -454,7 +454,7 @@
 |:---|
 |- *Fortify Smithing 6 points.* |
 
-# 1H Weapons
+## 1H Weapons
 | **Axe of Whiterun**  \|  (Waraxe; Honed Ancient Nordic) |
 |:---|
 |- *Fire Damage 20 points.<br/>- Fire Damage 1 point for 4 seconds.* |
@@ -615,7 +615,7 @@
 |:---|
 | - *Bash attacks made with this weapon have a chance of knocking enemies down.* |
 
-# 2H Weapons
+## 2H Weapons
 | **Aegisbane** \| (Warhammer; Iron) |
 |:---|
 | - *Frost Damage 20 points.<br/>- Slow 50 points for 3 seconds.* |
@@ -673,6 +673,7 @@
 | - *Unresitable Damage 60 points to Daedra.<br/>- Banish summoned Daedra up to Lv30.* |
   
 | **Warhammer of Inebriation** \| (Warhammer; Ancient Nordic) |
+|:---|
 | - *Absorb Stamina 30 points when wielded under the influence of alcohol.* |
   
 | **Woodsman's Friend** \| (Battleaxe; Iron) |
@@ -683,7 +684,7 @@
 |:---|
 |- *Extra Damage 20%(?) to Elves.<br/>- Counts as Daedric.* |
 
-# Ranged
+## Ranged
 | **Auriel's Bows** \| (Light Bow; Elven) |
 |:---|
 | - *Sun Damage 20 points.<br/>- Extra Damage 77 points to Undead.* |
@@ -720,7 +721,7 @@
 |:---|
 | - *30% Faster draw speed.* |
 
-# Staves
+## Staves
 
 | **Aetherial Staff** |
 |:---|
