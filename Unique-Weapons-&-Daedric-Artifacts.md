@@ -29,6 +29,10 @@
 | :--- |
 | - *Approximately 2% chance per hit to instantly kill your target. (Deals 600 damage.)* |
 
+| **Oghma Infinium** \| (Book) |
+| :--- |
+| - *Fortify Health, Magicka, OR Stamina 200 points. Gain 7 Skill Points.|
+
 | **Ring of Hircine** \| (Ring) |
 | :--- |
 | - *Provides additional transformations for werewolves.* |
