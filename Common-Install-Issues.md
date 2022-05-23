@@ -84,8 +84,11 @@ https://github.com/wabbajack-tools/mod-lists/blob/master/reports/wildlander/stat
 
 ## Getting a download failed on Original Skyrim files
 
-If you get the following error - Make sure Steam is installed in English, validate your game files in Steam. Steam > Right Click > Properties > Local files tab
+If you get the following error - Make sure Steam is installed in English, validate your game files in Steam. Steam > Right Click > Properties > Language tab
 - Unable to download Skyrim_Default.ini
+
+![image](https://user-images.githubusercontent.com/26418143/169777216-29de696c-b3bc-4829-9bf4-05a571a7aab7.png)
+
 
 Wildlander requires Anniversary edition, If you get any of the following - update your Skyrim.
 
