@@ -74,7 +74,9 @@ if you are still having difficulties downloading this  file through Wabbajack Yo
 you may need to use a VPN and/or different browsers to download these files. We are not sure why nexus is blocking access. Premium users can try this 
 ![img](https://cdn.discordapp.com/attachments/881254575640838254/929341753885085738/unknown.png)
 
-Search this for the failing mod(s)
+
+
+For any failed mods which are not mentioned above Search this for the mod(s) and manually download.
 https://github.com/wabbajack-tools/mod-lists/blob/master/reports/wildlander/status.md 
 
 
