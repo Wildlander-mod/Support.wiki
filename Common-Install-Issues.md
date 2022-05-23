@@ -90,7 +90,7 @@ If you get the following error - Make sure Steam is installed in English, valida
 ![image](https://user-images.githubusercontent.com/26418143/169777216-29de696c-b3bc-4829-9bf4-05a571a7aab7.png)
 
 
-Wildlander requires Anniversary edition, If you get any of the following - update your Skyrim.
+Wildlander requires Anniversary edition, If you get any of the following - update your Skyrim. If you have used Halgari's downgrade patcher - you will need to validate your game fields from Steam > Right Click > Properties > Local files tab
 
 - Unable to download Skyrim.ccc 
 - Unable to download SkyrimSE.exe 
@@ -113,3 +113,5 @@ Wildlander requires Anniversary edition, If you get any of the following - updat
 - Unable to download Data_Skyrim - Textures2.bsa 
 - Unable to download Data_Skyrim - Textures4.bsa 
 - Unable to download Data_Skyrim - Textures0.bsa 
+
+![image](https://user-images.githubusercontent.com/26418143/169777545-a0377c57-60bc-4271-929c-5707c7b8277a.png)
