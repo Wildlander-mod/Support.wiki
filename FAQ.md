@@ -45,6 +45,7 @@
   - [Can I see a list of Known issues](#can-i-see-a-list-of-known-issues)
   - [How can I see the keybindings](#how-can-i-see-the-keybindings)
   - [My keybindings don't work](#my-keybindings-dont-work)
+  - [Some sounds arent playing, how do I Fix?](#some-sounds-arent-playing-how-do-i-fix)
   - [Why can't I Learn the first crafting perk](#why-cant-i-learn-the-first-crafting-perk)
   - [Why can't I run or Why is my stamina going down for no reason](#why-cant-i-run-or-why-is-my-stamina-going-down-for-no-reason)
   - [Why can't I get a blessing at a shrine](#why-cant-i-get-a-blessing-at-a-shrine)
@@ -500,6 +501,26 @@ Dylan is based in the US - so the key bindings were based on a standard QWERTY U
 For any other types of keyboards you will need to rebind the keys yourself from the mcm menus.
 
 There is an appropriate guide [here](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
+
+----------
+## Some sounds arent playing, how do I Fix?
+
+If you can not hear most of the combat sounds such as swings a sword, use a spell (ex: flame, heal, etc.), opens a container, footsteps, etc. However, talking to NPCs, drawing or sheathing a sword and wolves in the background sounds do work. 
+
+Apparently, if you install Steam on an alternate drive other then C:, this was a known issue. If you do not want to reinstall the game and list on you C: drive, a quick fix originally posted by Kepache is as follows:
+
+1. First download and install Link Shell Extension which can be found here: http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html.
+2. Navigate to your Skyrim/Data folder and look for a file named Skyrim - Sounds.bsa. Copy this file and paste it somewhere on your main drive (I suggest creating a folder for this purpose).
+3. Delete Skyrim - Sounds.bsa from the Data folder.
+4. Go back to where you copied Skyrim - Sounds.bsa on your main drive. Right click on it and you should see an option that says "Pick Link Source". Click that.
+5. Go back to your Skyrim/Data folder. Right click anywhere and choose "Drop As" and then "Symbolic Link". You will see your sounds file with a shortcut symbol.
+
+You also need to do the above for Skyrim - Voices_en0.bsa also found in the Skyrim Data folder
+
+You may need to do it for the following 3 folders - Some people do, some dont
+1) Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE - All files
+2) Immersive Sound - Compendium sound folder found in Game-files\mods\Immersive Sounds - Compendium - All Files
+3) Unofficial High Definition Audio Project - all files in all three folders found in Game-files\mods
 
 ----------
 
