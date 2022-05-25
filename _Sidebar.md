@@ -15,6 +15,7 @@
 * [New Abilities](https://github.com/Wildlander-mod/Support/wiki/New-Abilities)
 * [Changes From Vanilla](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Vanilla)
 * [Changes from Ultsky](https://github.com/Wildlander-mod/Support/wiki/Changes-From-Ultsky)
+* [An Introduction to Wildlander](https://github.com/Wildlander-mod/Support/wiki/An-Introduction-to-wildlander)
 * [Keybindings](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
 
 ### Your First Character
