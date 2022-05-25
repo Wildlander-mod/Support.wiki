@@ -7,15 +7,11 @@ Wildlander is made up of hundreds of publicly available mods made by almost as m
 
 Wildlander is also a mod in its own right, as it includes proprietary features not available in the original mods.
 
-The whole experience is built around [Requiem - the Roleplaying Overhaul](https://www.nexusmods.com/skyrim/mods/19281) - 4.0.2. Requiem completely retools all of Skyrim to create a challenging, deleveled world with plenty of meaningful choices. Requiem can be overwhelming at first, so I highly recommend reading up on it. Start with [Surviving the first few hours in Requiem](https://www.reddit.com/r/skyrimrequiem/comments/1w5cej/surviving_the_first_few_hours_in_requiem_or/), and if you want the nitty-gritty details, check out the [Requiem Community Wiki](https://www.reddit.com/r/skyrimrequiem/wiki/index) and read the pdf manual included in the Requiem download. The manual is for an older version, but the only major differences are a few perk trees and the armor penetration mechanics.
+The whole experience is built around [Requiem - the Roleplaying Overhaul](https://www.nexusmods.com/skyrim/mods/19281) - 4.0.2. Requiem completely retools all of Skyrim to create a challenging, deleveled world with plenty of meaningful choices. 
 
 In general, any Requiem resources you find will be applicable to Wildlander. Some information may be outdated, some may be overwritten by other mods in Wildlander, and some may have been disabled entirely, but the core principles are the same.
 
-Wildlander is intended to be a challenging experience, with several new mechanics which cannot be turned off or bypassed (low quality bows breaking for example). For completely new players who have never played a requiem based list before I say this.
-
-
->``` Imagine you, having just finished high school are magically picked up and dropped into skyrim.  You find at your feet a weapon, maybe some armor, a potion and a day's supply of food - that's how you start wildlander.  You don't have a clue how to use the weapon, wear the armor, cast a spell, mix a potion or even something as simple as making a fire.  You need to learn how to do everything. Waving a sword around at a wolf like a madman is only going to give you a sore arm and the wolf some lunch. ```
-
+Wildlander can be overwhelming at first, so I highly recommend reading up on it. Start with The Recommended reading section on this wiki and work down from there.
 
 
 ## Recommended Browser Extensions
