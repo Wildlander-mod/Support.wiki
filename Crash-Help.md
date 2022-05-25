@@ -99,6 +99,8 @@ NPC Irlof is causing the game to bomb out. Fortunately he is just a "flavor" NPC
    - markfordelete
    - disable
 
+---
+
 ## Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread)
 
 Caused by a City NPC dying while wearing cold weather gear (e.g cloaks, gloves, facemasks). Will be fixed in hotfix.
@@ -121,6 +123,8 @@ Possible relevant objects (5)
 Note: you may also be able to fix this by locating the coffin in the hall of the dead of the city where the NPC died and manually removing the offending item from the coffin
 
 Installing this mod https://www.nexusmods.com/skyrimspecialedition/mods/62413/ at the end of your load order will prevent the issue occuring in future (and will *not* remove your right to support) - Install at will. - Lizzy :)
+
+---
 
 ### Noble with Bodyguard crash (SkyrimSE.exe+10B9F52)
 
