@@ -87,13 +87,17 @@ If you've never touched the pagefile, try performing the following steps:
 
 ## When using a crossbow for the first time Crash code SkyrimSE.exe+7BEC84
 
- - The crossbow mod needs to initialise and cannot do this while in combat causing the CTD. When you get your crossbow - equip and unsheathe it right away.
+ - The crossbow mod needs to initialise and cannot do this while in combat causing the CTD. 
+
+Fix: When you get your crossbow - equip and unsheathe it right away (unless you obtain while in combbat).
 
 ---
 
 ## Entering Windpeak Inn in dawnstar while on quest  "Rise in the East"  SkyrimSE.exe+C28E26
 
-NPC Irlof is causing the game to bomb out. Fortunately he is just a "flavor" NPC so can be safely deleted. Use the following console commands to make him go away.
+NPC Irlof is causing the game to bomb out. Fortunately he is just a "flavor" NPC so can be safely deleted. 
+
+Fix: Use the following console commands to make him go away.
 
    - prid 0005226B
    - markfordelete
@@ -129,5 +133,15 @@ Installing this mod https://www.nexusmods.com/skyrimspecialedition/mods/62413/ a
 ### Noble with Bodyguard crash (SkyrimSE.exe+10B9F52)
 
 This crash is caused by a random roadside spawn of a NPC with a bodyguard. The Noble has a bad facegen. This bug will be fixed in 1.1.
-                                                                                              
-                                    
+
+Fix: none, however avoiding the area where the crash occured for 24 hours normally "rerolls" the encounter.
+
+---
+
+### Unidentified Random Crash (SkyrimSE.exe+C2A5F3)
+
+This crash basically means something went wrong somewhere. Every report we have recieved is for different "relevant objects". It is not unreproducable.
+
+Fix: reload and redo.
+                                                                                                
+---                              
