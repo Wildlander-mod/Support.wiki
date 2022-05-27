@@ -18,7 +18,7 @@ Wildlander SE – The one mod which ties everything together.
 
 Requiem already makes significant changes to enemies and combat, and Wildlander ups that ante by adding[ Wildcat - Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1368) and[ Mortal Enemies SE](https://www.nexusmods.com/skyrimspecialedition/mods/4881). Enemies are smarter, more aggressive, and more dangerous, but also fairer, as they no longer have undodgeable aimbot attacks or a suicidal drive to kill you at all costs.
 
-[Spell Perk Item Distributor (SPID)](https://www.nexusmods.com/skyrimspecialedition/mods/36869) adds spells/leveled spells/perks/items/leveled items/shouts/packages/outfits to every NPC in the game to give a wider variety of challenge. See a bandit? Be careful as they may Fus Ro Dah you to next week!
+[Spell Perk Item Distributor (SPID)](https://www.nexusmods.com/skyrimspecialedition/mods/36869) adds the ability to add spells/leveled spells/perks/shouts/items/leveled items/packages/outfits to every NPC in the game to give a wider variety of challenge. 
 
 [Realistic AI Detection](https://www.nexusmods.com/skyrimspecialedition/mods/2345) improves the balance and realism of sneaking and[ Suspicious city guards](https://www.nexusmods.com/skyrimspecialedition/mods/38762) mean guards will become suspicious and follow you when they see you sneaking around.
 
