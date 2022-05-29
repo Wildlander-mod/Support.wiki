@@ -124,17 +124,19 @@ Not unless your short of hard drive space - Ultsky uses Oldrim, Wildlander uses 
 
 # What version of Special Edition is needed?
 
-Current version from steam installed in english - Update now if you haven't already.
+The Steam version of Elder Scrolls V: Skyrim Special Edition - Update 1.6.353 (AKA the free Anniversary update) installed in english (https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/). You do **not** need Elder Scrolls V: Skyrim Anniversary Upgrade which is a DLC made available at the same time
+
+If you have downgraded back to Special edition version 1.5.97, you will need to verify game files.
 
 ----------
 
-# Do I need to buy the Anniversary Edition DLC?
+# Do I need to buy the The Elder Scrolls V: Skyrim Anniversary Upgrade DLC?
 
-Nope. But if you already have it - we wont use it and its safe to install without disabling.
+No, Its is not required to play, if you already have it, you can still install, we will just ignore it.
 
 ----------
 
-# Can I use the Creation Club content / Anniversary Edition DLC?
+# Can I add the Creation Club content / Anniversary Edition DLC to my Wildlander install?
 
 No, This content counts as customisation. It is Unsupported and Untested.
 
@@ -323,7 +325,7 @@ https://github.com/wabbajack-tools/mod-lists/blob/master/reports/wildlander/stat
 If you get the following error - Make sure Steam is installed in English, validate your game files in Steam. Steam > Right Click > Properties > Local files tab
 - Unable to download Skyrim_Default.ini
 
-Wildlander requires Anniversary edition, If you get any of the following - update your Skyrim.
+Wildlander requires an up to date steam install of special edition (also known as the Anniversary Edition - Update 1.6.353) , If you get any of the following - update your Skyrim (or verify your install).
 
 - Unable to download Skyrim.ccc 
 - Unable to download SkyrimSE.exe 
