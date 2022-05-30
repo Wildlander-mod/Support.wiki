@@ -4,20 +4,52 @@
 
 # V1.1.0 - Coming Soon
 
+NOT SAVE COMPATIBLE. Will require a new game.
+
 ## Highlights
-    The new crafting tools system vastly improves the cluttered crafting experience
-    We now use the Special Edition version of Requiem (Requiem 5.0.2, to be precise)
-    Fishing is back, baby
-    The return of first person horse riding and first person visible body
-    Reworked / upgraded loot for dungeon boss chests
-    Improved merchant inventories; merchants now a wider variety of useful goods
-    Mods causing installation issues/inconsistency have been replaced or removed
-    A massive host of bugfixes and other improvements, including fixes for the infamous aggressive Thalmor, despawning horses, fleeing followers, and so much more. 
+* The new crafting tools system vastly improves the cluttered crafting experience
+* We now use the Special Edition version of Requiem (Requiem 5.0.2, to be precise)
+* Fishing is back, baby
+* The return of first person horse riding and first person visible body
+* Reworked / upgraded loot for dungeon boss chests
+* Improved merchant inventories; merchants now a wider variety of useful goods
+* Mods causing installation issues/inconsistency have been replaced or removed
+* A massive host of bugfixes and other improvements, including fixes for the infamous aggressive Thalmor, despawning horses, fleeing followers, and so much more. 
+* NPC's have all had appearances reassessed and are much more vanilla levels of attractivness.
 
 ## Balance fixes
 * Gold levels of various NPC's have been reduced to prevent them hitting gold caps so quickly.
 * Stock levels of alchemy ingridients at vendors have been reduced drastically.
 * Sunhelm "unyielding" carry weight perks have been reduced from 50/100 to 15/30.
+* Various fixes to exploits to allow the player to level faster than intended - Smithing i'm looking at you.
+* Eorland greymane will no longer work for anyone and temper you weapons from level 1.
+* Mr. Greymane has has his perks tweaked so he's no longer able to craft weapons from the plane of oblivion or temper equiptment to bonkers levels.
+
+## Bugfixes
+* Thalmor no longer think that dragonbridge is a rebel stronghold and slaughter everyone on sight
+* Adopted horses no longer despawn on death 
+* Horses can now have inventory accessed on death so you can unload them.
+* Followers will no longer find it appropriate to choosee cheese as a weapon.
+* Several perks have had descriptions tuned to accuratly reflect their effects.
+* Master enchanting buff has been corrected to apply 75% as intended by its description
+* Spell research has been checked so that every spell gives experience in the correct schools, and every ingridient can be researched. 
+* the Ebony warrior will no longer go to one knee and heals up -and can now be killed.
+* Borgarth the steelheart can now be recruited.
+* Thieves guild practice chest locks now reset, and contain no loot.
+* you can now parry while wielding a weapon and spell in your offhand.
+* Karita has visited a tailor and her clothing now fits.
+* Chests and barrels now have the same carry weight, Cannot be played in sewers or outlaw refuges, but can be placed in your home.
+* player can now craft torches.
+* Wearable lanterns has been replaced with quicklight - no more bugs from there after bathing
+* ESF has been replaced with "more radients for the companions guild" 
+* You can no longer attack training dummies to gain XP - However using them and studying books has had XP breakly increases.
+* Lord Harkon and various werewolves will no longer be invisible.
+* Various crashes have been patched (E.g Noble with bodyguard, rise in the east, Coffin crash)
+
+
+## Other changes
+* Spinning wheels are now craftable and placed just like chests and barrels.
+* A lot of missing breakdown recipes have been added (hoods cloaks ect)
 
 ## Mod changes
 ### Added Mods
