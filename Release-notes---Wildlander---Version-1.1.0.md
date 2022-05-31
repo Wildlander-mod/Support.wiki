@@ -1,5 +1,3 @@
-# Release notes - Wildlander - Version 1.1.0
-
 ### Bug
 
 [WL-1251](https://ultimateskyrim.atlassian.net/browse/WL-1251) Dawn of skyrim NPC "Nilera" sells a Daedra heart every refresh
