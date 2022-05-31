@@ -20,7 +20,13 @@ In Requiem you recover 100 HP per feeding.
 
 ### Blood Potions
 
-You can use a Blood Potion to sate your blood thirst. A script runs in Requiem that will automatically fill your bottles with blood if you loot an appropriate target with bottles in your inventory, otherwise you will consume the blood instead. 
+You can use a Blood Potion to sate your blood thirst. 
+
+You can craft the Blood conserving vial, but they are expensive and only have 1 use, but they allow you to bottle blood from a killed NPC A script runs in Requiem that will automatically Create an Elixer of blood, if you loot an appropriate target with Blood conserving vial in your inventory, otherwise you will consume the blood instead. 
+
+You can get Potions of Blood from blood kegs in Vampire nests which function in the same way.
+
+Elixer/Potions of blood in addition to sating your thirst also act as a regenerate health potion (5/HPS for 120 seconds)
 
 ## --Taboo Items (Meridia's Malediction)--
 
