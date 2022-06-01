@@ -621,3 +621,596 @@ A useful bit of code for implementing our own random feature will be `Utility.Ra
 [WL-828](https://ultimateskyrim.atlassian.net/browse/WL-828) Gold has too much weight if there is no system for converting gold weight/denominations
 
 **Solution:** Have reduced gold coin weight to .001000 for the time being, from .002500.
+
+[WL-825](https://ultimateskyrim.atlassian.net/browse/WL-825) Player housing "crate" containers eating items stored in them
+
+**Solution**: I have removed all crates from the vanilla player houses. This issue is caused by Dynamic Things making the crates lootable (and therefore respawning).
+
+[WL-823](https://ultimateskyrim.atlassian.net/browse/WL-823) \[Perk trees\] Despite having Alchemical Lore rank 2, sometimes consuming an ingredient only reveals 2 properties.
+
+**Solution**: Added a condition to Hunterborn’s Botany perk that checks for the presence of Alchemical Lore 2. If Alchemical Lore 2 is detected, it will take precedent over Botany.
+
+[WL-821](https://ultimateskyrim.atlassian.net/browse/WL-821) \[Quest\] "Gather 10 bear pelts for Temba Wide-Arms in Ivarstead" doesn't recognize non-vanilla quality pelts.
+
+**Solution**:  Added a custom script WL_PeltSwapper to all Fine and Flawless pelts, allows you to downgrade these pelts into standard quality for the purpose of turning them in for quests.
+
+[WL-820](https://ultimateskyrim.atlassian.net/browse/WL-820) \[Crafting\] Can't craft torches.
+
+**Solution**: Apparently LIGHT records cannot be crafted directly. Replaced the crafted object with Campfire’s torch tokens, which swap a torch into your inventory when crafted.
+
+[WL-819](https://ultimateskyrim.atlassian.net/browse/WL-819) Follower dialogue that should not be visible is visible at one of Markarth Stables' dog companions
+
+**Solution**: There were some leftover dialogue options applying to non-human actors. I removed an erroneous inventory dialogue option, and also routed the non-human “tactics” dialogue to the ordinary options (while excluding things that didn’t make sense, like outfits and teaching spells).
+
+[WL-815](https://ultimateskyrim.atlassian.net/browse/WL-815) \[NPC\] Lord Harkon turns invisible while transformed into a vampire lord
+
+**Solution**: As provided by ImUrGreg. The “SkinNaked” armor added by EasyNPC did not contain the requisite Vampire Lord and Werewolf armor addons, causing these transformations to appear invisible. The armor addons have been added to the record in Wildlander.esp.
+
+[WL-812](https://ultimateskyrim.atlassian.net/browse/WL-812) \[Gameplay\] Door to exit Heartwood Mill misplaced
+
+**Solution**: Landscape and Water Fixes adjusted the location, which was being overwritten by Requiem. Forwarded proper location
+
+
+[WL-797](https://ultimateskyrim.atlassian.net/browse/WL-797) soap baskets in the baths sell a variety of items other than soap when the player takes the Merchant perk in Speechcraft
+
+Background: When the player has the “Merchant” perk, merchants will also sell items from their inventory to the player. Keep It Clean used Carlotta Valentia as the base for its washbasket merchant NPC, and erroneously included the items Carlotta also had on her person.
+
+**Solution**: Removed all inventory items from the Keep It Clean washbasket merchant NPC.
+
+[WL-796](https://ultimateskyrim.atlassian.net/browse/WL-796) Whenever you cast spells and then press "x" to hide GUI, The calender at the bottom left, which spells you have equip, and the temperature bar at the right does not get hidden.
+
+**Solution**: This is an odd one for sure - hopefully it will be fixed anyway, with the updated version of the Hide UI code.
+
+[WL-794](https://ultimateskyrim.atlassian.net/browse/WL-794) \[CTD\] After crossing a certain threshold in Chillwind Depths, I crash to desktop; it is 100% reproducible on my saves. \(SkyrimSE.exe\+1309A40\)
+
+**Solution**: This is apparently a common repeatable crash, fixed by tarlazo’s Chillwind Depths CTD Fix.
+
+[WL-793](https://ultimateskyrim.atlassian.net/browse/WL-793) Followers are fleeing. See if we can't prevent the flee behavior from engaging, or at least see what's causing it
+
+**Solution**: The issue appears to have been caused by Requiem’s True Yield (combat fear) effect being applied to followers. I have added a condition to each of the two effects that ensures the subject is not in the CurrentFollowerFaction.
+
+[WL-792](https://ultimateskyrim.atlassian.net/browse/WL-792) M'aiq seems to be sprinting from place to place
+
+**Solution**: I think this may be happening because AI Overhaul is overriding his wander package with some weird shit. I have tried reverting the wander package to vanilla, to see if that changes his behavior.
+
+[WL-791](https://ultimateskyrim.atlassian.net/browse/WL-791) Spell Research is going to need further patches, as it imports, for example, the Invisibility spell as an Expert spell \(vanilla rank\), while it is an apprentice spell in Requiem, this makes it give waay too much experience.
+
+**Solution**: Patches have been checked and edited where nessisary to ensure that the spells give correct levels of experience
+
+
+[WL-786](https://ultimateskyrim.atlassian.net/browse/WL-786) Bloodskal Blade not working properly, the one that do woosh and send an red magic damage arc fly. Does not work, it seem that damage is there, but .. no distant attack woosh.
+
+**Solution**: Unable to Replicate. Seems to work for me
+
+[WL-784](https://ultimateskyrim.atlassian.net/browse/WL-784) I accepted the fire salts quest from Balimund, but then when I speak to him again I get a CTD, doesn't crash if I don't accept the quest. SkyrimSE.exe\+C2A5F3
+
+**Solution**: Unable to Replicate. At this point, it is hard to say what might cause C2a5f3. Will keep them logged
+
+[WL-783](https://ultimateskyrim.atlassian.net/browse/WL-783) Mixing Salmon Roe with any other ingredient that gives Waterbreathing will produce a Waterbreathing Potion that has insane value.
+
+**Solution**: Nerfed the value of Salmon Roe by disabling Auto-Calc, and reducing the ingredient value to 5.
+
+[WL-782](https://ultimateskyrim.atlassian.net/browse/WL-782) Ash spawn are not affected by sun spells.
+
+**Solution**: Not An Issue, Ash Spawn are not undead lore-wise
+
+[WL-777](https://ultimateskyrim.atlassian.net/browse/WL-777) \[Idle marker\] faralda in the arcaneum & Ralis Sedarys the first time meeting him \(i had to detect aura to find him\)
+
+**Solution**:  Removed erroneous idle marker in Arcaneaeaeaeum, adjusted idle markers near Kolbjorn Barrow so they’re not in the ground
+
+[WL-773](https://ultimateskyrim.atlassian.net/browse/WL-773) Summon werebear \(duration etc\) has not been reqtified at all
+
+Background: This one is odd; the one you obtain from the Standing Stone (as intended) was properly reqtified to a duration of 300 by Fozar’s, but there is an unreferenced variant with the original 60 sec duration. Perhaps the user somehow acquired this unreferenced variant, maybe through Spell Research?
+
+**Solution**:  I made the unreferenced variant 300 seconds, just in case.
+
+[WL-769](https://ultimateskyrim.atlassian.net/browse/WL-769) "Restoration Ritual Spell" quest destription says that I "have been granted the Bane of the Undead" spell, which is not the correct name
+
+**Solution**:  Corrected the quest stage copy to read “Repel Undead (Rank III)” instead of “Bane of the Undead”.
+
+[WL-768](https://ultimateskyrim.atlassian.net/browse/WL-768) Bloodskal Barrow word wall not working
+
+**Solution**: worked for me!
+
+[WL-766](https://ultimateskyrim.atlassian.net/browse/WL-766) Can't meet some crafting requirements, like "Forge" while using a forge. Another I have seen is "Soul Gem: Grand" even though I have one in my inventory.
+
+**Solution**: Removed dummies from offending recipes
+
+[WL-765](https://ultimateskyrim.atlassian.net/browse/WL-765) Start as a wood elf, use the command animal ability, it'll be greyed out forever from that point. I haven't tested to see if it does this in other regions or on other animals. Sabre cats were all I used it on.
+
+**Solution**: This is only half-solved, really. I have removed the SkyUI AIO Survival feature that causes the string script issue (though that is fundamentally caused by the incompatibility between SkyUILib and SkyHUD). However, there is still an issue with Cooldowns not respecting time elapse from mods like Train and Study.
+
+[WL-764](https://ultimateskyrim.atlassian.net/browse/WL-764) \[Crafting\] Calcinium Fragments cannot be turned into Calcinium Ingots.
+
+**Solution**:  Added missing ingot recipes for both Calcinium and Galatite Fragments.
+
+
+[WL-758](https://ultimateskyrim.atlassian.net/browse/WL-758) \[CTD\] Performing melee stealth kill triggers a killmove camera and game crashes \(KERNELBASE.dll\+34F69\)
+
+**Solution**: Switched to use Violens to stop these Killcams.
+
+
+[WL-752](https://ultimateskyrim.atlassian.net/browse/WL-752) NPCs appear to have trouble pathing a certain step in Windhelm
+
+**Solution**: Adjusted the stairs upward slightly to fix the step.
+
+[WL-751](https://ultimateskyrim.atlassian.net/browse/WL-751) Varin at the copper cask inn in deep water crossing has a fucked up chin and only has trade/rent options. no full meal, water refill etc...
+
+**Solution**:  This is actually two issues. One, Varin did not properly belong to the innkeeper faction and therefore missed certain services (fixed by adding to innkeeper faction). Second, his beard and other face parts were not patched for High Poly Head (fixed by patching them for high poly head).
+
+[WL-750](https://ultimateskyrim.atlassian.net/browse/WL-750) Kuvar is a master Heavy Armor trainer after taking back Thirsk Mead Hall, but shows as One Handed at the price of 0 Gold and does not function.
+
+**Solution**:  For some reason, Fozar’s turned Kuvar into a one-handed trainer; since his dialogue and other elements still reference him being a heavy armor trainer, I edited his class back to master heavy armor trainer. 
+
+[WL-749](https://ultimateskyrim.atlassian.net/browse/WL-749) \[CTD\] A crash to desktop occurring at random loading screens.
+
+**Solution**: I am hoping that the various memory fixes implemented by the linked ticket will help this issue as well, and thus, I am moving this ticket to Testing. 
+
+If this proves NOT to be the case, and the crash persists, I will likely update my own pagefile above 8gb and make the pagefile adjustment a necessary part of the install process. 
+
+[WL-744](https://ultimateskyrim.atlassian.net/browse/WL-744) Steel cuirass is stronger than Pauldroned Steel Cuirass. \(for armour and warmth while it's also lighter / clearly meant to be less armour
+
+**Solution**: The user was likely referring to the White variant of Steel Pauldroned Cuirass, which had less armor than its standard counterpart. Brought all Steel Pauldroned Cuirass variants in line - they are all slightly better than Steel Cuirass, and also warm
+
+[WL-743](https://ultimateskyrim.atlassian.net/browse/WL-743) The experience gained from studying invisibility seems to be broken. A few study session yield 438,943 novice experience.
+
+**Solution**: Updated Plot’s spell research requiem patch, should fix this
+
+
+[WL-740](https://ultimateskyrim.atlassian.net/browse/WL-740) After getting Hamal \(Dibella priestess in Markarth\) to enchant something to me, told me my enchanting level hit 91, which I assume is her enchanting level, and gave me experience to my xp bar. Currently my level of enchanting is 7 when that happened.
+
+**Solution**: Unable to Replicate - this was likely fixed by the update(s) to Honed Metal, as there is a reference to this fix in its changelog.
+
+[WL-738](https://ultimateskyrim.atlassian.net/browse/WL-738) Camera stuck on horse instead of character after using grime covered item while mounted.
+
+**Solution**: Added a mounted condition check if !PlayerRef.IsOnMount() to the hunterborn grime scavenging script.
+
+[WL-736](https://ultimateskyrim.atlassian.net/browse/WL-736) When using the forge in breezehome, no experience is given for creating anything
+
+**Solution**: Crafting experience is given - but switching workstations fast means the UI doesnt update. Will need update to CCOR to Fix.
+
+[WL-734](https://ultimateskyrim.atlassian.net/browse/WL-734) Unable to activate Inconsequential NPCs \(Cannot talk to them\)
+
+**Solution**: I gave all the Incon NPC’s their own names, which should prevent Real Names from running on them in the first place.
+
+
+[WL-732](https://ultimateskyrim.atlassian.net/browse/WL-732) Whenever I take a bath \(always with soap now\) and my character puts her gear back on, she loses all, if not most, of the enchantment buffs from her associated gear.
+
+**Solution**: This one is interesting; tested by bathing, both using soap and not using soap. The enchantments do seem to reappear, but I noticed moreHUD does not update properly until the player re-enters their magic menu, or receives an item.
+
+I have added a mod called Equip Enchantment Fix as a backup, though I will look into moreHUD’s scripts to see if I can force an update whenever an item is equipped.
+
+[WL-731](https://ultimateskyrim.atlassian.net/browse/WL-731) There are black blocks in the reflecions on the water near riften, noticed only in the rift
+
+**Solution**: Went to the location described, tested on Ultra / Low / Potato, ENB on and Off. Could not get the issue to reappear.
+
+[WL-730](https://ultimateskyrim.atlassian.net/browse/WL-730) Casting any spell with restricted use area \(conjuration spells, runes, etc.\) while sneaking causes the crosshair to disappear. Fix included
+
+**Solution**: The fixed version actually does not seem to affect anything, as the issue itself does not appear - perhaps due to SmoothCam getting updated? Interestingly, the crosshair does sort of “flicker” as though it’s trying to disappear while sneaking/casting runes, but it never actually disappears.
+
+[WL-728](https://ultimateskyrim.atlassian.net/browse/WL-728) Widgets appear over inventory menu when buying/selling or looting inventory.
+
+**Solution**: Added the fixed version of SkyHUD, per Uranreactor.
+
+[WL-727](https://ultimateskyrim.atlassian.net/browse/WL-727) Crafting gear at the forge grants no smithing experience; tried with several different types of leather equipment, and reloaded older saves. Smithing is level 4 and I have the first perk \(but have since sold the book\).
+
+**Solution**: Unable to Replicate. Tried crafting the entire standard Leather Set at Alvor’s forge, plus some random leather items like the doublet.
+
+[WL-726](https://ultimateskyrim.atlassian.net/browse/WL-726) \[CTD\] Happens at random as far as I can tell, I've had a few crashes when loading a save. The crashlog I've linked was a save during combat but it has happened before without being in combat. 0x20AAC641F30
+
+**Solution**: See linked issue 763 for potential solution. This report has a different error code, which is somewhat concerning. Notably, this issue also contains a reference to frostfall projectiles, without a proper crash callstack code; see linked issue 516
+
+[WL-722](https://ultimateskyrim.atlassian.net/browse/WL-722) \[CTD\] On Save
+
+**Solution**: Coffin crash :)
+
+[WL-721](https://ultimateskyrim.atlassian.net/browse/WL-721) Elsi's journal isn't there?
+
+**Solution**: The Wildlander.esp was assigning a different model for the book that might’ve been from an older version of Book Covers Skyrim. I think this model assignment was rendering the book invisible.
+
+In any case, restoring the original model seems to have worked, and the book now appears as intended.
+
+[WL-719](https://ultimateskyrim.atlassian.net/browse/WL-719) Recharging Services at a Court Wizard not working
+
+**Solution**: Appears to have been fixed by the Honed metal update, which adds an alternative recharging method. 
+
+[WL-718](https://ultimateskyrim.atlassian.net/browse/WL-718) \[Econemy?\] Cost of enchanted items drops drastically after putting in first perk into enchantment tree.
+
+Background: Requiem’s attempt at blocking enchanting is the perk RFTI_Player_Enchanting, which apparently sets enchantment power to 0. No idea why this produces the weird values
+
+**Solution**:  I did not fix the pricing, but rather prevented players from being able to use enchanting tables in the first place by adding a perk WL_EnchantingBlocker to the player on startup that blocks activation of any furniture with keyword WICraftingEnchanting
+
+[WL-716](https://ultimateskyrim.atlassian.net/browse/WL-716) Companions quest "Hired Muscle" sent PC to brawl Drevis Neloren at the College of Winterhold. Drevis is inaccessible without college entry requirements met.
+
+**Solution**: Added Drevis to CR04 Exclusion Faction.
+
+[WL-715](https://ultimateskyrim.atlassian.net/browse/WL-715) \[CTD\] I saw a horse that was left around Falkreath with noone around, so I stole it and used it to get to Whiterun stables. There I tried to use "adopt" to claim the horse but the game CTDs every time I finish naming it SkyrimSE.exe\+67D040
+
+**Solution**: I went and adopted what I believe is the same horse as this user - the Fjord horse floating around Falkreath after the civil war battle. After riding away, I was able to adopt the horse with no issue.
+
+It is possible that my game is not experiencing the same circumstance’s as the user, or that the crash has been assuaged by the memory fixes. We will see if it appears again.
+
+[WL-713](https://ultimateskyrim.atlassian.net/browse/WL-713) Saadia gets stuck while following her after telling her there are people looking for her. She goes to the table in the kitchen and stands there.
+
+**Solution**: Unable to Replicate. For me, Saadia just went in the back and upstairs like she always does :thinking: we will be on the lookout for more help replicating.
+
+[WL-706](https://ultimateskyrim.atlassian.net/browse/WL-706) First companion quest - Hired Muscle - sent to attack Hert in Half-Moon-Mill.. who's a vampire.
+
+**Solution**: added both Hert and Hern to CR04ExclusionFaction, which should prevent them from being selected for Hired Muscle.
+
+[WL-705](https://ultimateskyrim.atlassian.net/browse/WL-705) Companions quest rewards are too low
+
+**Solution**: edited CompanionsHousekeepingScript to differentiate the gold rewards based on companions quest difficulty (roughly). I say “roughly” because some quests can still send you to either a bandit camp/animal den, OR a vampire/warlock den. Unfortunately there is no easy way to differentiate rewards between location, may be worth doing in the futur
+
+[WL-703](https://ultimateskyrim.atlassian.net/browse/WL-703) Can't gather firewood through camping mods. Hunterborn Forage can gather edibles, ingredients, and bones, but will only pass time when selecting the "firewood" forage option and will never give firewood items when generally foraging.
+
+**Solution**: For some reason, Hunterborn’s tree scanning properties were not assigned. Restoring them has allowed the wood foraging to function as normal; it is possible again to get wood, deadwood, and tree bark from the trees.
+
+[WL-702](https://ultimateskyrim.atlassian.net/browse/WL-702) Handwriting font is too difficult for users to read
+
+**Solution**: Reverted Handwriting font to vanilla’s.
+
+[WL-701](https://ultimateskyrim.atlassian.net/browse/WL-701) Many jewelry available to craft with first perk.  \(more in description\)
+
+**Solution**: 
+* Fixed several of the CCA armors showing up twice in Forge (needed to have their stations properly set to Player crafting)
+* Fixed Alik’r Hood - Red having an enchantment when it should not have
+* Fixed Steel Furred Plate Cuirass perk requirement from Craftsmanship to Advanced Blacksmithing
+* Added Ebony Smithing requirement to Ebony Mail conversion recipes
+
+
+[WL-694](https://ultimateskyrim.atlassian.net/browse/WL-694) \[CTD\] I have crashed three times, once entering whiterun through the gate, once trying to order something from the blacksmith in riverwood, once going into the general trader in riverwood.
+
+**Solution**: The commonality in all of these seems to be “hkpRigidBody”, which may be a skeleton related issue. However, an unfortunate problem in diagnosing these is that any crash could theoretically be related to the script memory/memory issues.
+
+[WL-688](https://ultimateskyrim.atlassian.net/browse/WL-688) Hunterborn \(and maybe other mods\) does not start. Had to load the FISS Profile, before that couldn't find Huntingknifes at stores and abilities like forage were not available.
+
+**Solution**: This is actually the conflation of two separate issues. The “hunting knives not appearing at stores” is sort of legitimate, in the sense that Hunterborn’s scripts do not seem to apply the knives the way they’re supposed to unless you deactivate / reactivate the option. However, I have already solved this by manually adding Hunting Knives to general goods merchants.
+
+The “Forage will not activate” issue is one I was Unable to Replicate. Forage seems to work fine for me in every instance I’ve tested it (possibly user needs to rebind key like with Drink in Sunhelm).
+
+[WL-686](https://ultimateskyrim.atlassian.net/browse/WL-686) Told companions to All Wait in the Sleeping GIant Inn and they begin to attack the NPCs. My companions are a Stray Dog and Bjalfi Snow-Song.
+
+**Solution**: “Bjalfi Snow-Song” is not an actual NPC, so he is probably one of the Inconsequential NPC mercenaries renamed by Real Names. Unfortunately, this means I can’t know which NPC caused the issue. I did recruit the Stray Dog and issue the “All Wait” command with him in the Sleeping Giant Inn, but no one attacked him.
+
+[WL-677](https://ultimateskyrim.atlassian.net/browse/WL-677) CTD When entering the Inn in Dawnstar to talk to Stig Salt-Plank during the second phase of the Rise in the East Quest,
+
+**Solution**: Irlof appearance replacer (Beards of Power) shipped with a broken appearance, causing this crash for Irlof. I have updated the mod to the latest version, which fixes the crash.
+
+[WL-672](https://ultimateskyrim.atlassian.net/browse/WL-672) Disable CCOR category menus for compatibility with Honed Metal
+
+**Solution**: Solution: Disabled CCOR category menus for compatibility with Honed Metal, by adding the following to Autorun.txt: set CCO_OptionCraftingMenuOptions to 0
+set CCO_OptionCraftingMenuCategories to 0
+
+[WL-670](https://ultimateskyrim.atlassian.net/browse/WL-670) Allow mouse wheel to toggle camera again
+
+**Solution**: Set ScrollingDoesntSwitchPOV = false in WL’s copy of EngineFixes.toml
+
+[WL-667](https://ultimateskyrim.atlassian.net/browse/WL-667) When selling an item that is worth more gold than the merchant has available the item will leave my inventory but I receive no gold.
+
+**Solution**: Reduced vendor's starting gold to prevent overflow.
+
+[WL-666](https://ultimateskyrim.atlassian.net/browse/WL-666) Training with HA and 2H gives full level ups. Video provides evidence of HA. 
+
+**Solution**: Not an issue. This is how training is supposed to work; I was surprised it didn’t work this way back on LE. oopsie 
+
+[WL-663](https://ultimateskyrim.atlassian.net/browse/WL-663) I'm playing as a khajiit on a fresh save. I got frostbite on my hands, which was supposed to reduce my skills, but instead increases them.
+
+Background: As it turns out, the frostbite does not technically increase the stats; it does reduce them as stated. However, the issue turned out to be that for whatever reason, the frostbite stat maluses do not stack with the stat maluses provided by the main “freezing” effect. Freezing applies -60, hand Frostbite applies -10, and instead of resulting in -70, the -60 is removed to produce a net -10.
+
+I am not sure why this is happening, as Frostfall does use separate effects for each, which usually allows values to stack. I thought it might be Requiem’s custom disabler of stacking, but the issue persisted even without Requiem installed. 
+
+**Solution**: I decided to disable the frostbite system within Frostfall by editing the _frost_exposuresystem.psc script. The default freezing stats are plenty impactful imo, and this might be a bit less confusing anyway, since players no longer have to understand that Freezing and Frostbite are separate mechanics.
+
+[WL-662](https://ultimateskyrim.atlassian.net/browse/WL-662) Unable to craft Blacksmith's Hammer \(spell research tool\). I have the first perk in smithing, which I assume would be enough considering that I can craft tongs with that perk. But I cannot see a way to produce a hammer.
+
+**Solution**: Hammer recipe required an Iron Kettle for some reason. Condition has been removed 
+
+[WL-658](https://ultimateskyrim.atlassian.net/browse/WL-658) The default economy values seem to be a bit off, fBarterMin and fBarterMax values are much lower than default Vanilla Skyrim and Requiem.  \(more in description\)
+
+**Solution**: Not an Issue. As far as I know, these are the intended values and they are intended to be set within Trade Routes as the user noted.
+
+[WL-655](https://ultimateskyrim.atlassian.net/browse/WL-655) Item: Iron Knife \(MISC\) is not showing in the inventory when picked up...it is still adding weight to the Weight Limit... and can only be remove via Console command removeitem
+
+Background: Looks like I attempted at some point to use Campfire’s misc swap script to swap the misc variant of the knife/fork for the weapon variant. This would not have worked in either case, since the script cannot recognize the swap when the new record is a Weap instead of a Misc.
+
+**Solution**: I copied all references of the misc knives and forks to override, then replaced them with the weapon versions. From brief ingame testing, this does not appear to cause clipping/havok issues.
+
+[WL-654](https://ultimateskyrim.atlassian.net/browse/WL-654) Requiem startup quest is erroneously displaying
+
+**Solution**: Apparently, quests will show up as long as there are log entries. I have removed the log entries, which has hidden the quest.
+
+[WL-653](https://ultimateskyrim.atlassian.net/browse/WL-653) Cannot take Orcish smithing with just Dwarven as prerequisite
+
+**Solution**: Added changed Orcish Smithing perk conditions so that the player can have either Morrowind or Dwarven smithing
+
+[WL-649](https://ultimateskyrim.atlassian.net/browse/WL-649) Drunk visuals are far too severe
+
+**Solution**: Until we have a better solution for “drunk visuals”, I have nullified the visual effect. (Removed the Drunk imagespace modifier from Requiem quest REQ_CoreScripts_AlcoholEffectsPlayer, and also REQ_Effect_Alcohol_Magicka.)
+
+[WL-645](https://ultimateskyrim.atlassian.net/browse/WL-645) \[CTD\] crash to desktop whenever i try to save.
+
+**Solution**: Coffin Crash :)
+
+[WL-644](https://ultimateskyrim.atlassian.net/browse/WL-644)   In the Crafting Menu \(Right Shift\) I searched a recipe, typed 'b' and it caused the follower framework window to pop-up
+
+**Solution**: prevented hoykeys firing when using filters.
+
+[WL-643](https://ultimateskyrim.atlassian.net/browse/WL-643)  Crossbows cannot be ordered via Honed Metal They require Hide Lace, which a smith can craft, but Hide Lace requires Fur Plate, which they cannot craft.
+
+**Solution**:  Added Hide Lace to common materials, and patched Honed Metal tanning rack to use our tanning rack keyword (for pelt processing). 
+
+[WL-641](https://ultimateskyrim.atlassian.net/browse/WL-641) Barrels and Chests act like minecraft enderchests.  did purchase 2 barrels and one chest and all 3 share the same inventory.
+
+**Solution**: Not an Issue because this is technically how those mods are intended to function. Needs replacing with a new container-specific framework. 
+
+[WL-639](https://ultimateskyrim.atlassian.net/browse/WL-639) After character creation i choose Background: Archer, Birthsign: The Lady, Starting location: Surviving the Wilds, Falkreath, Difficulty: Standard, press Begin Story and Then the sky changes to the moon and in freezes right there.
+
+**Solution**: Unable to Replicate. This may be related to the FISS loading issue (see linked). May be solved with the additional padding and/or memory changes.
+
+
+[WL-630](https://ultimateskyrim.atlassian.net/browse/WL-630) Unable to breakdown linen cloaks into linen for bandages. All? Linen recipe missing from crafting menu.
+
+**Solution**: this is actually an issue with Campfire’s travel cloaks getting added to vendors when they should not be. Patched the campfire vendor quest to replace them with wolfskin cloaks.
+
+[WL-628](https://ultimateskyrim.atlassian.net/browse/WL-628) FollowerLivePackage has follower worship, enabling them to do certain actions depending on their deity. Sheogorath followers can spawn cheese out of nowhere and throw it, and that _sometimes_ breaks their AI in combat
+
+**Solution**: Disabled follower worship in the FLP preset we load on game start.
+
+[WL-621](https://ultimateskyrim.atlassian.net/browse/WL-621) \[CTD\] My horse's saddle disappeared \(no longer showing on the horse model\). I can equip on myself! which cases CTD
+
+**Solution**:  was able to replicate the saddle crash, but only once; every other time resulted in the saddle being unequipped automatically, and no crash. Otherwise, all of the saddles and barding behaved normally.
+
+This could be because of the script memory changes.
+
+[WL-616](https://ultimateskyrim.atlassian.net/browse/WL-616) Temple of Dibella : Infinite Health, Magicka and Stamina
+
+**Solution**:  I disabled the activators for this spell within the Dawnstar Dibella bathhouse. The player should no longer receive this bonus when utilizing the facilities.
+
+[WL-611](https://ultimateskyrim.atlassian.net/browse/WL-611) \[Crafting leveling exploit\] backpacks \+ god amulets. craft, breakdown and repeat for infinite XP. This should probably be on player crafting.
+
+**Solution**: Disabled Recipes.
+
+[WL-610](https://ultimateskyrim.atlassian.net/browse/WL-610) Reduce Carry Weight bonuses from SunHelm's campfire skill tree perks
+
+**Solution**: Reduced bonus from 50 and 100 to 15 and 30 respectively
+
+[WL-608](https://ultimateskyrim.atlassian.net/browse/WL-608) Eorlund is providing crafting services after Take Up Arms, instead of after joining the circle
+
+**Solution**:  I have changed the quest requirement from C00 Take up Arms, stage 100 to C03 The Silver Hand, stage 200. This should function as a quest completion check for joining the circle.
+
+
+
+[WL-603](https://ultimateskyrim.atlassian.net/browse/WL-603) Missive quests can send you to courior
+
+**Solution**: All couriers have been added to the forbidden list.
+
+[WL-602](https://ultimateskyrim.atlassian.net/browse/WL-602) \[CTD\] Reloading a crossbow in combat is causing a crash; seems related to NECR firing at that time?
+
+**Solution**: Edited the NECR script to initialize on game start. Could not reproduce crash after that.
+
+[WL-601](https://ultimateskyrim.atlassian.net/browse/WL-601) Hired Muscle selected XJKroriksteadvendor "Cedric" \[NPC\_:3C004189\] In \("Cedric's Trading Stop" \[CELL:3C003F78\]\) in rorikstead for target - but he isnt acceable in game world
+
+**Solution**: Added Cedric to missives forbidden list. I’m not sure why Cedric’s cell is inaccessible, but it appears to be. 
+
+[WL-596](https://ultimateskyrim.atlassian.net/browse/WL-596) \[CTD\] Buy iron knife from Riverwood Trader, head outside riverwood, equip knife, game crashes
+
+**Solution**: I had no trouble equipping and using the knife, so it’s not a mesh crash. Maybe an animation crash relating to TDM with specific circumstances? 
+
+[WL-593](https://ultimateskyrim.atlassian.net/browse/WL-593) Potato mode heads mismatching the body textures \(Neckseam\)
+
+**Solution**: Made Cyb’s Remix Skin part of core.
+
+[WL-589](https://ultimateskyrim.atlassian.net/browse/WL-589) Able to craft "Steel Furred Plate Cuirass" with only the basic crafting perk, not the "Advanced Blacksmithing" perk at smithing 50 that allows the crafting of plate armors.
+
+**Solution**: Fixed Recipe
+
+[WL-588](https://ultimateskyrim.atlassian.net/browse/WL-588) Empty bottle \(made by "emptying" a bottle\) won't fill with water.
+
+**Solution**: Added bottle refill script to all varieties of empty bottle, should allow them to refill 
+
+[WL-581](https://ultimateskyrim.atlassian.net/browse/WL-581) Dialogue adjustments: remove black bars, put the notifications back in the proper place, and see if head tracking cannot be re-established \(will require fixing card games\)
+
+**Solution**:  Re-added Improved Camera and head lock for Alternate Conversation Camera. Fixed card game issue by utilizing the camera reset function built into the card game scripts.
+
+[WL-580](https://ultimateskyrim.atlassian.net/browse/WL-580) \[CTD\] User reporting the infamous Istar Cairn-Breaker crash at 6am in Dragon Bridge \(SkyrimSE.exe\+21FFE3\)
+
+**Unable to Replicate**:  I have not managed to reproduce the bug thus far; we’ll see if it surfaces again.
+
+[WL-579](https://ultimateskyrim.atlassian.net/browse/WL-579) Economy is slightly borked. Adjustments in the description
+
+**Solution**: 
+* Issue 1: Edited the existing Trade Routes script (TRSD_Base) to make the Outer Markup 1.20 and Inner Markup to 1.20.
+* Issue 2: Edited the Trade Routes script (TRSD_Base) to make Trade Supply 100 instead of 1000.
+* Issue 3: Edited TRSD_Base to remove Extra Gold, edited all REQ_VendorChest Containers to utilize fewer/default Vendor Gold Leveled List counts
+* Issue 4: Adjusted Honed Metal’s variables via a quest override within the Wildlander plugin.
+
+[WL-578](https://ultimateskyrim.atlassian.net/browse/WL-578) Amulet of Talos and Backpack with Amulet of Talos have different effects - Amulet has 5% better penetration, but backpack with amulet of talos has reduced Thu'um cooldown
+
+**Solution**: Backpack with Amulet recipes have been disabled.
+
+[WL-577](https://ultimateskyrim.atlassian.net/browse/WL-577) Tempering tiers, durability, HUD display are unintuitive and need revising
+
+**Solution**:  set iEquip MCM settings to no longer fade from bottom to top, giving the appearance of weapons being nearly broken when their tempering tier is degrading
+
+[WL-575](https://ultimateskyrim.atlassian.net/browse/WL-575) Blacksmiths do not have hide lace, and seemingly do not make leather from pelts either. Generally ensure they can make all basic materials
+
+**Solution**: Added Hide Lace to common materials, and patched Honed Metal tanning rack to use our tanning rack keyword (for pelt processing).
+
+[WL-573](https://ultimateskyrim.atlassian.net/browse/WL-573) Crafting Medicinal Salve at a Forge \(only tested in Dawnstar\) contributes to leveling Smithing.
+
+**Solution**: added NoCraftingExperience keywords 
+
+[WL-570](https://ultimateskyrim.atlassian.net/browse/WL-570) CTD: possibly related to Adrianne Avenicci
+
+**Solution**:  I have not been able to replicate this issue, but I am hoping it is related to either the CCOR crafting categories (which have been disabled), or oddness with the old version of Honed Metal (which has been updated). Moving to testing.
+
+[WL-568](https://ultimateskyrim.atlassian.net/browse/WL-568) Weird pathing of NPC´s in Whiterun. Looks like there is a little party behind the house.
+
+**Solution**: Adjusted navmesh to exclude this area; hopefully NPC’s stop using it
+
+[WL-565](https://ultimateskyrim.atlassian.net/browse/WL-565) Honed metal: user confusion. Can the wording  be changed from "can you upgrade" to "can you temper"
+
+**Solution**: Changed the wording to “Can you repair/temper my equipment?”
+
+[WL-563](https://ultimateskyrim.atlassian.net/browse/WL-563) A missive to deliver a weapon from Ulfbert War-bear to Cedric of Rorikstead, but Cedric is nowhere to be found once I have the weapon in hand.
+
+**Solution**: Added Cedric to missives forbidden list. I’m not sure why Cedric’s cell is inaccessible, but it appears to be.
+
+[WL-562](https://ultimateskyrim.atlassian.net/browse/WL-562) I was in the Falkreath Inn and looked down at the central hearth and pressed the crafting hotkey and froze for a few seconds before crashing to desktop.
+
+**Solution**: I have not been able to replicate this issue, but I am hoping it is related to either the CCOR crafting categories (which have been disabled), or oddness with the old version of Honed Metal (which has been updated). Moving to testing.
+
+[WL-560](https://ultimateskyrim.atlassian.net/browse/WL-560) Shadow Stone daily power notified me that it was ready, but it is still greyed out and unusable.
+
+**Solution**:  I removed SkySA AIO’s power cooldown feature
+
+[WL-557](https://ultimateskyrim.atlassian.net/browse/WL-557) \[Crafting\] empty bottles from craft menu and attempted to refill them at multiple sources. Waterskins refilled normally, but not the "Glass Bottle \(Empty\)" items.
+
+**Solution**: Added bottle refill script to all varieties of empty bottle, should allow them to refill 
+
+[WL-554](https://ultimateskyrim.atlassian.net/browse/WL-554) Muiri at the Silverblood Inn is missing hair textures
+
+**Solution**: Dunno why EasyNPC fails to grab the proper hair for Bijin Muiri, but no biggie - it was kind of weird anyway. Just rerouted her to be Markarth Side Refine instead
+
+[WL-553](https://ultimateskyrim.atlassian.net/browse/WL-553) ESF Companions - Cannot progress - user done 12 radients but next stage isnt starting
+
+**Solution**: Since at this point we’re only using ESF Companions to edit the required amount of radiant quests, I’ve replaced ESF with  More Radiant Quests for the Companions, which simply edits the amount of radiant quests needed for each stage. (I have edited the requirements to 10 for Trial, 5 for Circle, and 5 for Kodlak.)
+
+[WL-551](https://ultimateskyrim.atlassian.net/browse/WL-551) Cannot disable the sneak eye even if hide UI using the x key
+
+**Solution**: Luca has updated his mod to use this new framework, so the old version has been replaced. See linked issue
+
+[WL-549](https://ultimateskyrim.atlassian.net/browse/WL-549) \[Gameplay\] Holding/Conjuring a weapon to left hand and attempting to Attack with left click does not work.
+
+**Solution**:  Installed Dual Wield Block, should be fixed
+
+[WL-546](https://ultimateskyrim.atlassian.net/browse/WL-546) \[Gameplay\] At Heartwood Mill \(west of Riften\), when you enter the mill the door you enter through is not interactable to get back out. Instead, there's a door on the opposite wall that you must exit through.
+
+**Solution**: Landscape and Water Fixes adjusted the location, which was being overwritten by Requiem. Forwarded proper location
+
+[WL-545](https://ultimateskyrim.atlassian.net/browse/WL-545) \[CTD\] Wildlander will launch but consistently crashed to desktep during the "finilizing" phase.
+
+**Solution**: Added some Utility.Wait()'s to the FISS loading operations in the Wildlander startup script. There are still FISS operations in Hunterborn and MoreHUD that this would not account for, but this padding will hopefully be enough to prevent the issue.
+
+[WL-539](https://ultimateskyrim.atlassian.net/browse/WL-539) \[Quest\] Valdr not accepting Potion of Restore Health \(crafted\)
+
+**Unable to reproduce** Tested quest using 1.1 build and doesnt occur.
+
+[WL-534](https://ultimateskyrim.atlassian.net/browse/WL-534) \[Missing texture\] Missing hair texture from #177 in RaceMenu, specifically KS Hairdos \(0Dawn\)
+
+**Solution**: My guess is that foregoing the EasyNPC generation has “fixed” this
+
+[WL-524](https://ultimateskyrim.atlassian.net/browse/WL-524) \[quest\] In my quest journal i have oen quest 'A requim for better times'. description is 'requim is installing'.
+
+**Solution**: Adjusted startup script to complete the quest.
+
+[WL-523](https://ultimateskyrim.atlassian.net/browse/WL-523) \[Customsaition\] Racemenu options not working, All the features are there but some of them do anything at all.
+
+**Solution**: Issue has been resolved in the 
+
+[WL-500](https://ultimateskyrim.atlassian.net/browse/WL-500) During the companions quest where Farkas transforms he was invisible as a werewolf, and Aela was invisible too when receiving the blood. The PC was not invisible and Skiors dead werewolf body was not invisible.
+
+**Solution**: As provided by ImUrGreg. The “SkinNaked” armor added by EasyNPC did not contain the requisite Vampire Lord and Werewolf armor addons, causing these transformations to appear invisible. The armor addons have been added to the record in Wildlander.esp.
+
+[WL-469](https://ultimateskyrim.atlassian.net/browse/WL-469) \[Tuning required\] the first two Sunhelm perks in the Campfire menu increase your carry weight by 50 each, and they're really easy to get.
+
+**Solution**: Adjusted Perks to 15/30.
+
+[WL-464](https://ultimateskyrim.atlassian.net/browse/WL-464) Horses do not have manes. Remeber seeing them on a stream but missing for me!
+
+**Solution**:  the default horse mesh was hidden for some reason. Unhid Requiem’s instance, appears to be working
+
+[WL-438](https://ultimateskyrim.atlassian.net/browse/WL-438) \[Sounds\] Chirping birds heard inside the Stumbling Sabrecat inn.
+
+**Solution**: the “wilderness interior day loop” from Sounds of Skyrim had the annoying 5 second bird loop. This has been nullified in the sound marker.
+
+[WL-437](https://ultimateskyrim.atlassian.net/browse/WL-437) \[z fighting\] on the base of the statue of Ysgramor in Whiterun
+
+**Solution**: z-fight resolved.
+
+[WL-428](https://ultimateskyrim.atlassian.net/browse/WL-428) The Auxillary Barracks section of Fort Hraagstad has missing exterior meshes.
+
+**Solution**: Caused by a conflict with No Snow under the roof. Reverted the meshes from 
+
+[WL-427](https://ultimateskyrim.atlassian.net/browse/WL-427) \[Gameplay\] Unable to start the Thieves Guild quest line.  
+
+**Solution**: Updated to V5 of Thieves guild requirements which resolves this issue.
+
+[WL-423](https://ultimateskyrim.atlassian.net/browse/WL-423) Unable to "roast meat" in Sleeping giant inn's firepit 
+
+**Solution**: Added Embers XD proprietary static records to the campfire fire detection formID list
+
+[WL-421](https://ultimateskyrim.atlassian.net/browse/WL-421) \[Racemenu\] Female breton preset 2 - cannot remove facepaint
+
+**Solution**: Reverted facepaints for presets to vanilla
+
+[WL-375](https://ultimateskyrim.atlassian.net/browse/WL-375) \{from Livestream\) Bersi Honey-hand in Riften has wrong beard
+
+**Solution**: Corrected Faceparts.
+
+[WL-359](https://ultimateskyrim.atlassian.net/browse/WL-359) \[MCM\] 3 new menus have placeholder names
+
+**Solution**: Manually changed the name via an override for the config quests. The MCM’s themselves still display strings, but I don’t care nearly enough to fix that whole mess
+
+[WL-354](https://ultimateskyrim.atlassian.net/browse/WL-354) Wooden chopping blocks. Logs are no longer positioned on the block. Happens at every one i've tested
+
+**Solution**: Position Corrected
+
+[WL-350](https://ultimateskyrim.atlassian.net/browse/WL-350) \[Livestream Chat\] How to do a "diseased" character start, E.G vampire or Werewolf like you can in LE.
+
+**Solution**: Can now press f10 to do a completely bespoke start during the setup process.
+
+[WL-347](https://ultimateskyrim.atlassian.net/browse/WL-347) \[Livestream\] Solitude refuge - Fences dont spawn when you first enter the refuge. but do spawn after you load a save - Found fix
+
+**Solution**: Removed ELE + Outlaw Refuges patch. NPC’s are spawning as normal.
+
+[WL-329](https://ultimateskyrim.atlassian.net/browse/WL-329) \[Functionality\] Solitude outlaw refuge vendor had no inventory. Also name was different in console.
+
+**Solution**: For whatever reason, having his buy/sell list set to VendorItemsInnkeeper was not populating his inventory (maybe because he didn’t belong to the innkeeper faction?) In any case, selecting a different vendor list allowing food seems to have done the job
+
+
+### Feature
+
+[WL-1259](https://ultimateskyrim.atlassian.net/browse/WL-1259) Ultrawide resolution support \(2560 x 1080 and 3440 x 1440\)
+
+**Solution**: 
+
+[WL-1255](https://ultimateskyrim.atlassian.net/browse/WL-1255) Edit Immersive Speechcraft options and menu to be more immersive
+
+**Solution**: 
+
+[WL-1205](https://ultimateskyrim.atlassian.net/browse/WL-1205) Campfire craftable spinning wheel
+
+**Solution**: Added Campfire Placeable version of the spinning wheel.
+
+[WL-1095](https://ultimateskyrim.atlassian.net/browse/WL-1095) Give hunters more powerful combat perks
+
+**Solution**: Added Jenassa-equivalent combat perks to all Hunter npc’s and templates.
+
+[WL-1068](https://ultimateskyrim.atlassian.net/browse/WL-1068) Add customization executables
+
+**Solution**: Added to Mod Organiser
+
+[WL-1055](https://ultimateskyrim.atlassian.net/browse/WL-1055) Add portable enchanting supplies to general and wizard vendors
+
+**Solution**: Added to merchant lists.
+
+[WL-1052](https://ultimateskyrim.atlassian.net/browse/WL-1052) Give players Apple Cabbage Stew by default
+
+**Solution**: Added to starting script.
+
+[WL-895](https://ultimateskyrim.atlassian.net/browse/WL-895) Boss loot chests in need of a buff / more interesting loot
+
+**Solution**: Buffed all boss chests with loot pertinent to the enemy type
+
+[WL-678](https://ultimateskyrim.atlassian.net/browse/WL-678) Add more paper to general goods merchant stocks, also wizards
+
+**Solution**:  Turns out that for some reason, Spell Research does not give every wizard the wizard merchant list. I gave it to every wizard, which means far more paper and other wizard stuff
+
+[WL-647](https://ultimateskyrim.atlassian.net/browse/WL-647) Add torches to survival essentials LVLI for general goods merchants
+
+**Solution**:  Added torches to Lvli_Survival
+
+
+
