@@ -2,16 +2,18 @@
 
 NOT SAVE COMPATIBLE. Will require a new game.
 
-## Highlights
-* The new crafting tools system vastly improves the cluttered crafting experience
-* We now use the Special Edition version of Requiem (Requiem 5.0.2, to be precise)
-* Fishing is back, baby
-* The return of first person horse riding and first person visible body
-* Reworked / upgraded loot for dungeon boss chests
-* Improved merchant inventories; merchants now a wider variety of useful goods
-* Mods causing installation issues/inconsistency have been replaced or removed
-* A massive host of bug fixes and other improvements, including fixes for the infamous aggressive Thalmor, despawning horses, fleeing followers, and so much more. 
-* NPC's have all had appearances reassessed and are much more vanilla levels of attractivness.
+## Highlights  
+* A brand new crafting system
+* Ultrawide resolution support
+* Significantly reduced filesize (~30% reduction)
+* Significantly improved performance, particularly in pine forests
+* Pre-packaged customization and development tools
+* Streamlined installation (fewer dependencies, more consistent downloads)
+* Further improved stability
+* The return of some missing gameplay features, including fishing, first-person horseback, concurrent Thieves Guild jobs, and more
+* Improved loot tables, including merchant inventories and dungeon loot
+* The removal of several economic exploits and balance issues
+* Numerous bugfixes, polish tweaks, and other improvements
 
 ## Balance fixes
 * Gold levels of various NPC's have been reduced to prevent them hitting gold caps so quickly.
