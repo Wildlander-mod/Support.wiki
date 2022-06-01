@@ -1,7 +1,3 @@
-# V1.0.0 - Release January 20th 2021.
-
-* Initial Release.
-
 # V1.1.0 - Coming Soon
 
 NOT SAVE COMPATIBLE. Will require a new game.
@@ -190,3 +186,7 @@ NOT SAVE COMPATIBLE. Will require a new game.
 * Better Dynamic Snow SE
 * Majestic Mountains - BDS With LOD Fix
 * Project Clarity - Vanilla Armor Textures Redone
+
+# V1.0.0 - Release January 20th 2021.
+
+* Initial Release.
