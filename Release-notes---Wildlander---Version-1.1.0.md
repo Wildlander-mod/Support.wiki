@@ -2,7 +2,7 @@
 <details>
   <summary>Click to expand!</summary>
 
-* [WL-1251](https://ultimateskyrim.atlassian.net/browse/WL-1251) Dawn of skyrim NPC "Nilera" sells a Daedra heart every refresh
+[WL-1251](https://ultimateskyrim.atlassian.net/browse/WL-1251) Dawn of skyrim NPC "Nilera" sells a Daedra heart every refresh
 
 **Solution**: Removed Heart from merchant chest.
 
