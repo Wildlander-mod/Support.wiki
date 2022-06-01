@@ -1,6 +1,8 @@
 ### Bug
+<details>
+  <summary>Click to expand!</summary>
 
-[WL-1251](https://ultimateskyrim.atlassian.net/browse/WL-1251) Dawn of skyrim NPC "Nilera" sells a Daedra heart every refresh
+* [WL-1251](https://ultimateskyrim.atlassian.net/browse/WL-1251) Dawn of skyrim NPC "Nilera" sells a Daedra heart every refresh
 
 **Solution**: Removed Heart from merchant chest.
 
@@ -1168,8 +1170,12 @@ This could be because of the script memory changes.
 [WL-329](https://ultimateskyrim.atlassian.net/browse/WL-329) \[Functionality\] Solitude outlaw refuge vendor had no inventory. Also name was different in console.
 
 **Solution**: For whatever reason, having his buy/sell list set to VendorItemsInnkeeper was not populating his inventory (maybe because he didn’t belong to the innkeeper faction?) In any case, selecting a different vendor list allowing food seems to have done the job
+</details>
+
 
 ### Functionality
+<details>
+  <summary>Click to expand!</summary>
 
 [WL-1259](https://ultimateskyrim.atlassian.net/browse/WL-1259) Ultrawide resolution support \(2560 x 1080 and 3440 x 1440\)
 
@@ -1210,10 +1216,12 @@ This could be because of the script memory changes.
 [WL-647](https://ultimateskyrim.atlassian.net/browse/WL-647) Add torches to survival essentials LVLI for general goods merchants
 
 **Solution**:  Added torches to Lvli_Survival
-
+</details>
 
 ## Mod changes
 ### Added Mods
+<details>
+  <summary>Click to expand!</summary>
 * WIDeadBodyCleanupScript Crash Fix
 * Chillwind Depths CTD Fix
 * Equip Enchantment Fix
@@ -1241,10 +1249,11 @@ This could be because of the script memory changes.
 * Simplicity of Snow
 * Shaders of Solstheim - Ash and Moss
 * Water Effects Brightness and Reflection Fix
-
+</details>
 
 ### Updated 
-
+<details>
+  <summary>Click to expand!</summary>
 * SSE Engine Fixes (Part 1)
 * Scrambled Bugs - Scrambled Eggchantments
 * A Quality World Map - Classic with All Roads
@@ -1289,8 +1298,11 @@ This could be because of the script memory changes.
 * Frankly HD Miraak [SSE] - Hotfix
 * Skyrim 3D Misc 
 * Glorious Doors of Skyrim (GDOS) SE - 1.04 Update
+</details>
 
 ### Removed Mods
+<details>
+  <summary>Click to expand!</summary>
 * FadingSignal's Hide UI - Improved
 * Remove Enemies from Compass
 * Controller-mapping Unbound (Down Favorite)
@@ -1351,4 +1363,5 @@ This could be because of the script memory changes.
 * Better Dynamic Snow SE
 * Majestic Mountains - BDS With LOD Fix
 * Project Clarity - Vanilla Armor Textures Redone
+</details>
 
