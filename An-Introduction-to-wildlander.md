@@ -33,7 +33,7 @@ Without skills and perks in a tree, they are useless - you cannot expect to star
 
 One of the most important things for your new character is how to manage stamina. With no stamina you can't run, and in some cases cant even move. With no stamina enemies can disarm you. having a stew active which gives passive stamina regeneration and potions are a must.
 
-You also no longer have passive health regeneration, so having some form of healing is required - weather than be via Potions, polutices or spells.
+You also no longer have passive health regeneration, so having some form of healing is required - whether that be via Potions, poultices or spells.
 
 ## Weapon Choice
 
@@ -44,9 +44,12 @@ One of the most important tip i can give archer type players - is that wooden bo
 ## Armor choice
 
 The choice of armor is just as important
-* Clothing - No armor, fast movement, but least penalty for spell casters, Tend to offer little Warmth/Wet protection
-* Evasion - Low protection, Mid range movement, Mid range penalty for spell casters, , Tend to offer the best Warmth/Wet protection
-* Heavy - High protection, Slow movement, High penalty for spell casters, Tend to offer the worst Warmth protection unless fur lined.
+
+Type | Protection | Movement | Spell Penalty | Warmth/Wet Protection
+-- | -- | -- | -- | --
+Cloth | None | Fast | Low | Typically little   Warmth/Wet
+Evasion | Low | Medium | Medium | Typically best   Warmth/Wet
+Heavy | High | Slow | High | Typically worst   Warmth unless fur-lined
 
 Clothing would be the armor of choice for Spellcasters, Where as Heavy would be for the Warrior types.
 
