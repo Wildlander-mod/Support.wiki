@@ -315,7 +315,7 @@ you may need to use a VPN and/or different browsers to download these files. We 
 ![img](https://cdn.discordapp.com/attachments/881254575640838254/929341753885085738/unknown.png)
 
 Search this for the failing mod(s)
-https://github.com/wabbajack-tools/mod-lists/blob/master/reports/wildlander/status.md 
+https://github.com/wabbajack-tools/mod-lists/blob/master/reports/Wildlander/wildlander/status.md
 
 
 ----------
