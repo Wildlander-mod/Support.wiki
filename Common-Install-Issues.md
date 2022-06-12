@@ -1,5 +1,19 @@
 # Wabbajack Installation Issues
 
+## Vector Plexus is down
+
+You need Vector Plexus to download High poly head - fortunatly this site has several mirrors listed below.
+
+If wabbajack cannot communicate with the primary site - you can try to login and manually download from any of these sites. Once you have the zip - place the file (still zipped) into the same folder as "Elwaps speed trees"
+
+Primary: https://vectorplexus.com/files/file/283-high-poly-head/
+
+Mirror 1: https://vectorplexus.sh1ny.net/files/file/283-high-poly-head/
+
+Mirror 2: https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing
+
+---------
+
 ## Do I have to install both game and downloads to same drive
 
 No, you can have them on seperate drives - just make sure you point your Download location to where you want the zip files it live.
@@ -64,10 +78,6 @@ https://mega.nz/file/xUc0zRLY#NYwbmmHOZhpSF2hpV7hMRYejgZsL_MAIVv_DfjK9JRM
 
 https://build.wabbajack.org/authored_files use the (Slow) HTTP Direct Link
 
-**High poly head 1.4**
-
-You need to create a Vector plexus account to download high poly head. 
-if you are still having difficulties downloading this  file through Wabbajack You can download the file manually https://vectorplexus.com/files/file/283-high-poly-head/
 
 **Nexus mods**
 
