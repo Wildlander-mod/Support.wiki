@@ -78,6 +78,14 @@ https://mega.nz/file/xUc0zRLY#NYwbmmHOZhpSF2hpV7hMRYejgZsL_MAIVv_DfjK9JRM
 
 https://build.wabbajack.org/authored_files use the (Slow) HTTP Direct Link
 
+**High poly Head**
+
+Primary: https://vectorplexus.com/files/file/283-high-poly-head/
+
+Mirror 1: https://vectorplexus.sh1ny.net/files/file/283-high-poly-head/
+
+Mirror 2: https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing
+
 
 **Nexus mods**
 
