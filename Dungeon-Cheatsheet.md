@@ -32,16 +32,16 @@ The threat level of each dungeon is as follows but doesn't include *every* enemy
 
 ## The Holds
 * [Eastmarch](https://github.com/Wildlander-mod/Support/wiki/Eastmarch)
-* [Falkreath]()
-* [Haafingar]()
-* [Hjaalmarch]()
-* [The Pale]()
-* [The Reach]()
-* [The Rift]()
-* [Whiterun]()
-* [Winterhold]()
+* [Falkreath](https://github.com/Wildlander-mod/Support/wiki/Falkreath)
+* [Haafingar](https://github.com/Wildlander-mod/Support/wiki/Haafingar)
+* [Hjaalmarch](https://github.com/Wildlander-mod/Support/wiki/Hjaalmarch)
+* [The Pale](https://github.com/Wildlander-mod/Support/wiki/The-Pale)
+* [The Reach](https://github.com/Wildlander-mod/Support/wiki/The-Reach)
+* [The Rift](https://github.com/Wildlander-mod/Support/wiki/The-Rift)
+* [Whiterun](https://github.com/Wildlander-mod/Support/wiki/Whiterun)
+* [Winterhold](https://github.com/Wildlander-mod/Support/wiki/Winterhold)
 
 Outside of Skyrim
-* [Solstheim]()
-* [Plains of Oblivion]()
+* [Solstheim](https://github.com/Wildlander-mod/Support/wiki/Solsthiem)
+* [Beyond Skyrim](https://github.com/Wildlander-mod/Support/wiki/Beyond-Skyrim)
 	
