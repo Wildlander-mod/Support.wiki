@@ -43,6 +43,7 @@
 * [Horses](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#horses)
 * [Opening locks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#how-to-open-locks)
 * [The Milk Drinkers Guide to Power Leveling](https://github.com/Wildlander-mod/Support/wiki/The-Milk-Drinkers-Guide-to-Power-Leveling)
+* [Dungeon Guides](https://github.com/Wildlander-mod/Support/wiki/Dungeon-Guides)
 
 ## Advanced Analysis
 
@@ -130,7 +131,7 @@
 * [Smithing Book Locations](https://github.com/Wildlander-mod/Support/wiki/Smithing-Book-Locations)
 * [UESP Skill Book locations](https://en.uesp.net/wiki/Skyrim:Skill_Books)
 * [Mine Locations & Contents](https://github.com/Wildlander-mod/Support/wiki/Mine-locations-and-contents.)
-* [Dungeon Cheatsheets](https://github.com/Wildlander-mod/Support/wiki/Dungeon-Cheatsheet)
+
 
 ## Class Guides
 * [Template](https://github.com/Wildlander-mod/Support/wiki/Class-Guide-Template)
