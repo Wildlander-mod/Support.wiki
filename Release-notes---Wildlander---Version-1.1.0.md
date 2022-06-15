@@ -279,12 +279,6 @@ I created a separate vendor list for Skooma dealers \(VendorItemsSkoomaDealer\) 
 
 **Solution:** Reverted all vanilla armor material keywords to their og EDID’s \(all DLC’s \+ update as well\)
 
-[WL-1075](https://ultimateskyrim.atlassian.net/browse/WL-1075) \[Quest\] Rebuilding the Blades cannot be completed.
-
-**Solution:** The recruitment dialogue never appears because its conditions are looking for PlayerFollowerCount to be equal or greater to 1, and that global is never adjusted by FLP.
-
-Instead, I swapped this condition to check if the questalias \(should be the follower\) belongs to the Current Follower Faction, which they should.
-
 [WL-1074](https://ultimateskyrim.atlassian.net/browse/WL-1074) ENB wetness and night eye
 
 **Solution for wetness:** Disabled cubemap, adjusted fresnel fences as instructed. Nighteye corrected via installing the correct files.
