@@ -1553,3 +1553,41 @@ This could be because of the script memory changes.
 * Project Clarity - Vanilla Armor Textures Redone
 </details>
 
+### Download folder cleanup - Can be done pre release
+<details>
+
+* Wildlander-Output-Full_1-0-0
+* Wildlander-Output-NPC_1-0-0
+* Wildlander-Output-Core_1-0-0
+* Wildlander_1-0-0
+* All files starting Skyrim_Realistic_Overhaul
+* All files starting Bijin 
+* All files starting Bijin 
+* All files starting PAN
+* All files starting Pandorable
+* All files starting ESFCompanions
+* All files starting DynDOLOD Resources SE 
+* All files starting Shield Sisters Re-Imagined
+* All files starting The Ordinary Women
+* All files starting Water for ENB-37061
+* all files starting Northbourne NPCs
+* Elwaps SpeedTree
+* Courageous Women - AIO-50812-1-3-1623989902
+* Jarls Re-Imagined Redux-49229-1-1-1619705097
+* WICO Special Edition - UNP 0.9f-2136-0-9f
+* Kalilies NPCs-30247-2-4-1613495939
+* Better Men of Skyrim-18976-4-1-1594738270
+* EulogySC NPCs - Full version-37195-1-6-1612424110
+* Heljarchen Farm Revamped - V2.02-4108-V2-02-1607815767
+* SkyHaven HD by CleverCharff 2K-34359-1-0-1586040136
+* Wearable Lanterns - VR Patch-19348-1
+* Wearable Lanterns 4.0.3 Release-7560-4-0-3
+* True Directional Movement-51614-1-4-3-1632340170
+* TM Thalmor Overhaul NPC REPLACER and FOLLOWER CLONES SSE-1-0.7z-31242-1-0-1577299987
+* Thieves Guild Requirements - FISS Version-33256-4-0-1584196877
+* Taarie and Endarie Re-Imagined UNP-44277-1-0-1610457821
+* Taarie and Endarie Re-Imagined Plugin Hotfix-44277-hotfix1-1610490485
+* Scrambled Bugs-43532-14-1633526767
+* Obscure's Faces of Winterhold-25691-1-2-4-1578532390
+
+</details>
