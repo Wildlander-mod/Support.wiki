@@ -3,6 +3,7 @@ Note: Provisional Changelog - Bugs are still being squashed!
 ### Bug
 <details>
   <summary>Click to expand!</summary>
+
 [WL-1251](https://ultimateskyrim.atlassian.net/browse/WL-1251) Dawn of skyrim NPC "Nilera" sells a Daedra heart every refresh
 
 **Solution**: Removed Heart from merchant chest.
@@ -1165,6 +1166,51 @@ This could be because of the script memory changes.
 [WL-329](https://ultimateskyrim.atlassian.net/browse/WL-329) \[Functionality\] Solitude outlaw refuge vendor had no inventory. Also name was different in console.
 
 **Solution**: For whatever reason, having his buy/sell list set to VendorItemsInnkeeper was not populating his inventory (maybe because he didn’t belong to the innkeeper faction?) In any case, selecting a different vendor list allowing food seems to have done the job
+
+[WL-556](https://ultimateskyrim.atlassian.net/browse/WL-556 )	[Crafting] So there's a confusingly large list of additional items in my forge menu, outside of the Complete Crafting menu options. (jester armor and commoner's clothes.)	
+
+**Solution**:	Addition of crafting tools greatly reduces this list
+
+[WL-555](https://ultimateskyrim.atlassian.net/browse/WL-555 )	In the Crafting Menu (Right Shift) I searched a recipe, typed 'b' and it caused the follower framework window to pop-up. I have not tested if other hotkeys producing command prompts are still enabled in the crafting menu, but they should be.	
+
+**Solution**:	Dylan Demonstrated this had been fixed on stream
+
+[WL-540](https://ultimateskyrim.atlassian.net/browse/WL-540 )	Missing honed metal receipe - Balimund smith in Riften (and maybe more smiths) can't craft Fur Plates (more notes inside)	
+
+**Solution**:	Fixes to crafting have corrected this issue.
+
+[WL-538](https://ultimateskyrim.atlassian.net/browse/WL-538 )	First perk of "Morrowind smithing" does not add any crafting recipes. I don't know if it's a bug or a feature but i want to give you a heads up	
+
+**Solution**:	Removed the Requirement to have started dragonborn from the Morrowind smithing recipes
+
+[WL-535](https://ultimateskyrim.atlassian.net/browse/WL-535 )	No roads on map. I see in Mod Organiser that A quality world map with main roads is installed but It doesn't seem to be visible in game	
+
+**Solution**:	Map has been corrected
+
+[WL-489](https://ultimateskyrim.atlassian.net/browse/WL-489 )	[Clip] Tree going through some kind of overhang in Riverwood. Behind the Sleeping Giant Inn.	
+
+**Solution**:	Removed tree from Goat pen
+
+[WL-476](https://ultimateskyrim.atlassian.net/browse/WL-476 )	[Clip] FalkreathTree growing into Rear of dead man's drink (-9, -22)	
+
+**Solution**:	Changing to happy little trees has removed this glitch
+
+[WL-460](https://ultimateskyrim.atlassian.net/browse/WL-460 )	[Clip] Grass clipping through one of the bedrolls in the camp just outside Riverwood	
+
+**Solution**:	Removed Grass and rocks from affected tent
+
+[WL-436](https://ultimateskyrim.atlassian.net/browse/WL-436 )	[Missing texture] The Necromancer's Amulet is invisible when worn.	
+
+**Solution**:	Reverted Necromacers amulet to use Requiems Texture - as CCOR's is missing a mesh
+
+[WL-423](https://ultimateskyrim.atlassian.net/browse/WL-423 )	Unable to "roast meat" in Sleeping giant inn's firepit (from Monica)	
+
+**Solution**: Added Embers XD proprietary static records to the campfire fire detection formID list
+
+[WL-35] (https://ultimateskyrim.atlassian.net/browse/WL-35) Speed Trees snow pines do not have snow running up the bark	
+
+**Solution:** 	Speedtrees has been removed
+
 </details>
 
 
@@ -1211,50 +1257,6 @@ This could be because of the script memory changes.
 [WL-647](https://ultimateskyrim.atlassian.net/browse/WL-647) Add torches to survival essentials LVLI for general goods merchants
 
 **Solution**:  Added torches to Lvli_Survival
-
-[WL-556](https://ultimateskyrim.atlassian.net/browse/WL-556 )	[Crafting] So there's a confusingly large list of additional items in my forge menu, outside of the Complete Crafting menu options. (jester armor and commoner's clothes.)	
-
-**Solution**:	Addition of crafting tools greatly reduces this list
-
-[WL-555](https://ultimateskyrim.atlassian.net/browse/WL-555 )	In the Crafting Menu (Right Shift) I searched a recipe, typed 'b' and it caused the follower framework window to pop-up. I have not tested if other hotkeys producing command prompts are still enabled in the crafting menu, but they should be.	
-
-**Solution**:	Dylan Demonstrated this had been fixed on stream
-
-[WL-540](https://ultimateskyrim.atlassian.net/browse/WL-540 )	Missing honed metal receipe - Balimund smith in Riften (and maybe more smiths) can't craft Fur Plates (more notes inside)	
-
-**Solution**:	Fixes to crafting have corrected this issue.
-
-[WL-538](https://ultimateskyrim.atlassian.net/browse/WL-538 )	First perk of "Morrowind smithing" does not add any crafting recipes. I don't know if it's a bug or a feature but i want to give you a heads up	
-
-**Solution**:	Removed the Requirement to have started dragonborn from the Morrowind smithing recipes
-
-[WL-535](https://ultimateskyrim.atlassian.net/browse/WL-535 )	No roads on map. I see in Mod Organiser that A quality world map with main roads is installed but It doesn't seem to be visible in game	
-
-**Solution**:	Map has been corrected
-
-[WL-489](https://ultimateskyrim.atlassian.net/browse/WL-489 )	[Clip] Tree going through some kind of overhang in Riverwood. Behind the Sleeping Giant Inn.	
-
-**Solution**:	Removed tree from Goat pen
-
-[WL-476](https://ultimateskyrim.atlassian.net/browse/WL-476 )	[Clip] FalkreathTree growing into Rear of dead man's drink (-9, -22)	
-
-**Solution**:	Changing to happy little trees has removed this glitch
-
-[WL-460](https://ultimateskyrim.atlassian.net/browse/WL-460 )	[Clip] Grass clipping through one of the bedrolls in the camp just outside Riverwood	
-
-**Solution**:	Removed Grass and rocks from affected tent
-
-[WL-436](https://ultimateskyrim.atlassian.net/browse/WL-436 )	[Missing texture] The Necromancer's Amulet is invisible when worn.	
-
-**Solution**:	Reverted Necromacers amulet to use Requiems Texture - as CCOR's is missing a mesh
-
-[WL-423](https://ultimateskyrim.atlassian.net/browse/WL-423 )	Unable to "roast meat" in Sleeping giant inn's firepit (from Monica)	
-
-**Solution**: Added Embers XD proprietary static records to the campfire fire detection formID list
-
-[WL-35](https://ultimateskyrim.atlassian.net/browse/WL-35) Speed Trees snow pines do not have snow running up the bark	
-
-**Solution:** 	Speedtrees has been removed
 
 </details>
 
