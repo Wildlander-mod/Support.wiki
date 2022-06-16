@@ -520,9 +520,9 @@ Apparently, if you install Steam on an alternate drive other then C:, this was a
 You also need to do the above for Skyrim - Voices_en0.bsa also found in the Skyrim Data folder
 
 You may need to do it for the following 3 folders - Some people do, some dont
-1) Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE - All files
-2) Immersive Sound - Compendium sound folder found in Game-files\mods\Immersive Sounds - Compendium - All Files
-3) Unofficial High Definition Audio Project - all files in all three folders found in Game-files\mods
+1) Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE - All files in sound subdirectory
+2) Immersive Sound - Compendium sound folder found in Game-files\mods\Immersive Sounds - Compendium - All Files in sound subdirectory
+3) Unofficial High Definition Audio Project - all BSA files in all three folders found in Game-files\mods
 
 ----------
 
