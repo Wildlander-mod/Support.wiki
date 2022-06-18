@@ -1410,147 +1410,239 @@ This could be because of the script memory changes.
 ### Added Mods
 <details>
   <summary>Click to expand!</summary>
-* WIDeadBodyCleanupScript Crash Fix
-* Chillwind Depths CTD Fix
-* Equip Enchantment Fix
-* Base Object Swapper
-* Ultimate Immersion Toggle - UI Toggle - Hide Your HUD - Rebuild
-* Improved Camera
-* Immersive Animations
-* Dual Wield Block
-* Immersive Equipment Displays
-* Requiem - GIST Patch
-* Spell Research Patch Compendium Redux 357 patches
-* Train and Study - Requiem Patch
-* Dynamic Things Alternative - Base Object Swapper
-* Quick Light SE
-* Double Wide Quick Light
-* More Radiant Quests for the Companions
-* Deceive Degaine
+
+* [Skin] -   FAL Skin Shaved Version SE
+* 3rd Person Walk Fix
+* AddItemMenu -   Ultimate Mod Explorer
 * All Thieves Guild Jobs Concurrently
-* UNP Underwear Replacement
-* Cuyi's Bosmeri Antlers - SSE
-* Superior Lore-Friendly Hair - HD textures rough
+* Animations from   Skyrim Horse Renewal - Horse Only
+* Base Object Swapper
+* Better Thieves Guild   Practice Locks SSE
+* Chillwind Depths CTD Fix
+* College of Winterhold   Doorbell
+* Complete Widescreen Fix - Dummy
+* Cuyi's Bosmeri   Antlers - SSE
+* Deceive Degaine
+* Disable Fast Travel   SKSE - No Janky Map UI
+* Double Wide Quick Light
+* Dovah Sonaak Dragon   Priest Masks
+* Dual Wield Block
+* Dynamic Things   Alternative - Base Object Swapper
+* ENB Input Disabler
+* Equip Enchantment Fix
+* Favorite Misc Items
+* Fish Anywhere With   Water
 * High Poly Vanilla Hair
-* [Skin] - FAL Skin Shaved Version SE
-* The Eyes Of Beauty Dawnguard Update
-* Simplicity of Snow
+* Honed Metal
+* Horses Simply Turn Better
+* Immersive Animations
+* Immersive Equipment Displays
+* Improved Camera
+* Landscape   Identification by Terrain Texture
+* More Radiant Quests for the Companions
+* NPC Lookup
+* NPCs use Potions
+* Quick Light SE
+* ReCleaned Menu
+* Requiem - Common   Clothes and Armors
+* Requiem - GIST Patch
+* Requiem - Skyrim   Sewers
 * Shaders of Solstheim - Ash and Moss
+* Simple Dual Sheath
+* Simplicity of Snow
+* Skeleton Replacer HD
+* Skyland Skyhaven Temple
+* Snazzy Weapon Racks   (Noble Texture Version)
+* Spell Research Patch Compendium Redux 357 patches
+* SSE Terrain Tamriel   Extend
+* Sunhelm Survival Patch for Hearthfire Extended
+* Superior   Lore-Friendly Hair - HD textures rough
+* The Eyes Of Beauty Dawnguard Update
+* The Soul Cairn
+* Trad Requiem Patch - CC Fishing and CC Rare Curios
+* Train and Study -   Requiem Patch
+* Ultimate Immersion Toggle - UI Toggle - Hide Your   HUD - Rebuild
+* UNP Underwear   Replacement
+* VioLens - A Killmove Mod SE
+* VioLens - A Killmove   Mod SE - Legacy Settings Loader
 * Water Effects Brightness and Reflection Fix
+* Wet and Cold Breath   Texture for ENB (and R.A.S.S)
+* WIDeadBodyCleanupScript Crash Fix
+* XPMSSE - Nemesis -   Papyrus Stack Fix
+
 </details>
 
 ### Updated 
 <details>
   <summary>Click to expand!</summary>
-* SSE Engine Fixes (Part 1)
-* Scrambled Bugs - Scrambled Eggchantments
-* A Quality World Map - Classic with All Roads
-* SkyUI AIO Survival (SAS)
-* True Directional Movement
-* Honed Metal
-* Requiem - The Roleplaying Overhaul
-* Requiem - Dragonborn Patch
-* Requiem - WACCF and ACE Patch
-* Requiem - CCOR Patch
-* Immersive Horses 2K Horse Textures
-* Hearthfire Extended - CFTO Patch
-* Properties Without Pestering
-* Spell Research - Requiem 5 patch
-* Complete Crafting Overhaul Remastered - PRUFEI CTD Hotfix
+
+* A Quality World Map - Classic   with All Roads
+* Annoying cicada and   insect sound replace
+* ApachiiSkyHair SSE - Females
+* ApachiiSkyHair SSE -   Males
+* Beards of Power Sons of Skyrim 
+* Blended Roads Redone   SE - Bridges 2k
+* Blood and Silver - Cidhna Mine Expanded
+* Bug Fixes SSE
+* Complete Crafting Overhaul Remastered - PRUFEI CTD   Hotfix
+* Elegant Elven   Followers SSE - Dummy
+* ENB Helper SE Shader Bundle
+* Enhanced Blood   Textures - ENB Alpha Fix
+* Followers Hirelings and Housecarls SSE - Dummy
+* Frankly HD Miraak   [SSE] - Hotfix
+* Fuz Ro D-oh - Alternate Silent Voice Files
+* Glorious Doors of   Skyrim (GDOS) SE - 1.04 Update
+* Heart of the Beast - Alpha Werewolf Model
+* Hearthfire Extended -   CFTO Patch
 * Honed Metal Additional Materials
 * Honed Metal Revoiced
-* Blood and Silver - Cidhna Mine Expanded
-* Thieves Guild Requirements SE
-* JK's Skyrim - Patches
-* Sounds of Skyrim Complete SE - Fox Hotfix
 * Immersive Dragon Sounds SSE Port - USSEP Hotfix
-* Annoying cicada and insect sound replace
-* Enhanced Blood Textures - ENB Alpha Fix
+* Immersive Horses 2K   Horse Textures
 * Immersive Laundry - Replacer ESP for JK and DoS
-* Simple Children - Updated Textures
-* ApachiiSkyHair SSE 
-* UNP Female Body Mesh
-* Kala's Eyes 
-* The Eyes Of Beauty SSE - Elves
-* Heart of the Beast - Alpha Werewolf Model
-* Skyrim Special Edition Upscaled Textures (SSEUT) - Plants
-* Blended Roads Redone SE - Bridges 2k
-* Majestic Mountains - Mesh Tangent Space Fixes
+* Improved Camera
+* Jaxonz Positioner   Converted - Updated Script
+* JK's Skyrim - ETaC -   CFTO Patch
+* JK's Skyrim - ETaC - NSUTR Patch
+* JK's Skyrim + DoS +   ETaC + Holidays Patch
+* JK's Skyrim + DoS +   Outlaw Refuges + Sewers Patch
+* Kala's Eyes - Beast   Races (Standalone Variants)
+* Kala's Eyes - Elves   (Standalone Variants)
+* Kala's Eyes - Orsimer   (Standalone Variants)
+* Kala's Eyes - Orsimer   (Standalone Variants) ESL
+* Kala's Eyes - Orsimer   (Vanilla Replacer)
+* Kala's Eyes AIO   Update 1.2
+* Kala's Eyes AIO   Update 1.2 ESL
+* Landscape Fixes For   Grass Mods - Riverbed Edge Fix
+* Landscape Fixes For   Grass Mods - Vanilla Military Camps
 * Majestic Mountains - DynDOLOD 3.0 LOD Pack
-* Landscape Fixes For Grass Mods - Vanilla Military Camps
-* Landscape Fixes For Grass Mods - Riverbed Edge Fix
+* Majestic Mountains -   Mesh Tangent Space Fixes
+* Markarth Side Refine 
+* More Informative   Console
+* Northbourne NPCs of   Haafingar 
+* Northbourne NPCs of   Whiterun Hold 
+* Northbourne NPCs of   Winterhold 
+* powerofthree's   Papyrus Extender for SSE
+* powerofthree's Tweaks
+* powerofthree's Tweaks   INI File
+* Properties Without   Pestering
+* Requiem
+* Requiem - CCOR Patch
+* Requiem - Dragonborn   Patch
+* Requiem - WACCF and ACE Patch
+* Rudy HQ - More Lights   for ENB SE - Deathbells and Nirnroots
+* Scrambled Bugs
+* Simple Children -   Updated Textures
+* Sky Haven Temple   Gardens - JK's Skyrim Patch
+* SkyHUD Fixed
+* Skyrim 3D Misc - Butterchurn
+* Skyrim 3D Misc -   Chopping Block and Axe
+* Skyrim 3D Misc -   Dining Set
+* Skyrim 3D Misc -   Giant Mortar and Pestle
+* Skyrim 3D Misc -   Mammoth Cheese
+* Skyrim 3D Misc -   Markarth Cage
+* Skyrim 3D Misc -   Traps
+* Skyrim 3D Misc -   Winterhold Gate
+* Skyrim 3D Misc -   Woven Fence
+* Skyrim Special   Edition Upscaled Textures (SSEUT) - Armor
+* Skyrim Special   Edition Upscaled Textures (SSEUT) - Plants
+* SkyUI AIO Survival   (SAS)
+* Sounds of Skyrim   Complete SE - Fox Hotfix
+* Spell Research -   Requiem 5 patch
+* SSE Engine Fixes (Part 1)
+* Stormcloak Rebellion   Refine 
+* The Eyes Of Beauty SSE - Elves
+* Thieves Guild   Requirements SE
+* True Directional Movement
+* Unofficial Material   Fix - High Poly Project patch
+* UNP Female Body Mesh
 * Water for ENB
-* Rudy HQ - More Lights for ENB SE - Deathbells and Nirnroots
-* Skyrim Special Edition Upscaled Textures (SSEUT) - Armor
-* Unofficial Material Fix - High Poly Project patch
-* Frankly HD Miraak [SSE] - Hotfix
-* Skyrim 3D Misc 
-* Glorious Doors of Skyrim (GDOS) SE - 1.04 Update
+* Whiterun Hold Refine   
+
+
+
 </details>
 
 ### Removed Mods
 <details>
   <summary>Click to expand!</summary>
-* FadingSignal's Hide UI - Improved
-* Remove Enemies from Compass
-* Controller-mapping Unbound (Down Favorite)
-* Immersive Animations
-* Borgut1337's Dual Wield Parrying Non-SKSE Random Attacks (Oldrim conversion)
-* Wearable Lanterns
-* Wearable Lanterns - SE and VR Patch
-* Spell Research - Patch Compendium
-* Dynamic Things Alternative
-* Enhanced Skyrim Factions - The Companions Guild
-* Not So Fast - Mage Guild
-* All Geared Up Derivative SE - AllGUD
-* High Quality Tintmasks
-* Not Quite Vanilla NPC Overhaul - Argonians
-* WICO - Windsong Immersive Chracter Overhaul
-* TM Thalmor Overhaul SSE
-* EulogySC NPCs - Full version
-* Male Npc Overhaul SE
-* Followers Hirelings and Housecarls SSE
-* Dandy Husbands
-* Housecarl Companions Refine
-* Better Men of Skyrim SE
+
+* alduins wall retexture - concept   art
+* All Geared Up   Derivative SE - AllGUD
+* AllGUD Conditions Fix
+* Arvak - Legendary   Edition
+* Better Dynamic Snow SE
+* Better Men of Skyrim   SE
 * Better Men of Skyrim SE - Plugin Fix
-* Courageous Women of Skyrim AIO
-* Vahdin - Female Npc Replacer
-* The Ordinary Women SSE
-* The Ordinary Women SSE - USSEP ESP
-* Jarls Re-Imagined Redux
-* Shield Sisters Re-Imagined SE
-* Shield Sisters Re-Imagined SE - Iona Jordis Illia Hotfix
-* Improved Bards - Special Edition
-* Fresh Faces - SSE
-* Males of Skyrim
-* Kalilies NPCs 4.2
+* Bijin AIO UNP   NeverNude Patch
 * Bijin NPCs SE
 * Bijin Warmaidens SE
 * Bijin Wives SE
-* Taarie and Endarie Re-Imagined
-* Taarie and Endarie Re-Imagined Plugin Hotfix
-* Taarie and Endarie Re-Imagined - Reduced Tintmasks
-* Bijin AIO UNP NeverNude Patch
-* Pandorable's NPCs
-* Pandorable's NPCs Dawnguard
-* Pandorable's NPCs Dragonborn
-* Pandorable's NPCs - Males
-* Pandorable's NPCs - Males - Faendal Hotfix
-* Pandorable's NPCs - Males 2
-* Pandorable's Black-Briar Ladies
-* Pandorable's Lethal Ladies
-* Pandorable's Warrior Women
-* Pandorable's Initiates
-* Pandorable's Valerica
-* PAN_Brelyna
-* The Eyes of Beauty SSE - Vampires
-* Project Clarity - Creature Textures Redone
-* Skyrim Realistic Overhaul
-* Elwaps Speedtrees
-* Better Dynamic Snow SE
+* Borgut1337's Dual   Wield Parrying Non-SKSE Random Attacks (Oldrim conversion)
+* CleverCharff's Soul Cairn 2K - Voeille's Version
+* Column3
+* Courageous Women of Skyrim AIO
+* Dandy Husbands
+* Disable Cinematic Kills
+* Dovah Sonaak Dragon   Priest Masks
+* Dynamic Things Alternative
+* Enchantment Reload   Fix SE
+* Enhanced Skyrim Factions - The Companions Guild
+* EulogySC NPCs - Full   version
+* FadingSignal's Hide UI - Improved
+* Fresh Faces - SSE
+* High Quality Tintmasks for 3DNPCs
+* High Quality   Tintmasks for Immersive World Encounters
+* High Quality Tintmasks for JKs Skyrim
+* High Quality   Tintmasks for Relationship Dialogue Overhaul
+* High Quality Tintmasks for Vanilla NPCs
+* Housecarl Companions   Refine
+* Immersive Animations
+* Improved Bards -   Special Edition
+* Jarls Re-Imagined Redux
+* Kalilies NPCs 4.2
 * Majestic Mountains - BDS With LOD Fix
-* Project Clarity - Vanilla Armor Textures Redone
+* Male Npc Overhaul SE
+* Males of Skyrim
+* No More Creation Club   News
+* Not Quite Vanilla NPC Overhaul - Argonians
+* Not So Fast - Mage   Guild
+* PAN_Brelyna
+* Pandorable's   Black-Briar Ladies
+* Pandorable's Initiates
+* Pandorable's Lethal   Ladies
+* Pandorable's NPCs
+* Pandorable's NPCs -   Males
+* Pandorable's NPCs - Males - Faendal Hotfix
+* Pandorable's NPCs -   Males 2
+* Pandorable's NPCs Dawnguard
+* Pandorable's NPCs   Dragonborn
+* Pandorable's Valerica
+* Pandorable's Warrior   Women
+* Project Clarity - Creature Textures Redone
+* Project Clarity -   Vanilla Armor Textures Redone
+* Remove Enemies from Compass
+* Shield Sisters   Re-Imagined SE
+* Shield Sisters Re-Imagined SE - Iona Jordis Illia   Hotfix
+* SkyHaven HD by   CleverCharff 2K
+* Skyrim Realistic Overhaul 1.8 Update
+* Skyrim Realistic   Overhaul Part 1
+* Skyrim Realistic Overhaul Part 2
+* Skyrim Realistic   Overhaul Part 3
+* Spell Research - Patch Compendium
+* Spell Research -   Realistic Trading Stocks of Skyrim (with DnD Spellcasting Service) patch
+* Taarie and Endarie Re-Imagined
+* Taarie and Endarie   Re-Imagined - Reduced Tintmasks
+* Taarie and Endarie Re-Imagined Plugin Hotfix
+* The Eyes of Beauty   SSE - Vampires
+* The Ordinary Women SSE
+* The Ordinary Women   SSE - USSEP ESP
+* TM Thalmor Overhaul SSE
+* Underwater Treasure   SSE (Sea Rivers and Lakes version)
+* Vahdin - Female Npc Replacer
+* Wearable Lanterns
+* Wearable Lanterns - SE and VR Patch
+* WICO - Windsong   Immersive Chracter Overhaul
+
 </details>
 
 ### Download folder cleanup - Can be done pre release
