@@ -140,7 +140,7 @@ Fix: none, however avoiding the area where the crash occured for 24 hours normal
 
 ### Unidentified Random Crash (SkyrimSE.exe+C2A5F3)
 
-This crash basically means something went wrong somewhere. Every report we have recieved is for different "relevant objects". It is not unreproducable.
+This crash basically means something went wrong somewhere. Every report we have recieved is for different "relevant objects". It is not reproducable on demand.
 
 Fix: reload and redo.
                                                                                                 
