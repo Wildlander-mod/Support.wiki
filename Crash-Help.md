@@ -6,9 +6,40 @@ Firstly - try a PC reboot.
 
 if that doesn't work Uninstall the launcher from Add-remove programs, then download and manually install the most recent from https://github.com/Wildlander-mod/Launcher/releases/
 
-if using Norton and it blocks the launcher for intrusive activity (During startup - while its checking for updates) you may want to configure these settings https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/
+if using Norton and it blocks the launcher for intrusive activity (During startup - while its checking for updates) you may want to configure these settings https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/ to Exclude a URL or domain from monitoring URL: https://github.com/Wildlander-mod/Launcher/releases
 
-## **Launcher locks for Skyrim and immediately unlocks**
+## **Launcher locks for Skyrim and immediately unlocks**  
+
+### All versions
+Several Antivirus programs are known to cause issues with the list.
+
+1) BitDefender
+
+        * Does not like Wabbajack's Downgrading routine and can cause corruption preventing the game to launch.
+        * Causes crashes while saving.
+
+        Recommendations: Disable BitDefender during wabbajack install. Apply the following fixes after install to prevent crash on save
+              a) Easy solution - Turn off Advance Threat Defence when playing wildlander
+              b) proper Solutions Add a ADT exception for Wildlander\game-files\Stock Game\SkyrimSE.exe
+
+              If you also have "Ransomware Remediation" on Add Wildlander\game-files\ModOrganizer.exe       
+
+2) Webroot
+
+        *  Webroot Antivirus is completely incompatible with the .net Crash logging mod we use in the pack. It will cause a crash on Startup. 
+           To Play you need to shut down the antivirus completely from the system tray. 
+           There are no options you can tick, and no exclusions you can apply to make this antivirus play nice.
+
+![img](https://media.discordapp.net/attachments/881254575640838254/937500500360851466/unknown.png) 
+
+3) Mcaffee Antivirus is known to cause a corruption in the Skyrim downgrade during installation.
+
+         1) Disable Mcaffee 
+         2) Delete game-files\Stock game
+         3) Rerun Step 2 - Wildlander.wabbajack, choosing Overwrite installation and wait for install to complete.
+         4) you should now be able to launch.
+
+### Version 1.0 Only
 
 You *may* see a dialog popup saying preparing VFS and/or a command window.
 
@@ -24,10 +55,6 @@ Download
 Install ALL THREE. Yes, even the one which says consoles. Yes, we are SURE you need it. 
 
 if you have them - repair them anyway. Make sure you reboot.
-
-IMPORTANT NOTE: Webroot Antivirus is completely incompatible with the .net Crash logging mod we use in the pack. It will cause a crash on Startup. To Play you need to shut down the antivirus completely from the system tray. There are no options you can tick, and no exclusions you can apply to make this antivirus play nice.
-
-![image](https://media.discordapp.net/attachments/881254575640838254/937500500360851466/unknown.png)
 
 ## Launcher Errors
 
@@ -85,7 +112,7 @@ If you've never touched the pagefile, try performing the following steps:
 
 ---
 
-## When using a crossbow for the first time Crash code SkyrimSE.exe+7BEC84
+## When using a crossbow for the first time Crash code SkyrimSE.exe+7BEC84  (only affects Version 1.0)
 
  - The crossbow mod needs to initialise and cannot do this while in combat causing the CTD. 
 
@@ -93,7 +120,7 @@ Fix: When you get your crossbow - equip and unsheathe it right away (unless you 
 
 ---
 
-## Entering Windpeak Inn in dawnstar while on quest  "Rise in the East"  SkyrimSE.exe+C28E26
+## Entering Windpeak Inn in dawnstar while on quest  "Rise in the East"  SkyrimSE.exe+C28E26 (only affects Version 1.0)
 
 NPC Irlof is causing the game to bomb out. Fortunately he is just a "flavor" NPC so can be safely deleted. 
 
@@ -105,7 +132,7 @@ Fix: Use the following console commands to make him go away.
 
 ---
 
-## Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread)
+## Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread) (only affects Version 1.0)
 
 Caused by a City NPC dying while wearing cold weather gear (e.g cloaks, gloves, facemasks). Will be fixed in hotfix.
 
@@ -130,7 +157,7 @@ Installing this mod https://www.nexusmods.com/skyrimspecialedition/mods/62413/ a
 
 ---
 
-### Noble with Bodyguard crash (SkyrimSE.exe+10B9F52)
+### Noble with Bodyguard crash (SkyrimSE.exe+10B9F52) (only affects Version 1.0)
 
 This crash is caused by a random roadside spawn of a NPC with a bodyguard. The Noble has a bad facegen. This bug will be fixed in 1.1.
 
