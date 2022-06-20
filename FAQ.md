@@ -205,9 +205,11 @@ The launcher has therefore disabled any resolution known to cause the above issu
 
 # How do I update to the current version
 
-To update a Mod list, simply run Wabbajack again and get the newest list file from the "Browse Modlists" section. Select the same Download and Install folders you chose previously, and select the "Overwrite" option on the bottom right. Backup any changes you have made to the modlist since your original install as these will be lost. If you want to keep any mods you've added to your personal install, rename those mods to start with `[NoDelete]` to force Wabbajack to skip those files. Note that support still won't be officially provided; use this feature at your own discretion. 
+Backup any changes you have made to the modlist since your original install as these will be lost. If you want to keep any mods you've added to your personal install, rename those mods to start with `[NoDelete]` to force Wabbajack to skip those files. Note that support still won't be officially provided; use this feature at your own discretion. 
 
-The latest version will always be available [here](https://www.wildlandermod.com/download)
+Then follow the instructions [here](https://github.com/Wildlander-mod/Support/wiki/How-to-update)
+
+The latest version will always be available [here](https://www.wildlandermod.com/download) for clean installations
 
 Please Note: Some updates will require a brand new game and are not save compatible.
 
