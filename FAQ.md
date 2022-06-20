@@ -15,7 +15,6 @@
 - [Can I see the mod lists?](#can-i-see-the-mod-lists)
 - [Can I see the differences between Ultimate Skyrim and Wildlander?](#can-i-see-the-differences-between-ultimate-skyrim-and-wildlander)
 - [Does this mod pack support other languages?](#does-this-mod-pack-support-other-languages)
-- [Does this pack support ultrawide resolutions](#does-this-pack-support-ultrawide-resolutions)
 - [How do I update to the current version](#how-do-i-update-to-the-current-version)
 - [Do I have to update](#do-i-have-to-update)
 - [How do I uninstall](#how-do-i-uninstall)
@@ -163,15 +162,9 @@ Reports of anywhere from 8 hours to 4 days - depending on how much attention you
 
 # Can I see the mod lists?
 
-> Ultra: (https://loadorderlibrary.com/lists/wildlander-ultra-profile)
+> Full: (https://loadorderlibrary.com/lists/wildlander-11-official-standard-mods)
 > 
-> High: (https://loadorderlibrary.com/lists/wildlander-high-profile)
-> 
-> Medium: (https://loadorderlibrary.com/lists/wildlander-medium-profile)
-> 
-> Low: (https://loadorderlibrary.com/lists/wildlander-low-profile)
-> 
-> Potato: (https://loadorderlibrary.com/lists/wildlander-potato-profile)
+> Potato: (https://loadorderlibrary.com/lists/wildlander-11-official-potato-mods)
 
 ----------
 
@@ -184,22 +177,6 @@ Yes - Click [Here](https://github.com/Wildlander-mod/Support/wiki/Changes-From-U
 # Does this mod pack support other languages?
 
 No and if you try then SKSE crashes from Mod Organizer. You will need to install English Skyrim - Special Edition to play this modpack.
-
-----------
-
-# Does this pack support ultrawide resolutions
-
-Unfortunately, the Wildlander is not capable of supporting Full screen Ultrawide resolutions. The end result from our testing is as below.
-
-* Camera issues - Too zoomed in during character creation, Fish-eye camera (E.g NPC's close to you are distorted/stretched)
-* UI Elements misaligned, being drawn partially off screen, some elements which should be centred far to the right or just plain missing completely
-* Blank "pop-ups" E.g Informational messages during the new game process.
-
-![image](https://user-images.githubusercontent.com/26418143/145678355-6c1376e3-86de-4033-be4c-08e9b14779bd.png)
-![image](https://user-images.githubusercontent.com/26418143/146077138-966a88f8-3b23-43f0-8183-11931ffc97ef.png)
-
-
-The launcher has therefore disabled any resolution known to cause the above issues, No support will be provided to allow Ultrawide resolutions. Any attempts by yourself to do so will be considered a unsupported custom install - this will deny you access to support.
 
 ----------
 
@@ -250,13 +227,13 @@ No, you can have them on seperate drives - just make sure you point your Downloa
 
 ## How much drive space do I need
 
-Around 180gb
+Around 120gb
 
 ----------
 
 ## How many mods
 
-507
+521
 
 ----------
 
@@ -287,31 +264,6 @@ Check Task manager, if wabbajack is not using any network resources, its likely 
 4.  If above fails then manually download the file using the following procedure:-
     
 If these files hang, manually download and add to your wabbajack specified download folder (still zipped)
-
-**Skyrim realistic overhaul**
-
-https://www.moddb.com/downloads/start/116891?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 1
-
-https://www.moddb.com/downloads/start/116927?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 2
-
-https://www.moddb.com/downloads/start/116934?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 3
-
-https://www.moddb.com/downloads/start/139489?referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads 1.8 Update
-
-**Speedtrees** 
-
-https://mega.nz/file/xUc0zRLY#NYwbmmHOZhpSF2hpV7hMRYejgZsL_MAIVv_DfjK9JRM
-
-**Wildlander-Output-NPC / Wildlander-Output-Core_1-0-0 / Wildlander-Output-Full**
-
-https://build.wabbajack.org/authored_files use the (Slow) HTTP Direct Link
-
-**High poly head 1.4**
-
-You need to create a Vector plexus account to download high poly head. 
-if you are still having difficulties downloading this  file through Wabbajack You can download the file manually https://vectorplexus.com/files/file/283-high-poly-head/
-
-**Nexus mods**
 
 you may need to use a VPN and/or different browsers to download these files. We are not sure why nexus is blocking access. Premium users can try this 
 ![img](https://cdn.discordapp.com/attachments/881254575640838254/929341753885085738/unknown.png)
@@ -370,8 +322,7 @@ Shaders Drop down
 
 These control the level of ENB Shaders being applied. The Shaders dropdown determines the quality of post-processing effects, such as environment lighting, particle lighting, ambient occlusion, sun rays, and water effects. These elements are very heavy on the GPU.
 
-- Ultra  - Default Zangdar's ENB Everything on, All the bells and whistles 
-- Medium - Zangdar ENB Performance preset 
+- High   - Default Zangdar's ENB Everything on, All the bells and whistles 
 - Low    - Zangdar ENB Performance preset W/o Ambient Occlusion 
 - No ENB - Run without shaders at all
 
@@ -448,11 +399,10 @@ Uninstall the launcher from Add-remove programs, then download and manually inst
 
 ## I'm nosey, There are Errors in mod organizer, why is this stuff disabled
 
-    1) It has a form 43 plugin. We know - this'll be fixed in the hotfix
-    2) Reporting files in the overwrite - these are your crash logs
-    3) All the Npc overhauls are disabled - They are supposed to be - they are for Dylan's use only - Hence "DEV RESOURCES" label.
-    4) There are mods with Red X's - these are merged into the wildlander ESP - its perfectly normal
-    5) Mod XXX is out of date - Perfectly normal for modlists to have older versions of mods, Some mods update several times a month and the list wont ever be able to keep up.
+    1) Reporting files in the overwrite - these are your crash logs
+    2) All the Npc overhauls are disabled - They are supposed to be - they are for Dylan's use only - Hence "DEV RESOURCES" label.
+    3) There are mods with Red X's - these are merged into the wildlander ESP - its perfectly normal
+    4) Mod XXX is out of date - Perfectly normal for modlists to have older versions of mods, Some mods update several times a month and the list wont ever be able to keep up.
 
 Finally - your should be using the launcher to play - entering mod organizer is unnecessary unless you are running Window 7. 
 
@@ -615,9 +565,9 @@ This is a 'Minor Arcana' change that prevents weak characters from acquiring Vam
 
 ----------
 
-## Can I remove Quick restore from control
+## Can I remove Block/Parry from control
 
-Yes - The keybinding for this is in Iequip. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default keybind.
+Yes - The keybinding for this is in Dual Wield Block. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default keybind.
 
 ----------
 
@@ -679,6 +629,11 @@ Note: You can buy Breezehome before this at a much more expensive price, but unl
 ## How do I start the Dragonborn questline
 
 Dragonborn content is available after completing "A Blade in the Dark" during the Main Quest.
+
+----------
+## How do I progress the compaions storyline
+
+You need to do 5 radients inbetween each Quest
 
 
 # **Crafting Questions**
