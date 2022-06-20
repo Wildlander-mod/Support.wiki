@@ -1,4 +1,4 @@
-Make sure Mod organiser is closed, Skyrim is closed and the launcher is closed before proceeding.
+Before proceeding, make sure that Mod Organizer is closed, Skyrim is closed, and the launcher is closed.
 
 1) Open Wabbajack and wait for it to update.
 
