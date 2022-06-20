@@ -1,3 +1,8 @@
+## 1.1 Keybindings
+![image](https://user-images.githubusercontent.com/26418143/174685543-2c15e5cf-c830-478f-b307-d2103ffad9ae.png)
+
+## 1.0 Keybindings
+
 ![keybindings](https://cdn.discordapp.com/attachments/746090937167642696/930238187811524668/ultsky-controls.png)
 
 
