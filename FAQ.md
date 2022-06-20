@@ -113,6 +113,16 @@ Several Antivirus programs are known to cause issues with the list.
 
 ![img](https://media.discordapp.net/attachments/881254575640838254/937500500360851466/unknown.png) 
 
+3) Mcaffee Antivirus is known to cause a corruption in the Skyrim downgrade during installation.
+
+         1) Disable Mcaffee 
+         2) Delete game-files\Stock game
+         3) Rerun Step 2 - Wildlander.wabbajack, choosing Overwrite installation and wait for install to complete.
+         4) you should now be able to launch.
+
+4) Norton
+
+if using Norton and it blocks the launcher for intrusive activity (During startup - while its checking for updates) you may want to configure these settings https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/ to Exclude a URL or domain from monitoring URL: https://github.com/Wildlander-mod/Launcher/releases
 
 ----------
 
