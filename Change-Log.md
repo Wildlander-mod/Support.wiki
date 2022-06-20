@@ -1,4 +1,4 @@
-# V1.1.0 - Coming Soon
+# V1.1.0 - Planned release 20/06/22
 
 NOT SAVE COMPATIBLE. Will require a new game.
 
