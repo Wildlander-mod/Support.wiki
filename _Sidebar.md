@@ -96,6 +96,8 @@
 
 
 ## Crafting
+
+### 1.0 Crafting
   * [Player Crafting - Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
   * [Player Crafting - Advanced](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting---With-Perks-Required)
   * [Tanning](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tanning-Rack)
@@ -115,6 +117,9 @@
        * [Cooking](https://github.com/Wildlander-mod/Support/wiki/Cooking-Other)
        * [Other Forge Crafting](https://github.com/Wildlander-mod/Support/wiki/Other-Forged-Crafting)
 
+### 1.1 Crafting 
+Coming soon
+
 ## Mod Deep Dives
 * [Properties Without Pestering](https://github.com/Wildlander-mod/Support/wiki/Properties-Without-Pestering)
 * Follower Live Package
@@ -132,7 +137,6 @@
 * [UESP Skill Book locations](https://en.uesp.net/wiki/Skyrim:Skill_Books)
 * [Mine Locations & Contents](https://github.com/Wildlander-mod/Support/wiki/Mine-locations-and-contents.)
 
-
 ## Class Guides
 * [Template](https://github.com/Wildlander-mod/Support/wiki/Class-Guide-Template)
 
@@ -143,6 +147,6 @@
 * [UESP Interactive Skyrim Map](https://srmap.uesp.net/)
 * [UESP Interactive Solsthiem Map](https://dbmap.uesp.net/)
 
-
 ## Modlists
 * [V1.0.0](https://github.com/Wildlander-mod/Support/wiki/V1.0.0)
+* [V1.1.0](https://github.com/Wildlander-mod/Support/wiki/V1.1.0)
