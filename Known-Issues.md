@@ -14,6 +14,7 @@ This document will contain all of the known gameplay related issues. It excludes
   - [Outlaw Refuges.](#outlaw-refuges)
   - [Bathing](#bathing)
   - [Improved Camera](#Improved-Camera)
+  - [When I equip my Lantern/Backpack I get a pouch/book/holder/carpet appearing at my feet](#when-i-equip-my-lanternbackpack-i-get-a-pouchbookholdercarpet-appearing-at-my-feet)
 - [Immersion issues](#immersion-issues)
   - [NPC's](#npcs)
   - [Objects / Buildings](#objects--buildings)
@@ -81,6 +82,14 @@ Work around: don't take a bath in cold water ;)
 ## Improved Camera
  - Camera can go wonky opening the Tab Menu whilst on horse back. (rarely happens)
  - Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
+
+## When I equip my Lantern/Backpack I get a pouch/book/holder/carpet appearing at my feet
+
+You can possibly solve it by either dropping and buying a new item OR by dropping your item and using console commands help "item" and Player.Additem <itemid> 1
+1) Reporting files in the overwrite - these are your crash logs
+2) All the Npc overhauls are disabled - They are supposed to be - they are for Dylan's use only - Hence "DEV RESOURCES" label.
+3) There are mods with Red X's - these are merged into the wildlander ESP - its perfectly normal
+4) Mod XXX is out of date - Perfectly normal for modlists to have older versions of mods, Some mods update several times a month and the list wont ever be able to keep up.
 
 ---
 
