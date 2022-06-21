@@ -468,6 +468,18 @@ For any other types of keyboards you will need to rebind the keys yourself from 
 There is an appropriate guide [here](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
 
 ----------
+
+### How Do i do a customised start (vampire, werewolf, no perks)
+
+When you get the message that its finalising wildlander and have clicked OK - hit F10.
+
+Wildlander will then go into manual configuration mode.
+
+once you get the message warning you that you hit f10. Hit ok then escape
+
+Then go to mod configuration menu and Skyrim unbound and customise how you want to start exactly.
+
+----------
 ## Some sounds arent playing, how do I Fix?
 
 If you can not hear most of the combat sounds such as swings a sword, use a spell (ex: flame, heal, etc.), opens a container, footsteps, etc. However, talking to NPCs, drawing or sheathing a sword and wolves in the background sounds do work. 
