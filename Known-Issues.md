@@ -56,6 +56,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 
 # Gameplay Issues
 - Bookshelves can be used to duplicate items placed upon them
+- Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
 
 ---
 
