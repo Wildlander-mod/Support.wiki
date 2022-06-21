@@ -1,17 +1,5 @@
 # Wabbajack Installation Issues
 
-## Vector Plexus is down
-
-You need Vector Plexus to download High poly head - fortunatly this site has several mirrors listed below.
-
-If wabbajack cannot communicate with the primary site - you can try to login and manually download from any of these sites. Once you have the zip - place the file (still zipped) into the same folder as "Elwaps speed trees"
-
-Primary: https://vectorplexus.com/files/file/283-high-poly-head/
-
-Mirror 1: https://vectorplexus.sh1ny.net/files/file/283-high-poly-head/
-
-Mirror 2: https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing
-
 ---------
 
 ## Do I have to install both game and downloads to same drive
@@ -22,13 +10,13 @@ No, you can have them on seperate drives - just make sure you point your Downloa
 
 ## How much drive space do I need
 
-Around 180gb
+Around 135gb
 
 ----------
 
 ## How many mods
 
-507
+521
 
 ----------
 
@@ -60,39 +48,16 @@ Check Task manager, if wabbajack is not using any network resources, its likely 
     
 If these files hang, manually download and add to your wabbajack specified download folder (still zipped)
 
-**Skyrim realistic overhaul**
+**Dyndolod**
 
-https://www.moddb.com/downloads/start/116891referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 1
+This file is quite large - and on slower internet connections's may timeout.
 
-https://www.moddb.com/downloads/start/116927referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 2
+in the event of this occuring for you you can try downloading Resources - Wildlander Full from nexus manually, and placing it in your downloads folder still zipped: https://www.nexusmods.com/skyrimspecialedition/mods/70016? 
 
-https://www.moddb.com/downloads/start/116934referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads Part 3
-
-https://www.moddb.com/downloads/start/139489referer=https%3A%2F%2Fwww.moddb.com%2Fmods%2Fskyrim-realistic-overhaul%2Fdownloads 1.8 Update
-
-**Speedtrees** 
-
-https://mega.nz/file/xUc0zRLY#NYwbmmHOZhpSF2hpV7hMRYejgZsL_MAIVv_DfjK9JRM
-
-**Wildlander-Output-NPC / Wildlander-Output-Core_1-0-0 / Wildlander-Output-Full**
-
-https://build.wabbajack.org/authored_files use the (Slow) HTTP Direct Link
-
-**High poly Head**
-
-Primary: https://vectorplexus.com/files/file/283-high-poly-head/
-
-Mirror 1: https://vectorplexus.sh1ny.net/files/file/283-high-poly-head/
-
-Mirror 2: https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing
-
-
-**Nexus mods**
+**Nexus mods in general**
 
 you may need to use a VPN and/or different browsers to download these files. We are not sure why nexus is blocking access. Premium users can try this 
 ![img](https://cdn.discordapp.com/attachments/881254575640838254/929341753885085738/unknown.png)
-
-
 
 For any failed mods which are not mentioned above Search this for the mod(s) and manually download.
 https://github.com/wabbajack-tools/mod-lists/blob/master/reports/wildlander/status.md 
