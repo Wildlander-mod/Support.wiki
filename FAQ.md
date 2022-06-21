@@ -44,6 +44,7 @@
   - [Can I see a list of Known issues](#can-i-see-a-list-of-known-issues)
   - [How can I see the keybindings](#how-can-i-see-the-keybindings)
   - [My keybindings don't work](#my-keybindings-dont-work)
+  - [How Do I do a customised start (vampire, werewolf, no perks)](#how-do-i-do-a-customised-start-vampire-werewolf-no-perks)
   - [Some sounds arent playing, how do I Fix?](#some-sounds-arent-playing-how-do-i-fix)
   - [Why can't I Learn the first crafting perk](#why-cant-i-learn-the-first-crafting-perk)
   - [Why can't I run or Why is my stamina going down for no reason](#why-cant-i-run-or-why-is-my-stamina-going-down-for-no-reason)
@@ -469,7 +470,7 @@ There is an appropriate guide [here](https://github.com/Wildlander-mod/Support/w
 
 ----------
 
-### How Do i do a customised start (vampire, werewolf, no perks)
+### How Do I do a customised start (vampire, werewolf, no perks)
 
 When you get the message that its finalising wildlander and have clicked OK - hit F10.
 
