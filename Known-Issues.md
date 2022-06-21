@@ -77,6 +77,9 @@ If bathing in very cold water, it can kill you before the animation finishes.
 
 Work around: don't take a bath in cold water ;)
 
+## Improved Camera
+ - Camera can go wonky opening the Tab Menu whilst on horse back. (rarely happens)
+
 ---
 
 # Immersion issues
