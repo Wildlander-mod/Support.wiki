@@ -18,8 +18,8 @@ Before proceeding, make sure that Mod Organizer is closed, Skyrim is closed, Wab
 
 ![image](https://user-images.githubusercontent.com/26418143/174670914-ff9e0778-2570-4cca-9e6a-2004158d04ec.png)
 
-5) Wait for installtion to complete - Manual users you will be downloading around 60 new mods.
+5) Wait for installation to complete - Manual users you will be downloading around 60 new mods.
 
 6) Open your launcher and click launch.
 
-Thats all folks.
+That's all folks.
