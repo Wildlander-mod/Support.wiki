@@ -1,4 +1,30 @@
-# V1.1.0 - Planned release 20/06/22
+# V1.1.2 - release 21/06/22 
+
+If updating from 1.0 - you will need a new game. If updating from 1.1 or 1.1.0.1 its save safe.
+
+* Further Fix for Outlaw refuges
+* Correction to invisible Necromancers Amulet - Reverted the model back to vanilla from CCOR
+* Fix to illusion Upkeep doubling up
+* Removed Duplicated Steel Armor - white recipes.
+* Updated Northern Flax effects to remove instant duration and improve balance
+* Added a guaranteed Iron Lantern to Belethor specifically, also added iron lanterns to survival leveled list
+* Removed high poly head head parts from Serana record (should be default Serana.esp head parts)
+* Made Frostfall and Attribute bars permanently visible again
+* Adjusted Nordic Barding and Saddle to require Advanced Blacksmithing
+* Fixed Irkngthand War Axe recipe not having proper Ebony perk and quest requirement
+* Reduced value of Imperial & Stormcloak horse armor to make them a bit less exploitable
+* Reduced value of Ancient Nordic Honed Heavy Bow
+* Added Hawk Feathers to Forsworn Light Bow recipe to offset its value
+* Returning the ability to adopt stolen horses via IH json, at least in the interim
+* Added a guaranteed set of 5 iron and 5 steel hunting knives to blacksmith minimums
+* Removed the ability to sell harvested crops back to farmers as this wasnt using the Speechccraft perks
+* Corrected description of campfire perk Unyeilding
+
+
+# V1.1.1 - release 21/06/22
+* Hot fix to fix download of Dyndolod and install the correct version fo wildlander.esp.
+
+# V1.1.0 - release 20/06/22
 
 NOT SAVE COMPATIBLE. Will require a new game.
 
