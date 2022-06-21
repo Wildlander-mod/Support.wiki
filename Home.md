@@ -1,5 +1,4 @@
-### Important: This wiki is under construction and content can be added on a daily basis.
-
+### Important : This Wiki is currently being updated to 1.1. Until completed - some guides will be out of date.
 
 Wildlander is a total conversion modpack for _The Elder Scrolls V: Skyrim Special Edition_ that aims to bring the frozen north into your home. Whether you want to call it immersion, realism, role-playing, or simple masochism, the end-goal is to make you actually feel like an intrepid adventurer climbing snow-covered mountains, delving into ancient ruins, and getting your bits bitten off by packs of hungry wolves.
 
