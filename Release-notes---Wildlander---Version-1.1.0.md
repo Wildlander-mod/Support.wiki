@@ -1,5 +1,3 @@
-Note: Provisional Changelog - Bugs are still being squashed!
-
 ### Bug
 <details>
   <summary>Click to expand!</summary>
