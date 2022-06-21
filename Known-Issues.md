@@ -13,6 +13,7 @@ This document will contain all of the known gameplay related issues. It excludes
 - [Mod Issues.](#mod-issues)
   - [Outlaw Refuges.](#outlaw-refuges)
   - [Bathing](#bathing)
+  - [Improved Camera](#Improved-Camera)
 - [Immersion issues](#immersion-issues)
   - [NPC's](#npcs)
   - [Objects / Buildings](#objects--buildings)
@@ -79,6 +80,7 @@ Work around: don't take a bath in cold water ;)
 
 ## Improved Camera
  - Camera can go wonky opening the Tab Menu whilst on horse back. (rarely happens)
+ - Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
 
 ---
 
