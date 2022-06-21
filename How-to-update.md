@@ -1,6 +1,6 @@
 Before proceeding, make sure that Mod Organizer is closed, Skyrim is closed, Wabbajack is closed, and the launcher is closed.
 
-**To ensure you perform a clean install - Delete your Game-files\Mods folder before continuing.** 
+---> **To ensure you perform a clean install - Delete your Game-files\Mods folder before continuing.** <-----
 
 1) Open Wabbajack and wait for it to update.
 
