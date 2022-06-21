@@ -86,7 +86,7 @@ You can download and install from [here](https://www.wildlandermod.com/download)
 ----
 # How do I donate to the project?
 
-if you would like to buy your friendly neighborhood support person a drink: https://ko-fi.com/wildlanderteam
+if you would like to buy your friendly neighbourhood support person a drink: https://ko-fi.com/wildlanderteam
 
 Or Support Dylan Himself on Patreon: https://www.patreon.com/dylanbperry 
 
@@ -123,7 +123,7 @@ Several Antivirus programs are known to cause issues with the list.
 
 4) Norton
 
-if using Norton and it blocks the launcher for intrusive activity (During startup - while its checking for updates) you may want to configure these settings https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/ to Exclude a URL or domain from monitoring URL: https://github.com/Wildlander-mod/Launcher/releases
+if using Norton and it blocks the launcher for intrusive activity (During start up - while its checking for updates) you may want to configure these settings https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/ to Exclude a URL or domain from monitoring URL: https://github.com/Wildlander-mod/Launcher/releases
 
 ----------
 
@@ -135,7 +135,7 @@ Not unless your short of hard drive space - Ultsky uses Oldrim, Wildlander uses 
 
 # What version of Special Edition is needed?
 
-The Steam version of Elder Scrolls V: Skyrim Special Edition - Update 1.6.353 (AKA the free Anniversary update) installed in english (https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/). You do **not** need Elder Scrolls V: Skyrim Anniversary Upgrade which is a DLC made available at the same time
+The Steam version of Elder Scrolls V: Skyrim Special Edition - Update 1.6.353 (AKA the free Anniversary update) installed in English (https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/). You do **not** need Elder Scrolls V: Skyrim Anniversary Upgrade which is a DLC made available at the same time
 
 If you have downgraded back to Special edition version 1.5.97, you will need to verify game files.
 
@@ -161,7 +161,7 @@ Special edition is a completely different version of game engine (64 bit instead
 
 # When is Ultimate Skyrim returning?
 
-A installer will be available exclusively from the website with the launch of wildlander 1.1. It won't be returning to the wabbajack gallery.
+A installer will be available exclusively from the website with the launch of Wildlander 1.1. It won't be returning to the wabbajack gallery.
 
 ----------
 
@@ -233,7 +233,7 @@ You can however safely move your download folder to another hard drive.
 
 ## Do I have to install both game and downloads to same drive
 
-No, you can have them on seperate drives - just make sure you point your Download location to where you want the zip files it live.
+No, you can have them on separate drives - just make sure you point your Download location to where you want the zip files it live.
 
 ----------
 
@@ -335,7 +335,7 @@ Shaders Drop down
 These control the level of ENB Shaders being applied. The Shaders dropdown determines the quality of post-processing effects, such as environment lighting, particle lighting, ambient occlusion, sun rays, and water effects. These elements are very heavy on the GPU.
 
 - High   - Default Zangdar's ENB Everything on, All the bells and whistles 
-- Low    - Zangdar ENB Performance preset W/o Ambient Occlusion 
+- Low    - Zangdar ENB Performance pre-set W/o Ambient Occlusion 
 - No ENB - Run without shaders at all
 
 ----------
@@ -383,7 +383,7 @@ Ensure the following:
 
 You may see a dialog popup saying preparing VFS and/or a command window.
 
-Firstly - Make sure you are logged into the steam account which owns skyrim.
+Firstly - Make sure you are logged into the steam account which owns Skyrim.
 
 If you are - You are missing a prerequisite from the install guide. https://www.wildlandermod.com/download#before-we-begin
 
@@ -412,7 +412,7 @@ Uninstall the launcher from Add-remove programs, then download and manually inst
 ## I'm nosey, There are Errors in mod organizer, why is this stuff disabled
 
     1) Reporting files in the overwrite - these are your crash logs
-    2) All the Npc overhauls are disabled - They are supposed to be - they are for Dylan's use only - Hence "DEV RESOURCES" label.
+    2) All the Npc overhauls are disabled - They are supposed to be - they are just Dummy files to ensure the authors get download credit - Hence "DEV RESOURCES" label.
     3) There are mods with Red X's - these are merged into the wildlander ESP - its perfectly normal
     4) Mod XXX is out of date - Perfectly normal for modlists to have older versions of mods, Some mods update several times a month and the list wont ever be able to keep up.
 
@@ -437,7 +437,7 @@ Currently, we are not supporting any form of modification of Wildlander.
 
 Any modifications are done at your own risk and will deny you access to support.
 
-Changing the mod list - even simple changes can break mod lists in surprising ways.  Requiem touches all parts of skyrim and generally requires patches to add anything. 
+Changing the mod list - even simple changes can break mod lists in surprising ways.  Requiem touches all parts of Skyrim and generally requires patches to add anything. 
 
 If you want to do it anyway - I will give this free advise - don't run LOOT, it will break the modlist any mods should be added and ordered manually..
 
@@ -472,7 +472,7 @@ There is an appropriate guide [here](https://github.com/Wildlander-mod/Support/w
 
 ### How Do I do a customised start (vampire, werewolf, no perks)
 
-When you get the message that its finalising wildlander and have clicked OK - hit F10.
+When you get the message that its finalising Wildlander and have clicked OK - hit F10.
 
 Wildlander will then go into manual configuration mode.
 
@@ -481,7 +481,7 @@ once you get the message warning you that you hit f10. Hit ok then escape
 Then go to mod configuration menu and Skyrim unbound and customise how you want to start exactly.
 
 ----------
-## Some sounds arent playing, how do I Fix?
+## Some sounds aren't playing, how do I Fix?
 
 If you can not hear most of the combat sounds such as swings a sword, use a spell (ex: flame, heal, etc.), opens a container, footsteps, etc. However, talking to NPCs, drawing or sheathing a sword and wolves in the background sounds do work. 
 
@@ -510,7 +510,7 @@ You need a book called The Craftsman's Manual in your inventory. It can be purch
 
 ## Why can't I run or Why is my stamina going down for no reason
 
-Requiem applies a Stamina draining effect when you run, and when you wear armor without the first perk in the heavy/evasion armor tree. Running is the normal speed you move at if you aren't sprinting or specifically holding down the “walk” button. To combat this, make sure to buy food with a “Regenerate 1 stamina per second for X seconds” effect and keep that buff up at all times.
+Requiem applies a Stamina draining effect when you run, and when you wear Armor without the first perk in the heavy/evasion Armor tree. Running is the normal speed you move at if you aren't sprinting or specifically holding down the “walk” button. To combat this, make sure to buy food with a “Regenerate 1 stamina per second for X seconds” effect and keep that buff up at all times.
 
 **NO YOU CANNOT DISABLE IT, PLEASE DON'T ASK!**
 
@@ -597,7 +597,7 @@ Yes - The keybinding for this is in Dual Wield Block. Lizzy (being the sensible 
 
 ## How Do I Enable Permadeath
 
-In short - there is no permadeath in wildlander as they are all known to cause issues. 
+In short - there is no permadeath in Wildlander as they are all known to cause issues. 
 
 Instead of a 'permadeath mod' the player, upon dying is presented with the Requiem death dialog telling you to load a save. If you wish to be permadeath, then you should exit and restart skyrim at this point then create a new character.
 
@@ -613,7 +613,7 @@ To name a few problems:
 
 * You are attacked by a melee opponent. You plan to block the attack and will survive it, but the game engine decides otherwise and plays a kill move - as under requiem, killmoves can be performed on the player. The result:- you are dead. (the same if you plan to evade the attack)
 * You are sneaking and aim an arrow on a mage. This will one-shot the mage. The kill move plays, the mage becomes aware of you, suddenly it's no longer a sneak attack, the mage lives and kills you.
-* You sneak behind a bandit, you plan to one-shot him with a dagger attack. The attack succeeds, the kill move plays, nobody detects you but the bandit didn't die, is still full health turns around and kills you (this can still happen under wildlander as for whatever reason one-hand kill moves don't get disabled)
+* You sneak behind a bandit, you plan to one-shot him with a dagger attack. The attack succeeds, the kill move plays, nobody detects you but the bandit didn't die, is still full health turns around and kills you (this can still happen under Wildlander as for whatever reason one-hand kill moves don't get disabled)
 * You are sniping with a bow. Every arrow will kill a bandit. Every time you loose the arrow, a kill-move plays. But thanks to the kill move, every arrow lands on the ground before it reaches the bandit, therefore the bandit didn't die.
 * You are attacking a group of enemies with a 2-handed Axe and mid fight a kill move fires (as in requiem they can happen on any enemy) - his friends kill you while the cinematic plays
 * You are on a ridge and shoot arrows to something below you. All arrows hit, except the one from the kill move, which collides with the invisible barrier of the ridge
