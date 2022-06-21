@@ -105,7 +105,7 @@ Daily power of muffle and invisibility for 300 seconds
 
 Once you spawn into the world the first thing a new character should make sure of is that they get to a safe location. For brand new players Riverwood is ideal to start with. Riverwood has plentiful trees for wood gathering, a river to drink from, a free wood chopping axe at the lumber mill, a tent, and cooking fire. The ideal Spawn points to get to this location would be Whiterun Inn, then run up. or more dangerous Helgan or Falkreath borders and run down.
 
-To start earning money in order to feed yourself, you should get a wood chopping axe or a war axe and “Attack” to harvest trees (or use the chopping blocks at the lumber mills). Sell this wood to give yourself a bit of coin.
+To start earning money in order to feed yourself, you should get a wood chopping axe or a war axe and “Attack” to harvest trees (or use the chopping blocks at the lumber mills). Sell this wood to give yourself a bit of coin. Another good way to earn some early game gold is with fishing. You can purchase a fishing rod from a general merchant - Equip it as a weapon then "attack" a water source to start fishing. Follow the onscreen instructions. Once you have caught your first item - you can the hit "e" to cast again.
 
 If you select “smithing” as a starting skill, use the gold to purchase some salt. You should then activate the cows to collect the milk they produce. Finally,  move to a cooking pot and use the crafting (Hotkey “right shift”) to turn the wood into flutes and sell to the Riverwood Trader. If you are not a smith, you can still harvest the cows and drink or sell the milk.
 
@@ -113,12 +113,14 @@ You can also use the wood you obtain to level your camping skills by making kind
 
 Bathing should be done regularly using the (Hotkey “’ ‘/@ ”) in the river - there are penalties applied to speech and disease resistance the dirtier you are so before selling or buying anything, always bathe.
 
-Food can be purchased from the Inn or by cooking raw meat at the fire using the (Hotkey > ). 
+Food can be purchased from the Inn or by cooking raw meat at the fire using the (Hotkey Right Shift). 
 
 Up until you have a few levels under your belt - beware of wildlife - they will kill you.
 
 One of your first purchases should be a hunting knife from the general store or the local Blacksmith  - as any dead animals can be harvested for food, skins, and alchemy ingredients and having a knife improves your skills. You should also invest in a backpack, cloak and additional waterskins. As a mage character - as Research journal is recommended for training purposes. For alchemists, a mortar and pestle is suggested for crafting on the fly.
-Skyrim is dark at night so torches or a travel lantern (and oil) is highly suggested. Travel Lanterns take up a belt slot and can be turned on or off as needed with the ‘L’ hotkey. More Importantly unlike a torch, they don’t require you to hold it in your hand so you can fight if needed.
+
+Skyrim is dark at night so torches or a lantern is highly suggested. Lanterns take up a belt slot and can be turned on or off as needed with the ‘L’ hotkey. More Importantly unlike a torch, they don’t require you to hold it in your hand so you can fight if needed.
+
 Waterskins are a portable source of water that can be filled from any water source and pressing (hotkey ;),  using a well bucket or by using them from your inventory screen.
 
 Armor/clothing now has two additional statistics - Cover which protects you from wet weather, and warmth which protects from cold. So if upgrading your gear - make sure you pick appropriate stats for where you plan on traveling to. 
@@ -144,22 +146,28 @@ Confronted with this, a lot of people ask what they are supposed to do on Lv 1-5
  
 ## Damage Skills
 
-For Melee , archers, or destruction mages - you can head to Whiterun and train on the training dummies at the Jorrvaskr in Whiterun, or to any town – most have dummies. There are two methods, you can use the “activate” option, which only gives a small amount of experience. Or you can actually attack the dummies - giving faster experience at the cost of damaging your weapons. Make sure you monitor your active effects and if you are too tired to train you won’t benefit from the experience. If you get too tired - sleep. 
-
+For Melee , archers, or destruction mages - you can head to Whiterun and train on the training dummies at the Jorrvaskr in Whiterun, or to any town – most have dummies. Activate the Dummy and set how long you want to train for. Make sure you monitor your active effects and if you are too tired to train you won’t benefit from the experience. If you get too tired - sleep. 
  
 ## Magic
- You can use the Research journal to research the spells you have equipped in your hands for “none offensive” spells e.g. conjuration’s spirit wolf. You will need a research journal in your inventory to do this. 
+
+You can use the Research journal to research the spells you have equipped in your hands for “none offensive” spells e.g. conjuration’s spirit wolf. You will need a research journal in your inventory to do this. 
 
 ## Armor / Block
-Running in armor will also slowly level it. for block - you can Shield bash training dummies to level it. you can also use the time-honored requiem cheat of allowing slaughterfish to nibble on your toes.
+
+Running in armor will also slowly level it.  You can also use the time-honored requiem cheat of allowing slaughterfish to nibble on your toes.
+
+For block the only way to train this is to actually use the skill - head to a nearby mud crab and hide behind your shield.
  
 ## Camping
+
 Every campfire you build and tent you pitch will level these skills up. The skills menu accessible when using a campfire will allow you to build a fire quicker in harsher environments.
  
 ## Foraging
+
 Using the skill will level this up. Higher levels are able to specify what to look for.
  
 ## Crafting 
+
 Crafting is based on selling price, so anything crafted at a forge for low materiels, high sell price can level this.
 
 Building a campfire and using the skills menu is how you allocate perks from the camping and sunhelm mods.
@@ -167,7 +175,7 @@ Building a campfire and using the skills menu is how you allocate perks from the
 ***
 # I’ve finished training - Now what?
 
-Firstly - and always when in a major city - check the missive boards for quests which require “easy” kills (mudcrab wolf or skeever parts are examples of such). You can also pick up quests for the easier item retrievals or dungeon cleans. Even if you’re not quite ready yet to take on the challenge or retrievals or clears you can pick them up as most don't have a time limit. 
+Firstly - and always when in a major city - check the missive boards for quests which require “easy” kills (mudcrab, wolf or skeever parts are examples of such). You can also pick up quests for the easier item retrievals or dungeon cleans. Even if you’re not quite ready yet to take on the challenge or retrievals or clears you can pick them up as most don't have a time limit. 
 
 Early on, scavenging from battles is an excellent way to get starter equipment, gold and smithing materials. If you run accross a big skermish between Imperials / Stormcloaks, stripsearch those battlefields and keep what you can use, disassemble or sell the rest.
  
