@@ -8,7 +8,7 @@ https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=shari
 * In Game-files\Mods Create a folder called High Poly Head SE. 
 open High poly head Zip file and copy 03 Vampire Fix\High Poly Head Vampire Fix.esp and 00 Base\High Poly Head.esm to Game-files\Mods\High Poly Head SE
 
-* Delete Game-files Profiles
+* Delete Game-files\Profiles
 
 * Grab updated Profiles zip https://cdn.discordapp.com/attachments/929519483381514340/989066104569745468/profiles.rar
 
