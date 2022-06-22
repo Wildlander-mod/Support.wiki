@@ -22,7 +22,7 @@ If updating from 1.0 - you will need a new game. If updating from 1.1 or 1.1.0.1
 * Reduced value of Imperial & Stormcloak horse armor to make them a bit less exploitable
 * Reduced value of Ancient Nordic Honed Heavy Bow
 * Added Hawk Feathers to Forsworn Light Bow recipe to offset its value
-* Returning the ability to adopt stolen horses via IH json, at least in the interim
+* Returning the ability to adopt stolen horses via IH json, at least in the interim (if you are playing a existing character - you will need to turn this on in Immersive horses)
 * Added a guaranteed set of 5 iron and 5 steel hunting knives to blacksmith minimums
 * Removed the ability to sell harvested crops back to farmers as this wasnt using the Speechccraft perks
 * Corrected description of campfire perk Unyeilding
