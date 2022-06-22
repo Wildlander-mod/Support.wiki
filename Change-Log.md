@@ -1,3 +1,10 @@
+# V1.1.3 - release 22/06/22 
+
+If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, or 1.1.2, your saves are safe.
+
+* Restored missing faces for players formerly on 1.1.2 (whoopsie, my b)
+* Fixed an issue preventing XP gain when crafting from player crafting menu
+
 # V1.1.2 - release 21/06/22 
 
 If updating from 1.0 - you will need a new game. If updating from 1.1 or 1.1.0.1 its save safe.
