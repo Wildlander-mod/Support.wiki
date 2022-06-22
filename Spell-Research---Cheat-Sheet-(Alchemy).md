@@ -76,7 +76,7 @@ There are a lot different kinds of liquids - one for each elemental archetype. T
 
 Strongest    ------------------------ Weakest
 
-Sila - Adonai - Baume - Goria - Gravia - Haelia
+Sila - Adonai - Baume - Gravia - Goria  - Haelia
 
 Each one can be upgraded or downgraded using an alembic (Mix ingredients menu). Upgrading liquids requires 3 of the same kind to produce one stronger liquid, or each one can be reduced to 2 weaker liquids.
 
