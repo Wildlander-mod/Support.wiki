@@ -1,4 +1,20 @@
-# Known Issues - Updated for 1.1
+# Known Issues - Updated for 1.1.2
+
+### **Missing Head Fix  / Cannot edit character in Racemenu after updating to 1.1.2**
+
+* Download High poly Head if you dont already have it
+https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing
+
+* In Game-files\Mods Create a folder called High Poly Head SE. 
+open High poly head Zip file and copy 03 Vampire Fix\High Poly Head Vampire Fix.esp and 00 Base\High Poly Head.esm to Game-files\Mods\High Poly Head SE
+
+* Delete Game-files Profiles
+
+* Grab updated Profiles zip https://cdn.discordapp.com/attachments/929519483381514340/989066104569745468/profiles.rar
+
+* Unzip into Game-files
+
+-----
 
 This document will contain all of the known gameplay related issues. It excludes any graphical issues, EG Clipping textures. This document is updated as issues are verified/reproduced by staff or reported by multiple people. If you would like to see the entire list to date, you can use this Spreadsheet https://docs.google.com/spreadsheets/d/1nKzS_b-aPHgSQHRT42IZQC7uSx3tXFFA73f5THh1ypU/edit#gid=1619905529 
 
