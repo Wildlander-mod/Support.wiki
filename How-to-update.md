@@ -22,10 +22,10 @@
 
 6) Open your launcher and click launch.
 
-That's all folks.
 
 
-After updating to 1.1.2 - there is a manual step due to a missing file (will be fixed later)
+
+### After updating to 1.1.2 - there is a manual step due to a missing file (will be fixed later)
 
 * Download High poly Head if you dont already have it
 https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing
