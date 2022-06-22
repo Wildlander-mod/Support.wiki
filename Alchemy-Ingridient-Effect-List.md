@@ -1,3 +1,5 @@
+In spreadsheet form https://docs.google.com/spreadsheets/d/1yG2ndUfJZ-l1wDjKl-OTm_P9FqLxp3PAWRe2iYU_tPE/edit#gid=377783661
+
 # Damage
 
 ## Damage Health
