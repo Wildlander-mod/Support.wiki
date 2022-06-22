@@ -25,16 +25,16 @@
 
 
 
-### After updating to 1.1.2 - there is a manual step due to a missing file (will be fixed later)
+### After updating to 1.1.3 
 
-* Download High poly Head if you dont already have it
-https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing
+If you load into the game after updating and your face is missing, please 
+     
+Open the developer console with tilde (~)
+     
+Type showracemenu, and hit Enter
+     
+In the character creation, set your Face part to 1
 
-* In [wildlander folder]\Game-files\Mods Create a folder called High Poly Head SE. 
-open High poly head Zip file and copy 03 Vampire Fix\High Poly Head Vampire Fix.esp and 00 Base\High Poly Head.esm to Game-files\Mods\High Poly Head SE
+![image](https://user-images.githubusercontent.com/26418143/175121259-f75c6565-1bbd-441e-86a5-32cb8de011fb.png)
 
-* Delete [wildlander folder]\Game-files\Profiles
-
-* Grab updated Profiles zip https://cdn.discordapp.com/attachments/929519483381514340/989066104569745468/profiles.rar
-
-* Unzip Profiles.zip into [wildlander folder]\Game-files
+This should magically re-appear your missing face.
