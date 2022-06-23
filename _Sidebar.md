@@ -133,6 +133,7 @@ Coming soon
 * [Spell Research Cheat Sheet (Artefact)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Artefact))
 * [Spell Research Cheat Sheet (Alchemy)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Alchemy))
 * [Spell Research Cheat Sheet (Spells)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Spells))
+* [Spell Research Cheat Sheet (Elixers)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Elixers))
 * [Smithing Book Locations](https://github.com/Wildlander-mod/Support/wiki/Smithing-Book-Locations)
 * [UESP Skill Book locations](https://en.uesp.net/wiki/Skyrim:Skill_Books)
 * [Mine Locations & Contents](https://github.com/Wildlander-mod/Support/wiki/Mine-locations-and-contents.)
