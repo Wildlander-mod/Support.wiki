@@ -55,7 +55,7 @@ Note: There are several [known issues](https://github.com/Wildlander-mod/Support
 ## How to open locks
 *  Spells Knock, Knock  II and Knock III can be used to unlock any item. Knock III empowered can open master chests.
 *  Knock spell also comes in scroll format.
-*  You can Bash Novice, apprentice and Adept wooden locks if your current health and stamina reaches the requirements. (boss chests and steel doors can’t be bashed) note: Weapon doesn't matter
+*  You can "Bash" (attack) Novice, apprentice and Adept wooden locks if your current health and stamina reaches the requirements. (boss chests and steel doors can’t be bashed - if your weapon makes a metal on metal noise, it cant be bashed) Note: Weapon doesn't matter
     * Novice Level Locks: If (HP * 2) + Stamina > 350 = Success.
     * Apprentice Level Locks: If (HP * 2) + Stamina > 450 = Success.
     * Adept Level Locks: If (HP * 2) + Stamina > 550 = Success.
