@@ -32,7 +32,13 @@ To use this wiki - I recommend the following browser extensions - makes the page
 
 To report a bug – First query with support, as it might have already been reported. They will advise you if you need to fill out a bug report form.
 
-## Important Information - When starting a new character
+## Important Information 
+
+When you load your savefile, wait at least thirty seconds before saving again. Some scripts will break if you save too soon after loading.
+    
+At least try to avoid saving during combat or other conditions of heavy script load.
+
+### When starting a new character
 
 If you have played a character, and then start a new character in the same Session. You can get various errors being thrown up by skyrim. Most commonly "Getting asked to restart for the economy" or "Honed Metal has crashed"
 
