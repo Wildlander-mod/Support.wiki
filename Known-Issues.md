@@ -58,6 +58,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 - Bookshelves can be used to duplicate items placed upon them
 - Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
 - Using controller to lockpick will lock the camera unless the user alt-tabs afterwards.
+- Reports that crossbows wont fire, just infinatly reload - Under investigation.
 
 ---
 
@@ -98,6 +99,7 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 5) Milking a cow doesn't require a empty bottle and should.
 6) There is a stubborn pig in windhelm which likes being in the way
 9) Dawnstar carriage driver apparently thinks that standing inside his carriage, instead of sitting on the seat is a great place to stand (his horse is disconnected too)  
+10) Hemming Blackbriar is wearing a Kadjiit Mask :)
    
 ## Objects / Buildings
 
