@@ -120,6 +120,12 @@ Fix: When you get your crossbow - equip and unsheathe it right away (unless you 
 
 ---
 
+## When mounting horse with a follower SkyrimSE.exe+6441D0 (affects Version 1.1 - 1.1.3)
+
+In follower Live package MCM - there's a option which says followers summon horses - turn this off.
+
+---
+
 ## Entering Windpeak Inn in dawnstar while on quest  "Rise in the East"  SkyrimSE.exe+C28E26 (only affects Version 1.0)
 
 NPC Irlof is causing the game to bomb out. Fortunately he is just a "flavor" NPC so can be safely deleted. 
