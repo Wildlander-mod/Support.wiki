@@ -89,6 +89,12 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 
 ## Crossbow Infinatly reloads
 
+    using ReSaver from FallrimTools: https://www.nexusmods.com/skyrimspecialedition/mods/5031?tab=files
+    Loaded the savegame > search for hzNECRAliasScript
+    Delete Everything using the right click menu.
+
+![image](https://user-images.githubusercontent.com/26418143/175317923-9cdc1a68-4653-4e18-a274-d48cf8feeea0.png)
+
 
 ---
 
