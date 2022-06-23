@@ -87,6 +87,9 @@ Work around: don't take a bath in cold water ;)
 
 You can possibly solve it by either dropping and buying a new item OR by dropping your item and using console commands help "item" and Player.Additem <itemid> 1
 
+## Crossbow Infinatly reloads
+
+
 ---
 
 # Immersion issues
