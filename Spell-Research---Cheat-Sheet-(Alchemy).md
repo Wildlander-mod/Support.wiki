@@ -35,7 +35,7 @@ If you manage to find the right recipes you can mass produce a large amount of p
 
 Analyzing liquids with an alembic grants elemental archetype XP and some alchemy XP.
 
-Liquids can be mixed into potent elixirs (a type of ingredient), and different salts, e.g. void/fire/frost salts.
+Liquids can be mixed into potent elixirs (a type of ingredient), and different salts, e.g. void/fire/frost salts. Please see the [Elixers cheat sheet](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Elixers)) for recipes
 
 There are a lot different kinds of liquids - one for each elemental archetype. They are categorized into six tiers based on potency. The naming of the liquids is < name > sa < potency >
 
