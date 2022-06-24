@@ -31,11 +31,11 @@ You can either select "Analyze Liquids", which will have you perform some tests 
 
 You can also select "Mix Ingredients". This will allow to mix together three of these liquids to create alchemical ingredients (elixirs) to be used in the vanilla alchemy system. You can also create rare vanilla ingredients and other useful materials if you find the required materials.
 
-If you manage to find the right recipes you can mass produce a large amount of powerful potions.
+Liquids can be mixed into potent elixirs (a type of ingredient), and different salts, e.g. void/fire/frost salts. Please see the [Elixers cheat sheet](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Elixers)) for recipes
+
+If you manage to find the right recipes (or use the cheat sheet) you can mass produce a large amount of powerful potions.
 
 Analyzing liquids with an alembic grants elemental archetype XP and some alchemy XP.
-
-Liquids can be mixed into potent elixirs (a type of ingredient), and different salts, e.g. void/fire/frost salts. Please see the [Elixers cheat sheet](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Elixers)) for recipes
 
 There are a lot different kinds of liquids - one for each elemental archetype. They are categorized into six tiers based on potency. The naming of the liquids is < name > sa < potency >
 
