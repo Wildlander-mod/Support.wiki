@@ -60,6 +60,10 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 - Using controller to lockpick will lock the camera unless the user alt-tabs afterwards.
 - Reports that crossbows wont fire, just infinatly reload - Under investigation.
 
+
+Using controller to lockpick will lock the camera unless the user alt-tabs afterwards. 
+
+
 ---
 
 ## Cannot progress Companions
