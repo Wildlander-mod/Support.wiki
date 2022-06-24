@@ -80,6 +80,20 @@ In a Administrator command prompt Run `net stop winmgmt` (and y if prompted), `W
 
 # Crashing while Playing
 
+Skyrin with wildlander creates crashlogs. You can access these crashlogs by using the button on the advanced page of the launcher. 
+
+The first line of the Crash indicates the Crash code - and the process which crashes. E.g 
+* Unhandled native exception occurred at 0x7FFEF914CE66 (skse64_1_5_97.dll+5CE66) on thread 7360!
+* Unhandled native exception occurred at 0x7FF6C59F2BEF (SkyrimSE.exe+132BEF) on thread 1552!
+* Unhandled native exception occurred at 0x7FFD09DC23A0 (atidxx64.dll+523A0) on thread 6944!
+* Unhandled native exception occurred at 0x7FF8DEA95E07 (nvwgf2umx.dll+265E07) on thread 27128!
+
+If your crash isnt listed here - you can raise a issue on this github attaching your crash log.
+
+## Any Crash related to atidxx64.dll Or nvwgf2umx.dll
+
+This crash is associated with your Graphics card drivers. Make sure they are up to date. If that doesn't work, try updating your windows drivers. Some have also said this can occur if you P.C doesn't fill out all the requirements needed to run Skyrim(P.C too weaksauce). Only assume this after trying out all stated options.
+
 ## Crash to Desktop on save when using the BitDefender Antivirus.
 
 1) This is a settings issue with BitDefender
@@ -91,7 +105,7 @@ In a Administrator command prompt Run `net stop winmgmt` (and y if prompted), `W
 If you also have "Ransomware Remediation" on Add Wildlander\game-files\ModOrganizer.exe
 
 ---
-## Crash to Desktop when entering a building or on "finalising setup" Error code fiss.dll+4481 or SkyrimSE.exe+D6DDDA
+## Crash to Desktop when entering a building or on "finalising setup" Error code fiss.dll+4481 or SkyrimSE.exe+D6DDDA (Stack: BSResource::anonymous_namespace::LooseFileStream* OR BSResource::ArchiveStream* OR BSResource::CompressedArchiveStream** mentioned somewhere)
 
 Generally caused by your Pagefile running out.
 
@@ -135,6 +149,16 @@ Fix: Use the following console commands to make him go away.
    - prid 0005226B
    - markfordelete
    - disable
+
+---
+## Crash on save with crash code (skse64_1_5_97.dll+5CE66)
+
+Fortunatly rare - This is under investigation - but believed to be caused by saving while some form of headtracking is in use (E.g Lock on in True directional movement).
+
+---
+## Crash on trying to edit Iequip SkyrimSE.exe+C28C8B
+
+This is caused by a conflict between consoleutil and Iequip. If you want to edit the Iequip screen, then you need to Disable consoleutil in mod organiser, make your changes, then reenable it afterwards
 
 ---
 
