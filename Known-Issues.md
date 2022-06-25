@@ -67,15 +67,32 @@ Using soap from your inventory in first person with clothing on detaches the cam
 
 ---
 
-## Cannot progress Companions
+## The Companions
 
 You need to do 5 Radient quests between each quest.
 
 ---
 
-## Cannot progress Thieves Guild
+## Thieves Guild
 
-You need to do Radient quests between each quest.
+### Quest XYZ isnt starting
+You need to do Radient quests before the next quest will start - these settings can be seen in the MCM
+
+### A Chance Arrangement completes, but Taking Care of Business does not start.
+
+This has occured rarely from some players since vanilla and is unrelated to wildlander itself. 
+
+     Approach Brynjolf close enough to talk to him. Open the console, and click on Brynjolf. 
+
+     Type in:     ResetAI
+
+     hit the enter key, close the console. That _may_ reset Brynjolf and allow him to give you the next quest.
+
+If that doesn't work? Open the console again. 
+
+     Type in:   SetStage TG01 10
+
+     hit the enter key, close the console. That should set the first stage to meet him at the Ragged Flagon.
 
 ---
 # Mod Issues.
