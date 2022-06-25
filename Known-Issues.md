@@ -54,16 +54,30 @@ This is caused by Skyrim's engine limitation of 4 light sources in a 30ft radius
 
 There is nothing we can do to correct this, bug reports on this topic will be deleted.
 
-# Gameplay Issues
-- Bookshelves can be used to duplicate items placed upon them
-- Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
-- Using controller to lockpick will lock the camera unless the user alt-tabs afterwards.
-- Reports that crossbows wont fire, just infinatly reload - Under investigation.
-- Ritual Stone power doesnt work on multiple deead NPC's
+----
 
-Using controller to lockpick will lock the camera Wordaround: Alt-tabbing back to windows seems to fix this issue.
+# Gameplay Issues
+
+* Bookshelves can be used to duplicate items placed upon them
+* Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
+* Reports that crossbows wont fire, just infinatly reload - Under investigation.
+* Stone of the Ritual ower near a group of corpses, only 1 becomes fully animated. The others stand, but are lootable, play walking animations without moving, and will not follow or zone into a new area with you.
+* Drawing weapon when stealthed increases speed
+* Getting placeholder Notifications when daily power is available. E.G $PowerCD{$PowerReady}{DragonSkin}  
+* Got a bounty for opening a unlocked door in Whiterun's halls of the dead.
+* I created a male character and the Needs mod is playing female voicelines when I get hungry/thirsty/sleepy. I checked the MCM and could not find an option to change it manually (I think it's SunHelm?)
+* Prices of the summon tomes are WAY higher than the other ones
+* There is a note from Holidays on the counter of the Bannered Mare, but it cant be interacted with
+* Got a Trespassing in Warmaidens during opening hours
+* The Nightmother's Coffin can be searched and is Empty While helping Cicero 
+
+
+
+Using controller to lockpick will lock the camera Workaround: Alt-tabbing back to windows seems to fix this issue.
 
 Using soap from your inventory in first person with clothing on detaches the camera's movement from your body and requires loading an older save. Workaround: Switch to third person before using soap
+
+when weapons are pulled out in third person the pc goes into block animation and moves really  but in first person the issues goes away 
 
 
 ---
@@ -147,6 +161,14 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 6) There is a stubborn pig in windhelm which likes being in the way
 9) Dawnstar carriage driver apparently thinks that standing inside his carriage, instead of sitting on the seat is a great place to stand (his horse is disconnected too)  
 10) Hemming Blackbriar is wearing a Kadjiit Mask :)
+
+### Idle markers
+* Brand-Shei is supposed to be seated on a crate, however he is sitting on nothing.
+* College NPC Idle marker in the Arcarnem - Leaning on invisible table
+* Marise Aravel, the produce merchant in Riften, has an idle marker inside of a barrel
+* NPC idle marker inside planter in front of the Winking Skeever
+* Silda the Unseen is standing too far away to warm her hands from the Place of kings brazier
+* Embry started leaning his back towards the street while standing in the air.
    
 ## Objects / Buildings
 
