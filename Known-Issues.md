@@ -94,6 +94,15 @@ If that doesn't work? Open the console again.
 
      hit the enter key, close the console. That should set the first stage to meet him at the Ragged Flagon.
 
+###  Brynjolf never shows up in the Ragged Flagon. (After completeing A Chance Arrangement Brynjolf is standing in his stall with all of the market people standing/sitting around him. Even at night. They don't move.)
+
+You can teleport him to you using console commands. You have to be in the Ragged Flagon and use these.
+* prid 00020545
+* disable
+* resurrect 1
+* enable
+* moveto player 
+
 ---
 # Mod Issues.
 
