@@ -72,7 +72,6 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 * The Nightmother's Coffin can be searched and is Empty While helping Cicero 
 
 
-
 Using controller to lockpick will lock the camera Workaround: Alt-tabbing back to windows seems to fix this issue.
 
 Using soap from your inventory in first person with clothing on detaches the camera's movement from your body and requires loading an older save. Workaround: Switch to third person before using soap
@@ -177,6 +176,7 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 3) Several Barrels, Chests, Woodpiles and Herbs don't have ownership and should
 4) Training Dummies outside Whiterun (on the battlements) cannot be interacted with
 5) Aela's shield can be purchased before joining the companions and Vilkas's sword can be sold.
+6) Iron Woodcutting axe is invisible for male characters
 
 ## Sounds
 1) Insect noise is overly loud.
