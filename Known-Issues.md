@@ -59,6 +59,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 - Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
 - Using controller to lockpick will lock the camera unless the user alt-tabs afterwards.
 - Reports that crossbows wont fire, just infinatly reload - Under investigation.
+- Ritual Stone power doesnt work on multiple deead NPC's
 
 Using controller to lockpick will lock the camera Wordaround: Alt-tabbing back to windows seems to fix this issue.
 
