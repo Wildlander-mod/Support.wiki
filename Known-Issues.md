@@ -75,7 +75,7 @@ You need to do 5 Radient quests between each quest.
 
 ## Cannot progress Thieves Guild
 
-You need to do 5 Radient quests between each quest.
+You need to do Radient quests between each quest.
 
 ---
 # Mod Issues.
