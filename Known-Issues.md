@@ -60,13 +60,20 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 - Using controller to lockpick will lock the camera unless the user alt-tabs afterwards.
 - Reports that crossbows wont fire, just infinatly reload - Under investigation.
 
+Using controller to lockpick will lock the camera Wordaround: Alt-tabbing back to windows seems to fix this issue.
 
-Using controller to lockpick will lock the camera unless the user alt-tabs afterwards. 
+Using soap from your inventory in first person with clothing on detaches the camera's movement from your body and requires loading an older save. Workaround: Switch to third person before using soap
 
 
 ---
 
 ## Cannot progress Companions
+
+You need to do 5 Radient quests between each quest.
+
+---
+
+## Cannot progress Thieves Guild
 
 You need to do 5 Radient quests between each quest.
 
