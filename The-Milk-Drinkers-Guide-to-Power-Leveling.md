@@ -54,9 +54,10 @@ Head first to the big burning inn type structure as lots of tankards and iron it
 After that, if you are capable of picking the locks - into the fort proper. Use the left hand door to the barracks area.
 
 > * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. 
-> * Open all of the chests and barrels - literally strip the place. 
+> * Open all of the chests and barrels - literally strip the place - don't worry about your carry weight if you have smithing, we can address that once we arrive in the kitchen. 
 > * Use the pull cords to open the gates into the main part of the fort.
-> * Make sure you pick up everything in this room as well.
+> * Collect the wood by the fireplace and craft yourself a chest (Requires Smithing & Survivalist toolkit) - this will make carrying you loot a lot easier. Place it in the room and start filling it with all the loot you are going to sell or use to level smithing later.
+> * Make sure you pick up everything in this room as well - all goes into your chest.
 > * There is a crossbow/bolts located on the barrels. One of the barrels is full of vital potions - make sure you check and collect everything.
 > * If you didn't pick smithing, Do not forget the Craftsman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
 > * Continue though the fort picking up everything (The crushing devices in the dungeons can be left as these don't have a sell value and cannot be broken down). Make sure you check every chest, shelf, bag and body in the area.
