@@ -19,7 +19,7 @@ At all points in the guide players should
 10) Mine any Ore nodes you come accross.
 11) Sell things to appropriate vendors, Potions/Reagents to alchemists, Weapons/Armor to blacksmiths, Magical items and Clothing to wizards, Meat to Innkeepers, General goods stores should be last resort for clutter you cant sell anywhere else.
 12) Fish at every fishing supplies - or equip the rod and attach the water to fish. Fish until you consistienly pick up junk.
-13) The inspired buff from campfires gives you 5% Skillgain buff for 6 hours - therefore whenever ctafting, training or fighting you should gave this buff on you. It should be something you create whenever the buff expires.
+13) The inspired buff from campfires gives you 5% Skillgain buff for 6 hours - therefore whenever crafting, training or fighting you should gave this buff on you. It should be something you create whenever the buff expires.
 
 
 You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife).
