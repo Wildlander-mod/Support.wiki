@@ -19,6 +19,8 @@ At all points in the guide players should
 10) Mine any Ore nodes you come accross.
 11) Sell things to appropriate vendors, Potions/Reagents to alchemists, Weapons/Armor to blacksmiths, Magical items and Clothing to wizards, Meat to Innkeepers, General goods stores should be last resort for clutter you cant sell anywhere else.
 12) Fish at every fishing supplies - or equip the rod and attach the water to fish. Fish until you consistienly pick up junk.
+13) The inspired buff from campfires gives you 5% Skillgain buff for 6 hours - therefore whenever ctafting, training or fighting you should gave this buff on you. It should be something you create whenever the buff expires.
+
 
 You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife).
  
@@ -56,7 +58,7 @@ After that, if you are capable of picking the locks - into the fort proper. Use 
 > * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. 
 > * Open all of the chests and barrels - literally strip the place - don't worry about your carry weight if you have smithing, we can address that once we arrive in the kitchen. 
 > * Use the pull cords to open the gates into the main part of the fort.
-> * Collect the wood by the fireplace and craft yourself a chest (Requires Smithing & Survivalist toolkit) - this will make carrying you loot a lot easier. Place it in the room and start filling it with all the loot you are going to sell or use to level smithing later.
+> * Collect the wood by the fireplace and craft yourself a chest (Requires Smithing & Survivalist toolkit) - this will make carrying you loot a lot easier. Place it in the room and start filling it with all the loot you are going to sell or use to level smithing later. Store any spare wood you get as you will need this to construct a campfire later.
 > * Make sure you pick up everything in this room as well - all goes into your chest.
 > * There is a crossbow/bolts located on the barrels. One of the barrels is full of vital potions - make sure you check and collect everything.
 > * If you didn't pick smithing, Do not forget the Craftsman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
@@ -71,7 +73,7 @@ If you are feeling brave, you can take a detour to the the unmarked shrine of Ta
 
 Cross the river and go to Anise's Cabin and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot (including her veggie patch outside). You can either walk down to riverwood looting herbs  on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, hope you can run to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts). 
 
-Once you arrive at riverwood go to the campsite outside of the town and place your chest, empty it with the exception to your alchemy stocks and the enchanted clothing items.
+Once you arrive at riverwood go to the campsite outside of the town and place your chest, empty it with the exception to your alchemy stocks and the enchanted clothing items. Break down wooden items (bowls ect) into kindling and start a campfire - upgrade it to maximum and stand near until you get the inspired buff.
 
 Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to to level smithing (Don't use player crafting - it won't count for the quest) - if you didn't perk into Smithing in character create, you will need to purchase the smithing toolkit from him.
 
