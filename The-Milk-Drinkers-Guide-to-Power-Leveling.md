@@ -18,6 +18,7 @@ At all points in the guide players should
 9) Whenever you are in a town, locate and train with the training dummies for a hour or two, or study one of the skill books.
 10) Mine any Ore nodes you come accross.
 11) Sell things to appropriate vendors, Potions/Reagents to alchemists, Weapons/Armor to blacksmiths, Magical items and Clothing to wizards, Meat to Innkeepers, General goods stores should be last resort for clutter you cant sell anywhere else.
+12) Fish at every fishing supplies - or equip the rod and attach the water to fish. Fish until you consistienly pick up junk.
 
 You should choose either Falkreath (less chance of dying from exposure, but can encounter bandits and wildlife on the way) or Helgen Border start (Colder and a risk of exposure death in spawn into a snowstorm, but has a easy to access chest with good loot and with less chance of running into wildlife).
  
@@ -25,9 +26,24 @@ Make sure you allocate your perks before leaving and set up you weapon favorites
 
 If starting at Falkreath Border - then make your way to Helgan, avoid fighting the bandits as they generally have bows.
 
-if starting at Helgen Border - do not enter the abandoned outpost, at the bottom of the first hill where the path veers off the the left, there is a chest to your right near the edge of the mountain. Next to the chest is a skeleton which a iron war-axe to loot (useful for chopping trees). The chest normally contains some expensive goodies. If you exposure meter gets too high - use the axe on trees to build a campfire.
+if starting at Helgen Border - do not enter the abandoned outpost, at the bottom of the first hill where the path veers off the the left, Follow the markers to the top of the hill, then carefully walk down the hill on the other side, there is a chest to your right near the edge of the mountain. Next to the chest is a skeleton which a iron war-axe to loot (useful for chopping trees). The chest normally contains some expensive goodies. If you exposure meter gets too high - use the axe on trees to build a campfire.
 
-Carefully make your way to Helgan.
+<details>
+  <summary>Spoiler warning: chest location </summary>
+
+![image](https://user-images.githubusercontent.com/26418143/175818716-b269ad07-7e5e-44f3-bc49-ae7faee80010.png)
+
+![image](https://user-images.githubusercontent.com/26418143/175818753-2f413671-cf93-4e8d-8b04-dd8cf0bd16c7.png)
+
+![image](https://user-images.githubusercontent.com/26418143/175818791-e7dec4be-3bff-418f-a304-e050ce725989.png)
+
+</details>
+
+
+Carefully follow the paved road and make your way to Helgan.
+
+![image](https://user-images.githubusercontent.com/26418143/175818924-ddb55a41-7f0a-4bd4-b89f-fbcd9b6ecc7a.png)
+
 
 # Helgen
 
@@ -38,29 +54,27 @@ Head first to the big burning inn type structure as lots of tankards and iron it
 After that, if you are capable of picking the locks - into the fort proper. Use the left hand door to the barracks area.
 
 > * Once inside, Loot everything. There is a full set of heavy or light armor with all required weapons. 
-> * Open all of the chests and barrels - literally strip the place - don't worry about your carry weight if you have smithing, we can address that once we arrive in the kitchen. 
+> * Open all of the chests and barrels - literally strip the place. 
 > * Use the pull cords to open the gates into the main part of the fort.
-> * Collect the wood by the fireplace and craft yourself a chest (Requires Smithing) - this will make carrying you loot a lot easier. Place it in the room and start filling it with all the loot you are going to sell or use to level smithing later.
-> * Make sure you pick up everything in this room as well - all goes into your chest.
+> * Make sure you pick up everything in this room as well.
 > * There is a crossbow/bolts located on the barrels. One of the barrels is full of vital potions - make sure you check and collect everything.
 > * If you didn't pick smithing, Do not forget the Craftsman Manual. You should be perking the first selection in Smithing as soon as you can. Even if you're a magic user, this will help you gain levels safely.
 > * Continue though the fort picking up everything (The crushing devices in the dungeons can be left as these don't have a sell value and cannot be broken down). Make sure you check every chest, shelf, bag and body in the area.
 > * Pick open every locked jail door you see for experience. Once you get to the underground stream, turn around and go back though the keep - the only thing further is a dozen frostbite spiders and certain death. Don't forget to pick up your chest before leaving.
 
-If it's dark when you exit, you can use the bed in the burning inn to sleep in - it's a lot safer to make the riverwood run in daylight. Run from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way - stick to the roads and avoid the bandit camp. At the guardian stones - loot the alchemy bag. Check the hunter's stocks on the shore of the river near the ferry, they sometimes have beef.
+If it's dark when you exit, you can use the bed in the burning inn to sleep in - it's a lot safer to make the riverwood run in daylight. Walk from Helgan to Riverwood killing & looting any critters Rabbits/foxes you spot on the way - stick to the roads and avoid the bandit camp. At the guardian stones - loot the alchemy bag, walk down to the hunters and pick up the free fishing rod. Check the hunter's stocks on the shore of the river near the ferry, they sometimes have beef. 
 
 If you are feeling brave, you can take a detour to the the unmarked shrine of Talos, there is at least 2 free Amulets of Talos on the worshippers, Elven Sword, Elven Dagger, and random enchanted item. Again - Loot everything.
 
 ![image](https://user-images.githubusercontent.com/26418143/163391300-aea2c046-41ac-4e63-a5dd-5509bfbcb9a8.png)
 
+Cross the river and go to Anise's Cabin and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot (including her veggie patch outside). You can either walk down to riverwood looting herbs  on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, hope you can run to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts). 
 
-Cross the river and go to Anise's Cabin and take everything not nailed down, Read the Alchemy book in on a table at the foot of the bed for free experience (if your a thief - steal it so you can study later) - Anise won't aggro unless you go into her locked cellar, but other than the book, everything else inside her cabin is free to loot (including her veggie patch outside). You can either walk down to riverwood looting herbs (safer if you are already overburdened) on Anise's side of the river and cross at the lumber mill, or cross back over the river - should you encounter Wolves, sprint to riverwood and let the guards take care of them (more dangerous but will give you wolf meat, reagents and pelts). 
+Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to to level smithing (Don't use player crafting - it won't count for the quest) - if you didn't perk into Smithing in character create, you may need to purchase the smithing toolkit from him. Purchase or craft a Bulding toolkit and use it to craft a wooden chest or barrel - if you dont have wood you can use the chopping block at the lumber mill to get some.
 
-Once you arrive at riverwood go to the campsite outside of the town and place your chest, empty it with the exception to your alchemy stocks and the enchanted clothing items.
+Go to the campsite and place your chest, Full it with your alchemy stocks and the enchanted clothing items.
 
-Assuming you have a point in smithing, Speak to Alvor and do the smithing intro quest chain, use the workstations he tells you to to level smithing (Don't use player crafting - it won't count for the quest) - if you didn't perk into Smithing in character create, you may need to purchase the smithing toolkit from him. 
-
-Run around riverwood looting any vegetables or chicken nests which aren't marked as steal, click the cows for their milk. empty and fill water bottles at the river. Then use the cooking pot & chefs toolkit to craft any stews you can make. Surplus ingredients go back in your chest.  
+Run around riverwood looting any vegetables or chicken nests which aren't marked as steal, click the cows for their milk. empty and fill water bottles at the river. Then use the cooking pot & chefs toolkit to craft any stews you can make. Surplus ingredients go in your chest.  
 
 Keep a bow and some arrows or the crossbow & bolts if you are a physical fighter(it's safer to attack the giant the companions are fighting from range and will give you marksman experience. For mages - be aware of friendly fire and try to range attack the giant). Break everything metal/hide/leather down and re-smelt into ingots. Make sure you craft some more lockpicks with your broken down materials, you will need them in Dragonreach. Also recommend crafting a Alchemist and Chef's toolkit, anything additional you can use to temper your weapons. You can use the wood chopping blocks at the lumber mill to get yourself some more wood and craft yourself some arrows or bolts if you are a archer. With any extra ingots/leather continue to craft, smelt, breakdown until you run out of materiel. The unenchanted clothing can be broken down and converted to bandages at the forge, while any healing alchemy reagent (e.g Blue mountain flowers) can be made into medical paste. Both these items should be combined to give you healing poultices (I suggest carrying 1-3 at all times unless you are perked into restoration). By this point you should have leveled up at least once, so make sure to invest that point into Speechcraft (and alchemy if you have two perks available)
 
