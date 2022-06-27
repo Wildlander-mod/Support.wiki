@@ -1,14 +1,13 @@
 ![image](https://user-images.githubusercontent.com/26418143/144291957-c00567fb-bc21-44e7-b36d-6e8453d277d7.png)
 
 ------
-
 - [What is Wildlander?](#what-is-wildlander)
 - [How do I donate to the project?](#how-do-i-donate-to-the-project)
 - [Wildlander and Antiviruses](#wildlander-and-antiviruses)
 - [Do I need to uninstall Ultsky?](#do-i-need-to-uninstall-ultsky)
 - [What version of Special Edition is needed?](#what-version-of-special-edition-is-needed)
-- [Do I need to buy the Anniversary Edition DLC?](#do-i-need-to-buy-the-anniversary-edition-dlc)
-- [Can I use the Creation Club content / Anniversary Edition DLC?](#can-i-use-the-creation-club-content--anniversary-edition-dlc)
+- [Do I need to buy the The Elder Scrolls V: Skyrim Anniversary Upgrade DLC?](#do-i-need-to-buy-the-the-elder-scrolls-v-skyrim-anniversary-upgrade-dlc)
+- [Can I add the Creation Club content / Anniversary Edition DLC to my Wildlander install?](#can-i-add-the-creation-club-content--anniversary-edition-dlc-to-my-wildlander-install)
 - [I already have Legendary Edition of Skyrim, why do I need to buy Special Edition?](#i-already-have-legendary-edition-of-skyrim-why-do-i-need-to-buy-special-edition)
 - [When is Ultimate Skyrim returning?](#when-is-ultimate-skyrim-returning)
 - [How long to download without Nexus Premium?](#how-long-to-download-without-nexus-premium)
@@ -44,8 +43,7 @@
   - [Can I see a list of Known issues](#can-i-see-a-list-of-known-issues)
   - [How can I see the keybindings](#how-can-i-see-the-keybindings)
   - [My keybindings don't work](#my-keybindings-dont-work)
-  - [How Do I do a customised start (vampire, werewolf, no perks)](#how-do-i-do-a-customised-start-vampire-werewolf-no-perks)
-  - [Some sounds arent playing, how do I Fix?](#some-sounds-arent-playing-how-do-i-fix)
+  - [Some sounds aren't playing, how do I Fix?](#some-sounds-arent-playing-how-do-i-fix)
   - [Why can't I Learn the first crafting perk](#why-cant-i-learn-the-first-crafting-perk)
   - [Why can't I run or Why is my stamina going down for no reason](#why-cant-i-run-or-why-is-my-stamina-going-down-for-no-reason)
   - [Why can't I get a blessing at a shrine](#why-cant-i-get-a-blessing-at-a-shrine)
@@ -58,6 +56,9 @@
   - [How do I change the difficulty](#how-do-i-change-the-difficulty)
   - [I contracted Sanguinare Vampiris and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-cant-sleep)
   - [Can I remove Block/Parry from control](#can-i-remove-blockparry-from-control)
+  - [Yes - The keybinding for this is in Dual Wield Block. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default keybind.](#yes---the-keybinding-for-this-is-in-dual-wield-block-lizzy-being-the-sensible-player-that-she-is-switches-it-to-c-and-moves-crouch-using-the-skyrim-standard-controls-back-to-the-default-keybind)
+  - [How do i put my shield on my back](#how-do-i-put-my-shield-on-my-back)
+  - [Nighteye is too dark](#nighteye-is-too-dark)
   - [How Do I Enable Permadeath](#how-do-i-enable-permadeath)
   - [Why are Killmoves disabled?](#why-are-killmoves-disabled)
 - [**Questing Questions**](#questing-questions)
@@ -66,11 +67,10 @@
   - [How do I Become Thane of Whiterun](#how-do-i-become-thane-of-whiterun)
   - [I can't start the Thieves Guild through Brynjolf](#i-cant-start-the-thieves-guild-through-brynjolf)
   - [How do I start the Dragonborn questline](#how-do-i-start-the-dragonborn-questline)
-  - [How do I progress the compaions storyline](#how-do-i-progress-the-compaions-storyline)
+  - [How do I progress the companions storyline](#how-do-i-progress-the-companions-storyline)
 - [**Crafting Questions**](#crafting-questions)
   - [How do I craft Snowberry Extract](#how-do-i-craft-snowberry-extract)
   - [How do I craft Healing Poultice](#how-do-i-craft-healing-poultice)
-
 ------
 # What is Wildlander?
 
@@ -381,6 +381,8 @@ Ensure the following:
 ----
 ##  Launcher locks for Skyrimse.exe and immediately unlocks (game doesn't start)
 
+V1.0 issue only.
+
 You may see a dialog popup saying preparing VFS and/or a command window.
 
 Firstly - Make sure you are logged into the steam account which owns Skyrim.
@@ -504,7 +506,11 @@ You may need to do it for the following 3 folders - Some people do, some dont
 
 ## Why can't I Learn the first crafting perk
 
+Only affects version 1.0.
+
 You need a book called The Craftsman's Manual in your inventory. It can be purchased from most blacksmiths. Most of the Requiem crafting perks require their own books, some of which can be bought while others must be found in the world.
+
+for 1.1 onwards - if you want to re-enable the functionality, then you can do so from the Requiem MCM.
 
 ----------
 
@@ -555,7 +561,9 @@ SetPlayerAIDriven 0
 ----
 ## Why can't I Fast Travel
 
-Requiem and sunhelm both disables Fast travel. There are multiple methods of moving around the map quickly without using this - There are boats near most large area of water, and Carriage drivers at the cities.
+in 1.1 - a SKSE mod disables fast travel around the map. (as do the below MCM settings)
+
+In 1.0 Requiem and sunhelm both disables Fast travel. There are multiple methods of moving around the map quickly without using this - There are boats near most large area of water, and Carriage drivers at the cities.
 
 ----------
 ## My game freezes during loading screens.
@@ -592,6 +600,29 @@ This is a 'Minor Arcana' change that prevents weak characters from acquiring Vam
 ## Can I remove Block/Parry from control
 
 Yes - The keybinding for this is in Dual Wield Block. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default keybind.
+
+----------
+
+## How do i put my shield on my back
+
+Go to game-files\mods\Simple Dual Sheath\SKSE\Plugins\SimpleDualSheath.ini and edit the flags on the below section
+
+    [ShieldOnBack]
+    # Add 'Player' or 'NPC' flags to enable.
+    Flags=
+
+Save and next time you boot the game, your shield will be on your back.
+
+----------
+## Nighteye is too dark
+
+Hit Shift+Enter to bring up the ENB, in the centre panel expand ENB effect and scroll down until you find the below section
+
+![image](https://user-images.githubusercontent.com/26418143/175901531-69ed7701-e295-4a8f-933a-5cbb85dc85c4.png)
+
+These are the settings which control the brightness. It is my personal preference to change only Technique to CW variant 3
+
+One you are happy with the settings, in the top right section click on "save configuration" then hit shift+enter again to hide the ENB window.
 
 ----------
 
@@ -655,9 +686,9 @@ Note: You can buy Breezehome before this at a much more expensive price, but unl
 Dragonborn content is available after completing "A Blade in the Dark" during the Main Quest.
 
 ----------
-## How do I progress the compaions storyline
+## How do I progress the companions storyline
 
-You need to do 5 radients inbetween each Quest
+You need to do 5 radient quests for members of the circle in between each faction Quest
 
 
 # **Crafting Questions**
