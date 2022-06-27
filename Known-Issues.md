@@ -56,6 +56,19 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 
 ----
 
+## Camera Issues
+ - Camera can go wonky opening the Tab Menu whilst on horse back. (rarely happens)
+ - Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
+-  Vigilant Armor is producing artifacts in first person view. On female Breton, I see the helmet in first person, most notably during weapon drawing/sheathing animation. It blocks a good part of the screen. 
+- Camera is too close to head when running
+
+----
+# UI
+* On ultrawide monitor (2560x1080), perk names appear VERY right alligned to perk "stars" making it awkward to use the perk menu as perk names appear over other perk "stars" in many cases.
+* certain elements of the UI will disappear (the compass and the H/M/S bars) after pressing X or when an inventory window is open
+
+----
+
 # Gameplay Issues
 
 * Bookshelves can be used to duplicate items placed upon them
@@ -70,13 +83,12 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 * There is a note from Holidays on the counter of the Bannered Mare, but it cant be interacted with
 * Got a Trespassing in Warmaidens during opening hours
 * The Nightmother's Coffin can be searched and is Empty While helping Cicero 
+* Alessandra says Anders is located in Windhelm instead of Whiterun
 
-
-Using controller to lockpick will lock the camera Workaround: Alt-tabbing back to windows seems to fix this issue.
-
-Using soap from your inventory in first person with clothing on detaches the camera's movement from your body and requires loading an older save. Workaround: Switch to third person before using soap
-
-when weapons are pulled out in third person the pc goes into block animation and moves really  but in first person the issues goes away 
+With workarounds
+* Using controller to lockpick will lock the camera Workaround: Alt-tabbing back to windows seems to fix this issue.
+* Using soap from your inventory in first person with clothing on detaches the camera's movement from your body and requires loading an older save. Workaround: Switch to third person before using soap
+* when weapons are pulled out in third person the pc goes into block animation and moves really  but in first person the issues goes away Workaround: hit Alt. Note: This happens if you have moved Duel wield block to the Alt key and then alt+tab out. Its strongly recommended that nothing be bound to the alt key. 
 
 
 ---
@@ -130,10 +142,6 @@ If bathing in very cold water, it can kill you before the animation finishes.
 
 Work around: don't take a bath in cold water ;)
 
-## Improved Camera
- - Camera can go wonky opening the Tab Menu whilst on horse back. (rarely happens)
- - Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
-
 ## When I equip my Backpack I get a pouch/book/holder/carpet appearing at my feet
 
 You can possibly solve it by either dropping and buying a new item OR by dropping your item and using console commands help "item" and Player.Additem <itemid> 1
@@ -148,18 +156,69 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 
 
 ---
+# Quests
+
+* Quest Taking Care of Business not starting
+* College of Winterhold Entry Requirements is not working, players can just enter
+* Player crafting window does not advance Adriana's quest to craft hide helmet; must use forge
+* Rebuilding the Blades cannot be completed.
+* Impossible to complete Finding Velehk Sain quest without console commands
+* You don't get any reward for returning the Ring of Pure Mixtures to Dawnstars Pestle and Mortar
+* Asking the blacksmith in dawnstar and possibly other location to "process some pelts for me" causes lots of messages about completed soul gem missions with incorrect value collected, then lots more corrected values after 
+* Upon entering Frostflow Lighthouse and finding the dead bodies, the related quest does not register.
+* "Accept Jarl Balgruuf the Greater's surrender" objective during Battle for Whiterun (Stormcloaks) is stuck.
+* Pieces of the Past quest is broken
+* halldir's "summons" in halldir's cairn are located in the walls, and simply "move" when they're summoned
+* Silus would not leave his house for me to go to mehrunes' shrine for his quest
+* When doing the first real Dark Brotherhood Mission. You get an optional Objective of killing someone in Windhelm.
+* Trying to become thane of riften so that I can get the house for cheaper. Did the the entire skooma quest and I didn’t asked by her at all to help the people of riften.
+* Forced Brawls (Various)
+* Legate Rikke will tell you to meet her outside Korvanjund. She did not appear
+* Courier missives too easy due to receiving NPCs travelling to quest origin location.
+* Captain Valnir does not accept a Missive quest item, the only conversation options available with him are about his quest to go meddle with a dragon priest.
+* When fighting Mikael to leave carmilla alone the quest does not move to the next step, it instead acts like nothing happened. I fought him over and over hoping it would complete that step and it never did.
+* Issue with Paarthurnax quest line (When talking to Paarthurnax during the "Paarthurnax" quest line, both "The Blades say you deserve to die" and "You speak wisely, yet how can I be sure you won't return to your old ways?" dialogue trees lead to Paarthurnax stating that Alduin has been defeated.)
+* Stuck NPC - Greenwall - Stormcloak NPC gets stuck in a door if he can't be killed then the fort won't be cleared, preventing the quest from advancing.
+* The carriage during Compelling Tribute quest vanishes upon immediate completion
+* Failing to Garrison outside of Fort Sungard causes Unfinishable Questline
+* Talking to Ulfric Incorrect Travel Marker to Fort Kastav
+---
 
 # Immersion issues
 
 ## NPC's
-1) Several NPC's are sleeping in unrealistic places. (e.g. Orphans are found sleeping on the ground, in Windhelm in the middle of a snowstorm not near a fire)
-2) Some vendors don't show a inventory/show limited inventory when you open them for the first time.
-3) Wylandriah doesn't train Enchanting until after her quest
-4) Some NPC's like idling inside of bushes or sitting on invisible chairs.
-5) Milking a cow doesn't require a empty bottle and should.
-6) There is a stubborn pig in windhelm which likes being in the way
-9) Dawnstar carriage driver apparently thinks that standing inside his carriage, instead of sitting on the seat is a great place to stand (his horse is disconnected too)  
-10) Hemming Blackbriar is wearing a Kadjiit Mask :)
+* Several NPC's are sleeping in unrealistic places. (e.g. Orphans are found sleeping on the ground, in Windhelm in the middle of a snowstorm not near a fire)
+* Some vendors don't show a inventory/show limited inventory when you open them for the first time.
+* Wylandriah doesn't train Enchanting until after her quest
+* Some NPC's like idling inside of bushes or sitting on invisible chairs.
+* Milking a cow doesn't require a empty bottle and should.
+* There is a stubborn pig in windhelm which likes being in the way
+* Dawnstar carriage driver apparently thinks that standing inside his carriage, instead of sitting on the seat is a great place to stand (his horse is disconnected too)  
+* Hemming Blackbriar is wearing a Kadjiit Mask :)
+* College NPCs cannot clear steps leaving Winterhold in order to walk to Saarthal
+* "Ancient Mudcrab" [NPC_:8B056F89] from depths of skyrim missing Requiem's natural mudcrab armor
+* Borkul "Borkul the Beast" [NPC_:0001338A] If he dies during escape from cidhna mine - his body lies dead forever (missing cleanup script)
+* Bull & betty netch's have calf armor & calf netch  [NPC_:0402857F] has the adult.
+* Gerda has old-woman voice
+* Guards should carry Torches at Night
+* Knjakr the Cannibal spawned in The Bee and Barb
+* Merchant Trader Orc of Dawnstar (Oorlung?). His first line of voice when entering his shop is always silent. 
+* Uthgerd (follower) will be stuck sitting down and float off into space if I enter a building while she is on a horse.
+* Wylandriah doesn't train Enchanting until after her quest
+* Dawnstar Carrige driver clip though his coach
+* Janus Mentedius in Farmer's Bounty Mercantile in Rorikstead is missing a voiced greeting.
+* Tekla in Falkreath has old voice, young face
+* During the Siege of Whiterun, mod-added vendors can be traded with
+* Male prostitute near ratway entrance need... clearing up (also Yikes)
+* The travel carriage is available during the Siege of Whiterun
+* Ulfric grants permission to purchase property, 2x dialogue options
+* Work sandbox AI Packages might do with having the "Corpses greet behavior" flag removed, so NPC's don't randomly walk up to corpses anymore
+* Wuunferth the Unliving is wearing an Illusion robe (clearly visible with the retexture) but he specialises and provides training in Destruction. Should be wearing a Destruction robe for obvious thematic reasons.
+* Ever since Afflicted Refugees entered began spawning, it seems like they are spawning a lot. Granted, I've been traveling the roads a lot due to Thieves' Guild side quests, but they still feel over-represented in encounters.
+* Melaran, Sybille Stentor's replacement, can be invested in multiple times, but with no effect
+* NPCs bunch around to loot dropped items
+* Random scavenger encounter where a guy is standing over some dead people. Scavenger is apparently flagged essential. Tried console /kill and he just took a knee and got back up.
+* Stuck NPCs - Adrianne (ref ID: 0001A67C) is stuck on a ledge in Whiterun Market. Belathor is stuck at forge
 
 ### Idle markers
 * Brand-Shei is supposed to be seated on a crate, however he is sitting on nothing.
@@ -168,24 +227,92 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 * NPC idle marker inside planter in front of the Winking Skeever
 * Silda the Unseen is standing too far away to warm her hands from the Place of kings brazier
 * Embry started leaning his back towards the street while standing in the air.
+* Stuck NPC Dervernin appears to be either stuck or admiring the wall. Tunnel to castle dowr next to vittoria vici's house
+* NPC hammers window at Arcadia's in Whiterun; should hammer the wall maybe
+* Hulda at Bannereed Mare has a quill, a ledger and a mug in her hands
+* Malur Seloth Floating through floor
+* Markarth NPC leaning inside of a support beam
    
 ## Objects / Buildings
 
 1) Several wells are missing bucket activators
 2) Imperial Alehouse in Solitude is locked
-3) Several Barrels, Chests, Woodpiles and Herbs don't have ownership and should
-4) Training Dummies outside Whiterun (on the battlements) cannot be interacted with
-5) Aela's shield can be purchased before joining the companions and Vilkas's sword can be sold.
-6) Iron Woodcutting axe is invisible for male characters
+3) Training Dummies outside Whiterun (on the battlements) cannot be interacted with
+4) Aela's shield can be purchased before joining the companions and Vilkas's sword can be sold.
+5) Iron Woodcutting axe is invisible for male characters
+
+## Houses
+
+* Two things with fully furnished Honeyside (without the kid's room) - missing wall texture, porch door says Examine Lock Rented House
+* Breezehome doesnt have a alchemy lab after purchasing it well it does - but its hidden behind a wall
+* Proudspire manor - Bar area. Odd Mead crate texture.
+* HJerim issues - After purchase (floating objects in kids bedroom, various clipping issues)
+* Building jetty took zero time
+* Hearthfire homes Extended and Creation kit fishing conflict
+* The Skyrim-side door into Honeyside behaves weirdly depending on where on it you point your cursor. See screenshots.
 
 ## Sounds
+
 1) Insect noise is overly loud.
 2) Some interiors have ghost children playing sound effect.
 3) Female Hungry/thirsty/sleep sounds play occasionally on male characters who have been gender switched
+4) When NPC   drinks potion, sound is too loud
+5) If you go to a place like Bleak Falls   Barrow, you can hear the wind blowing on those high hills,. But if you leave the place and go to anywhere else the windy sound doesn't stop until you enter a new cell
+6) combat music plays on infinite loop   sometimes despite no enemies, despite changing area (like going into an inn),   or quicksave/loading. the only workaround is to close the game and boot it  back up
+7) Audio Bug — Lowering the slider under   Settings>Audio>Horse Steps does nothing. I am trying to reduce the   audio of horse steps when riding.
+8) Candlehearth Hall, snowstorm  outside and inside had a very loud wind whistling sound effect.
+9) Dawnstar's White Hall (and   interiors in general) are too reverby
+
+## Crafting
+
+* Duplicate Steel - White gear recipes
+* Steel Pauldron Cuirass - White issues
+* No breakdown recipe for flagon, hide shield
+* Alchemical lore lvl 2 doesn't work with spell research's elixirs
+* Dunmeri Brown Hood - Cannot be dismantled.
+* DLC01TortureTool01 "Crushing Device" [MISC:02008E4E] has no breakdown recipe
+* 99% of Circlets / Rings / Necklaces Missing breakdown recipes.
+* Recipe for potion of cleansing bugged
+* I have noticed that when paying a blacksmith to temper a weapon you get smithing experience (I just got a level up due to it)
+* Tempering/Enchanting are way too cheap - I had Eurland temper my warhammer to legendary which only cost 1200 gold. The warhammer was doing 600+ damage after tempering
+
+## Exploits
+*  After using speechcraft to request training you can pickpocket the gold spent doing that training. It's easily exploitable, allowing you to power level pickpocketing and speechcraft at the same time as other skills.
+*  Follower backpack infinite carry weight
+*  Mailbox exploit with catalogues
+*  i probably should mention that if a container isn't marked as stealing is not red then you can take anything inside thats marked as stolen right in front of the owner without theft
+*  Put armor on mannequins  in breezehome. Logged off for the night. Re logged in and went inside the items the mannequins  were wearing was then sent directly to my inventory.
+*  Npcs can get stuck in the snow outside of mehrune dagons shrine, this causes them to sink slightly into the ground and are unable to move.
+*  Wuunferth the Unliving grants 3 levels to Destruction
+*  Multiple Jarrin root available in a barrel at Olava the feeble's house in whiterun
+*  Lightning speed has infinite duration. Unlike the doublecast bug in UltSky pressing T to wait ends the spell. However this always happens, doublecast by default.
+* Trolls - When hitted by almost mortal wound, leaving them >5% HP, they fall on knees and stay that way, even when regenerate all health. Making them perfect punchbag.
+*  Hunterborn isn't properly passing the amount of time that it supposed to - more details inside
+*  Certain equipment don't seem to be affected by Durability mod.
+*  Morthal - Thurmatugists Hut Greenhouse Item Ownership
+*  using M5 horse menu, can access horse inventory from inside of cities.
+*  GOAT ass potions in the college of winterhold - Sold by Thelsa Andalas
 
 ## Followers
 1) Delphine cannot accept followers to join the blades - Current work around is to console skip the quest setstage FreeformSkyhavenTempleA 40  
+2) Runs-with-sticks from the cidhna mine need requiem patching - he's doing 3 Times more damage
+3) Taught follower the spell Sunfire through the dialog. They use it in combat even on enemies which aren't undead and they seem to prioritize using only that. 
+4) I gave my follower Marcurio 2 scrolls of Summon Fire Atronach and 2 Scrolls of Summon Wolf Familiar (Ghost wolf w/e its called) and he is able to summon either (one at a time) infinitely during battle. In other words, he never consumes the scrolls.
+5) Janessa has Good lockpicking perks - but - Cant get her to unlock anything?
+6) Follower perks - Missing and/or Inconsistencies (Some followers have no perks)
+7) Followers teleport forward too close
 
+
+## Visuals
+
+### ENB
+
+* FPS drops when looking at fire or candle flame
+* Spider webs, beehives, and dragonfly wings are generally too bright and white, despite being edited by Spider Webs and Particles for ENB
+* Strange water reflections
+* Map went technicolor Workaround: Restart Skyrim
+* Medium Graphic, Low shaders.  During Rain, there is no rain when i looking north. By looking West and East i can see wall of rain behind me.  Rain is visible only at one side
+* In Rainy Weather, Interiors have Broken Green Lighting Workaround: Restart Skyrim
 ----
 
 # Civil war
