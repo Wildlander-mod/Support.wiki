@@ -151,4 +151,4 @@ Coming soon
 
 ## Modlists
 * [V1.0.0](https://github.com/Wildlander-mod/Support/wiki/V1.0.0)
-* [V1.1.0 - V1.1.2](https://github.com/Wildlander-mod/Support/wiki/V1.1.0)
+* [V1.1.0 - V1.1.4](https://github.com/Wildlander-mod/Support/wiki/V1.1.0)
