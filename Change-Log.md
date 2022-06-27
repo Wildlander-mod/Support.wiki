@@ -1,3 +1,8 @@
+# V1.1.4 - release 27/06/22 
+If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, or 1.13 your saves are safe.
+
+* Update to SKSE to cope with stealth change.
+
 # V1.1.3 - release 22/06/22 
 
 If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, or 1.1.2, your saves are safe.
