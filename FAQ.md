@@ -56,7 +56,6 @@
   - [How do I change the difficulty](#how-do-i-change-the-difficulty)
   - [I contracted Sanguinare Vampiris and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-cant-sleep)
   - [Can I remove Block/Parry from control](#can-i-remove-blockparry-from-control)
-  - [Yes - The keybinding for this is in Dual Wield Block. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default keybind.](#yes---the-keybinding-for-this-is-in-dual-wield-block-lizzy-being-the-sensible-player-that-she-is-switches-it-to-c-and-moves-crouch-using-the-skyrim-standard-controls-back-to-the-default-keybind)
   - [How do i put my shield on my back](#how-do-i-put-my-shield-on-my-back)
   - [Nighteye is too dark](#nighteye-is-too-dark)
   - [How Do I Enable Permadeath](#how-do-i-enable-permadeath)
