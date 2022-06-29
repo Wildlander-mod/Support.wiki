@@ -1,3 +1,8 @@
+# V1.1.5 - release 29/06/22 
+If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, or 1.13 your saves are safe.
+
+* Fixed a small issue preventing full ultrawide functionality the first time users launch the game.
+
 # V1.1.4 - release 27/06/22 
 If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, or 1.13 your saves are safe.
 
