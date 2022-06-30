@@ -7,7 +7,7 @@ It's a big scary world out there beyond Riverwood or wherever your character is 
     * Main armor pieces / Clothing
     * Enchanted jewelry
     * 1 full waterskin
-    * Fur backpack with attached amulet
+    * Fur backpack 
     * 500 Septims
     * Cold-weather clothing (generally fur cloak + fur-lined hood, the ones that give +42 warmth)
 
@@ -32,7 +32,7 @@ It's a big scary world out there beyond Riverwood or wherever your character is 
     * 1-2 skill books for late night reading
     * 2-3 soap bars (especially plain soap if I plan on sneaking)
     * 2-3 torches
-    * Travel lantern + 3 spare flammable oils
+    * Iron lantern + 3 spare flammable oils for making Emergency torches 
     * Amulet of Harvest Moon (for wilderness trips if you plan to forage food)
     * Handful of engraved bones (Hircine most important; optional if your character would know this magical item)
     * "Oh shit" ace-in-the-hole (invis potion to run, storm atronach scroll for muscle, paralysis potion for single target kills, etc.)
