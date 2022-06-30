@@ -119,7 +119,7 @@ Up until you have a few levels under your belt - beware of wildlife - they will 
 
 One of your first purchases should be a hunting knife from the general store or the local Blacksmith  - as any dead animals can be harvested for food, skins, and alchemy ingredients and having a knife improves your skills. You should also invest in a backpack, cloak and additional waterskins. As a mage character - as Research journal is recommended for training purposes. For alchemists, a mortar and pestle is suggested for crafting on the fly.
 
-Skyrim is dark at night so torches or a lantern is highly suggested. Lanterns take up a belt slot and can be turned on or off as needed with the ‘L’ hotkey. More Importantly unlike a torch, they don’t require you to hold it in your hand so you can fight if needed.
+Skyrim is dark at night so torches or a lantern is highly suggested. Iron Lanterns are a misc item which can be turned on or off as needed with the ‘L’ hotkey. More Importantly unlike a torch, they don’t require you to hold it in your hand so you can fight if needed.
 
 Waterskins are a portable source of water that can be filled from any water source and pressing (hotkey ;),  using a well bucket or by using them from your inventory screen.
 
