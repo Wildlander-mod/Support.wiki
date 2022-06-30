@@ -74,7 +74,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 * Bookshelves can be used to duplicate items placed upon them
 * Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
 * Reports that crossbows wont fire, just infinatly reload - Under investigation.
-* Stone of the Ritual ower near a group of corpses, only 1 becomes fully animated. The others stand, but are lootable, play walking animations without moving, and will not follow or zone into a new area with you.
+* Stone of the Ritual ower near a group of corpses, only 1 becomes fully animated. The others stand, but are lootable, play walking animations without moving, and will not follow or zone into a new area with you. Cause: Character creation isnt giving a required perk. Workaround: Use Player.addperk 00106092 in the console to fix.
 * Drawing weapon when stealthed increases speed
 * Getting placeholder Notifications when daily power is available. E.G $PowerCD{$PowerReady}{DragonSkin}  
 * Got a bounty for opening a unlocked door in Whiterun's halls of the dead.
@@ -84,9 +84,10 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 * Got a Trespassing in Warmaidens during opening hours
 * The Nightmother's Coffin can be searched and is Empty While helping Cicero 
 * Alessandra says Anders is located in Windhelm instead of Whiterun
+* Dawnguard "revered" dragons currently reward no loot.
 
 With workarounds
-* Using controller to lockpick will lock the camera Workaround: Alt-tabbing back to windows seems to fix this issue.
+* Using controller to lockpick will lock the camera Workaround: enableplayercontrols in the console OR Alt-tabbing back to windows seems to fix this issue.
 * Using soap from your inventory in first person with clothing on detaches the camera's movement from your body and requires loading an older save. Workaround: Switch to third person before using soap
 * when weapons are pulled out in third person the pc goes into block animation and moves really  but in first person the issues goes away Workaround: hit Alt. Note: This happens if you have moved Duel wield block to the Alt key and then alt+tab out. Its strongly recommended that nothing be bound to the alt key. 
 
