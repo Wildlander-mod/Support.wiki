@@ -149,6 +149,9 @@ Coming soon
 * [UESP Interactive Skyrim Map](https://srmap.uesp.net/)
 * [UESP Interactive Solsthiem Map](https://dbmap.uesp.net/)
 
+## Community
+* [Challenges](https://github.com/Wildlander-mod/Support/wiki/Challenges)
+
 ## Modlists
 * [V1.0.0](https://github.com/Wildlander-mod/Support/wiki/V1.0.0)
 * [V1.1.0 - V1.1.4](https://github.com/Wildlander-mod/Support/wiki/V1.1.0)
