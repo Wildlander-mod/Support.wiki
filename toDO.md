@@ -10,8 +10,6 @@ Food & Drink Guide
 
 Various cheat sheets Alchemy & spells themselves
 
-Racial traits lists here https://www.reddit.com/r/skyrimrequiem/wiki/races need verifying using the Race perks (e.g RFTI_All_PlayableRace_Bosmer [PERK:823E43E1]) and adding to the race guide
-
 Deep Dives
 * FLP
 * Iequip
