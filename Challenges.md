@@ -23,7 +23,7 @@ These are challenges set by the community - for those lacking inspiration for wh
 
 ### EXPERIENCE AND SKILLS:
  
-You start from the F10 , with no perk points
+You start from the F10 start, with no perk points. 
  
 Trainers are only allowed up to skill level 25 (Apprentice)
  
@@ -66,7 +66,7 @@ Items you may loot from corpses:
 * Raw materials
 * Food/Water
 
-You may not engage in combat while on top of a horse - this since the rest of skyrim apparently isn't either. 
+You may not engage in combat while on top of a horse - this since the rest of skyrim apparently doesn't either. 
  
 You may not steal a horse, unless already lost the divines favor. 
  
