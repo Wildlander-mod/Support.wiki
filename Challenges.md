@@ -53,6 +53,8 @@ And, lastly, you may not haul dwarven metal and raise your smithing to the moon 
 (Generous, aren't I?)
  
 ### DECISION MAKING / BEHAVIOR
+
+You may not loot anything the guards killed - this includes animals which strayed into towns or vampires from missive quests. If you didnt kill it yourself with no assistance, you cant loot it.
  
 You may not loot enemy armour FROM CORPSES that has a V/W ratio of less than 50, unless enchanted - this to prevent breaking down trash gear and leveling smithing.  (Looting anything from containers is allowed.)
  
