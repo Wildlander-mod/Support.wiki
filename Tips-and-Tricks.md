@@ -7,11 +7,10 @@
 ## Do's
 * Do check the Missive board for quests ranging from simple deliveries to clear caves. For beginners, the delivery quests are a good source of gold. Picking up the vampire quests will allow you to claim the reward even if the guards killed it.
 * Do plan what you want your character to be, and allocate your perks accordingly. Perks are precious - don't use them for the sake of using them. 
-* If you're planning to play a smith - keep your eyes peeled for books with titles like “the Craftsman Manual’ these are listed in your smithing tree. You will need these books in your inventory to learn the perk, but once you’ve learned that perk you no longer need the book.
 * Make sure you are clean and clothed before you try to buy from or sell to shop-keepers as they will severely overcharge you if you're dirty and/or naked. In addition, certain soaps also give skill bonuses, so make sure you use the correct soap for what you want to do.
 * Craft yourself a chest or barrel. If you're setting up a permanent camp, give yourself somewhere to store excess stuff you don't need to carry with you while exploring.
-* Use the “L” to toggle off your lantern in daylight or brightly lit interiors - this will save your oil.
-* Build campfire's regularly to check the skills menu, campfire perks are exceptionally useful!
+* Use the “L” to toggle off your lantern when sneaking - Enemies can see you in lantern light
+* Build campfire's regularly to check the skills menu, campfire perks are exceptionally useful! A max level campfire gives you a 5% XP gain increase
 * Make sure you always have a stew buff as it provides stamina over time - nothing will kill you quicker than being disarmed when you run out of Stamina.
 
 ## Dont's
@@ -41,7 +40,7 @@
 * The main quest cannot be started until you have killed a dragon and absorbed its soul - depending on your MCM settings this will either be time-delayed or when you reach a certain level. Do note however you can still travel to Solstheim but you cannot complete the ‘main quest’ there, Dawnguard can be done as per normal.
 * Wildlander allows you to recruit an army of followers - if you are finding the game too challenging don't be afraid to recruit any you encounter! 
 * Manage your weight - Gold and arrows have weight in this game - only carry what you need. For a quick tip – if you have a horse, you can craft a barrel, store your gold in the barrel, pick the barrel back up and store it on your horse for only the weight of the barrel. This applies to other items too! 
-* Use all of your senses - some animals sneaking around can be identified by the sounds they make. The Survivial ability from the center mouse button(v1) or "[" keybind(V1.1) also gives visual indicators of paths enemies have taken (white light), plants to harvest (white or green light), and corpses to loot(purple light).
+* Use all of your senses - some animals sneaking around can be identified by the sounds they make. The Survivial ability from the center mouse button(Wildlander 1.0) or "Alt GR" keybind(V1.1 onwards) also gives visual indicators of paths noisy enemies have taken (white light), plants to harvest (white-purple or green light), and corpses to loot(dark purple light) or weapons/tinder - Yellow Light.
 * If you are an enchanter or mage - keep an eye out for Enchanted weapon handles, filled soul gem fragments or Imbued bones, they can be used for spell research.
 * Join companions if you're a warrior or College if you're a mage(note you need to pass a skills test to join), they'll be an excellent source of experience if you care to do those quests, and the Companions require quite a lot of questing to actually advance in. Winterhold would be the perfect place to learn magic if it wasn't freezing. However, the college itself is plenty warm as it has a training dummy in the basement – but be aware  - he fights back!
 
@@ -50,7 +49,7 @@
     * There's occasionally a horse(or group of horses) in the wilderness - typically with a dead NPC by it. 
     * Midnight is in a cave underneath Dragonsreach guarded by bandits - taking this one counts as stealing(although you almost never get a bounty for doing so).
 
-Note: There are several [known issues](https://github.com/Wildlander-mod/Support/wiki/Known-Issues#horse-issues) with horses, so if you plan on keeping one, make sure that you keep all of your loot in a crafted chest and you place this outside of any dungeon you plan on entering (as your horse can be killed while you are inside)
+Note: You horse is not immortal by default, so if you plan on keeping one, make sure that you keep all of your loot in a crafted chest and you place this outside of any dungeon you plan on entering (as your horse can be killed while you are inside if you havent checked the area before entering)
 
 ## How to open locks
 *  Spells Knock, Knock  II and Knock III can be used to unlock any item. Knock III empowered can open master chests.
