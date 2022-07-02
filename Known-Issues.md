@@ -89,7 +89,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 With workarounds
 * Using controller to lockpick will lock the camera Workaround: enableplayercontrols in the console OR Alt-tabbing back to windows seems to fix this issue.
 * Using soap from your inventory in first person with clothing on detaches the camera's movement from your body and requires loading an older save. Workaround: Switch to third person before using soap
-* when weapons are pulled out in third person the pc goes into block animation and moves really  but in first person the issues goes away Workaround: hit Alt. Note: This happens if you have moved Duel wield block to the Alt key and then alt+tab out. Its strongly recommended that nothing be bound to the alt key. 
+* when weapons are pulled out and you alt-tab, in third person the pc goes into block animation and moves really slowly but in first person the issues goes away Workaround: hit Alt. Note: This happens if you have moved Duel wield block to the Alt key and then alt+tab out. Its strongly recommended that nothing be bound to the alt key. 
 
 
 ---
@@ -256,7 +256,7 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 
 1) Insect noise is overly loud.
 2) Some interiors have ghost children playing sound effect.
-3) Female Hungry/thirsty/sleep sounds play occasionally on male characters who have been gender switched
+3) Female Hungry/thirsty/sleep sounds play occasionally on male characters who have been gender switched 
 4) When NPC   drinks potion, sound is too loud
 5) If you go to a place like Bleak Falls   Barrow, you can hear the wind blowing on those high hills,. But if you leave the place and go to anywhere else the windy sound doesn't stop until you enter a new cell
 6) combat music plays on infinite loop   sometimes despite no enemies, despite changing area (like going into an inn),   or quicksave/loading. the only workaround is to close the game and boot it  back up
@@ -267,8 +267,8 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 ## Crafting
 
 * Duplicate Steel - White gear recipes
-* Steel Pauldron Cuirass - White issues
-* No breakdown recipe for flagon, hide shield
+* Steel Pauldron Cuirass - White Doesnt need a pelt when it should
+* No breakdown recipe for flagon
 * Alchemical lore lvl 2 doesn't work with spell research's elixirs
 * Dunmeri Brown Hood - Cannot be dismantled.
 * DLC01TortureTool01 "Crushing Device" [MISC:02008E4E] has no breakdown recipe
