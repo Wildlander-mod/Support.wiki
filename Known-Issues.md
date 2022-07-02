@@ -85,6 +85,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 * The Nightmother's Coffin can be searched and is Empty While helping Cicero 
 * Alessandra says Anders is located in Windhelm instead of Whiterun
 * Dawnguard "revered" dragons currently reward no loot.
+* various clipping issues in the basements of heartfire homes.
 
 With workarounds
 * Using controller to lockpick will lock the camera Workaround: enableplayercontrols in the console OR Alt-tabbing back to windows seems to fix this issue.
