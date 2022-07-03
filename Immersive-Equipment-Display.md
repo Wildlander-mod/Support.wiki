@@ -5,11 +5,11 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 ## Table of Contents
 
-PREFACE
-MCM
-TOOLS
-VIEW
-TABS
+[PREFACE](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#preface)
+[MCM](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#mcm)
+[TOOLS](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#tools)
+[VIEW](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#view)
+[TABS](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#tabs)
 
 ![image](https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png)
 
@@ -29,7 +29,7 @@ Think I've missed something or gotten it wrong? Please feel free to @3DJutsu in 
 
 ***
 
-## THE "MCM"
+## MCM
 
 IED doesn't have a traditional MCM, instead it possesses its own in-game menu that is shown with L-Ctrl+Backspace. This allows you to see your changes in real-time, you'll find out why that's important in a bit.
 
