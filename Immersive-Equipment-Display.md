@@ -11,9 +11,11 @@ Unlike similar mods such as AllGUD, IED doesn't mess with mass, equipping and un
 
 Instead of using the actual gear from your inventory, a model of the item in question is displayed, with options available to show, change, and hide under various circumstances.
 
-The purpose of this guide isn't to explore every option the mod has, it is instead meant to give you an understanding of how to display and position various items on your character as you see fit. As I learn more about this mod I will endeavor to update the guide appropriately. As there currently aren't any in-depth guides available that go over everything, the *vast* majority of this guide is me exploring it and I have no idea what I'm doing! *ehehehe*
+The purpose of this guide isn't to explore every option the mod has, it is instead meant to give you an understanding of how to display and position various items on your character as you see fit. 
 
-If I don't go over an option or a menu, assume that it isn't needed for the vast majority of users, if I don't know what an option does I will mention as much where appropriate.
+As I learn more about this mod I will endeavor to update the guide appropriately. Currently there aren't any in-depth guides available that go over everything, so the *vast* majority of this guide is me exploring it and I have no idea what I'm doing! *ehehehe*
+
+If I don't go over an option or a menu, assume that it isn't needed for the vast majority of users, if I don't know what an option does I will mention so where appropriate.
 
 Think I've missed something or gotten it wrong? Please feel free to @3DJutsu in Discord and lemme know what needs fixed or added!
 
