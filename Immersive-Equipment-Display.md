@@ -3,11 +3,13 @@
 ### Unlike similar mods such as AllGUD, IED doesn't mess with mass, equipping and unequipping items as the moment dictates and risking any mass-related scripts to have a stroke. 
 ### Instead of using the actual gear from your inventory, a 'picture' of the item in question is displayed, with options available to show and hide under various circumstances.
 
+***
+
 ## Contents
 
-[Settings](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display-%28under-construction%29/_edit#settings)
+[Settings](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display/_edit#settings)
 
-[Getting Started](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display-%28under-construction%29/_edit#settings)
+[Getting Started](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display/_edit#getting-started)
 
 ![image](https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png)
 
@@ -53,4 +55,3 @@ Below that is the Preset drop tab.
 ![image](https://user-images.githubusercontent.com/88904551/177024022-eca2140d-595b-41f0-bc8c-21924160e160.png)
 
 And finally, filters. These are the default options that are available to alter.
-
