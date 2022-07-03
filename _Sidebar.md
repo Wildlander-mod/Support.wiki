@@ -98,6 +98,9 @@
 
 ## Crafting
 
+### 1.1 Crafting 
+  * [1.1 Crafting system](https://github.com/Wildlander-mod/Support/wiki/1.1-Crafting-System)
+
 ### 1.0 Crafting
   * [Player Crafting - Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
   * [Player Crafting - Advanced](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting---With-Perks-Required)
@@ -118,8 +121,7 @@
        * [Cooking](https://github.com/Wildlander-mod/Support/wiki/Cooking-Other)
        * [Other Forge Crafting](https://github.com/Wildlander-mod/Support/wiki/Other-Forged-Crafting)
 
-### 1.1 Crafting 
-Coming soon
+
 
 ## Mod Deep Dives
 * [Properties Without Pestering](https://github.com/Wildlander-mod/Support/wiki/Properties-Without-Pestering)
