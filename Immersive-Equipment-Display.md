@@ -3,6 +3,14 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 ***
 
+<details>
+<summary>How do I dropdown?</summary>
+<br>
+This is how you dropdown.
+</details>
+
+***
+
 ## Table of Contents
 
 [PREFACE](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#preface-)
