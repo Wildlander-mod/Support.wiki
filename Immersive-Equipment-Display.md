@@ -204,13 +204,3 @@ Ta-da! Easy, right?
 ***
 </details>
 
-<details>
-<summary>CUSTOM</summary>
-<br>
-
-![image](https://user-images.githubusercontent.com/88904551/177057321-652ef8c5-5f5f-4e87-997d-0d93efb2a2fb.png)
-
-
-[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
-***
-</details>
