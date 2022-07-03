@@ -21,8 +21,6 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 <p align="center">As I learn more about this mod I will endeavor to update the guide appropriately. Currently there aren't any in-depth guides available that go over everything, so the *vast* majority of this guide is me exploring it.</p>
 
-<p align="center">I haven't the faintest idea of what I'm doing! *ehehehe*</p>
-
 <p align="center">Think I've missed something or gotten it wrong? Please tag me @3DJutsu in Discord and lemme know what needs fixed or added!</p>
 
 ***
