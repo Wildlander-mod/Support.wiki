@@ -5,22 +5,19 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 ![image](https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png)
 
-<details>
-<summary>PREFACE</summary>
-<br>
-
 Immersive Equipment Display, or IED for short, is a fantastic mod that allows you to display almost anything you can think of on your character. Weapons, potions, scrolls, and more can be displayed. 
 
 Unlike similar mods such as AllGUD, IED doesn't mess with mass, equipping and unequipping items as the moment dictates and risking any mass-related scripts to have a stroke. 
 
 Instead of using the actual gear from your inventory, a model of the item in question is displayed, with options available to show, change, and hide under various circumstances.
 
-The purpose of this guide isn't to explore every option the mod has, it is instead mean to give you an understanding of how to display and position various items on your character as you see fit. As I learn more about this mod I will endeavor to update the guide appropriately. As there currently aren't any in-depth guides available that go over everything, the *vast* majority of this guide is me exploring it and I have no idea what I'm doing! *ehehehe*
+The purpose of this guide isn't to explore every option the mod has, it is instead meant to give you an understanding of how to display and position various items on your character as you see fit. As I learn more about this mod I will endeavor to update the guide appropriately. As there currently aren't any in-depth guides available that go over everything, the *vast* majority of this guide is me exploring it and I have no idea what I'm doing! *ehehehe*
 
 If I don't go over an option or a menu, assume that it isn't needed for the vast majority of users, if I don't know what an option does I will mention as much where appropriate.
 
 Think I've missed something or gotten it wrong? Please feel free to @3DJutsu in Discord and lemme know what needs fixed or added!
-</details>
+
+***
 
 <details>
 <summary>MCM</summary>
@@ -31,6 +28,8 @@ IED doesn't have a traditional MCM, instead it possesses its own in-game menu th
 Even though many of the settings have an accompanying [?] to inform you of its purpose, I still advise against messing with any of the settings unless you're certain you know what you're doing and accept the consequences thereof. 
 
 You have been warned! [*cue spooky echo*]
+
+***
 </details>
 
 <details>
@@ -66,6 +65,8 @@ Of which, the only two you need to mess with are Displays and UI.
 * Control Lock - *Effectively locks out most of the controls, deselecting this will enable you to move around and operate the camera as normal.*
 * Freeze Time - *Stops time when the menu is open, handy if you don't want to be snuck up on or want days passing while you readjust your gear.*
 * Select Crosshair Actor - *Automatically selects the actor/npc/race in your crosshairs.*
+
+***
 </details>
 
 <details>
@@ -80,6 +81,8 @@ Displays the tabs and filters for:
 * Equipment - *Weapons and Shields.*
 * Custom - *Anything else you want to display. You will have to make these yourself.*
 * Gear Positioning - *Not entirely sure what this does presently as you can position each piece of gear individually and save the settings globally.*
+
+***
 </details>
 
 <details>
@@ -112,4 +115,6 @@ Within each of those is a Preset drop menu:
 ![image](https://user-images.githubusercontent.com/88904551/177030954-2ee2a70b-25b8-4775-a485-c53a5839ebc3.png)
 
 Finally, we have the filters. Which show the various items you can alter for all the above.
+
+***
 </details>
