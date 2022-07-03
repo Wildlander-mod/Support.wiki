@@ -7,9 +7,9 @@
 
 ## Contents
 
-[Settings](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display/_edit#settings)
+[Settings](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#settings)
 
-[Getting Started](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display/_edit#getting-started)
+[Getting Started](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#getting-started)
 
 ![image](https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png)
 
