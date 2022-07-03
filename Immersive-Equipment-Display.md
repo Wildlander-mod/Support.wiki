@@ -13,7 +13,7 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 <p align="center">Unlike similar mods such as AllGUD, IED doesn't mess with mass, equipping and unequipping items as the moment dictates and risking any mass-related scripts to have a stroke.</p>
 
-<p align="center">Instead of using the actual gear from your inventory, a model of the item in question is displayed, with options available to show, change, and hide under various circumstances.</p>
+<p align="center">IED places a 3D model of the item in question to display, with options available to show, change, and hide under various circumstances.</p>
 
 <p align="center">The purpose of this guide isn't to explore every option the mod has, it is instead meant to give you an understanding of how to display and position various items on your character as you see fit.</p>
 
@@ -45,7 +45,10 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 * They fall under the Two-Handed Axe filter for some reason.
 ***
 > Why is my Weapon jumping around when I equip it? It won't stay where I want it to!
-* You edited it through View>Equipment instead of View>Gear Positioning. Editing through the former only affects the display, use the latter to affect the "physical copy" as it were.
+* You edited it through View>Equipment instead of View>Gear Positioning. Editing through the former only affects the display, use the latter to affect the actual equipment.
+***
+> Why don't the animations match up?
+* Because to do so requires FNIS, and we use Nemesis which seems to be incompatible for whatever reason. Many matching animations can be assigned in XPMSE, so if you edit the position of any given display in IED with a node available in XPMSE remember to set it in there as well. Otherwise your back-worn sword will still be drawn from your hips! 
 ***
 </details>
 
@@ -60,6 +63,23 @@ IED doesn't have a traditional MCM. Instead it possesses its own in-game menu th
 Even though many of the settings have an accompanying [?] to inform you of its purpose, I still advise against messing with any of them unless you're certain you know what you're doing and are willing to accept the consequences thereof. 
 
 You have been warned! [*cue spooky echo*]
+
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
+***
+</details>
+
+<details>
+<summary>VIEW</summary>
+<br>
+
+![image](https://user-images.githubusercontent.com/88904551/177027447-36896d7d-a4f1-4f6b-a7eb-beb1165ba4a8.png)
+![image](https://user-images.githubusercontent.com/88904551/177027401-5a5a019e-b71f-4365-97ff-2a3a7fa1c413.png)
+![image](https://user-images.githubusercontent.com/88904551/177028004-12c646c1-c70b-422d-a7c6-6d695d1c7ed1.png)
+
+Displays the tabs and filters for:
+* Equipment - *Weapons and Shields.*
+* Custom - *Anything else you want to display. You will have to make these yourself.*
+* Gear Positioning - *Use this option to modify items that are equipped AND displayed. If you don't modify equipment with this option, they'll go to their default position when equipped. If you want to just modify displays then use View>Equipment. But doing so will bounce any item you equip back to its default position.*
 
 [top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
@@ -104,23 +124,6 @@ Of which, the only two you need to mess with are Displays and UI.
 </details>
 
 <details>
-<summary>VIEW</summary>
-<br>
-
-![image](https://user-images.githubusercontent.com/88904551/177027447-36896d7d-a4f1-4f6b-a7eb-beb1165ba4a8.png)
-![image](https://user-images.githubusercontent.com/88904551/177027401-5a5a019e-b71f-4365-97ff-2a3a7fa1c413.png)
-![image](https://user-images.githubusercontent.com/88904551/177028004-12c646c1-c70b-422d-a7c6-6d695d1c7ed1.png)
-
-Displays the tabs and filters for:
-* Equipment - *Weapons and Shields.*
-* Custom - *Anything else you want to display. You will have to make these yourself.*
-* Gear Positioning - *Use this option to modify items that are displayed AND equipped. If you want to just modify displays then use View>Equipment. If you don't modify equipment with this option, they'll go to their default position when equipped.*
-
-[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
-***
-</details>
-
-<details>
 <summary>TABS</summary>
 <br>
 
@@ -150,6 +153,54 @@ Within each of those is a Preset drop menu:
 ![image](https://user-images.githubusercontent.com/88904551/177030954-2ee2a70b-25b8-4775-a485-c53a5839ebc3.png)
 
 Finally, we have the filters. Which show the various items you can alter for all the above.
+
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
+***
+</details>
+
+<details>
+<summary>EQUIPMENT</summary>
+<br>
+
+![image](https://user-images.githubusercontent.com/88904551/177056173-be5c779f-e6e7-4322-814c-5e812ec387d1.png)
+
+This section will cover displaying equipment, more specifically weapons and shields. Do note that you have a limited number of slots to modify, only one of each weapon can be displayed at a time, with off-hand variants where allowed. 
+
+To begin navigate to View>Gear Positioning, from here you will select the item in question that you want to modify. For this example we'll reposition a 1H sword and dagger combo.
+
+![image](https://user-images.githubusercontent.com/88904551/177055770-2ef38259-97cc-4056-8bbf-26d50c56b9ed.png)
+
+Let's begin with the sword. Select "Sword Back".
+
+![image](https://user-images.githubusercontent.com/88904551/177055802-2b1b0fcb-e36e-4f86-a38f-49a858ea9592.png)
+
+Now since we're working with an off-hand Dagger, use the Dagger Left drop tab and select "Dagger Back Hip Left".
+
+Looks kinda silly unsheathing weapons from our hips of their on our back, right? Let's fix that. 
+
+Esc > Mod Configuration > XPMSE > Styles
+
+Set Sword Style to "Sword on Back" and Dagger Style (Left) to "Dagger on Back Hip". Remember to apply this to the Player drop tabs, and use the NPC drop tabs when applying them to NPCs (note that ALL NPCs will use these animations, regardless of what you have their individuals weapons set to in IED.
+
+Do remember though that not all IED Nodes have XPMSE Animations and not all animations have nodes. Set them where appropriate and available.
+
+Below are before and after setting the same placement for each weapon the same in both IED and XPMSE, a noticeable and immersive difference. 
+
+![image](https://user-images.githubusercontent.com/88904551/177056216-3e54874b-2c78-4761-946e-b75c79b3c0c3.png)
+![image](https://user-images.githubusercontent.com/88904551/177056242-32889a02-14b2-4d93-8c37-75a8103c5914.png)
+
+Ta-da! Easy, right? 
+
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
+***
+</details>
+
+<details>
+<summary>CUSTOM</summary>
+<br>
+
+![image](https://user-images.githubusercontent.com/88904551/177057321-652ef8c5-5f5f-4e87-997d-0d93efb2a2fb.png)
+
 
 [top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
