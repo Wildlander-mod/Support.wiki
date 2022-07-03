@@ -15,7 +15,8 @@
 
 ## Settings
 
-### The purpose of this guide isn't to explore every option the mod has, it is instead mean to give you an understanding of how to display and position various items on your character as you see fit. Even though many of the settings have an accompanying [?] to inform you of its purpose, I still advise against messing with any of the settings unless you're certain you know what you're doing and accept the consequences thereof. You have been warned! [*cue spooky echo*]
+### The purpose of this guide isn't to explore every option the mod has, it is instead mean to give you an understanding of how to display and position various items on your character as you see fit. As I learn more about this mod I will endeavor to update the guide appropriately. 
+### Even though many of the settings have an accompanying [?] to inform you of its purpose, I still advise against messing with any of the settings unless you're certain you know what you're doing and accept the consequences thereof. You have been warned! [*cue spooky echo*]
 
 ![image](https://user-images.githubusercontent.com/88904551/177019334-e18d968d-9708-43d3-90f0-f0c427789c9c.png)
 
@@ -52,6 +53,9 @@ Below that is the Preset drop tab.
 * Apply - *Apply the selected preset, altering the current settings.*
 * New - *Create a new preset based on the current settings.*
 
-![image](https://user-images.githubusercontent.com/88904551/177024022-eca2140d-595b-41f0-bc8c-21924160e160.png)
+![image](https://user-images.githubusercontent.com/88904551/177027447-36896d7d-a4f1-4f6b-a7eb-beb1165ba4a8.png)
+![image](https://user-images.githubusercontent.com/88904551/177027401-5a5a019e-b71f-4365-97ff-2a3a7fa1c413.png)
 
-And finally, filters. These are the default options that are available to alter.
+And finally, filters.
+* Equipment - *Weapons and Shields.*
+* Custom - *Anything else you want to display. You will have to make these yourself.*
