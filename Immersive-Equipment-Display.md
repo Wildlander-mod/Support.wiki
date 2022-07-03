@@ -31,6 +31,7 @@ Even though many of the settings have an accompanying [?] to inform you of its p
 
 You have been warned! [*cue spooky echo*]
 
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
 </details>
 
@@ -68,6 +69,7 @@ Of which, the only two you need to mess with are Displays and UI.
 * Freeze Time - *Stops time when the menu is open, handy if you don't want to be snuck up on or want days passing while you readjust your gear.*
 * Select Crosshair Actor - *Automatically selects the actor/npc/race in your crosshairs.*
 
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
 </details>
 
@@ -84,6 +86,7 @@ Displays the tabs and filters for:
 * Custom - *Anything else you want to display. You will have to make these yourself.*
 * Gear Positioning - *Not entirely sure what this does presently as you can position each piece of gear individually and save the settings globally.*
 
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
 </details>
 
@@ -118,5 +121,6 @@ Within each of those is a Preset drop menu:
 
 Finally, we have the filters. Which show the various items you can alter for all the above.
 
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
 </details>
