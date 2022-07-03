@@ -3,21 +3,25 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 ***
 
-![image](https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png)
+<p align="center">
+  <img 
+       src="https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png"
+  >
+</p>
 
-Immersive Equipment Display, or IED for short, is a fantastic mod that allows you to display almost anything you can think of on your character. Weapons, potions, scrolls, and more can be displayed. 
+<p align="center">Immersive Equipment Display, or IED for short, is a fantastic mod that allows you to display almost anything you can think of on your character. Weapons, potions, scrolls, and more can be displayed.</p> 
 
-Unlike similar mods such as AllGUD, IED doesn't mess with mass, equipping and unequipping items as the moment dictates and risking any mass-related scripts to have a stroke. 
+<p align="center">Unlike similar mods such as AllGUD, IED doesn't mess with mass, equipping and unequipping items as the moment dictates and risking any mass-related scripts to have a stroke.</p>
 
-Instead of using the actual gear from your inventory, a model of the item in question is displayed, with options available to show, change, and hide under various circumstances.
+<p align="center">Instead of using the actual gear from your inventory, a model of the item in question is displayed, with options available to show, change, and hide under various circumstances.</p>
 
-The purpose of this guide isn't to explore every option the mod has, it is instead meant to give you an understanding of how to display and position various items on your character as you see fit. 
+<p align="center">The purpose of this guide isn't to explore every option the mod has, it is instead meant to give you an understanding of how to display and position various items on your character as you see fit.</p>
 
-As I learn more about this mod I will endeavor to update the guide appropriately. Currently there aren't any in-depth guides available that go over everything, so the *vast* majority of this guide is me exploring it and I have no idea what I'm doing! *ehehehe*
+<p align="center">As I learn more about this mod I will endeavor to update the guide appropriately. Currently there aren't any in-depth guides available that go over everything, so the *vast* majority of this guide is me exploring it and I have no idea what I'm doing! *ehehehe*</p>
 
-If I don't go over an option or a menu, assume that it isn't needed for the vast majority of users, if I don't know what an option does I will mention so where appropriate.
+<p align="center">If I don't go over an option or a menu, assume that it isn't needed for the vast majority of users, if I don't know what an option does I will mention so where appropriate.</p>
 
-Think I've missed something or gotten it wrong? Please feel free to @3DJutsu in Discord and lemme know what needs fixed or added!
+<p align="center">Think I've missed something or gotten it wrong? Please feel free to @3DJutsu in Discord and lemme know what needs fixed or added!</p>
 
 ***
 
