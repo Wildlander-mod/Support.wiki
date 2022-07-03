@@ -17,7 +17,8 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 ![image](https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png)
 
-## PREFACE [(back to top)](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+## PREFACE 
+[^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
 
 Immersive Equipment Display, or IED for short, is a fantastic mod that allows you to display almost anything you can think of on your character. Weapons, potions, scrolls, and more can be displayed. 
 
@@ -33,7 +34,8 @@ Think I've missed something or gotten it wrong? Please feel free to @3DJutsu in 
 
 ***
 
-## MCM [(back to top)](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+## MCM 
+[^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
 
 IED doesn't have a traditional MCM, instead it possesses its own in-game menu that is shown with L-Ctrl+Backspace. This allows you to see your changes in real-time, you'll find out why that's important in a bit.
 
@@ -43,7 +45,8 @@ You have been warned! [*cue spooky echo*]
 
 ***
 
-## TOOLS [(back to top)](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+## TOOLS 
+[^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
 
 ![image](https://user-images.githubusercontent.com/88904551/177028430-d3188847-71e6-4f7d-a8d6-1f831604dff4.png)
 ![image](https://user-images.githubusercontent.com/88904551/177029612-73c03af2-bad2-4297-84e7-1192948ebd15.png)
@@ -77,7 +80,8 @@ Of which, the only two you need to mess with are Displays and UI.
 
 ***
 
-## VIEW [(back to top)](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+## VIEW 
+[^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
 
 ![image](https://user-images.githubusercontent.com/88904551/177027447-36896d7d-a4f1-4f6b-a7eb-beb1165ba4a8.png)
 ![image](https://user-images.githubusercontent.com/88904551/177027401-5a5a019e-b71f-4365-97ff-2a3a7fa1c413.png)
@@ -90,7 +94,8 @@ Displays the tabs and filters for:
 
 ***
 
-## TABS [(back to top)](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+## TABS 
+[^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
 
 ![image](https://user-images.githubusercontent.com/88904551/177023953-8d499d05-d921-418d-9df0-ae353f2960e1.png)
 
