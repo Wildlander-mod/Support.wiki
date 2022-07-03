@@ -3,29 +3,11 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 ***
 
-<details>
-<summary>How do I dropdown?</summary>
-<br>
-This is how you dropdown.
-</details>
-
-***
-
-## Table of Contents
-
-[PREFACE](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#preface-)
-
-[MCM](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#mcm-)
-
-[TOOLS](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#tools-)
-
-[VIEW](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#view-)
-
-[TABS](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#tabs-)
-
 ![image](https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png)
 
-## PREFACE [^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+<details>
+<summary>PREFACE</summary>
+<br>
 
 Immersive Equipment Display, or IED for short, is a fantastic mod that allows you to display almost anything you can think of on your character. Weapons, potions, scrolls, and more can be displayed. 
 
@@ -38,20 +20,22 @@ The purpose of this guide isn't to explore every option the mod has, it is inste
 If I don't go over an option or a menu, assume that it isn't needed for the vast majority of users, if I don't know what an option does I will mention as much where appropriate.
 
 Think I've missed something or gotten it wrong? Please feel free to @3DJutsu in Discord and lemme know what needs fixed or added!
+</details>
 
-***
-
-## MCM [^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+<details>
+<summary>MCM</summary>
+<br>
 
 IED doesn't have a traditional MCM, instead it possesses its own in-game menu that is shown with L-Ctrl+Backspace. This allows you to see your changes in real-time, you'll find out why that's important in a bit.
 
 Even though many of the settings have an accompanying [?] to inform you of its purpose, I still advise against messing with any of the settings unless you're certain you know what you're doing and accept the consequences thereof. 
 
 You have been warned! [*cue spooky echo*]
+</details>
 
-***
-
-## TOOLS [^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+<details>
+<summary>TOOLS</summary>
+<br>
 
 ![image](https://user-images.githubusercontent.com/88904551/177028430-d3188847-71e6-4f7d-a8d6-1f831604dff4.png)
 ![image](https://user-images.githubusercontent.com/88904551/177029612-73c03af2-bad2-4297-84e7-1192948ebd15.png)
@@ -82,10 +66,11 @@ Of which, the only two you need to mess with are Displays and UI.
 * Control Lock - *Effectively locks out most of the controls, deselecting this will enable you to move around and operate the camera as normal.*
 * Freeze Time - *Stops time when the menu is open, handy if you don't want to be snuck up on or want days passing while you readjust your gear.*
 * Select Crosshair Actor - *Automatically selects the actor/npc/race in your crosshairs.*
+</details>
 
-***
-
-## VIEW [^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+<details>
+<summary>VIEW</summary>
+<br>
 
 ![image](https://user-images.githubusercontent.com/88904551/177027447-36896d7d-a4f1-4f6b-a7eb-beb1165ba4a8.png)
 ![image](https://user-images.githubusercontent.com/88904551/177027401-5a5a019e-b71f-4365-97ff-2a3a7fa1c413.png)
@@ -95,10 +80,11 @@ Displays the tabs and filters for:
 * Equipment - *Weapons and Shields.*
 * Custom - *Anything else you want to display. You will have to make these yourself.*
 * Gear Positioning - *Not entirely sure what this does presently as you can position each piece of gear individually and save the settings globally.*
+</details>
 
-***
-
-## TABS [^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+<details>
+<summary>TABS</summary>
+<br>
 
 ![image](https://user-images.githubusercontent.com/88904551/177023953-8d499d05-d921-418d-9df0-ae353f2960e1.png)
 
@@ -126,5 +112,4 @@ Within each of those is a Preset drop menu:
 ![image](https://user-images.githubusercontent.com/88904551/177030954-2ee2a70b-25b8-4775-a485-c53a5839ebc3.png)
 
 Finally, we have the filters. Which show the various items you can alter for all the above.
-
-***
+</details>
