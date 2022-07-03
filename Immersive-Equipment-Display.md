@@ -17,8 +17,7 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 
 ![image](https://user-images.githubusercontent.com/88904551/177013810-de557110-fa5c-449f-bf6e-1f690a82bb03.png)
 
-## PREFACE 
-[^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
+## PREFACE [^](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#table-of-contents)
 
 Immersive Equipment Display, or IED for short, is a fantastic mod that allows you to display almost anything you can think of on your character. Weapons, potions, scrolls, and more can be displayed. 
 
