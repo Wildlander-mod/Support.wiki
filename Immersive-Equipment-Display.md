@@ -50,6 +50,11 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 > Why don't the animations match up?
 * Because to do so requires FNIS, and we use Nemesis which seems to be incompatible for whatever reason. Many matching animations can be assigned in XPMSE, so if you edit the position of any given display in IED with a node available in XPMSE remember to set it in there as well. Otherwise your back-worn sword will still be drawn from your hips! 
 ***
+> The MCM won't open up!
+* As many people possess a non-standard keyboard, it's (usually) the key between [=] and [Insert]
+
+![image](https://user-images.githubusercontent.com/88904551/177057693-0332bb42-8786-4d0b-8462-c3861b02e645.png)
+***
 </details>
 
 <details>
@@ -59,6 +64,10 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 ![image](https://user-images.githubusercontent.com/88904551/177034722-6c6598de-7e04-4b86-a89a-885d091e8b3f.png)
 
 IED doesn't have a traditional MCM. Instead it possesses its own in-game menu that is shown with L-Ctrl+Backspace, allowing you to see your changes in real-time.
+
+For those with a different keyboard, you're looking for this.
+
+![image](https://user-images.githubusercontent.com/88904551/177057728-797b1e9e-558d-4e73-bb96-331cd44a5e3f.png)
 
 Even though many of the settings have an accompanying [?] to inform you of its purpose, I still advise against messing with any of them unless you're certain you know what you're doing and are willing to accept the consequences thereof. 
 
