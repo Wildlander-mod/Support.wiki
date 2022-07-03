@@ -28,12 +28,36 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 ## THE GUIDE
 
 <details>
+<summary>FAQ</summary>
+<br>
+
+***
+> Are there preset available to save time on setup?
+* There are, actually, but until customization is opened installing a preset will void your access to official support unless you can replicate the issue on an unmodified Wildlander list. When customization opens I plan to update the guide with presets and more!
+***
+> More?
+* Yes! There's a number of additional mods that play into IED and combined they're really cool! Can't wait to show you. =]
+***
+> Why isn't item XYZ upgrading based on my inventory?
+* When setting your list of additional item models to draw on, you've either missed a model or you've goofed the priority of the model you're after.
+***
+> Why can't I locate Two-Handed Hammers in the filters?
+* They fall under the Two-Handed Axe filter for some reason.
+***
+> Why is my Weapon jumping around when I equip it? It won't stay where I want it to!
+* You edited it through View>Equipment instead of View>Gear Positioning. Editing through the former only affects the display, use the latter to affect the "physical copy" as it were.
+***
+</details>
+
+<details>
 <summary>MCM</summary>
 <br>
 
-IED doesn't have a traditional MCM, instead it possesses its own in-game menu that is shown with L-Ctrl+Backspace. This allows you to see your changes in real-time, you'll find out why that's important in a bit.
+![image](https://user-images.githubusercontent.com/88904551/177034722-6c6598de-7e04-4b86-a89a-885d091e8b3f.png)
 
-Even though many of the settings have an accompanying [?] to inform you of its purpose, I still advise against messing with any of the settings unless you're certain you know what you're doing and accept the consequences thereof. 
+IED doesn't have a traditional MCM. Instead it possesses its own in-game menu that is shown with L-Ctrl+Backspace, allowing you to see your changes in real-time.
+
+Even though many of the settings have an accompanying [?] to inform you of its purpose, I still advise against messing with any of them unless you're certain you know what you're doing and are willing to accept the consequences thereof. 
 
 You have been warned! [*cue spooky echo*]
 
@@ -90,7 +114,7 @@ Of which, the only two you need to mess with are Displays and UI.
 Displays the tabs and filters for:
 * Equipment - *Weapons and Shields.*
 * Custom - *Anything else you want to display. You will have to make these yourself.*
-* Gear Positioning - *Not entirely sure what this does presently as you can position each piece of gear individually and save the settings globally.*
+* Gear Positioning - *Use this option to modify items that are displayed AND equipped. If you want to just modify displays then use View>Equipment. If you don't modify equipment with this option, they'll go to their default position when equipped.*
 
 [top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
