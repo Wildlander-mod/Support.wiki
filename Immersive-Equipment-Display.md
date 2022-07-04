@@ -327,6 +327,12 @@ There you have it, you're ready to get to making all sorts of awesomeness! Like 
 <summary>TL;DR</summary>
 <br>
 
-Click [here](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide) for the TL;DR!
+There isn't one you peanut! "Gearing up" will go faster the more you mess with IED, but ultimately you'll need to go over at least some of the guide to get going. 
+
+I'm still fumbling around with it but it only took a bit of time over a few days to really get dug in. 
+
+I don't know when custom support get released but when it does I'll update the guide as soon as reasonably possible to include the presets so you can get that drip you've been after!
+
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
 </details>
