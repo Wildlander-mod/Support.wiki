@@ -45,7 +45,7 @@ Ctrl+Backspace to open the menu > Tools > Settings > Displays > Player Gear Togg
 * They fall under the Two-Handed Axe filter for some reason.
 ***
 > Why is my Weapon jumping around when I equip it? It won't stay where I want it to!
-* You edited it through View>Equipment instead of View>Gear Positioning. Editing through the former only affects the display, use the latter to affect the actual equipment.
+* You edited it through View>Equipment instead of View>Gear Positioning. Editing through the former only affects the display, use the latter to affect the actual equipment. Equipment displays will always override general displays.
 ***
 > Why don't the animations match up?
 * Because to do so requires FNIS, and we use Nemesis which seems to be incompatible for whatever reason. Many matching animations can be assigned in XPMSE, so if you edit the position of any given display in IED with a node available in XPMSE remember to set it in there as well. Otherwise your back-worn sword will still be drawn from your hips! 
@@ -86,9 +86,9 @@ You have been warned! [*cue spooky echo*]
 ![image](https://user-images.githubusercontent.com/88904551/177028004-12c646c1-c70b-422d-a7c6-6d695d1c7ed1.png)
 
 Displays the tabs and filters for:
-* Equipment - *Weapons and Shields.*
-* Custom - *Anything else you want to display. You will have to make these yourself.*
-* Gear Positioning - *Use this option to modify items that are equipped AND displayed. If you don't modify equipment with this option, they'll go to their default position when equipped. If you want to just modify displays then use View>Equipment. But doing so will bounce any item you equip back to its default position.*
+* Equipment - *Weapons and Shields. This affects displayed, but not equipped, models.*
+* Custom - *Anything that typically isn't equipped and you want to display.*
+* Gear Positioning - *Weapons and Shields. This affects displayed AND equipped models. If you want the gear you use in combat to stay in its displayed spot you'll need to edit the position both here AND in the aforementioned Equipment section.*
 
 [top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
@@ -173,7 +173,7 @@ Finally, we have the filters. Which show the various items you can alter for all
 
 ![image](https://user-images.githubusercontent.com/88904551/177056173-be5c779f-e6e7-4322-814c-5e812ec387d1.png)
 
-This section will cover displaying equipment, more specifically weapons and shields. Do note that you have a limited number of slots to modify, only one of each weapon can be displayed at a time, with off-hand variants where allowed. 
+This section will cover displaying equipment, more specifically weapons and shields. Do note that you have a limited number of slots to modify, only one of each weapon can be displayed at a time, with off-hand variants allowed an extra slot. 
 
 To begin navigate to View>Gear Positioning, from here you will select the item in question that you want to modify. For this example we'll reposition a 1H sword and dagger combo.
 
@@ -191,7 +191,11 @@ Esc > Mod Configuration > XPMSE > Styles
 
 Set Sword Style to "Sword on Back" and Dagger Style (Left) to "Dagger on Back Hip". Remember to apply this to the Player drop tabs, and use the NPC drop tabs when applying them to NPCs (note that ALL NPCs will use these animations, regardless of what you have their individuals weapons set to in IED.
 
-Do remember though that not all IED Nodes have XPMSE Animations and not all animations have nodes. Set them where appropriate and available.
+Do remember though that not all IED Nodes have XPMSE Animations and not all animations have nodes. Set them where appropriate and available as well as setting the same positions in the Equipment section. 
+
+This allows your weapons to stay in their equipped (but sheathed) locations when using other weapons. If you don't replicate the settings (by hand, naturally, can't copy them) then when with the above setup when I go to equip a bow my Sword is put back where it naturally rests on the hip.
+
+Addtionally, this is SPECIFICALLY for a weapon in a given slot. If you decide to MH the Dagger and OH the Sword your displayed models will be at the default for MH dagger and OH Sword.
 
 Below are before and after setting the same placement for each weapon the same in both IED and XPMSE, a noticeable and immersive difference. 
 
@@ -200,7 +204,129 @@ Below are before and after setting the same placement for each weapon the same i
 
 Ta-da! Easy, right? 
 
+Keep in mind that this only affects gear you actually equip and you cannot alter its placement beyond the above. If you have gear that you want displayed, but don't plan on actually equipping (say, a hunting knife in a 'shoulder sheath') then please refer to the Placement tab.
+
 [top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
 </details>
 
+<details>
+<summary>CUSTOM</summary>
+<br>
+
+Here we will explore how to display items that aren't normally equipped (in the same context as weapons anyways); potions, scrolls, soul gems, and more! 
+To my knowledge, there isn't a hard limit on what you can display. So long as you have the memory to spare you can show a great many things! Why, a Wildlander that is dedicated (and bored) enough could probably make a suit of armor made entirely of soul gems!
+
+![image](https://user-images.githubusercontent.com/88904551/177058373-24e939c0-81bf-45b4-8ce2-287f9d9510c9.png)
+![image](https://user-images.githubusercontent.com/88904551/177058366-25141eb5-2419-4d54-9899-fb32df0c8b98.png)
+
+
+View>Custom then Actions>New to get things going.
+
+![image](https://user-images.githubusercontent.com/88904551/177058405-a9a33fab-c11f-4ae5-9472-53536c6b2743.png)
+![image](https://user-images.githubusercontent.com/88904551/177058426-8c7361d8-04dd-47b3-aa01-838ffec68801.png)
+
+
+Every adventurer needs a health potion starting out, right? Click 'OK' and open your new drop tab.
+
+![image](https://user-images.githubusercontent.com/88904551/177060280-5cffa043-a708-4aaa-9f3e-ed04f3cd7560.png)
+![image](https://user-images.githubusercontent.com/88904551/177058564-6f0aea8d-3dcd-4915-919e-6da0ca5154c7.png)
+![image](https://user-images.githubusercontent.com/88904551/177060250-e97b18b8-ccf7-41bb-bf8c-18537ce24532.png)
+
+Select a Potion of Restore Health (Remarkable).
+
+![image](https://user-images.githubusercontent.com/88904551/177059989-b020cb2f-90b6-4a4a-8cb5-5893feee416a.png)
+
+Quick side note: You can search for an item by Category Tab, or by using the FormID or Name search boxes.
+
+![image](https://user-images.githubusercontent.com/88904551/177060334-248e6224-198b-49b1-9a06-47ea290c6082.png)
+
+Want the potion model to alter based on what you've got in your inventory? We can do that too!
+
+The only option I would concern yourself with here is whether or not you want to require the item to be saved as a Favorite in order to show.
+
+![image](https://user-images.githubusercontent.com/88904551/177060319-42348ca3-90ed-441c-9c61-004d156de00d.png)
+![image](https://user-images.githubusercontent.com/88904551/177060444-7c8c24c2-7930-4013-b2cb-44b82dcbc781.png)
+
+
+Let's add a priority list for our health potions! Click on "Browse" and select all the potions you want to show in that slot based on inventory availability. For now we're going to add in all available "Restore Health" potions.
+
+![image](https://user-images.githubusercontent.com/88904551/177060386-0f10eccd-e2d2-4db3-a349-c4ee963913bb.png)
+![image](https://user-images.githubusercontent.com/88904551/177060478-52204372-86ac-4308-a547-5c0dd74b7a3c.png)
+
+
+Confirm your selection at the bottom of the panel and you should have the above first screen. We want our potions to show from most powerful to least, so we'll use the arrows on the left side to reorder the list to our liking so it comes out like the second picture. Now, if we have stronger potions in our inventory, they'll be displayed over the others.
+
+![image](https://user-images.githubusercontent.com/88904551/177059311-deeb3715-5836-4ecb-a91c-fb90382d0c0a.png)
+
+You can also get models to show based on min/max item count, but I've not fiddled with this just yet.
+
+![image](https://user-images.githubusercontent.com/88904551/177060603-9806180b-2fb0-4034-ab98-29124a0a4ec5.png)
+
+Time to attach our potions to a general area! Select Lower Spine and don't worry, it's not gone. Look behind you!
+
+Please reference the next tab to determine its final placement.
+
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
+***
+</details>
+
+
+
+<details>
+<summary>PLACEMENT</summary>
+<br>
+
+![image](https://user-images.githubusercontent.com/88904551/177060637-e9782b62-54a8-4ee1-ae0c-a06983904ca0.png)
+
+Now comes the tedious part. Placement. This section applies to both equipment and custom items as the process is the same either way.
+* Position - *The increments at which the item moves left/right, up/down, or forward/back.*
+* Rotation - *This is done in 'degrees', i.e. inputting a value of 360 will essentially do nothing as you've made the mode do a full 360°, inputting a value of 90 will rotate the object 90° in the chosen direction.*
+
+This table explains the placement in normal, positive values (+), or negative values (-), direction is referenced as though you were the 'node'. The nodes left is your left, which mean things get weird when using nodes at odd angles. This is one of the more annoying aspects of the mod, as there isn't a slider or buttons to use, you can only input numbers using the top of your keyboard, NumPad doesn't work! Without presets you're largely on your own for this one.
+
+| Left(-)/Right(+) | Backward(-)/Forward(+) | Down(-)/Up(+) | Position | 
+| --- | --- | --- | --- |
+| Counterclockwise(-)/Clockwise(+) Vertically | Counterclockwise(-)/Clockwise(+) Horizontally | Rotates top of item Away(-)/Towards(+) Node| Rotation |
+
+Scale controls the size of the object.
+
+![image](https://user-images.githubusercontent.com/88904551/177067241-a1e3658d-cc5e-4d9c-a0e5-aaf339f2ab26.png)
+
+You can, however, use my coordinates to get you started with potions and the like!
+
+![image](https://user-images.githubusercontent.com/88904551/177067331-83718bea-dfc2-49e3-81dc-ad720b2774cd.png)
+![image](https://user-images.githubusercontent.com/88904551/177067366-48c7c1c3-10d2-422d-be9c-089118f80e2f.png)
+
+As you can see, as I drop the higher tier potions the weaker potion models take effect thanks to the conditional inventory settings we applied earlier.
+
+![image](https://user-images.githubusercontent.com/88904551/177067504-a80d9665-5b7d-41c4-b3a4-48316cd1e7fa.png)
+
+Below Scale, you'll find what are called Equipment Overrides. (Pretty sure this is what Propagate Overrides is targeting, to what end though is still beyond me.)
+These allow you to apply conditions to your model displays based on the selected criteria. For instance, it makes sense that our armor may have some kind of 'potion belt' attached to it, but what about when we take off the armor? You'll see the potions stay put, breaking immersion. So lets apply some restrictions!
+
+![image](https://user-images.githubusercontent.com/88904551/177067837-a51c9058-23e4-45ca-bc4e-8e005cbe0619.png)
+
+With the above options (make sure Disable is ticked on the lower half, otherwise it won't work) you'll find that when you take your armor/robes off, so too do your potions!
+
+![image](https://user-images.githubusercontent.com/88904551/177067979-7a7b48fc-3fce-4f5f-9c18-3ac2bdd229ab.png)
+![image](https://user-images.githubusercontent.com/88904551/177068004-27b02875-5b49-41a2-b27d-8671f085aa04.png)
+![image](https://user-images.githubusercontent.com/88904551/177068036-0e071d24-54eb-42d1-9ac9-6e36b61a2304.png)
+![image](https://user-images.githubusercontent.com/88904551/177068063-8aa39b94-12c0-4c97-9418-de3cd66eaabf.png)
+
+Note how the potion persists through armor swapping until I remove it, but the hunting knife stays put regardless. That is the effect of not having the restrictions in place.
+There you have it, you're ready to get to making all sorts of awesomeness! Like these fantabulous potion earrings!
+
+![image](https://user-images.githubusercontent.com/88904551/177070636-d9dcb469-ef30-44e9-b469-8572fb9f8517.png)
+
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
+***
+</details>
+
+<details>
+<summary>TL;DR</summary>
+<br>
+
+Click [here](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide) for the TL;DR!
+***
+</details>
