@@ -40,10 +40,12 @@ Think I've missed something or gotten it wrong? Please tag me @3DJutsu in Discor
 * They fall under the Two-Handed Axe filter for some reason.
 ***
 > Why is my Weapon jumping around when I equip it? It won't stay where I want it to!
-* You edited it through View>Equipment instead of View>Gear Positioning. Editing through the former only affects the display, use the latter to affect the actual equipment. Equipment displays will always override general displays.
+* You edited it through View>Equipment instead of View>Gear Positioning. Editing through the former only affects the display, use the latter to affect the actual equipment. Edit both to possess so the gear stays in the assigned spot whether or not it's equipped.
 ***
 > Why don't the animations match up?
-* Because to do so requires FNIS, and we use Nemesis which seems to be incompatible for whatever reason. Many matching animations can be assigned in XPMSE, so if you edit the position of any given display in IED with a node available in XPMSE remember to set it in there as well. Otherwise your back-worn sword will still be drawn from your hips! 
+* Because to do so requires FNIS, and we use Nemesis which seems to be incompatible for whatever reason. 
+
+However many matching animations can be assigned in XPMSE, so if you edit the position of any given display in IED with a node available in XPMSE remember to set it in there as well. Otherwise your back-worn sword will still be drawn from your hips! 
 ***
 > The MCM won't open up!
 * As many people possess a non-standard keyboard, it's (usually) the key between [=] and [Insert]
