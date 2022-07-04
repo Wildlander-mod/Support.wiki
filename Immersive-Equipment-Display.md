@@ -322,6 +322,8 @@ There you have it, you're ready to get to making all sorts of awesomeness! Like 
 <summary>TL;DR</summary>
 <br>
 
+![image](https://user-images.githubusercontent.com/88904551/177074144-3dcf9bca-ec04-4f82-ba4c-ffb25faf8459.png)
+
 There isn't one you peanut! "Gearing up" will go faster the more you mess with IED, but ultimately you'll need to go over at least some of the guide to get going. 
 
 I'm still fumbling around with it but it only took a bit of time over a few days to really get dug in. 
