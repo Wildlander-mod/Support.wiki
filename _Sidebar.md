@@ -124,6 +124,7 @@
 
 
 ## Mod Deep Dives
+* [Immersive Equipment Display](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display)
 * [Properties Without Pestering](https://github.com/Wildlander-mod/Support/wiki/Properties-Without-Pestering)
 * Follower Live Package
 * Iequip
