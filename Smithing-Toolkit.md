@@ -828,3 +828,7 @@ QtyMade | Item | Mats| Requirements
 10 | Lockpick | 1 Ingot: Iron | Cheap Tricks,Craftmanship
 1 | Iron Lantern | 1 Ingot: Iron | Craftmanship
 1 | Glass Bottle (Empty) | 5 Building Glass | Craftmanship
+
+
+## Player Crafting
+
