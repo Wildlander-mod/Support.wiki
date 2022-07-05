@@ -151,6 +151,8 @@ Grain Mill | 1 | Flour | 2 Wheat
 
 ### Smelter
 
+Also Can be performed from Player Crafting near a Smelter
+
 QtyMade | Item Made | Mats | Perks
 -- | -- | -- | --
 5 | Ingot: Corundum | 100 Fragment: Corundum | Craftmanship
@@ -218,6 +220,8 @@ QtyMade | Item Made | Mats | Perks
 5 | Ingot: Moonstone | 15 Ore: Moonstone | Elven
 
 ### Tanning Rack
+
+Also Can be performed from Player Crafting near a Tanning Rack
 
 QtyMade | Item Made | Mats | Perks
 -- | -- | -- | --
