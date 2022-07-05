@@ -1,3 +1,5 @@
+## No perks
+
 Workbench | QtyMade | Item Made | Mats
 -- | -- | -- | --
 Churn | 1 | Butter | 1 Bottled Milk
@@ -144,3 +146,201 @@ Aetherium Forge | 1 | Aetherial Shield | 2 Ingot: Malachite 4 Ingot: Dwarven 1 A
 Aetherium Forge | 1 | Aetherial Staff | 2 Ingot: Ebony 1 Ingot: Gold 2 Ingot: Dwarven 2 Aetherium Dynamo Core
 Aetherium Forge | 1 | Aetherial Staff | 2 Ingot: Ebony 1 Ingot: Gold 2 Ingot: Dwarven 1 Aetherium Crest
 Grain Mill | 1 | Flour | 2 Wheat
+
+## Perks
+
+### Smelter
+
+QtyMade | Item Made | Mats | Perks
+-- | -- | -- | --
+5 | Ingot: Corundum | 100 Fragment: Corundum | Craftmanship
+10 | Ingot: Corundum | 200 Fragment: Corundum | Craftmanship
+1 | Ingot: Corundum | 20 Fragment: Corundum | Craftmanship
+1 | Ingot: Corundum | 5 Ore: Corundum | Craftmanship
+20 | Ingot: Corundum | 100 Ore: Corundum | Craftmanship
+10 | Ingot: Corundum | 50 Ore: Corundum | Craftmanship
+5 | Ingot: Corundum | 25 Ore: Corundum | Craftmanship
+1 | Ingot: Corundum | 3 Ore: Corundum | Craftmanship
+20 | Ingot: Corundum | 60 Ore: Corundum | Craftmanship
+10 | Ingot: Corundum | 30 Ore: Corundum | Craftmanship
+5 | Ingot: Corundum | 15 Ore: Corundum | Craftmanship
+5 | Ingot: Galatite | 100 Fragment: Steel 6 Fragment: Quicksilver | Craftmanship
+10 | Ingot: Galatite | 140 Fragment: Steel 60 Fragment: Quicksilver | Craftmanship
+1 | Ingot: Galatite | 14 Fragment: Steel 6 Fragment: Quicksilver | Craftmanship
+6 | Ingot: Galatite | 4 Ingot: Steel 2 Ingot: Quicksilver | Craftmanship
+3 | Ingot: Galatite | 2 Ingot: Steel 1 Ingot: Quicksilver | Craftmanship
+5 | Ingot: Iron | 100 Fragment: Iron | Craftmanship
+10 | Ingot: Iron | 200 Fragment: Iron | Craftmanship
+1 | Ingot: Iron | 20 Fragment: Iron | Craftmanship
+1 | Ingot: Iron | 5 Ore: Iron | Craftmanship
+20 | Ingot: Iron | 100 Ore: Iron | Craftmanship
+10 | Ingot: Iron | 50 Ore: Iron | Craftmanship
+5 | Ingot: Iron | 25 Ore: Iron | Craftmanship
+1 | Ingot: Iron | 3 Ore: Iron | Craftmanship
+20 | Ingot: Iron | 60 Ore: Iron | Craftmanship
+10 | Ingot: Iron | 30 Ore: Iron | Craftmanship
+5 | Ingot: Iron | 15 Ore: Iron | Craftmanship
+1 | Ingot: Steel | 1 Ingot: Iron 1 Charcoal | Craftmanship
+5 | Ingot: Steel | 100 Fragment: Steel | Craftmanship
+10 | Ingot: Steel | 200 Fragment: Steel | Craftmanship
+1 | Ingot: Steel | 20 Fragment: Steel | Craftmanship
+50 | Ingot: Steel | 50 Ingot: Iron 50 Charcoal | Craftmanship
+25 | Ingot: Steel | 25 Ingot: Iron 25 Charcoal | Craftmanship
+10 | Ingot: Steel | 10 Ingot: Iron 10 Charcoal | Craftmanship
+1 | Ingots | 1 Crafting Perks and ore/fragments | Craftmanship
+1 | Ingot: Dwarven | 1 Any Dwarven scrap metal | Dwarven
+5 | Ingot: Dwarven | 100 Fragment: Dwarven | Dwarven
+10 | Ingot: Dwarven | 200 Fragment: Dwarven | Dwarven
+1 | Ingot: Dwarven | 20 Fragment: Dwarven | Dwarven
+5 | Ingot: Ebony | 100 Fragment: Ebony | Ebony
+10 | Ingot: Ebony | 200 Fragment: Ebony | Ebony
+1 | Ingot: Ebony | 20 Fragment: Ebony | Ebony
+1 | Ingot: Ebony | 5 Ore: Ebony | Ebony
+10 | Ingot: Ebony | 50 Ore: Ebony | Ebony
+5 | Ingot: Ebony | 25 Ore: Ebony | Ebony
+1 | Ingot: Ebony | 3 Ore: Ebony | Ebony
+10 | Ingot: Ebony | 30 Ore: Ebony | Ebony
+5 | Ingot: Ebony | 15 Ore: Ebony | Ebony
+1 | Ingot: Calcinium | 6 Fragment: Corundum 14 Fragment: Moonstone | Elven
+5 | Ingot: Calcinium | 100 Fragment: Calcinium | Elven
+10 | Ingot: Calcinium | 200 Fragment: Calcinium | Elven
+1 | Ingot: Calcinium | 20 Fragment: Calcinium | Elven
+6 | Ingot: Calcinium | 2 Ingot: Corundum 4 Ingot: Moonstone | Elven
+3 | Ingot: Calcinium | 1 Ingot: Corundum 2 Ingot: Moonstone | Elven
+5 | Ingot: Moonstone | 100 Fragment: Moonstone | Elven
+10 | Ingot: Moonstone | 200 Fragment: Moonstone | Elven
+1 | Ingot: Moonstone | 20 Fragment: Moonstone | Elven
+1 | Ingot: Moonstone | 5 Ore: Moonstone | Elven
+10 | Ingot: Moonstone | 50 Ore: Moonstone | Elven
+5 | Ingot: Moonstone | 25 Ore: Moonstone | Elven
+1 | Ingot: Moonstone | 3 Ore: Moonstone | Elven
+10 | Ingot: Moonstone | 30 Ore: Moonstone | Elven
+5 | Ingot: Moonstone | 15 Ore: Moonstone | Elven
+
+### Tanning Rack
+
+QtyMade | Item Made | Mats | Perks
+-- | -- | -- | --
+1 | Fur Plate | 1 Pelt: Wolf | Craftmanship
+1 | Fur Plate | 2 Pelt: Wolf (Poor) | Craftmanship
+4 | Fur Plate | 1 Pelt: Werewolf | Craftmanship
+1 | Fur Plate | 1 Pelt: Werewolf (Poor) | Craftmanship
+4 | Fur Plate | 1 Pelt: Vale Sabre Cat | Craftmanship
+4 | Fur Plate | 1 Pelt: Vale Sabre Cat (Poor) | Craftmanship
+2 | Fur Plate | 1 Pelt: Vale Deer | Craftmanship
+2 | Fur Plate | 1 Pelt: Vale Deer (Poor) | Craftmanship
+4 | Fur Plate | 1 Pelt: Troll | Craftmanship
+2 | Fur Plate | 1 Pelt: Troll (Poor) | Craftmanship
+3 | Fur Plate | 1 Pelt: Snowy Sabre Cat | Craftmanship
+2 | Fur Plate | 1 Pelt: Snowy Sabre Cat (Poor) | Craftmanship
+1 | Fur Plate | 3 Pelt: Snow Fox | Craftmanship
+4 | Fur Plate | 1 Pelt: Snow Bear | Craftmanship
+2 | Fur Plate | 1 Pelt: Snow Bear (Poor) | Craftmanship
+1 | Fur Plate | 2 Pelt: Skeever | Craftmanship
+1 | Fur Plate | 3 Pelt: Skeever (Poor) | Craftmanship
+3 | Fur Plate | 1 Pelt: Sabre Cat | Craftmanship
+2 | Fur Plate | 1 Pelt: Sabre Cat (Poor) | Craftmanship
+4 | Fur Plate | 1 Pelt: Mammoth Section | Craftmanship
+2 | Fur Plate | 1 Pelt: Mammoth Section (Poor) | Craftmanship
+1 | Fur Plate | 1 Pelt: Ice Wolf | Craftmanship
+1 | Fur Plate | 2 Pelt: Ice Wolf (Poor) | Craftmanship
+3 | Fur Plate | 1 Pelt: Horse | Craftmanship
+1 | Fur Plate | 1 Pelt: Horse (Poor) | Craftmanship
+1 | Fur Plate | 1 Pelt: Goat | Craftmanship
+1 | Fur Plate | 3 Pelt: Goat (Poor) | Craftmanship
+4 | Fur Plate | 1 Pelt: Frost Troll | Craftmanship
+2 | Fur Plate | 1 Pelt: Frost Troll (Poor) | Craftmanship
+1 | Fur Plate | 3 Pelt: Fox | Craftmanship
+1 | Fur Plate | 2 Pelt: Fox (Poor) | Craftmanship
+2 | Fur Plate | 1 Pelt: Elk | Craftmanship
+1 | Fur Plate | 1 Pelt: Elk (Poor) | Craftmanship
+2 | Fur Plate | 1 Pelt: Deer | Craftmanship
+1 | Fur Plate | 1 Pelt: Deer (Poor) | Craftmanship
+3 | Fur Plate | 1 Pelt: Cow | Craftmanship
+1 | Fur Plate | 1 Pelt: Cow (Poor) | Craftmanship
+4 | Fur Plate | 1 Pelt: Cave Bear | Craftmanship
+2 | Fur Plate | 1 Pelt: Cave Bear (Poor) | Craftmanship
+2 | Fur Plate | 1 Pelt: Boar | Craftmanship
+1 | Fur Plate | 1 Pelt: Boar (Poor) | Craftmanship
+4 | Fur Plate | 1 Pelt: Bear | Craftmanship
+2 | Fur Plate | 1 Pelt: Bear (Poor) | Craftmanship
+1 | Fur Plate | 1 Craftsmanship Perk, any pelt of sufficient quality | Craftmanship
+1 | Fur Plate | 1 Any pelt of sufficient quality | Craftmanship
+1 | Hide Lace | 1 Pelt: Snow Fox (Poor) | Craftmanship
+1 | Hide Lace | 1 Pelt: Ruined | Craftmanship
+1 | Leather | 1 Pelt: Wolf | Craftmanship
+4 | Leather | 1 Pelt: Werewolf | Craftmanship
+3 | Leather | 1 Pelt: Vale Sabre Cat | Craftmanship
+1 | Leather | 1 Pelt: Vale Sabre Cat (Poor) | Craftmanship
+2 | Leather | 1 Pelt: Vale Deer | Craftmanship
+4 | Leather | 1 Pelt: Troll | Craftmanship
+1 | Leather | 1 Pelt: Troll (Poor) | Craftmanship
+3 | Leather | 1 Pelt: Snowy Sabre Cat | Craftmanship
+4 | Leather | 1 Pelt: Snow Bear | Craftmanship
+1 | Leather | 1 Pelt: Snow Bear (Poor) | Craftmanship
+1 | Leather | 2 Pelt: Skeever | Craftmanship
+3 | Leather | 1 Pelt: Sabre Cat | Craftmanship
+1 | Leather | 1 Pelt: Sabre Cat (Poor) | Craftmanship
+4 | Leather | 1 Pelt: Mammoth Section | Craftmanship
+1 | Leather | 1 Pelt: Ice Wolf | Craftmanship
+3 | Leather | 1 Pelt: Horse | Craftmanship
+1 | Leather | 1 Pelt: Goat | Craftmanship
+4 | Leather | 1 Pelt: Frost Troll | Craftmanship
+1 | Leather | 1 Pelt: Frost Troll (Poor) | Craftmanship
+2 | Leather | 1 Pelt: Elk | Craftmanship
+2 | Leather | 1 Pelt: Deer | Craftmanship
+3 | Leather | 1 Pelt: Cow | Craftmanship
+4 | Leather | 1 Pelt: Cave Bear | Craftmanship
+2 | Leather | 1 Pelt: Cave Bear (Poor) | Craftmanship
+3 | Leather | 1 Pelt: Boar | Craftmanship
+4 | Leather | 1 Pelt: Bear | Craftmanship
+1 | Leather | 1 Pelt: Bear (Poor) | Craftmanship
+1 | Leather | 1 Craftsmanship Perk, any pelt of sufficient quality | Craftmanship
+1 | Leather | 1 Any pelt of sufficient quality | Craftmanship
+1 | Leather Strips | 1 Pelt: Wolf (Poor) | Craftmanship
+2 | Leather Strips | 1 Pelt: Werewolf (Poor) | Craftmanship
+2 | Leather Strips | 1 Pelt: Vale Deer (Poor) | Craftmanship
+4 | Leather Strips | 1 Pelt: Snowy Sabre Cat (Poor) | Craftmanship
+2 | Leather Strips | 1 Pelt: Snow Fox | Craftmanship
+1 | Leather Strips | 1 Pelt: Snow Fox (Poor) | Craftmanship
+1 | Leather Strips | 1 Pelt: Skeever (Poor) | Craftmanship
+1 | Leather Strips | 1 Pelt: Ruined | Craftmanship
+4 | Leather Strips | 1 Pelt: Mammoth Section (Poor) | Craftmanship
+1 | Leather Strips | 1 Pelt: Ice Wolf (Poor) | Craftmanship
+3 | Leather Strips | 1 Pelt: Horse (Poor) | Craftmanship
+1 | Leather Strips | 1 Pelt: Goat (Poor) | Craftmanship
+2 | Leather Strips | 1 Pelt: Fox | Craftmanship
+1 | Leather Strips | 1 Pelt: Fox (Poor) | Craftmanship
+2 | Leather Strips | 1 Pelt: Elk (Poor) | Craftmanship
+2 | Leather Strips | 1 Pelt: Deer (Poor) | Craftmanship
+3 | Leather Strips | 1 Pelt: Cow (Poor) | Craftmanship
+2 | Leather Strips | 1 Pelt: Boar (Poor) | Craftmanship
+4 | Leather Strips | 1 Leather | Craftmanship
+1 | Leather: Dark | 1 Ore: Iron 1 Leather | Craftmanship
+5 | Leather: Dark | 5 Ore: Iron 5 Leather | Craftmanship
+1 | Leather: Red | 2 Creep Cluster 1 Leather | Craftmanship
+5 | Leather: Red | 10 Creep Cluster 5 Leather | Craftmanship
+2 | Pelt: Bear | 1 Pelt: Bear (Fine) | Craftmanship
+2 | Pelt: Boar | 1 Pelt: Boar (Fine) | Craftmanship
+2 | Pelt: Cave Bear | 1 Pelt: Cave Bear (Fine) | Craftmanship
+2 | Pelt: Cow | 1 Pelt: Cow (Fine) | Craftmanship
+2 | Pelt: Deer | 1 Pelt: Deer (Fine) | Craftmanship
+2 | Pelt: Elk | 1 Pelt: Elk (Fine) | Craftmanship
+2 | Pelt: Fox | 1 Pelt: Fox (Fine) | Craftmanship
+2 | Pelt: Frost Troll | 1 Pelt: Frost Troll (Fine) | Craftmanship
+2 | Pelt: Goat | 1 Pelt: Goat (Fine) | Craftmanship
+2 | Pelt: Horse | 1 Pelt: Horse (Fine) | Craftmanship
+2 | Pelt: Ice Wolf | 1 Pelt: Ice Wolf (Fine) | Craftmanship
+2 | Pelt: Mammoth Section | 1 Pelt: Mammoth Section (Fine) | Craftmanship
+2 | Pelt: Sabre Cat | 1 Pelt: Sabre Cat (Fine) | Craftmanship
+2 | Pelt: Skeever | 1 Pelt: Skeever (Fine) | Craftmanship
+2 | Pelt: Snow Bear | 1 Pelt: Snow Bear (Fine) | Craftmanship
+2 | Pelt: Snow Fox | 1 Pelt: Snow Fox (Fine) | Craftmanship
+2 | Pelt: Snowy Sabre Cat | 1 Pelt: Snowy Sabre Cat (Fine) | Craftmanship
+2 | Pelt: Troll | 1 Pelt: Troll (Fine) | Craftmanship
+2 | Pelt: Vale Deer | 1 Pelt: Vale Deer (Fine) | Craftmanship
+2 | Pelt: Vale Sabre Cat | 1 Pelt: Vale Sabre Cat (Fine) | Craftmanship
+2 | Pelt: Werewolf | 1 Pelt: Werewolf (Fine) | Craftmanship
+2 | Pelt: Wolf | 1 Pelt: Wolf (Fine) | Craftmanship
+
+
