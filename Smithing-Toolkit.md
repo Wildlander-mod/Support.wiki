@@ -813,7 +813,6 @@ QtyMade | Item | Mats| Requirements
 1 | Dwarven Fishing Rod | 1 Ingot: Steel 1 Ingot: Dwarven | Advanced BlackSmithing
 1 | Iron Hunting Knife | 1 Ingot: Iron 1 Leather Strips | Craftmanship
 1 | Iron Woodcutter's Axe | 1 Ingot: Iron 1 Wood | Craftmanship
-1 | Iron Woodcutter's Axe | 1 Ingot: Iron 1 Wood | Craftmanship
 1 | Iron Woodcutter's Axe | 1 Ingot: Iron 2 Deadwood | Craftmanship
 1 | Steel Hunting Knife | 1 Ingot: Steel 1 Leather Strips 1 Fragment: Bone | Craftmanship
 1 | Wooden Fishing Rod | 1 Ingot: Iron 1 Wood | Craftmanship
@@ -829,6 +828,348 @@ QtyMade | Item | Mats| Requirements
 1 | Iron Lantern | 1 Ingot: Iron | Craftmanship
 1 | Glass Bottle (Empty) | 5 Building Glass | Craftmanship
 
+## Smelter
+
+QtyMade | Item | Mats| Requirements
+-- | -- | -- | --
+3 | Ingot: Calcinium | 1 Ingot: Corundum 2 Ingot: Moonstone | Elven
+6 | Ingot: Calcinium | 2 Ingot: Corundum 4 Ingot: Moonstone | Elven
+1 | Ingot: Calcinium | 6 Fragment: Corundum 14 Fragment: Moonstone | Elven
+1 | Ingot: Calcinium | 20 Fragment: Calcinium | Elven
+10 | Ingot: Calcinium | 200 Fragment: Calcinium | Elven
+5 | Ingot: Calcinium | 100 Fragment: Calcinium | Elven
+5 | Ingot: Corundum | 15 Ore: Corundum | Craftmanship
+10 | Ingot: Corundum | 30 Ore: Corundum | Craftmanship
+20 | Ingot: Corundum | 60 Ore: Corundum | Craftmanship
+1 | Ingot: Corundum | 3 Ore: Corundum | Craftmanship
+5 | Ingot: Corundum | 25 Ore: Corundum | Craftmanship
+10 | Ingot: Corundum | 50 Ore: Corundum | Craftmanship
+20 | Ingot: Corundum | 100 Ore: Corundum | Craftmanship
+1 | Ingot: Corundum | 5 Ore: Corundum | Craftmanship
+1 | Ingot: Corundum | 20 Fragment: Corundum | Craftmanship
+10 | Ingot: Corundum | 200 Fragment: Corundum | Craftmanship
+5 | Ingot: Corundum | 100 Fragment: Corundum | Craftmanship
+1 | Ingot: Dwarven | 20 Fragment: Dwarven | Dwarven
+10 | Ingot: Dwarven | 200 Fragment: Dwarven | Dwarven
+5 | Ingot: Dwarven | 100 Fragment: Dwarven | Dwarven
+1 | Ingot: Dwarven | 1 Any Dwarven scrap metal | Dwarven
+5 | Ingot: Ebony | 15 Ore: Ebony | Ebony
+10 | Ingot: Ebony | 30 Ore: Ebony | Ebony
+1 | Ingot: Ebony | 3 Ore: Ebony | Ebony
+5 | Ingot: Ebony | 25 Ore: Ebony | Ebony
+10 | Ingot: Ebony | 50 Ore: Ebony | Ebony
+1 | Ingot: Ebony | 5 Ore: Ebony | Ebony
+1 | Ingot: Ebony | 20 Fragment: Ebony | Ebony
+10 | Ingot: Ebony | 200 Fragment: Ebony | Ebony
+5 | Ingot: Ebony | 100 Fragment: Ebony | Ebony
+3 | Ingot: Galatite | 2 Ingot: Steel 1 Ingot: Quicksilver | Craftmanship
+6 | Ingot: Galatite | 4 Ingot: Steel 2 Ingot: Quicksilver | Craftmanship
+1 | Ingot: Galatite | 14 Fragment: Steel 6 Fragment: Quicksilver | Craftmanship
+10 | Ingot: Galatite | 140 Fragment: Steel 60 Fragment: Quicksilver | Craftmanship
+5 | Ingot: Galatite | 70 Fragment: Steel 30 Fragment: Quicksilver | Craftmanship
+5 | Ingot: Gold | 15 Ore: Gold | Advanced
+10 | Ingot: Gold | 30 Ore: Gold | Advanced
+1 | Ingot: Gold | 3 Ore: Gold | Advanced
+5 | Ingot: Gold | 25 Ore: Gold | Advanced
+10 | Ingot: Gold | 50 Ore: Gold | Advanced
+1 | Ingot: Gold | 5 Ore: Gold | Advanced
+1 | Ingot: Gold | 20 Fragment: Gold | Advanced
+10 | Ingot: Gold | 200 Fragment: Gold | Advanced
+5 | Ingot: Gold | 100 Fragment: Gold | Advanced
+5 | Ingot: Iron | 15 Ore: Iron | Craftmanship
+10 | Ingot: Iron | 30 Ore: Iron | Craftmanship
+20 | Ingot: Iron | 60 Ore: Iron | Craftmanship
+1 | Ingot: Iron | 3 Ore: Iron | Craftmanship
+5 | Ingot: Iron | 25 Ore: Iron | Craftmanship
+10 | Ingot: Iron | 50 Ore: Iron | Craftmanship
+20 | Ingot: Iron | 100 Ore: Iron | Craftmanship
+1 | Ingot: Iron | 5 Ore: Iron | Craftmanship
+1 | Ingot: Iron | 20 Fragment: Iron | Craftmanship
+10 | Ingot: Iron | 200 Fragment: Iron | Craftmanship
+5 | Ingot: Iron | 100 Fragment: Iron | Craftmanship
+5 | Ingot: Malachite | 15 Ore: Malachite | Glass
+10 | Ingot: Malachite | 30 Ore: Malachite | Glass
+1 | Ingot: Malachite | 3 Ore: Malachite | Glass
+5 | Ingot: Malachite | 25 Ore: Malachite | Glass
+10 | Ingot: Malachite | 50 Ore: Malachite | Glass
+1 | Ingot: Malachite | 5 Ore: Malachite | Glass
+1 | Ingot: Malachite | 20 Fragment: Malachite | Glass
+10 | Ingot: Malachite | 200 Fragment: Malachite | Glass
+5 | Ingot: Malachite | 100 Fragment: Malachite | Glass
+5 | Ingot: Moonstone | 15 Ore: Moonstone | Elven
+10 | Ingot: Moonstone | 30 Ore: Moonstone | Elven
+1 | Ingot: Moonstone | 3 Ore: Moonstone | Elven
+5 | Ingot: Moonstone | 25 Ore: Moonstone | Elven
+10 | Ingot: Moonstone | 50 Ore: Moonstone | Elven
+1 | Ingot: Moonstone | 5 Ore: Moonstone | Elven
+1 | Ingot: Moonstone | 20 Fragment: Moonstone | Elven
+10 | Ingot: Moonstone | 200 Fragment: Moonstone | Elven
+5 | Ingot: Moonstone | 100 Fragment: Moonstone | Elven
+5 | Ingot: Orichalcum | 15 Ore: Orichalcum | Orcish
+10 | Ingot: Orichalcum | 30 Ore: Orichalcum | Orcish
+1 | Ingot: Orichalcum | 3 Ore: Orichalcum | Orcish
+5 | Ingot: Orichalcum | 25 Ore: Orichalcum | Orcish
+10 | Ingot: Orichalcum | 50 Ore: Orichalcum | Orcish
+1 | Ingot: Orichalcum | 5 Ore: Orichalcum | Orcish
+1 | Ingot: Orichalcum | 20 Fragment: Orichalcum | Orcish
+10 | Ingot: Orichalcum | 200 Fragment: Orichalcum | Orcish
+5 | Ingot: Orichalcum | 100 Fragment: Orichalcum | Orcish
+5 | Ingot: Quicksilver | 15 Ore: Quicksilver | Advanced
+10 | Ingot: Quicksilver | 30 Ore: Quicksilver | Advanced
+1 | Ingot: Quicksilver | 3 Ore: Quicksilver | Advanced
+5 | Ingot: Quicksilver | 25 Ore: Quicksilver | Advanced
+10 | Ingot: Quicksilver | 50 Ore: Quicksilver | Advanced
+1 | Ingot: Quicksilver | 5 Ore: Quicksilver | Advanced
+1 | Ingot: Quicksilver | 20 Fragment: Quicksilver | Advanced
+10 | Ingot: Quicksilver | 200 Fragment: Quicksilver | Advanced
+5 | Ingot: Quicksilver | 100 Fragment: Quicksilver | Advanced
+5 | Ingot: Silver | 15 Ore: Silver | Advanced
+10 | Ingot: Silver | 30 Ore: Silver | Advanced
+1 | Ingot: Silver | 3 Ore: Silver | Advanced
+5 | Ingot: Silver | 25 Ore: Silver | Advanced
+10 | Ingot: Silver | 50 Ore: Silver | Advanced
+1 | Ingot: Silver | 5 Ore: Silver | Advanced
+1 | Ingot: Silver | 20 Fragment: Silver | Advanced
+10 | Ingot: Silver | 200 Fragment: Silver | Advanced
+5 | Ingot: Silver | 100 Fragment: Silver | Advanced
+10 | Ingot: Steel | 10 Ingot: Iron 10 Charcoal | Craftmanship
+25 | Ingot: Steel | 25 Ingot: Iron 25 Charcoal | Craftmanship
+50 | Ingot: Steel | 50 Ingot: Iron 50 Charcoal | Craftmanship
+1 | Ingot: Steel | 1 Ingot: Iron 1 Charcoal | Craftmanship
+1 | Ingot: Steel | 20 Fragment: Steel | Craftmanship
+10 | Ingot: Steel | 200 Fragment: Steel | Craftmanship
+5 | Ingot: Steel | 100 Fragment: Steel | Craftmanship
+
+## Tanning Rack
+QtyMade | Item | Mats| Requirements
+-- | -- | -- | --
+1 | Leather: Dark | 1 Ore: Iron 1 Leather | Craftmanship
+5 | Leather: Dark | 5 Ore: Iron 5 Leather | Craftmanship
+1 | Leather: Red | 2 Creep Cluster 1 Leather | Craftmanship
+5 | Leather: Red | 10 Creep Cluster 5 Leather | Craftmanship
+4 | Leather Strips | 1 Leather | Craftmanship
+
 
 ## Player Crafting
 
+Player Crafting also includes all above recipes provided in proximity to Equipment
+
+QtyMade | Item | Mats| Requirements
+-- | -- | -- | --
+1 | Dragonplate Bearskin Hood - Black | 1 Dragonplate Helmet 1 Bearskin Hood - Black |  Draconic
+1 | Dragonplate Bearskin Hood - Brown | 1 Dragonplate Helmet 1 Bearskin Hood - Brown |  Draconic
+1 | Dragonplate Bearskin Hood - Ornate Black | 1 Dragonplate Helmet 1 Bearskin Hood - Ornate Black |  Draconic
+1 | Dragonplate Bearskin Hood - Ornate Brown | 1 Dragonplate Helmet 1 Bearskin Hood - Ornate Brown |  Draconic
+1 | Dragonplate Bearskin Hood - Ornate White | 1 Dragonplate Helmet 1 Bearskin Hood - Ornate White |  Draconic
+1 | Dragonplate Bearskin Hood - Trimmed Black | 1 Dragonplate Helmet 1 Bearskin Hood - Trimmed Black |  Draconic
+1 | Dragonplate Bearskin Hood - Trimmed Brown | 1 Dragonplate Helmet 1 Bearskin Hood - Trimmed Brown |  Draconic
+1 | Dragonplate Bearskin Hood - Trimmed White | 1 Dragonplate Helmet 1 Bearskin Hood - Trimmed White |  Draconic
+1 | Dragonplate Bearskin Hood - White | 1 Dragonplate Helmet 1 Bearskin Hood - White |  Draconic
+1 | Dragonplate Wolfskin Hood - Black | 1 Dragonplate Helmet 1 Wolfskin Hood - Black |  Draconic
+1 | Dragonplate Wolfskin Hood - Brown | 1 Dragonplate Helmet 1 Wolfskin Hood - Brown |  Draconic
+1 | Dragonplate Wolfskin Hood - Dark Trimmed Black | 1 Dragonplate Helmet 1 Wolfskin Hood - Dark Trimmed Black |  Draconic
+1 | Dragonplate Wolfskin Hood - Dark Trimmed Brown | 1 Dragonplate Helmet 1 Wolfskin Hood - Dark Trimmed Brown |  Draconic
+1 | Dragonplate Wolfskin Hood - Dark Trimmed White | 1 Dragonplate Helmet 1 Wolfskin Hood - Dark Trimmed White |  Draconic
+1 | Dragonplate Wolfskin Hood - Light Trimmed Black | 1 Dragonplate Helmet 1 Wolfskin Hood - Light Trimmed Black |  Draconic
+1 | Dragonplate Wolfskin Hood - Light Trimmed Brown | 1 Dragonplate Helmet 1 Wolfskin Hood - Light Trimmed Brown |  Draconic
+1 | Dragonplate Wolfskin Hood - Light Trimmed White | 1 Dragonplate Helmet 1 Wolfskin Hood - Light Trimmed White |  Draconic
+1 | Dragonplate Wolfskin Hood - Noble Black | 1 Dragonplate Helmet 1 Wolfskin Hood - Noble Black |  Draconic
+1 | Dragonplate Wolfskin Hood - Noble Brown | 1 Dragonplate Helmet 1 Wolfskin Hood - Noble Brown |  Draconic
+1 | Dragonplate Wolfskin Hood - Ornate Black | 1 Dragonplate Helmet 1 Wolfskin Hood - Ornate Black |  Draconic
+1 | Dragonplate Wolfskin Hood - Ornate Brown | 1 Dragonplate Helmet 1 Wolfskin Hood - Ornate Brown |  Draconic
+1 | Dragonplate Wolfskin Hood - Ornate White | 1 Dragonplate Helmet 1 Wolfskin Hood - Ornate White |  Draconic
+1 | Dragonplate Wolfskin Hood - White | 1 Dragonplate Helmet 1 Wolfskin Hood - White |  Draconic
+1 | Dragonscale Bearskin Hood - Black | 1 Dragonscale Helmet 1 Bearskin Hood - Black |  Draconic
+1 | Dragonscale Bearskin Hood - Brown | 1 Dragonscale Helmet 1 Bearskin Hood - Brown |  Draconic
+1 | Dragonscale Bearskin Hood - Ornate Black | 1 Dragonscale Helmet 1 Bearskin Hood - Ornate Black |  Draconic
+1 | Dragonscale Bearskin Hood - Ornate Brown | 1 Dragonscale Helmet 1 Bearskin Hood - Ornate Brown |  Draconic
+1 | Dragonscale Bearskin Hood - Ornate White | 1 Dragonscale Helmet 1 Bearskin Hood - Ornate White |  Draconic
+1 | Dragonscale Bearskin Hood - Trimmed Black | 1 Dragonscale Helmet 1 Bearskin Hood - Trimmed Black |  Draconic
+1 | Dragonscale Bearskin Hood - Trimmed Brown | 1 Dragonscale Helmet 1 Bearskin Hood - Trimmed Brown |  Draconic
+1 | Dragonscale Bearskin Hood - Trimmed White | 1 Dragonscale Helmet 1 Bearskin Hood - Trimmed White |  Draconic
+1 | Dragonscale Bearskin Hood - White | 1 Dragonscale Helmet 1 Bearskin Hood - White |  Draconic
+1 | Dragonscale Wolfskin Hood - Black | 1 Dragonscale Helmet 1 Wolfskin Hood - Black |  Draconic
+1 | Dragonscale Wolfskin Hood - Brown | 1 Dragonscale Helmet 1 Wolfskin Hood - Brown |  Draconic
+1 | Dragonscale Wolfskin Hood - Dark Trimmed Black | 1 Dragonscale Helmet 1 Wolfskin Hood - Dark Trimmed Black |  Draconic
+1 | Dragonscale Wolfskin Hood - Dark Trimmed Brown | 1 Dragonscale Helmet 1 Wolfskin Hood - Dark Trimmed Brown |  Draconic
+1 | Dragonscale Wolfskin Hood - Dark Trimmed White | 1 Dragonscale Helmet 1 Wolfskin Hood - Dark Trimmed White |  Draconic
+1 | Dragonscale Wolfskin Hood - Light Trimmed Black | 1 Dragonscale Helmet 1 Wolfskin Hood - Light Trimmed Black |  Draconic
+1 | Dragonscale Wolfskin Hood - Light Trimmed Brown | 1 Dragonscale Helmet 1 Wolfskin Hood - Light Trimmed Brown |  Draconic
+1 | Dragonscale Wolfskin Hood - Light Trimmed White | 1 Dragonscale Helmet 1 Wolfskin Hood - Light Trimmed White |  Draconic
+1 | Dragonscale Wolfskin Hood - Noble Black | 1 Dragonscale Helmet 1 Wolfskin Hood - Noble Black |  Draconic
+1 | Dragonscale Wolfskin Hood - Noble Brown | 1 Dragonscale Helmet 1 Wolfskin Hood - Noble Brown |  Draconic
+1 | Dragonscale Wolfskin Hood - Noble White | 1 Dragonscale Helmet 1 Wolfskin Hood - Noble White |  Draconic
+1 | Dragonscale Wolfskin Hood - Ornate Black | 1 Dragonscale Helmet 1 Wolfskin Hood - Ornate Black |  Draconic
+1 | Dragonscale Wolfskin Hood - Ornate Brown | 1 Dragonscale Helmet 1 Wolfskin Hood - Ornate Brown |  Draconic
+1 | Dragonscale Wolfskin Hood - Ornate White | 1 Dragonscale Helmet 1 Wolfskin Hood - Ornate White |  Draconic
+1 | Dragonscale Wolfskin Hood - White | 1 Dragonscale Helmet 1 Wolfskin Hood - White |  Draconic
+1 | Forsworn Boots | 2 Pelt: Goat 3 Leather Strips |  Craftmanship
+1 | Forsworn Boots | 3 Leather Strips 2 Fur Plate |  Craftmanship
+1 | Forsworn Cuirass | 2 Hagraven Feathers 4 Pelt: Goat 4 Leather Strips |  Craftmanship
+1 | Forsworn Cuirass | 2 Hagraven Feathers 4 Leather Strips 2 Fur Plate |  Craftmanship
+1 | Forsworn Gauntlets | 2 Pelt: Goat 3 Leather Strips |  Craftmanship
+1 | Forsworn Gauntlets | 3 Leather Strips 2 Fur Plate |  Craftmanship
+1 | Forsworn Headdress | 1 Hagraven Feathers 1 Pelt: Goat 1 Doe Antlers |  Craftmanship
+1 | Forsworn Headdress | 1 Hagraven Feathers 1 Doe Antlers 2 Fur Plate |  Craftmanship
+1 | Fur Boots | 2 Hide Lace 2 Fur Plate |  ,Craftmanship
+1 | Fur Bracers | 2 Hide Lace 2 Fur Plate |  ,Craftmanship
+1 | Fur Cuirass | 4 Hide Lace 5 Fur Plate |  ,Craftmanship
+1 | Fur Gauntlets | 2 Hide Lace 2 Fur Plate |  ,Craftmanship
+1 | Fur Guard's Boots | 1 Pelt: Goat 2 Leather Strips 1 Leather |  Craftmanship
+1 | Fur Guard's Boots | 2 Leather Strips 1 Leather 1 Fur Plate |  Craftmanship
+1 | Fur Guard's Gauntlets | 1 Pelt: Goat 2 Leather Strips 1 Leather |  Craftmanship
+1 | Fur Guard's Gauntlets | 2 Leather Strips 1 Leather 1 Fur Plate |  Craftmanship
+1 | Fur Helmet | 1 Hide Lace 2 Fur Plate |  ,Craftmanship
+1 | Fur Kilt | 3 Hide Lace 2 Fur Plate |  ,Craftmanship
+1 | Fur Mantled Kilt | 3 Hide Lace 3 Fur Plate |  ,Craftmanship
+1 | Furred Robes - Dark | 3 Fur Plate 2 Linen Cloth - Black 4 Linen Thread |  Craftmanship
+1 | Furred Robes - Pale | 3 Fur Plate 4 Linen Thread 2 Linen Cloth |  Craftmanship
+1 | Fur Shoes | 2 Hide Lace 1 Fur Plate |  ,Craftmanship
+1 | Fur Sleeveless Cuirass | 4 Hide Lace 4 Fur Plate |  ,Craftmanship
+1 | Hide Boots | 1 Pelt: Elk 2 Leather Strips 2 Leather |  Craftmanship
+1 | Hide Boots | 2 Leather Strips 2 Leather 2 Fur Plate |  Craftmanship
+1 | Hide Boots | 2 Leather Strips 2 Leather |  Craftmanship
+1 | Hide Bracers | 2 Leather Strips 1 Leather |  Craftmanship
+1 | Hide Skaal Boots | 1 Pelt: Elk 2 Leather Strips 1 Pelt: Snow Fox |  Craftmanship
+1 | Hide Skaal Boots | 2 Leather Strips 2 Fur Plate |  Craftmanship
+1 | Hide Skaal Coat | 2 Pelt: Elk 5 Leather Strips 4 Pelt: Snow Fox |  Craftmanship
+1 | Hide Skaal Coat | 5 Leather Strips 6 Fur Plate |  Craftmanship
+1 | Hide Skaal Gloves | 1 Pelt: Elk 2 Leather Strips 1 Pelt: Snow Fox |  Craftmanship
+1 | Hide Skaal Gloves | 2 Leather Strips 2 Fur Plate |  Craftmanship
+1 | Hide Skaal Hat | 1 Pelt: Elk 1 Leather Strips 1 Pelt: Snow Fox |  Craftmanship
+1 | Hide Skaal Hat | 1 Leather Strips 2 Fur Plate |  Craftmanship
+1 | Imperial Light Boots | 2 Leather Strips 2 Leather |  Craftmanship
+1 | Imperial Light Bracers | 2 Leather Strips 2 Leather |  Craftmanship
+1 | Imperial Light Cuirass | 5 Leather Strips 6 Leather |  Craftmanship
+1 | Imperial Light Helmet | 1 Leather Strips 2 Leather |  Craftmanship
+1 | Imperial Outcast Bracers | 1 Pelt: Elk 2 Leather Strips |  Craftmanship
+1 | Imperial Outcast Bracers | 2 Leather Strips 2 Fur Plate |  Craftmanship
+1 | Iron Boots (Engraved) | 1 Iron Boots |  Craftmanship
+1 | Leather Bearskin Hood - Black | 1 Leather Helmet 1 Bearskin Hood - Black |  Craftmanship
+1 | Leather Bearskin Hood - Brown | 1 Leather Helmet 1 Bearskin Hood - Brown |  Craftmanship
+1 | Leather Bearskin Hood - Ornate Black | 1 Leather Helmet 1 Bearskin Hood - Ornate Black |  Craftmanship
+1 | Leather Bearskin Hood - Ornate Brown | 1 Leather Helmet 1 Bearskin Hood - Ornate Brown |  Craftmanship
+1 | Leather Bearskin Hood - Ornate White | 1 Leather Helmet 1 Bearskin Hood - Ornate White |  Craftmanship
+1 | Leather Bearskin Hood - Trimmed Black | 1 Leather Helmet 1 Bearskin Hood - Trimmed Black |  Craftmanship
+1 | Leather Bearskin Hood - Trimmed Brown | 1 Leather Helmet 1 Bearskin Hood - Trimmed Brown |  Craftmanship
+1 | Leather Bearskin Hood - Trimmed White | 1 Leather Helmet 1 Bearskin Hood - Trimmed White |  Craftmanship
+1 | Leather Bearskin Hood - White | 1 Leather Helmet 1 Bearskin Hood - White |  Craftmanship
+1 | Leather Boots | 3 Leather Strips 4 Leather |  Craftmanship
+1 | Leather Bracers | 2 Leather Strips 2 Leather |  Craftmanship
+1 | Leather Doublet | 2 Leather 2 Linen Cloth - Brown 4 Linen Thread |  Craftmanship
+1 | Leather Doublet - Dark | 2 Leather 3 Linen Cloth - Black 4 Linen Thread |  Craftmanship
+1 | Leather Executioner's Boots | 1 Pelt: Ice Wolf 3 Leather Strips |  Craftmanship
+1 | Leather Executioner's Boots | 3 Leather Strips 1 Fur Plate |  Craftmanship
+1 | Leather Executioner's Hood | 2 Leather Strips 2 Leather: Dark |  Craftmanship
+1 | Leather Hood | 2 Leather Strips 2 Leather |  Craftmanship
+1 | Leather Hood - Black | 2 Leather Strips 2 Leather: Dark |  Craftmanship
+1 | Leather Wolfskin Hood - Black | 1 Leather Helmet 1 Wolfskin Hood - Black |  Craftmanship
+1 | Leather Wolfskin Hood - Brown | 1 Leather Helmet 1 Wolfskin Hood - Brown |  Craftmanship
+1 | Leather Wolfskin Hood - Dark Trimmed Black | 1 Leather Helmet 1 Wolfskin Hood - Dark Trimmed Black |  Craftmanship
+1 | Leather Wolfskin Hood - Dark Trimmed Brown | 1 Leather Helmet 1 Wolfskin Hood - Dark Trimmed Brown |  Craftmanship
+1 | Leather Wolfskin Hood - Dark Trimmed White | 1 Leather Helmet 1 Wolfskin Hood - Dark Trimmed White |  Craftmanship
+1 | Leather Wolfskin Hood - Light Trimmed Black | 1 Leather Helmet 1 Wolfskin Hood - Light Trimmed Black |  Craftmanship
+1 | Leather Wolfskin Hood - Light Trimmed Brown | 1 Leather Helmet 1 Wolfskin Hood - Light Trimmed Brown |  Craftmanship
+1 | Leather Wolfskin Hood - Light Trimmed White | 1 Leather Helmet 1 Wolfskin Hood - Light Trimmed White |  Craftmanship
+1 | Leather Wolfskin Hood - Noble Black | 1 Leather Helmet 1 Wolfskin Hood - Noble Black |  Craftmanship
+1 | Leather Wolfskin Hood - Noble Brown | 1 Leather Helmet 1 Wolfskin Hood - Noble Brown |  Craftmanship
+1 | Leather Wolfskin Hood - Noble White | 1 Leather Helmet 1 Wolfskin Hood - Noble White |  Craftmanship
+1 | Leather Wolfskin Hood - Ornate Black | 1 Leather Helmet 1 Wolfskin Hood - Ornate Black |  Craftmanship
+1 | Leather Wolfskin Hood - Ornate Brown | 1 Leather Helmet 1 Wolfskin Hood - Ornate Brown |  Craftmanship
+1 | Leather Wolfskin Hood - Ornate White | 1 Leather Helmet 1 Wolfskin Hood - Ornate White |  Craftmanship
+1 | Leather Wolfskin Hood - White | 1 Leather Helmet 1 Wolfskin Hood - White |  Craftmanship
+1 | Linen Alik'r Boots - Dark | 1 Leather 3 Linen Cloth - Brown 2 Linen Thread |  Craftmanship
+1 | Linen Alik'r Boots - Tan | 1 Leather 3 Linen Cloth - Tan 2 Linen Thread |  Craftmanship
+1 | Linen Alik'r Garb - Red | 1 Linen Cloth - Red 2 Linen Cloth - Black 2 Linen Cloth - Grey 4 Linen Thread |  Craftmanship
+1 | Linen Alik'r Garb - White | 1 Leather 1 Linen Cloth - Blue 2 Linen Cloth - Brown 4 Linen Thread 2 Linen Cloth |  Craftmanship
+1 | Linen Alik'r Hood - Blue | 3 Linen Cloth - Blue 1 Linen Thread |  Craftmanship
+1 | Linen Alik'r Hood - Red | 3 Linen Cloth - Red 1 Linen Thread |  Craftmanship
+1 | Nightingale Boots | 1 Void Salts 2 Leather Strips 3 Leather: Dark |  Advanced Light Smithing
+1 | Nightingale Armor | 1 Void Salts 6 Leather Strips 5 Leather: Dark |  Advanced Light Smithing
+1 | Nightingale Gloves | 1 Void Salts 2 Leather Strips 3 Leather: Dark |  Advanced Light Smithing
+1 | Nightingale Hood | 1 Void Salts 2 Leather Strips 3 Leather: Dark |  Advanced Light Smithing
+1 | Shrouded Boots | 3 Leather Strips 1 Leather: Dark 1 Leather: Red |  Craftmanship
+1 | Shrouded Cowl | 2 Leather Strips 2 Leather: Dark 1 Leather: Red |  Craftmanship
+1 | Shrouded Cowl - Maskless | 2 Leather Strips 2 Leather: Dark |  Craftmanship
+1 | Shrouded Cuirass | 6 Leather Strips 3 Leather: Dark 2 Leather: Red |  Craftmanship
+1 | Shrouded Gloves | 2 Leather Strips 2 Leather: Red |  Craftmanship
+1 | Shrouded Hand Wraps | 2 Silk Thread 1 Silk Cloth - Red |  Craftmanship
+1 | Shrouded Robes | 4 Silk Thread 3 Silk Cloth - Black 2 Silk Cloth - Red |  Craftmanship
+1 | Shrouded Shoes | 2 Silk Thread 2 Silk Cloth - Black |  Craftmanship
+1 | Shrouded Sleeveless Cuirass | 6 Leather Strips 3 Leather: Dark 2 Leather: Red |  Craftmanship
+1 | Shrouded Supple Boots | 3 Leather Strips 2 Leather: Dark 1 Leather: Red |  Advanced Light Smithing
+1 | Shrouded Supple Cowl | 2 Leather Strips 3 Leather: Dark 1 Leather: Red |  Advanced Light Smithing
+1 | Shrouded Supple Cowl - Maskless | 2 Leather Strips 3 Leather: Dark |  Advanced Light Smithing
+1 | Shrouded Cuirass | 6 Leather Strips 5 Leather: Dark 2 Leather: Red |  Advanced Light Smithing
+1 | Shrouded Supple Gloves | 2 Leather Strips 1 Leather: Dark 2 Leather: Red |  Advanced Light Smithing
+1 | Shrouded Veil | 1 Silk Thread 2 Silk Cloth - Black 1 Silk Cloth - Red |  Craftmanship
+1 | Shrouded Worn Boots | 3 Leather Strips 1 Leather: Dark 1 Leather: Red |  Craftmanship
+1 | Shrouded Worn Cowl | 2 Leather Strips 2 Leather: Dark 1 Leather: Red |  Craftmanship
+1 | Shrouded Worn Cowl - Maskless | 2 Leather Strips 2 Leather: Dark |  Craftmanship
+1 | Shrouded Worn Cuirass | 6 Leather Strips 3 Leather: Dark 2 Leather: Red |  Craftmanship
+1 | Shrouded Worn Gloves | 2 Leather Strips 2 Leather: Red |  Craftmanship
+1 | Steel Bearskin Hood - Black | 1 Steel Helmet 1 Bearskin Hood - Black |  Craftmanship
+1 | Steel Bearskin Hood - Brown | 1 Steel Helmet 1 Bearskin Hood - Brown |  Craftmanship
+1 | Steel Bearskin Hood - Ornate Black | 1 Steel Helmet 1 Bearskin Hood - Ornate Black |  Craftmanship
+1 | Steel Bearskin Hood - Ornate Brown | 1 Steel Helmet 1 Bearskin Hood - Ornate Brown |  Craftmanship
+1 | Steel Bearskin Hood - Ornate White | 1 Steel Helmet 1 Bearskin Hood - Ornate White |  Craftmanship
+1 | Steel Bearskin Hood - Trimmed Black | 1 Steel Helmet 1 Bearskin Hood - Trimmed Black |  Craftmanship
+1 | Steel Bearskin Hood - Trimmed Brown | 1 Steel Helmet 1 Bearskin Hood - Trimmed Brown |  Craftmanship
+1 | Steel Bearskin Hood - Trimmed White | 1 Steel Helmet 1 Bearskin Hood - Trimmed White |  Craftmanship
+1 | Steel Bearskin Hood - White | 1 Steel Helmet 1 Bearskin Hood - White |  Craftmanship
+1 | Steel Wolfskin Hood - Black | 1 Steel Helmet 1 Wolfskin Hood - Black |  Craftmanship
+1 | Steel Wolfskin Hood - Brown | 1 Steel Helmet 1 Wolfskin Hood - Brown |  Craftmanship
+1 | Steel Wolfskin Hood - Dark Trimmed Black | 1 Steel Helmet 1 Wolfskin Hood - Dark Trimmed Black |  Craftmanship
+1 | Steel Wolfskin Hood - Dark Trimmed Brown | 1 Steel Helmet 1 Wolfskin Hood - Dark Trimmed Brown |  Craftmanship
+1 | Steel Wolfskin Hood - Dark Trimmed White | 1 Steel Helmet 1 Wolfskin Hood - Dark Trimmed White |  Craftmanship
+1 | Steel Wolfskin Hood - Light Trimmed Black | 1 Steel Helmet 1 Wolfskin Hood - Light Trimmed Black |  Craftmanship
+1 | Steel Wolfskin Hood - Light Trimmed Brown | 1 Steel Helmet 1 Wolfskin Hood - Light Trimmed Brown |  Craftmanship
+1 | Steel Wolfskin Hood - Light Trimmed White | 1 Steel Helmet 1 Wolfskin Hood - Light Trimmed White |  Craftmanship
+1 | Steel Wolfskin Hood - Noble Black | 1 Steel Helmet 1 Wolfskin Hood - Noble Black |  Craftmanship
+1 | Steel Wolfskin Hood - Noble Brown | 1 Steel Helmet 1 Wolfskin Hood - Noble Brown |  Craftmanship
+1 | Steel Wolfskin Hood - Noble White | 1 Steel Helmet 1 Wolfskin Hood - Noble White |  Craftmanship
+1 | Steel Wolfskin Hood - Ornate Black | 1 Steel Helmet 1 Wolfskin Hood - Ornate Black |  Craftmanship
+1 | Steel Wolfskin Hood - Ornate Brown | 1 Steel Helmet 1 Wolfskin Hood - Ornate Brown |  Craftmanship
+1 | Steel Wolfskin Hood - Ornate White | 1 Steel Helmet 1 Wolfskin Hood - Ornate White |  Craftmanship
+1 | Steel Wolfskin Hood - White | 1 Steel Helmet 1 Wolfskin Hood - White |  Craftmanship
+1 | Thieves Guild Boots | 3 Leather Strips 2 Leather |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Boots - Grey | 3 Leather Strips 2 Leather 1 Dye - Grey |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Improved Boots - Grey | 3 Leather Strips 2 Leather 1 Dye - Grey |  Advanced Light Smithing
+1 | Thieves Guild Cowl | 2 Leather Strips 2 Leather |  Craftmanship
+1 | Thieves Guild Cowl - Grey | 2 Leather Strips 2 Leather 1 Dye - Grey |  Craftmanship
+1 | Thieves Guild Cuirass | 6 Leather Strips 6 Leather |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Cuirass - Grey | 6 Leather Strips 6 Leather 1 Dye - Grey |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Gloves | 2 Leather Strips 2 Leather |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Gloves - Grey | 2 Leather Strips 2 Leather 1 Dye - Grey |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Hood | 2 Leather Strips 2 Leather |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Hood - Grey | 2 Leather Strips 2 Leather 1 Dye - Grey |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Improved Boots | 3 Leather Strips 2 Leather |  Advanced Light Smithing
+1 | Thieves Guild Improved Cuirass | 6 Leather Strips 6 Leather |  Advanced Light Smithing
+1 | Thieves Guild Improved Cuirass - Grey | 6 Leather Strips 6 Leather 1 Dye - Grey |  Advanced Light Smithing
+1 | Thieves Guild Improved Gloves | 2 Leather Strips 2 Leather |  Advanced Light Smithing
+1 | Thieves Guild Improved Gloves - Grey | 2 Leather Strips 2 Leather 1 Dye - Grey |  Advanced Light Smithing
+1 | Thieves Guild Improved Hood | 2 Leather Strips 2 Leather |  Advanced Light Smithing
+1 | Thieves Guild Improved Hood - Grey | 2 Leather Strips 2 Leather 1 Dye - Grey |  Advanced Light Smithing
+1 | Thieves Guild Improved Sleeveless Cuirass - Grey | 6 Leather Strips 5 Leather 1 Dye - Grey |  Advanced Light Smithing
+1 | Thieves Guild Master's Boots | 3 Leather Strips 3 Leather: Dark |  Advanced Light Smithing
+1 | Thieves Guild Master's Cowl | 2 Leather Strips 3 Leather: Dark |  Advanced Light Smithing
+1 | Thieves Guild Master's Cuirass | 6 Leather Strips 8 Leather: Dark |  Advanced Light Smithing
+1 | Thieves Guild Master's Gloves | 2 Leather Strips 3 Leather: Dark |  Advanced Light Smithing
+1 | Thieves Guild Master's Hood | 2 Leather Strips 3 Leather: Dark |  Advanced Light Smithing
+1 | Thieves Guild Master's Sleeveless Cuirass | 6 Leather Strips 6 Leather: Dark |  Advanced Light Smithing
+1 | Thieves Guild Sleeveless Cuirass | 6 Leather Strips 5 Leather |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Sleeveless Cuirass - Grey | 6 Leather Strips 5 Leather 1 Dye - Grey |  Craftmanship,Advanced Light Smithing
+1 | Thieves Guild Sleeveless Improved Cuirass | 6 Leather Strips 5 Leather |  Advanced Light Smithing
+1 | Vampire Cuirass - Dark | 5 Leather Strips 5 Leather: Dark |  Advanced Light Smithing
+1 | Vampire Cuirass - Grey | 5 Leather Strips 5 Leather 1 Dye - Grey |  Advanced Light Smithing
+1 | Vampire Cuirass - Red | 5 Leather Strips 5 Leather: Red |  Advanced Light Smithing
+1 | Tanning Rack | 3 Wood 2 Hide Lace |  ,Craftmanship
+1 | Tanning Rack | 3 Wood 1 Leather Strips |  ,Craftmanship
+1 | Bone Divining Knife | 1 Leather Strips 3 Fragment: Bone |  
+1 | Bone Hunting Knife | 1 Animal Bone (Large) |  
+1 | Bone Masterwork Sword | 2 Hawk Feathers 3 Hide Lace 1 Animal Bone (Large) 1 Animal Bone (Superlative) |  
+1 | Bone Masterwork War Axe | 2 Hide Lace 3 Wolf Claws 2 Animal Bone (Large) 1 Animal Bone (Superlative) |  
+1 | Bone Staff | 2 Leather Strips 1 Animal Bone (Large) 2 Animal Bone (Superlative) |  
+1 | Bone Sword | 3 Hide Lace 1 Animal Bone (Large) 1 Animal Bone (Superlative) |  
+1 | Bone War Axe | 2 Leather Strips 2 Animal Bone (Large) 1 Animal Bone (Superlative) |  
+1 | Iron Woodcutter's Axe | 1 Ingot: Iron 2 Deadwood |  Craftmanship
