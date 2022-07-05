@@ -123,7 +123,7 @@ Improves Shout recovery by 10%.
 
 Level Required : 0
 
-Perk Required : Lore of the Thu'um
+Perk Required : Lore of the Thu'um, Must have completed "Alduin's Wall" quest
 
 _Effect_ :
 
