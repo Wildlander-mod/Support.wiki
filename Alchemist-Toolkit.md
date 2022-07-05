@@ -1,3 +1,61 @@
+## Staff Enchanter
+
+QtyMade | Item | Mats| Requirements
+-- | -- | -- | --
+1 | Unenchanted Forsworn Staff | 1 Hagraven Feathers 6 Sabre Cat Tooth 3 Wood 4 Leather Strips 2 Hawk Beak | Arcane Craftsmanship
+1 | Unenchanted Staff of Alteration | 1 Soul Gem: Grand 1 Ingot: Steel 3 Wood | Arcane Craftsmanship
+1 | Unenchanted Staff of Conjuration | 1 Soul Gem: Grand 1 Ingot: Steel 3 Wood | Arcane Craftsmanship
+1 | Unenchanted Staff of Destruction | 1 Soul Gem: Grand 1 Ingot: Steel 3 Wood | Arcane Craftsmanship
+1 | Unenchanted Staff of Illusion | 1 Soul Gem: Grand 1 Ingot: Steel 3 Wood | Arcane Craftsmanship
+1 | Unenchanted Staff of Restoration | 1 Soul Gem: Grand 1 Ingot: Steel 3 Wood | Arcane Craftsmanship
+1 | Stalhrim Staff of Paralysis | 1 Soul Gem: Grand 1 Stalhrim Battlestaff | Artificer's Insight
+1 | Stalhrim Staff of the Frost Atronach | 1 Soul Gem: Grand 1 Stalhrim Battlestaff | Artificer's Insight
+1 | Stalhrim Staff of the Storm Atronach | 1 Soul Gem: Grand 1 Stalhrim Battlestaff | Artificer's Insight
+1 | Staff of Banishing | 1 Unenchanted Staff of Conjuration 3 Heart Stone | Enchanter's Insight
+1 | Staff of Calm | 1 Unenchanted Staff of Illusion 2 Heart Stone | Enchanter's Insight
+1 | Staff of Chain Lightning | 1 Unenchanted Staff of Destruction 3 Heart Stone | Enchanter's Insight
+1 | Staff of Courage | 1 Unenchanted Staff of Illusion 1 Heart Stone | Enchanter's Insight
+1 | Staff of Daedric Command | 1 Unenchanted Staff of Conjuration 4 Heart Stone | Enchanter's Insight
+1 | Staff of Dread Zombies | 1 Unenchanted Staff of Conjuration 4 Heart Stone | Enchanter's Insight
+1 | Staff of Expulsion | 1 Unenchanted Staff of Conjuration 4 Heart Stone | Enchanter's Insight
+1 | Staff of Fear | 1 Unenchanted Staff of Illusion 2 Heart Stone | Enchanter's Insight
+1 | Staff of Fireballs | 1 Unenchanted Staff of Destruction 3 Heart Stone | Enchanter's Insight
+1 | Staff of Firebolts | 1 Unenchanted Staff of Destruction 2 Heart Stone | Enchanter's Insight
+1 | Staff of Flames | 1 Unenchanted Staff of Destruction 1 Heart Stone | Enchanter's Insight
+1 | Staff of Frenzy | 1 Unenchanted Staff of Illusion 3 Heart Stone | Enchanter's Insight
+1 | Staff of Frostbite | 1 Unenchanted Staff of Destruction 1 Heart Stone | Enchanter's Insight
+1 | Staff of Fury | 1 Unenchanted Staff of Illusion 2 Heart Stone | Enchanter's Insight
+1 | Staff of Grand Turning | 1 Unenchanted Staff of Restoration 4 Heart Stone | Enchanter's Insight
+1 | Staff of Heal Other | 1 Unenchanted Staff of Restoration 3 Heart Stone | Enchanter's Insight
+1 | Staff of Ice Spikes | 1 Unenchanted Staff of Destruction 2 Heart Stone | Enchanter's Insight
+1 | Staff of Ice Storms | 1 Unenchanted Staff of Destruction 3 Heart Stone | Enchanter's Insight
+1 | Staff of Icy Spears | 1 Unenchanted Staff of Destruction 4 Heart Stone | Enchanter's Insight
+1 | Staff of Incineration | 1 Unenchanted Staff of Destruction 4 Heart Stone | Enchanter's Insight
+1 | Staff of Inspiration | 1 Unenchanted Staff of Illusion 3 Heart Stone | Enchanter's Insight
+1 | Staff of Lightning Bolts | 1 Unenchanted Staff of Destruction 2 Heart Stone | Enchanter's Insight
+1 | Staff of Magelight | 1 Unenchanted Staff of Alteration 2 Heart Stone | Enchanter's Insight
+1 | Staff of Minor Turning | 1 Unenchanted Staff of Restoration 2 Heart Stone | Enchanter's Insight
+1 | Staff of Paralysis | 1 Unenchanted Staff of Alteration 4 Heart Stone | Enchanter's Insight
+1 | Staff of Reanimation | 1 Unenchanted Staff of Conjuration 2 Heart Stone | Enchanter's Insight
+1 | Staff of Repulsion | 1 Unenchanted Staff of Restoration 3 Heart Stone | Enchanter's Insight
+1 | Staff of Repulsion | 1 Unenchanted Staff of Restoration 4 Heart Stone | Enchanter's Insight
+1 | Staff of Revenants | 1 Unenchanted Staff of Conjuration 3 Heart Stone | Enchanter's Insight
+1 | Staff of Soul Trapping | 1 Unenchanted Staff of Conjuration 2 Heart Stone | Enchanter's Insight
+1 | Staff of Sparks | 1 Unenchanted Staff of Destruction 1 Heart Stone | Enchanter's Insight
+1 | Staff of the Flame Atronach | 1 Unenchanted Staff of Conjuration 2 Heart Stone | Enchanter's Insight
+1 | Staff of the Flame Wall | 1 Unenchanted Staff of Destruction 4 Heart Stone | Enchanter's Insight
+1 | Staff of the Frost Atronach | 1 Unenchanted Staff of Conjuration 3 Heart Stone | Enchanter's Insight
+1 | Staff of the Frost Wall | 1 Unenchanted Staff of Destruction 4 Heart Stone | Enchanter's Insight
+1 | Staff of the Healing Hand | 1 Unenchanted Staff of Restoration 2 Heart Stone | Enchanter's Insight
+1 | Staff of the Spirit Wolf | 1 Unenchanted Staff of Conjuration 1 Heart Stone | Enchanter's Insight
+1 | Staff of the Storm Atronach | 1 Unenchanted Staff of Conjuration 4 Heart Stone | Enchanter's Insight
+1 | Staff of the Storm Wall | 1 Unenchanted Staff of Destruction 4 Heart Stone | Enchanter's Insight
+1 | Staff of Thunderbolts | 1 Unenchanted Staff of Destruction 4 Heart Stone | Enchanter's Insight
+1 | Staff of Turning | 1 Unenchanted Staff of Restoration 3 Heart Stone | Enchanter's Insight
+1 | Staff of Vanquishing | 1 Unenchanted Staff of Illusion 4 Heart Stone | Enchanter's Insight
+1 | Staff of Zombies | 1 Unenchanted Staff of Conjuration 1 Heart Stone | Enchanter's Insight
+
+
 ## Cookpot
 
 QtyMade | Item | Mats| Requirements
