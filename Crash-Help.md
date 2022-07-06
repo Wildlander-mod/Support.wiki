@@ -130,11 +130,11 @@ If you've never touched the pagefile, try performing the following steps:
 
  - The crossbow mod needs to initialise and cannot do this while in combat causing the CTD. 
 
-Fix: When you get your crossbow - equip and unsheathe it right away (unless you obtain while in combbat).
+Fix: When you get your crossbow - equip and unsheathe it right away (unless you obtain while in combat).
 
 ---
 
-## When mounting horse with a follower SkyrimSE.exe+6441D0 (affects Version 1.1 - 1.1.3)
+## When mounting horse with a follower SkyrimSE.exe+6441D0 (affects Version 1.1 - 1.1.5)
 
 In follower Live package MCM - there's a option which says followers summon horses - turn this off.
 
@@ -153,12 +153,12 @@ Fix: Use the following console commands to make him go away.
 ---
 ## Crash on save with crash code (skse64_1_5_97.dll+5CE66)
 
-Fortunatly rare - This is under investigation - but believed to be caused by saving while some form of headtracking is in use (E.g Lock on in True directional movement).
+Fortunately rare - This is under investigation - but believed to be caused by saving while some form of headtracking is in use (E.g Lock on in True directional movement).
 
 ---
 ## Crash on trying to edit Iequip SkyrimSE.exe+C28C8B
 
-This is caused by a conflict between consoleutil and Iequip. If you want to edit the Iequip screen, then you need to Disable consoleutil in mod organiser, make your changes, then reenable it afterwards
+This is caused by a conflict between consoleutil and Iequip. If you want to edit the Iequip screen, then you need to Disable consoleutil in mod organiser, make your changes, then re-enable it afterwards
 
 ---
 
@@ -191,13 +191,13 @@ Installing this mod https://www.nexusmods.com/skyrimspecialedition/mods/62413/ a
 
 This crash is caused by a random roadside spawn of a NPC with a bodyguard. The Noble has a bad facegen. This bug will be fixed in 1.1.
 
-Fix: none, however avoiding the area where the crash occured for 24 hours normally "rerolls" the encounter.
+Fix: none, however avoiding the area where the crash occurred for 24 hours normally "rerolls" the encounter.
 
 ---
 
 ### Unidentified Random Crash (SkyrimSE.exe+C2A5F3)
 
-This crash basically means something went wrong somewhere. Every report we have recieved is for different "relevant objects". It is not reproducable on demand.
+This crash basically means something went wrong somewhere. Every report we have received is for different "relevant objects". It is not reproducible on demand.
 
 Fix: reload and redo.
                                                                                                 
