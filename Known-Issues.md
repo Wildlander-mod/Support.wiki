@@ -86,6 +86,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 * Alessandra says Anders is located in Windhelm instead of Whiterun
 * Dawnguard "revered" dragons currently reward no loot.
 * various clipping issues in the basements of heartfire homes.
+* Users report every time they sleep they get deer pelt and 2 charcoal drop into inventory
 
 With workarounds
 * Using controller to lockpick will lock the camera Workaround: enableplayercontrols in the console OR Alt-tabbing back to windows seems to fix this issue.
