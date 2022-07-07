@@ -60,7 +60,7 @@ Those blessed by Kynareth are granted additional stamina. The chosen of Kynareth
 
 > If you bring the sapling to grow into a new Gildergreen for Danica Pure-Spring, increases stamina by additional 75.
 
-> Note: Cure Disease also requires you not to repair the Gildergreen.
+> Note: Cure Disease also requires you to repair the Gildergreen.
 
 **Mara**
 
