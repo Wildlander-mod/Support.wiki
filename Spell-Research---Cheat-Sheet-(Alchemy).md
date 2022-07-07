@@ -115,7 +115,8 @@ Solutions are calculated based on Potions effects
 * The item Effect Solutions received depend on the Archetype appearing on more than one item effect for a Ingredient
 * The Strength of the potions for Effects is a calculation 
 
-        Strength  = Round(((Sum of effect Magnitudes / (Total number of effects * 25 )) + (Sum of effect Durations/(Total number of effects * 120))))
+        Strength  = Round(((Sum of effect Magnitudes / (Total number of effects * 25 )) + 
+                           (Sum of effect Durations/(Total number of effects * 120))))
 
 E.g a potion which has 2 effects, One for 150 seconds at 10 magnitude, and one and 150 seconds for 15 magnitude
 
