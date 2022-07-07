@@ -74,17 +74,19 @@ There are a lot different kinds of liquids - one for each elemental archetype. T
 * Wel - Air
 * Wel sa bell - Shock
 
-Strongest    ------------------------ Weakest
+*Ranks* 
 
-Sila - Adonai - Baume - Gravia - Goria  - Haelia
+        Strongest ------------------------------ Weakest
+           5   -   4    -   3   -   2    -   1   -   0 
+         Sila - Adonai - Baume - Gravia - Goria - Haelia
 
 Each one can be upgraded or downgraded using an alembic (Mix ingredients menu). Upgrading liquids requires 3 of the same kind to produce one stronger liquid, or each one can be reduced to 2 weaker liquids.
 
 For example a liquid called Relleis sa Goria would be a medium strength water archtype liquid. Mixing 3 of these will produce Relleis sa Baume, and so on.
 
-## Raw materiels
+## Ingredient 
 
-Each ingredient has two types of Solutions which can be generated
+Each ingredient has two Strengths of Solutions which can be generated
 * One which is affected by the Item effects 
 * One which comes from the Ingredient characteristics 
 
@@ -92,8 +94,8 @@ Item effects
 * The item Effect Solutions received depend on the Archetype appearing on more than one item effect for a Ingredient
 * The Strength of the potions for Effects is calculation based on the total magnitude and total durations of the effects.
 
-        If the Strength of the potion is greater than 5 - you get no solutions for the Effects.
-        If the effects archtypes dont occur on more than one ingrient you wont recieve solutions for that archtype
+        Strength  = ((Sum of effect Magnitudes / (10)) + (Sum of effect Durations/(300)))
+        Note: If the Strength of the potion is greater than 5 - you get no solutions for the Effects.
 
 
 Ingredient characteristics
@@ -111,4 +113,14 @@ You will always get the same Solutions when you break down a materiel, just in d
 
 Solutions are calculated based on Potions effects 
 * The item Effect Solutions received depend on the Archetype appearing on more than one item effect for a Ingredient
-* The Strength of the potions for Effects is calculation 
+* The Strength of the potions for Effects is a calculation 
+
+        Strength  = Round(((Sum of effect Magnitudes / (Total number of effects * 25 )) + (Sum of effect Durations/(Total number of effects * 120))))
+
+E.g a potion which has 2 effects, One for 150 seconds at 10 magnitude, and one and 150 seconds for 15 magnitude
+
+        Strength  = round((25 / (2 * 25 )) + (300s /(2 * 120)))
+                  = round(1.75) 
+                  = 2 - Gravia strength solutions
+
+
