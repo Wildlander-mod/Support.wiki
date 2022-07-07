@@ -82,4 +82,33 @@ Each one can be upgraded or downgraded using an alembic (Mix ingredients menu). 
 
 For example a liquid called Relleis sa Goria would be a medium strength water archtype liquid. Mixing 3 of these will produce Relleis sa Baume, and so on.
 
-##
+## Raw materiels
+
+Each ingredient has two types of Solutions which can be generated
+* One which is affected by the Item effects 
+* One which comes from the Ingredient characteristics 
+
+Item effects 
+* The item Effect Solutions received depend on the Archetype appearing on more than one item effect for a Ingredient
+* The Strength of the potions for Effects is calculation based on the total magnitude and total durations of the effects.
+
+        If the Strength of the potion is greater than 5 - you get no solutions for the Effects.
+        If the effects archtypes dont occur on more than one ingrient you wont recieve solutions for that archtype
+
+
+Ingredient characteristics
+* The item characteristics are Solutions items defined in the import script - you will always get every one of these
+* Strength of the potions for characteristics is hardcoded
+
+
+Quantities
+
+The number of solutions for each of the above is  1 + (random number of you your alchemy skill / 25)
+
+You will always get the same Solutions when you break down a materiel, just in differing quantities.
+
+## Potions
+
+Solutions are calculated based on Potions effects 
+* The item Effect Solutions received depend on the Archetype appearing on more than one item effect for a Ingredient
+* The Strength of the potions for Effects is calculation 
