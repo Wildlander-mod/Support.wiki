@@ -194,7 +194,7 @@ Some additional crafting recipes only show up in Player Crafting under the right
 
 Bone bits are a material requirement for other Player Crafting items, including most of the metal-based hunting knives at a forge, though with Player Crafting itself you can craft a bone or stone hunting knife as a crude basic necessity. Bone arrows also use bone bits for the heads.
 
-Bone arrows can be created using either firewood or larger animal bones; the latter recipe is specifically for Bosmer characters who have a tabboo against using wood, but it's also suitable if you just don't have any firewood on hand. The first bone arrows you create will be inferior even to iron arrows, but as your harvesting skill rises the quality of your arrows does too, until at a "perfect" level they rival even elven craftsmanship and stopping power.
+Bone arrows can be created using either firewood or larger animal bones; the latter recipe is specifically for Bosmer characters who have a taboo against using wood, but it's also suitable if you just don't have any firewood on hand. The first bone arrows you create will be inferior even to iron arrows, but as your harvesting skill rises the quality of your arrows does too, until at a "perfect" level they rival even elven craftsmanship and stopping power.
 
 Bone weapons - axes, swords, and bows - are initially crude, and no more powerful than the Forsworn variety they mimic. The most powerful of them, perhaps, is a massive bludgeon crafted from the bone of a mammoth. These are all apprentice level recipes. However, at higher levels you can craft Masterwork versions of these weapons, which are suitable for mid-level characters. Bone weapons cannot be tempered.
 
@@ -202,9 +202,7 @@ Engraved bones, accessible even to a novice hunter, are crude objects of worship
 
 Bone amulets and rings are similar in purpose to the enchanted amulets and rings you are more likely to encounter at higher levels. These are much weaker and more ordinary, and are bound to be replaced as your gear is upgraded. Apprentice levels in harvesting are needed to gain access to these recipes.
 
-## Roast Food
-
-It needs no furniture, although you must be standing close to a heat source - almost all of the game's fires should count (should you find any which dont work - please submit a bug report).
+You can also Roast Food, It needs no furniture, although you must be standing close to a heat source - almost all of the game's fires should count (should you find any which don't work - please submit a bug report).
 
 When you're first starting out or if circumstances become particularly dire, you may not have a ready means of cooking food in the wilderness. You need to have a cookpot (crafted at a forge using steel, or purchased from a merchant) before you can feed yourself at all, although you can take your chances with raw meat. Primitive cooking needs only a fire, although you'll be limited mostly to seared meat that isn't as nourishing (or appetizing, after a few days).
 
@@ -221,7 +219,7 @@ Without even a sharp rock, you will incur a heavy penalty for skinning and harve
 
 You don't need to choose which knife Hunterborn will use - it will automatically pick the best from your inventory.
 
-Note that hunting knives have inferior damage compared to their combat dagger equivalents - they also aren't as valuable, making them inferior as a crafting commodity. The hunting knives range in quality from bone to stone to iron to steel to dwarven / elven to orcish to glass to ebony to daedric to dragonbone. All of these can be crafted (bone and stone with scrimshaw), and require the corresponding smithing perks. They can also usually be purchased from fletchers and most general goods merchants, depending on your "knives at merchants" setting in the MCM.
+Note that hunting knives have inferior damage compared to their combat dagger equivalents - they also aren't as valuable, making them inferior as a crafting commodity. The hunting knives range in quality from bone to stone to iron to steel to dwarven / elven to orcish to glass to ebony to daedric to dragonbone. All of these can be crafted (bone and stone with scrimshaw), and require the corresponding smithing perks. They can also usually be purchased from Hunters and from blacksmiths (honed metal will also allow you to commission these for production).
 
 Knife    	|Skinning	        |Harvesting	|Other Effects|
 |--|--|--|--|
