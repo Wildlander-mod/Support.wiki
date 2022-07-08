@@ -13,7 +13,7 @@ As with all requiem perk trees, potions produced without perks will next next to
 
 Rank 1: You understand basic alchemy well enough to create simple potions and poisons. 
 
-Rank 2: Through practice and study, you can now enhance your mixtures by 25% and can craft alchemical powders at a smelter. Your sensory organs allow you to reveal all 4 properties of consumed ingredients.
+Rank 2: Through practice and study, you can now enhance your mixtures by 25%. Your sensory organs allow you to reveal all 4 properties of consumed ingredients.
 
 Level Required : 0 
 
@@ -23,9 +23,9 @@ _Effect :_
 
 (Rank 1) Potions are 25% stronger.  Can craft Alembics and Cauldrons at a forge.
 
-(Rank 2) Potions are 50% stronger. Eating a ingrident shows all 4 properties, Can craft Alembics and Cauldrons at a forge. Replaces Rank 1.
+(Rank 2) Potions are 50% stronger. Eating a ingredient shows all 4 properties, Can craft Alembics and Cauldrons at a forge. Replaces Rank 1.
 
-Note: Without rank 1 of this perk, all your potions will be duds (0 magnitude for 0 duration).
+Note: Without rank 1 of this perk, all your potions will be duds (0 magnitude for 0 duration) unless your race can craft without perks.
 
 ## Poison Branch
 
@@ -68,9 +68,9 @@ Perk Required : Alchemical Lore (Rank 1)
 
 _Effect :_
 
-Restore Health / Magicka / Stamina give a additional 25% effectivness.
+Restore Health / Magicka / Stamina give a additional 25% effectiveness.
 
-Beneficial potions give a additional 25% effectivness.
+Beneficial potions give a additional 25% effectiveness.
 
 Both of these effects stack with each other, and with Alchemical Lore. with both alchemical lore perks - a Restore Health potion will be 200% greater magnitude and duration.
 
@@ -153,7 +153,7 @@ Perk Required : Immunization
 
 _Effect :_
 
-Permanantly adds 100 health and 100 stamina to your character. Permanantly increases your stamina regeneration by 50%.
+Permanently adds 100 health and 100 stamina to your character. Permanently increases your stamina regeneration by 50%.
 
 ---
 
@@ -169,7 +169,7 @@ Perk Required : Immunization
 
 _Effect :_
 
-All Spell durations and magnitude permanantly increased by 5%, spell cost permanantly  decreased by 5%. Adds a passive to your character which permanantly increases Magicka by 100 and adds 1 Magicka regeneration per second.
+All Spell durations and magnitude permanently increased by 5%, spell cost permanently  decreased by 5%. Adds a passive to your character which permanently increases Magicka by 100 and adds 1 Magicka regeneration per second.
 
 ---
 
