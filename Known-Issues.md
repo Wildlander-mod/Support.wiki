@@ -147,7 +147,7 @@ Work around: don't take a bath in cold water ;)
 
 ## When I equip my Backpack I get a pouch/book/holder/carpet appearing at my feet
 
-You can possibly solve it by either dropping and buying a new item OR by dropping your item and using console commands help "item" and Player.Additem <itemid> 1
+You can possibly solve it by either dropping and buying a new item OR by dropping your item and using console commands help "item" and Player.Additem {itemid} 1
 
 ## Crossbow Infinatly reloads
 
