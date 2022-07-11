@@ -112,7 +112,7 @@ You will always get the same Solutions when you break down a materiel, just in d
 ## Potions
 
 Solutions are calculated based on Potions effects 
-* The item Effect Solutions received depend on the Archetype appearing on more than one item effect for a Ingredient
+* The item Effect Solutions received depend on the Archetype appearing 1/2 of the Potion effects.
 * The Strength of the potions for Effects is a calculation 
 
         Strength  = Round(((Sum of effect Magnitudes / (Total number of effects * 25 )) + 
