@@ -560,7 +560,7 @@ SetPlayerAIDriven 0
 ----
 ## Why can't I Fast Travel
 
-in 1.1 - a SKSE mod disables fast travel around the map. (as do the below MCM settings)
+in 1.1 - a SKSE mod disables fast travel around the map. (as do the below MCM settings). This can be configured in DisableFastTravel.ini Inside of the mod itself.
 
 In 1.0 Requiem and sunhelm both disables Fast travel. There are multiple methods of moving around the map quickly without using this - There are boats near most large area of water, and Carriage drivers at the cities.
 
