@@ -201,4 +201,22 @@ This crash basically means something went wrong somewhere. Every report we have 
 
 Fix: reload and redo.
                                                                                                 
----                              
+---    
+
+### Save corruption (SkyrimSE.exe+12DC5B)  
+
+This crash means your save has corrupted - there is no fix. Any save you make after will have the same issue. Typical cause is "save-scumming"
+
+Symptom: cant load any save after the intial load into the game (attemting causes a CTD). You may be able to "continue" from main menu, but not load specific save from  main menu, or visa versa.
+
+Only solution is to roll back saves until you find one which works correctly.
+
+Recommendations to reduce chance of reoccurance
+* Dont same more than one a minuite
+* Never save in combat
+* Avoid saving right after entering a building/cave/dungeon. 
+* If you have reenabled autosaves - turn them off.
+ 
+---
+
+                       
