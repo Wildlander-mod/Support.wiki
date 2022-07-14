@@ -1,30 +1,40 @@
 This document will contain all of the known gameplay related issues. It excludes any graphical issues, EG Clipping textures. This document is updated as issues are verified/reproduced by staff or reported by multiple people. If you would like to see the entire list to date, you can use this Spreadsheet https://docs.google.com/spreadsheets/d/1nKzS_b-aPHgSQHRT42IZQC7uSx3tXFFA73f5THh1ypU/edit#gid=1619905529 
 
+# Table of contents
+
 - [When will these be fixed?](#when-will-these-be-fixed)
 - [Getting asked to restart for the economy on a new game. DiD players - please read.](#getting-asked-to-restart-for-the-economy-on-a-new-game-did-players---please-read)
-- [Crashes](https://github.com/Wildlander-mod/Support/wiki/Crash-Help#crashing-while-playing)
 - [M/O 2 issues](#mo-2-issues)
-- [Launcher issues](https://github.com/Wildlander-mod/Support/wiki/Crash-Help#launcher-issues)
 - [Lighting issues](#lighting-issues)
+  - [Camera Issues](#camera-issues)
+- [UI](#ui)
 - [Gameplay Issues](#gameplay-issues)
-  - [Cannot progress Companions](#cannot-progress-companions)
+  - [The Companions](#the-companions)
+  - [Thieves Guild](#thieves-guild)
 - [Mod Issues.](#mod-issues)
   - [Outlaw Refuges.](#outlaw-refuges)
   - [Bathing](#bathing)
-  - [Improved Camera](#Improved-Camera)
   - [When I equip my Backpack I get a pouch/book/holder/carpet appearing at my feet](#when-i-equip-my-backpack-i-get-a-pouchbookholdercarpet-appearing-at-my-feet)
+  - [Crossbow Infinitely reloads](#crossbow-infinitely-reloads)
+- [Quests](#quests)
+  - [* Talking to Ulfric Incorrect Travel Marker to Fort Kastav](#-talking-to-ulfric-incorrect-travel-marker-to-fort-kastav)
 - [Immersion issues](#immersion-issues)
   - [NPC's](#npcs)
   - [Objects / Buildings](#objects--buildings)
+  - [Houses](#houses)
   - [Sounds](#sounds)
+  - [Crafting](#crafting)
+  - [Exploits](#exploits)
   - [Followers](#followers)
+  - [Visuals](#visuals)
+  - [* In Rainy Weather, Interiors have Broken Green Lighting Workaround: Restart Skyrim](#-in-rainy-weather-interiors-have-broken-green-lighting-workaround-restart-skyrim)
 - [Civil war](#civil-war)
 
 ---
 
 # When will these be fixed?
 
-Depending on the severity - some maybe hotfixed immidiatly, other will wait til next major release.
+Depending on the severity - some maybe hotfixed immediately, other will wait til next major release.
 
 --- 
 # Getting asked to restart for the economy on a new game. DiD players - please read.
@@ -50,7 +60,7 @@ Please *DO NOT* report bugs relating to this topic as its a flaw with skyrim its
 
 Most noticeable in Breezehome's basement and entrance to riverwood but can happen everywhere.
 
-This is caused by Skyrim's engine limitation of 4 light sources in a 30ft radius of the player. When you move the cameria in a area with more than 4 light sources they alternate/cycle and turn on and off. This includes your torches and/or lantern.
+This is caused by Skyrim's engine limitation of 4 light sources in a 30ft radius of the player. When you move the camera in a area with more than 4 light sources they alternate/cycle and turn on and off. This includes your torches and/or lantern.
 
 There is nothing we can do to correct this, bug reports on this topic will be deleted.
 
@@ -64,7 +74,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 
 ----
 # UI
-* On ultrawide monitor (2560x1080), perk names appear VERY right alligned to perk "stars" making it awkward to use the perk menu as perk names appear over other perk "stars" in many cases.
+* On ultrawide monitor (2560x1080), perk names appear VERY right aligned to perk "stars" making it awkward to use the perk menu as perk names appear over other perk "stars" in many cases.
 * certain elements of the UI will disappear (the compass and the H/M/S bars) after pressing X or when an inventory window is open
 
 ----
@@ -73,12 +83,12 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 
 * Bookshelves can be used to duplicate items placed upon them
 * Waking nightmare - when on step release the miasma  - And your pretending to be casimir - you can see your player's body in front of camera. the effect only lasts for the duration of this step - and can be safely ignored.
-* Reports that crossbows wont fire, just infinatly reload - Under investigation.
-* Stone of the Ritual ower near a group of corpses, only 1 becomes fully animated. The others stand, but are lootable, play walking animations without moving, and will not follow or zone into a new area with you. Cause: Character creation isnt giving a required perk. Workaround: Use Player.addperk 00106092 in the console to fix.
+* Reports that crossbows wont fire, just infinitely reload - Under investigation.
+* Stone of the Ritual cast near a group of corpses, only 1 becomes fully animated. The others stand, but are lootable, play walking animations without moving, and will not follow or zone into a new area with you. Cause: Character creation isn't giving a required perk. Workaround: Use Player.addperk 00106092 in the console to fix.
 * Drawing weapon when stealthed increases speed
 * Getting placeholder Notifications when daily power is available. E.G $PowerCD{$PowerReady}{DragonSkin}  
 * Got a bounty for opening a unlocked door in Whiterun's halls of the dead.
-* I created a male character and the Needs mod is playing female voicelines when I get hungry/thirsty/sleepy. I checked the MCM and could not find an option to change it manually (I think it's SunHelm?)
+* I created a male character and the Needs mod is playing female voice lines when I get hungry/thirsty/sleepy. I checked the MCM and could not find an option to change it manually Cause: Sunhelm's gender is set BEFORE character creation.
 * Prices of the summon tomes are WAY higher than the other ones
 * There is a note from Holidays on the counter of the Bannered Mare, but it cant be interacted with
 * Got a Trespassing in Warmaidens during opening hours
@@ -105,32 +115,20 @@ You need to do 5 Radient quests between each quest.
 ## Thieves Guild
 
 ### Quest XYZ isnt starting
-You need to do Radient quests before the next quest will start - these settings can be seen in the MCM
+You need to do Radiant quests before the next quest will start - these settings can be seen in the MCM
 
-### A Chance Arrangement completes, but Taking Care of Business does not start.
+### Issues with A Chance Arrangement / Loud and Clear
 
-This has occured rarely from some players since vanilla and is unrelated to wildlander itself. 
+90% of the time - this Happens if Brynjolf starts the quest "A Chance Arrangement" *anywhere* except in Riften's market place. (typically in the bee and barb)
 
-     Approach Brynjolf close enough to talk to him. Open the console, and click on Brynjolf. 
+Only fix is to reload a save before it starts, and avoid him until he is at his market stall (during the day).
 
-     Type in:     ResetAI
 
-     hit the enter key, close the console. That _may_ reset Brynjolf and allow him to give you the next quest.
+### Dampened Spirits doesn't start
 
-If that doesn't work? Open the console again. 
+Occurs if you have *any* other thieves guild quests active when Brynjolf directs you to maven. 
 
-     Type in:   SetStage TG01 10
-
-     hit the enter key, close the console. That should set the first stage to meet him at the Ragged Flagon.
-
-###  Brynjolf never shows up in the Ragged Flagon. (After completeing A Chance Arrangement Brynjolf is standing in his stall with all of the market people standing/sitting around him. Even at night. They don't move.)
-
-You can teleport him to you using console commands. You have to be in the Ragged Flagon and use these.
-* prid 00020545
-* disable
-* resurrect 1
-* enable
-* moveto player 
+Make sure you finish (or quit) any jobs you have active for Vex, Delvin or Tonika before handing in a Loud and Clear.
 
 ---
 # Mod Issues.
@@ -149,7 +147,7 @@ Work around: don't take a bath in cold water ;)
 
 You can possibly solve it by either dropping and buying a new item OR by dropping your item and using console commands help "item" and Player.Additem {itemid} 1
 
-## Crossbow Infinatly reloads
+## Crossbow Infinitely reloads
 
     using ReSaver from FallrimTools: https://www.nexusmods.com/skyrimspecialedition/mods/5031?tab=files
     Loaded the savegame > search for hzNECRAliasScript
@@ -197,7 +195,7 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 * Milking a cow doesn't require a empty bottle and should.
 * There is a stubborn pig in windhelm which likes being in the way
 * Dawnstar carriage driver apparently thinks that standing inside his carriage, instead of sitting on the seat is a great place to stand (his horse is disconnected too)  
-* Hemming Blackbriar is wearing a Kadjiit Mask :)
+* Hemming Blackbriar is wearing a Khajiit Mask :)
 * College NPCs cannot clear steps leaving Winterhold in order to walk to Saarthal
 * "Ancient Mudcrab" [NPC_:8B056F89] from depths of skyrim missing Requiem's natural mudcrab armor
 * Borkul "Borkul the Beast" [NPC_:0001338A] If he dies during escape from cidhna mine - his body lies dead forever (missing cleanup script)
@@ -208,7 +206,7 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 * Merchant Trader Orc of Dawnstar (Oorlung?). His first line of voice when entering his shop is always silent. 
 * Uthgerd (follower) will be stuck sitting down and float off into space if I enter a building while she is on a horse.
 * Wylandriah doesn't train Enchanting until after her quest
-* Dawnstar Carrige driver clip though his coach
+* Dawnstar Carriage driver clips though his coach
 * Janus Mentedius in Farmer's Bounty Mercantile in Rorikstead is missing a voiced greeting.
 * Tekla in Falkreath has old voice, young face
 * During the Siege of Whiterun, mod-added vendors can be traded with
@@ -218,10 +216,10 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 * Work sandbox AI Packages might do with having the "Corpses greet behavior" flag removed, so NPC's don't randomly walk up to corpses anymore
 * Wuunferth the Unliving is wearing an Illusion robe (clearly visible with the retexture) but he specialises and provides training in Destruction. Should be wearing a Destruction robe for obvious thematic reasons.
 * Ever since Afflicted Refugees entered began spawning, it seems like they are spawning a lot. Granted, I've been traveling the roads a lot due to Thieves' Guild side quests, but they still feel over-represented in encounters.
-* Melaran, Sybille Stentor's replacement, can be invested in multiple times, but with no effect
+* Melaran, Sybille Stentor replacement, can be invested in multiple times, but with no effect
 * NPCs bunch around to loot dropped items
 * Random scavenger encounter where a guy is standing over some dead people. Scavenger is apparently flagged essential. Tried console /kill and he just took a knee and got back up.
-* Stuck NPCs - Adrianne (ref ID: 0001A67C) is stuck on a ledge in Whiterun Market. Belathor is stuck at forge
+* Stuck NPCs - Adrianne (ref ID: 0001A67C) is stuck on a ledge in Whiterun Market. Belethor is stuck at forge
 
 ### Idle markers
 * Brand-Shei is supposed to be seated on a crate, however he is sitting on nothing.
@@ -232,7 +230,7 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 * Embry started leaning his back towards the street while standing in the air.
 * Stuck NPC Dervernin appears to be either stuck or admiring the wall. Tunnel to castle dowr next to vittoria vici's house
 * NPC hammers window at Arcadia's in Whiterun; should hammer the wall maybe
-* Hulda at Bannereed Mare has a quill, a ledger and a mug in her hands
+* Hulda at Bannered Mare has a quill, a ledger and a mug in her hands
 * Malur Seloth Floating through floor
 * Markarth NPC leaning inside of a support beam
    
@@ -269,13 +267,14 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 ## Crafting
 
 * Duplicate Steel - White gear recipes
-* Steel Pauldron Cuirass - White Doesnt need a pelt when it should
+* Steel Pauldron Cuirass - White Doesn't need a pelt when it should
 * No breakdown recipe for flagon
 * Alchemical lore lvl 2 doesn't work with spell research's elixirs
 * Dunmeri Brown Hood - Cannot be dismantled.
 * DLC01TortureTool01 "Crushing Device" [MISC:02008E4E] has no breakdown recipe
 * 99% of Circlets / Rings / Necklaces Missing breakdown recipes.
 * Recipe for potion of cleansing bugged
+* Basic Ring/Necklace Recipes require both a Smithing and Jewellery toolkit
 * I have noticed that when paying a blacksmith to temper a weapon you get smithing experience (I just got a level up due to it)
 * Tempering/Enchanting are way too cheap - I had Eurland temper my warhammer to legendary which only cost 1200 gold. The warhammer was doing 600+ damage after tempering
 
@@ -288,7 +287,7 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 *  Npcs can get stuck in the snow outside of mehrune dagons shrine, this causes them to sink slightly into the ground and are unable to move.
 *  Wuunferth the Unliving grants 3 levels to Destruction
 *  Multiple Jarrin root available in a barrel at Olava the feeble's house in whiterun
-*  Lightning speed has infinite duration. Unlike the doublecast bug in UltSky pressing T to wait ends the spell. However this always happens, doublecast by default.
+*  Lightning speed has infinite duration. Unlike the double cast bug in UltSky pressing T to wait ends the spell. However this always happens, doublecast by default.
 * Trolls - When hitted by almost mortal wound, leaving them >5% HP, they fall on knees and stay that way, even when regenerate all health. Making them perfect punchbag.
 *  Hunterborn isn't properly passing the amount of time that it supposed to - more details inside
 *  Certain equipment don't seem to be affected by Durability mod.
