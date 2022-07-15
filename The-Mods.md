@@ -1,6 +1,6 @@
 
 
-**As the List contains twice as many mods as the original Legendary Edition list, I will only be summarizing the gameplay and functionality mods in this section. A full list containing both the summarized mods below, plus of all of the audio, graphical, utility and bug related fixes are located [here](https://docs.google.com/document/d/1WM0hRqwouuURlzfIiT6QdfOgK2RAZiEWVHYBcNmlOPg/preview).**
+**As the List contains twice as many mods as the original Legendary Edition list, I will only be summarizing the gameplay and functionality mods in this section. A full list containing both the summarized mods below, plus of all of the audio, graphical, utility and bug related fixes are located [here](https://github.com/Wildlander-mod/Support/wiki/V1.1.0).**
 
 
 ## Core Mods
@@ -97,16 +97,13 @@ The [Thieves’ Guild](https://www.nexusmods.com/skyrimspecialedition/mods/33256
 
 ## Factions
 
-The Companions, College of Winterhold, and Thieves’ Guild all have prerequisites for joining and/or advancing. Check the MCM settings for[ ESF: Companions](https://www.nexusmods.com/skyrim/mods/22650/),[ Not So Fast - Mage Guild](https://www.nexusmods.com/skyrimspecialedition/mods/5686), [College of Winterhold Entry Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/24749),[ Improved College Entry - Questline Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22184) and[ Thieves Guild Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/33256) for details.
+The  College of Winterhold, and Thieves’ Guild all have prerequisites for joining and/or advancing. Check the MCM settings for [College of Winterhold Entry Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/24749),[ Improved College Entry - Questline Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22184) and[ Thieves Guild Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/33256) for details.
 
 [Misc. College of Winterhold Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22653) is a collection of tweaks, additions, fixes, and adjustments to College of Winterhold.
 
 [Obscure's College of Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/20514) is an expansion and overhaul for the College of Winterhold, including two new towers, a re-imagined Arcanaeum and Hall of the Elements, revised set dressing and clutter in many areas, changes that appear over time, door signs to assist with navigation, support for many other mods, and not a trace of hay.
 
 [Choose Your Own Arch-Mage](https://www.nexusmods.com/skyrimspecialedition/mods/30887) Why should the Psijic Order decide who should become the new Arch-Mage? It should be the choice of the current Arch-Mage. Unfortunately for Winterhold, that's you.
-
-[Viewable Faction Ranks](https://www.nexusmods.com/skyrimspecialedition/mods/17924) Allows you to see your current rank with each Skyrim faction from the MCM.
-
 
 ## Magic
 
