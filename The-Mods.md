@@ -18,14 +18,11 @@ Wildlander SE – The one mod which ties everything together.
 
 Requiem already makes significant changes to enemies and combat, and Wildlander ups that ante by adding[ Wildcat - Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1368) and[ Mortal Enemies SE](https://www.nexusmods.com/skyrimspecialedition/mods/4881). Enemies are smarter, more aggressive, and more dangerous, but also fairer, as they no longer have undodgeable aimbot attacks or a suicidal drive to kill you at all costs.
 
-
 [Realistic AI Detection](https://www.nexusmods.com/skyrimspecialedition/mods/2345) improves the balance and realism of sneaking and[ Suspicious city guards](https://www.nexusmods.com/skyrimspecialedition/mods/38762) mean guards will become suspicious and follow you when they see you sneaking around.
 
 To get a few levels at the start of the game you can use[ Train and Study](https://www.nexusmods.com/skyrim/mods/83432) – Hit dummies and read some books to train yourself over several hours of fast-wait time.
 
 [Pumping Iron](https://www.nexusmods.com/skyrimspecialedition/mods/13434) gives your character more muscles over time as your character’s combat- and crafting-related skills increase.
-
-[Borgut1337's Dual Wield Parrying Non-SKSE Random Attacks (Oldrim conversion)](https://www.nexusmods.com/skyrimspecialedition/mods/37332) Adds the ability for the player to parry an attack while dual-wielding.
 
 [Non-Exploitable Crossbow Reloading SE](https://www.nexusmods.com/skyrimspecialedition/mods/29869) prevents the player from using the old “switch weapons to instantly reload” trick. [Make Non-Exploitable Crossbow Slow Again For Requiem SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33140) makes the corrected crossbows match Requiem crossbow reload speed.	
 
@@ -36,7 +33,7 @@ To get a few levels at the start of the game you can use[ Train and Study](https
 
 Wildlander contains many elements of wilderness survival.[ Sunhelm Survival](https://www.nexusmods.com/skyrimspecialedition/mods/39414) adds the need to eat, drink and sleep,[ Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671) ([guide](https://skyrimsurvival.com/home/frostfall/how-to-play/)) adds cold weather mechanics,[ Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667) ([guide](https://skyrimsurvival.com/home/campfire/)) adds the ability to camp outdoors to sleep, cook and keep warm, and[ Hunterborn](https://www.nexusmods.com/skyrimspecialedition/mods/7900) (guides included in mod folder) adds mechanics centered around butchering animals.
 
-[KN Cutting Trees](https://www.nexusmods.com/skyrimspecialedition/mods/28715) gives you the ability to harvest trees for firewood by attacking with a axe  while [Dynamic Things Alternative](https://www.nexusmods.com/skyrimspecialedition/mods/49250) allows you to loot clutter objects  and more, and[ Keep It Clean](https://www.nexusmods.com/skyrimspecialedition/mods/17846) and[ Dirt and Blood](https://www.nexusmods.com/skyrimspecialedition/mods/38886) makes you stay clean to avoid disease and other penalties.
+[KN Cutting Trees](https://www.nexusmods.com/skyrimspecialedition/mods/28715) gives you the ability to harvest trees for firewood by attacking with a axe  while [Dynamic Things Alternative](https://www.nexusmods.com/skyrimspecialedition/mods/49250) allows you to loot clutter objects and more, and[ Keep It Clean](https://www.nexusmods.com/skyrimspecialedition/mods/17846) and[ Dirt and Blood](https://www.nexusmods.com/skyrimspecialedition/mods/38886) makes you stay clean to avoid disease and other penalties.
 
 [High Hrothgar Kitchen](https://www.nexusmods.com/skyrimspecialedition/mods/28323) adds an extra room connecting the High Hrothgar monastery to a small natural cave under the mountainside. This is the Greybeards' kitchen, where they store their food supplies and cook their meals. A spring at the back of the cave serves as a water source.
 
@@ -50,8 +47,6 @@ Many new items and crafting options are added, with a crafting system built arou
 [Item Durability](https://www.nexusmods.com/skyrimspecialedition/mods/42544) makes your weapons and armor lose their tempering as you use them, so you will want to re-temper them every now and then.
 
  
-
-
 ## UI
 
 A combination of[ SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604),[ SkyHud](https://www.nexusmods.com/skyrimspecialedition/mods/12440),[More HUD SE A Matter of Time Iequip](https://www.nexusmods.com/skyrimspecialedition/mods/12688) and a smattering of other mods gives Wildlander a clean GUI that adds a lot of relevant information while removing certain things that tend to leave the player staring at the interface instead of experiencing the game world such as quest markers. The compass has had a much needed tweak to[ Remove Enemies](https://www.nexusmods.com/skyrimspecialedition/mods/30749)
@@ -64,16 +59,11 @@ Skyui also has plugins for[ Favorite Things](https://www.nexusmods.com/skyrimspe
 
 [Reflection - Level Up Messages](https://www.nexusmods.com/skyrimspecialedition/mods/1188) Reflection brings back the level up messages found in previous Elder Scrolls titles. [Undiscover Skyrim SE](https://www.nexusmods.com/skyrimspecialedition/mods/21471) prevents you from receiving discovered messages the first time you arrive at a new location. [Smaller Vanilla Cursors](https://www.nexusmods.com/skyrimspecialedition/mods/20617) reduces the size of the cursor by 50%
 
-[FadingSignal's Hide UI - Improved](https://www.nexusmods.com/skyrimspecialedition/mods/54035) allows you to play with No hud at all.
-
-For Normal use, most GUI elements will fade out when not in use. Here is a quick rundown of what you’ll see:
+For Normal use, Here is a quick rundown of what you’ll see:
 
 The icons in the top right are ongoing magical effects, displayed by[ SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604). The blue and yellow bars in the bottom right are[ Frostfall indicators](http://skyrimsurvival.com/home/frostfall/how-to-play/). The apple, bottle, and moon icons in the bottom right indicate[ Sunhelm’s](https://www.nexusmods.com/skyrimspecialedition/mods/39414) survival needs and Keep it cleans Bath needs. The singular yellow bar close to the middle of the screen displays the remaining oil in your[ wearable lantern](https://www.nexusmods.com/skyrimspecialedition/mods/7560). The clock towards the bottom middle and date in the upper left are from[ A Matter of Time](https://www.nexusmods.com/skyrimspecialedition/mods/12937).
 
 Finally, [Requiem - Less Double-Vision (R-LDV)](https://www.nexusmods.com/skyrim/mods/73666) reduces the drunk/illness effects so they don't actually make you want to be sick IRL.
-
- 
-
 
 ## Economy
 
