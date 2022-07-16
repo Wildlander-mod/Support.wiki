@@ -54,6 +54,8 @@ However many matching animations can be assigned in XPMSE, so if you edit the po
 
 [top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
+> My character is stuck blocking after I exit the IED menu.
+* The last thing the game "remembers" is that you pressed Left Control, which is the hotkey for Dual Wield Block. Press it again to go back to normal.
 </details>
 
 <details>
