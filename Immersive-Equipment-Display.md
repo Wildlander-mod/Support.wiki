@@ -51,11 +51,12 @@ However many matching animations can be assigned in XPMSE, so if you edit the po
 * As many people possess a non-standard keyboard, it's (usually) the key between [=] and [Insert]
 
 ![image](https://user-images.githubusercontent.com/88904551/177057693-0332bb42-8786-4d0b-8462-c3861b02e645.png)
-
-[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
 ***
 > My character is stuck blocking after I exit the IED menu.
 * The last thing the game "remembers" is that you pressed Left Control, which is the hotkey for Dual Wield Block. Press it again to go back to normal.
+
+[top](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display#the-guide)
+***
 </details>
 
 <details>
