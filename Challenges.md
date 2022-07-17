@@ -2,6 +2,35 @@
 
 These are challenges set by the community - for those lacking inspiration for what to do
 
+## Wildlander: The Serf Start
+
+
+	Is your Wildlander experience too easy? Well with just three easy steps, find out how you can make your early game an even more miserable experience, the medieval way.
+
+The goal of this challenge is to begin your Wildlander character as truly helpless as possible, emulating the life of a peasant farmer in the dark ages. This will make the early game incredibly difficult, and force the player to rely on non-combat methods of increasing their skills, like training and studying.
+
+
+
+1. After creating your character, remove all background related skills and perks.
+    1. Lower your background related skills by using the command player.setav (skill id) 0. You may optionally keep your race related skill bonuses, ie if you pick the Nord race, you may keep the skill bonuses you recieve from your race.
+    2. Remove all perks. You cannot remove the unspent perk points you start with, so first you must spend the perks, then use the command player.removeperk (perk id). In order to find out what the perk id is, utilize the command “help (perk)”. For example, if you spent your perk point on the first Alchemy tree perk, Alchemical Lore, type help “alchemical lore”.
+2. Next, remove all background related starting gear from your inventory.
+    3. For most characters, this will include a weapon, some armor, and some miscellaneous gear, like a toolkit.
+    4. You may keep any gear which a peasant would reasonable have, like a torch.
+3. Finally, drop all your gold.
+
+Congratulations you are now ready to experience the world of Skyrim as its people would, like a true medieval peasant. For even more added difficulty, consider the following optional challenges.
+
+
+
+1. Lower skill gain in the Requiem MCM menu. I recommend 50%.
+2. Do not commit any crimes. The Divines frown upon unseemly deeds.
+3. Only save at the start of each day, after waking up.
+
+
+Note: This challenge was intended to be played alongside DamnPeasants’s own challenge, to create a truly miserable experience. Being the dragonborn is optional, but for true serfdom, pick non-dragonborn.
+
+
 ## Lizzy's 
 
 * Saves are only permitted when passing though a doorway with a load screen, or when sleeping
