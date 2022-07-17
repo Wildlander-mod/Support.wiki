@@ -62,7 +62,7 @@
 ### Gear Analysis 
 * [Weapons](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit?usp=sharing)
 * [Unique Weapons & Daedric Artifacts Effects](https://github.com/Wildlander-mod/Support/wiki/Unique-Weapons-&-Daedric-Artifacts)
-* [Armor](https://docs.google.com/spreadsheets/d/1zGVErJigPePGmMetQRBgdFgfFEbFU2R_ymiNzGP9Y78/edit?usp=sharing)
+* [Armor](https://docs.google.com/spreadsheets/d/1rMVLVouumU45jFfmjmWUVjTYY7_wLnrxwmHMi24R9OU/edit?usp=sharing)
 
 ###  Skill Analysis
 * [Alchemy](https://github.com/Wildlander-mod/Support/wiki/Alchemy)
