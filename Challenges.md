@@ -15,8 +15,8 @@ The goal of this challenge is to begin your Wildlander character as truly helple
     1. Lower your background related skills by using the command player.setav (skill id) 0. You may optionally keep your race related skill bonuses, ie if you pick the Nord race, you may keep the skill bonuses you recieve from your race.
     2. Remove all perks. You cannot remove the unspent perk points you start with, so first you must spend the perks, then use the command player.removeperk (perk id). In order to find out what the perk id is, utilize the command “help (perk)”. For example, if you spent your perk point on the first Alchemy tree perk, Alchemical Lore, type help “alchemical lore”.
 2. Next, remove all background related starting gear from your inventory.
-    3. For most characters, this will include a weapon, some armor, and some miscellaneous gear, like a toolkit.
-    4. You may keep any gear which a peasant would reasonable have, like a torch.
+    * For most characters, this will include a weapon, some armor, and some miscellaneous gear, like a toolkit.
+    * You may keep any gear which a peasant would reasonable have, like a torch.
 3. Finally, drop all your gold.
 
 Congratulations you are now ready to experience the world of Skyrim as its people would, like a true medieval peasant. For even more added difficulty, consider the following optional challenges.
