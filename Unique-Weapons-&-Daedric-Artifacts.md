@@ -274,7 +274,7 @@
  
 | **Ironhand Gauntlets** \| (Steel) |
 |:---|
-|- *Fortify 2H Damage 5%.* |
+|- *Fortify 2H Damage 10%.* |
  
 | **Visage of Mzund** \| (Dwarven) |
 |:---|
