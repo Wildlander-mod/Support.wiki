@@ -4,7 +4,7 @@ Wildlander is made up of hundreds of publicly available mods made by almost as m
 
 Wildlander is also a mod in its own right, as it includes proprietary features not available in the original mods.
 
-The whole experience is built around [Requiem - the Roleplaying Overhaul](https://www.nexusmods.com/skyrim/mods/19281) - 4.0.2. Requiem completely retools all of Skyrim to create a challenging, deleveled world with plenty of meaningful choices. 
+The whole experience is built around [Requiem - the Roleplaying Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/60888) - v5.0.3. Requiem completely retools all of Skyrim to create a challenging, deleveled world with plenty of meaningful choices. 
 
 In general, any Requiem resources you find will be applicable to Wildlander. Some information may be outdated, some may be overwritten by other mods in Wildlander, and some may have been disabled entirely, but the core principles are the same.
 
