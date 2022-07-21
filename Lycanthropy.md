@@ -1,6 +1,8 @@
 ## Becoming a Werewolf
 
-In Wildlander, the only way to become a Werewolf is to complete the quest line for the Companions of Jorrvaskr in Whiterun, up until the quest "The Silver Hand." Skjor will lead the Dragonborn to The Underforge, there he will offer the opportunity to drink the blood of Aela the Huntress when she is in Werewolf form, and become a Werewolf. 
+In Wildlander, post character creation the only way to become a Werewolf is to complete the quest line for the Companions of Jorrvaskr in Whiterun, up until the quest "The Silver Hand." Skjor will lead the Dragonborn to The Underforge, there he will offer the opportunity to drink the blood of Aela the Huntress when she is in Werewolf form, and become a Werewolf. 
+
+You can use the F10 Start to start as a werewolf.
 
 ## Strengths (In werewolf form)
 * +200 Fortify Stamina
