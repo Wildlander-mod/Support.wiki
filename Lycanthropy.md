@@ -4,6 +4,13 @@ In Wildlander, post character creation the only way to become a Werewolf is to c
 
 You can use the F10 Start to start as a werewolf.
 
+## Strengths (In Player form)
+* +100 Fortify Stamina
+* +100 Fortify Health
+* +50  Fortify Carry weight
+* +15  Unarmed Damage
+
+
 ## Strengths (In werewolf form)
 * +200 Fortify Stamina
 * 100% disease resist
