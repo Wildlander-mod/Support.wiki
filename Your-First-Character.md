@@ -1,3 +1,7 @@
+# Video Guides
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/V5m5suiuzgs/0.jpg)](http://www.youtube.com/watch?v=vXRurA0h6NE "Character Creation Part 1: Race")
+
+
 ## STARTING SKILLS AND ATTRIBUTES
 
 |Race |Abilities | Power | Skill Bonuses |H/M/S |Carry Weight |Traits
