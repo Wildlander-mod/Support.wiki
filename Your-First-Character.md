@@ -1,7 +1,9 @@
 # Video Guides
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/V5m5suiuzgs/0.jpg)](http://www.youtube.com/watch?v=vXRurA0h6NE "Character Creation Part 1: Race")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/oAj-JtifNtY/0.jpg)](https://youtu.be/oAj-JtifNtY  "Character Creation Part 2: Background")
 
 
+# Character Creation
 ## STARTING SKILLS AND ATTRIBUTES
 
 |Race |Abilities | Power | Skill Bonuses |H/M/S |Carry Weight |Traits
@@ -21,7 +23,7 @@
 
 ***
 
-## CLASSES
+## Background
 
 * Acrobat: Lockpicking, Marksman, One-Handed, Pickpocket, Sneak, Speechcraft
 * Agent: Illusion, Lockpicking, Marksman, One-Handed, Sneak, Speechcraft
@@ -45,7 +47,7 @@
 
 ***
 
-## STANDING STONES:
+## STANDING STONES
 
 Note: once you take a stone from given group, you will become locked to that group. For example, after taking Warrior you will be able to change your stone only to Lady/Lord/Steed and not others.
 
