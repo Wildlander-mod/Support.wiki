@@ -96,7 +96,7 @@ The magicka requirements for crafting tomes and scrolls are listed in the table 
 
 Researching and composing spells is the core feature of the mod. It allows mages to level up the magic schools and learn almost any spell in the game including master-level spells. This means that mage characters no longer need to join the College of Winterhold in order to master the mage craft, which is ideal for roleplaying as a freelancer or a rogue mage.
 
-Analyzing spells with the research journal reveals the associated archetypes, in the format shown below.[ The reference sheet](https://www.reddit.com/r/ultimateskyrim/comments/7wjpk9/spell_research_cheat_sheet_wip/) s is organized in a similar way. I have finished adding all spells from Requiem 1.9.4 with their archetypes.
+Analyzing spells with the research journal reveals the associated archetypes, in the format shown below.[ The reference sheet](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Spells)) contains all known spells and their archtypes.
 
 1. Casting / School techniques
 2. Elements
@@ -122,7 +122,7 @@ Another way of adding XP to elemental archetypes (the middle archetype) is by an
 
 Composing (or learning) an unknown spell requires a few things:
 
-1. Have a thesis ready for at least one of the archetypes associated with the spell (refer to[ the cheat sheet](https://www.reddit.com/r/ultimateskyrim/comments/7wjpk9/spell_research_cheat_sheet_wip/)). Having more theses increases the chance of success (more detail in the following sections). All theses must have equal or higher rank than the rank of the spell you are trying to compose.
+1. Have a thesis ready for at least one of the archetypes associated with the spell. Having more theses increases the chance of success (more detail in the following sections). All theses must have equal or higher rank than the rank of the spell you are trying to compose.
 2. Sufficient XP in the corresponding archetypes. See "Chance of success" below.
 3. Enough magicka: 50 MP per spell rank. A master level spell, for example, requires 250 magicka.
 
@@ -207,7 +207,7 @@ Note: XP from liquids has been reduced in Spell Research 2.1
 
 Elixirs are not potions, as the name may suggest. They are in fact ingredients that can be used to craft potions. Elixirs are created from magical liquids in the _Mix Ingredients_ menu of the alembic.
 
-There are 6 tiers of elixirs based on potency: _Dilute, Weak, Mild, Strong, Potent, Concentrated_. Each one is crafted from 3 different liquids of an equivalent tier. For example, a _Mild_ elixir (rank 3) is crafted from three different _Mitis_ liquids. Refer to the table of elixir recipes that I've added to the alchemy section of the[ cheat sheet](https://www.reddit.com/r/ultimateskyrim/comments/7wjpk9/spell_research_cheat_sheet_wip/).
+There are 6 tiers of elixirs based on potency: _Dilute, Weak, Mild, Strong, Potent, Concentrated_. Each one is crafted from 3 different liquids of an equivalent tier. For example, a _Mild_ elixir (rank 3) is crafted from three different _Mitis_ liquids. Refer to the table of elixir recipes that I've added to the alchemy section of the[ cheat sheet](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Elixers)).
 
 **Note**: many of the elixir recipes will not appear in the alembic menu until you have at least one of the required liquids for the recipe.
 
