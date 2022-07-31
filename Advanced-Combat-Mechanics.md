@@ -99,7 +99,7 @@ Damage Types implemented by Requiem. Weapons are assigned one damage type, and C
 
 ## Humanoid Enemies 
 
-For enemies wearing standard armor, and therefore with standard resistances you can check the armor guide [here](https://docs.google.com/spreadsheets/d/1zGVErJigPePGmMetQRBgdFgfFEbFU2R_ymiNzGP9Y78/edit#gid=0) 
+For enemies wearing standard armor, and therefore with standard resistances you can check the armor guide [here](https://docs.google.com/spreadsheets/d/1rMVLVouumU45jFfmjmWUVjTYY7_wLnrxwmHMi24R9OU/edit?usp=sharing) 
 
 For enemies weapons and arrows you can check the weapon guide [here](https://docs.google.com/spreadsheets/d/1Xp1LE79R4uHC2yP7KkA2p1sS-l_TkaRAQfdHV4t0aOM/edit#gid=0)
 
