@@ -1,6 +1,8 @@
 # Video Guides
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/V5m5suiuzgs/0.jpg)](http://www.youtube.com/watch?v=vXRurA0h6NE "Character Creation Part 1: Race")
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/oAj-JtifNtY/0.jpg)](https://youtu.be/oAj-JtifNtY  "Character Creation Part 2: Background")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/s5hfShYWp0Y/0.jpg)](https://youtu.be/s5hfShYWp0Y  "Character Creation Part 3: Birthsigns")
+
 
 
 # Character Creation
