@@ -117,3 +117,7 @@ Last, and most important, you may only save at dungeon enterances and (before or
 Restoration is very powerful and easy to level - that's why I suggest restricting yourself from the "Power of life perk", or at the verk least the perk "Essence of life"
  
 Orc not allowed - because they're OP.
+
+## JU12000's Wandering Merchant Challenge
+
+This one is more of an immersion challenge. You have only one life (unless you die to a collision glitch or something). You can not use armor, or learn any tradesman skills (enchanting, alchemy, smithing). You must _walk_ the roads and cities of Skyrim unless in combat or avoiding combat. You may do delivery and gather missives, but you may never clear a dungeon or initiate an attack on any creature. Combat is only allowed in self defense and even then illusion spells like Calm are preferred. Followers are allowed and should be used to do the bulk of your combat. You may loot items only if they have a value/weight of 50 or more, or if you know they're part of a trade route leg. You must learn the trade routes of Skyrim and walk them for money.
