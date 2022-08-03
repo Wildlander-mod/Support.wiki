@@ -98,6 +98,7 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 * various clipping issues in the basements of heartfire homes.
 * Users report every time they sleep they get deer pelt and 2 charcoal drop into inventory
 * Horses occasionally forget to spawn with armor, despite having it in their inventory. 
+* Players do not need to meet requirements to join College of winterhold.
 
 With workarounds
 * Using controller to lockpick will lock the camera Workaround: enableplayercontrols in the console OR Alt-tabbing back to windows seems to fix this issue.
