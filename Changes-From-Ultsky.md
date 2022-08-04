@@ -10,7 +10,7 @@
 * Immersive armors is no longer included
 * There isn't a way of carrying large sums of coin around - Imperial mail and Merchant notes aren't in this build.
 * Paper world map has gone - replaced with Quality world map which is less….. Tetchy
-* Easywheel is gone.
+* Easy wheel is gone.
 * First person camera(being able to see your body while in first person mode) is temporarily disabled until dylan finds a workaround.
 * Immersive COW has been replaced with Obscures - which no longer has the “classes” feature.
 * Heljarchen Farm was removed due to being unable to balance patch the mod in time for release
@@ -19,7 +19,6 @@
 
 * You can't setup camp in or near cities, towns and villages - you need to move approx 20 metres away from any city/town gates to be able to drop a tent.
 * Enemy's following you out of caves and stuff is slightly broken in this build
-* First person horse riding is disabled.
 * Food will no longer spoil
 * Getting drunk / catching an illness no longer makes you motion sick.
 * Helgan is locked - no more free loot
@@ -41,6 +40,6 @@
 * Flutes can no longer be spammed to give masses of gold and smithing XP, now require Milk and a cooking pot to craft and grant no XP - Sorry folks this exploit has been fixed.
 * Crafting at forge now has filters
 * You can now craft chests and place those.
-* You need to use the work benches to craft items on them - crafting ledger has been greatly reduced and is now purely for survival type crafting and has had dynamic “can craft using nearby workbenches” functionality removed.
 * There's a new crafting keybind to break down items into components.
+* Toolkits have been introduced to assist in filtering large pool of crafts
 
