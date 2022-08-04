@@ -13,17 +13,17 @@ Here are several things you can do with this mod:
 
 ## Tools and materials
 
-- **_Research Journal_**: required for most spell-related activities in the mod. Can be purchased from general goods merchants or court mages. Can be crafted at a crafting table or just using the crafting ledger with _5x paper rolls + 1x leather + 2x linen threads_.
+- **_Research Journal_**: required for most spell-related activities in the mod. Can be purchased from general goods merchants or court mages. Can be crafted at a crafting table or just using Player Crafting with _5x paper rolls + 1x leather + 2x linen threads_.
 
-- **_Writing materials: rolls of paper + inkwell + a quill_**. Required for composing theses, crafting spell tomes and scrolls. Sold by merchants, or found in containers around Skyrim. Paper rolls and inkwell can be crafted using the alembic (Mix Solutions menu). Also, one **_ruined book_** can be converted to 4x paper rolls using the crafting ledger.
+- **_Writing materials: rolls of paper + inkwell + a quill_**. Required for composing theses, crafting spell tomes and scrolls. Sold by merchants, or found in containers around Skyrim. Paper rolls and inkwell can be crafted using the alembic (Mix Solutions menu). Also, one **_ruined book_** can be converted to paper rolls using breakdown keybind.
 
-- **_Alembic_**: Required for analyzing or mixing magical liquids. Can break down (dissolve) small quantities of ingredients into liquids. Can be purchased, or crafted at a forge using 1x steel ingot + 5x building glass + Craftsmanship perk.
+- **_Alembic_**: Required for analyzing or mixing magical liquids. Can break down (dissolve) small quantities of ingredients into liquids. Can be purchased, or crafted at a forge using 1x steel ingot + 5x building glass + Craftsmanship perk + Alchemy toolkit.
 
-- **_Cauldron_**: Used to break down large quantities of ingredients, potions _[v2.0+]_, and enchanted artifacts, into magical liquids. Requires fuel to work. Any ingredients or poisons that have a ‘weakness’ effect can fuel the cauldron (e.g. Salt pies). Can be purchased from alchemists, or crafted at a forge using 8x Iron Ingots + Craftsmanship perk.
+- **_Cauldron_**: Used to break down large quantities of ingredients, potions _[v2.0+]_, and enchanted artifacts, into magical liquids. Requires fuel to work. Any ingredients or poisons that have a ‘weakness’ effect can fuel the cauldron (e.g. Salt pies). Can be purchased from alchemists, or crafted at a forge using 8x Iron Ingots + Craftsmanship perk + Alchemy toolkit.
 
-- **_Tongs_**: Required _[v2.0+]_ for studying/disenchanting ancient artifacts. Can be crafted at a forge using 1x Iron Ingot + Craftsmanship perk.
+- **_Tongs_**: Required _[v2.0+]_ for studying/disenchanting ancient artifacts. Can be crafted at a forge using 1x Iron Ingot + Craftsmanship perk + Smithing toolkit.
 
-- **_Hammer_** : Required for safely breaking ancient artifacts _[v2.0+ feature]_. Can be crafted at a forge using 1x Iron Ingot + 1x Wood + Craftsmanship perk.
+- **_Hammer_** : Required for safely breaking ancient artifacts _[v2.0+ feature]_. Can be crafted at a forge using 1x Iron Ingot + 1x Wood + Craftsmanship perk + Smithing toolkit.
 
 ## Mental Exhaustion
 
