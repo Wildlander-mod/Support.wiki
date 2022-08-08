@@ -162,9 +162,9 @@ This is caused by a conflict between consoleutil and Iequip. If you want to edit
 
 ---
 
-## Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread) (only affects Version 1.0)
+## Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread) 
 
-Caused by a City NPC dying while wearing cold weather gear (e.g cloaks, gloves, facemasks). Will be fixed in hotfix.
+Caused by a City NPC dying while wearing cold weather gear (e.g cloaks, gloves, facemasks). 
 
 In the example below you can see a Coffin object (may also be a burial Urn) - each NPC has a unique hall of the dead object. 
 
@@ -182,8 +182,6 @@ Possible relevant objects (5)
   [  34]    TESObjectARMO(Name: `Wolfskin Cloak - Light Trimmed Black`, FormId: 76002348, File: `Requiem for the Indifferent.esp <- Wildlander.esp <- 1nivWICCloaks.esp`)
 
 Note: you may also be able to fix this by locating the coffin in the hall of the dead of the city where the NPC died and manually removing the offending item from the coffin
-
-Installing this mod https://www.nexusmods.com/skyrimspecialedition/mods/62413/ at the end of your load order will prevent the issue occuring in future (and will *not* remove your right to support) - Install at will. - Lizzy :)
 
 ---
 
@@ -207,15 +205,15 @@ Fix: reload and redo.
 
 This crash means your save has corrupted - there is no fix. Any save you make after will have the same issue. Typical cause is "save-scumming"
 
-Symptom: cant load any save after the intial load into the game (attemting causes a CTD). You may be able to "continue" from main menu, but not load specific save from  main menu, or visa versa.
+Symptom: cant load any save after the initial load into the game (attempting causes a CTD). You may be able to "continue" from main menu, but not load specific save from  main menu, or visa versa.
 
 Only solution is to roll back saves until you find one which works correctly.
 
-Recommendations to reduce chance of reoccurance
-* Dont same more than one a minuite
+Recommendations to reduce chance of issue occuring
+* Don't save more than one a minute
 * Never save in combat
 * Avoid saving right after entering a building/cave/dungeon. 
-* If you have reenabled autosaves - turn them off.
+* If you have re-enabled autosaves - turn them off.
  
 ---
 
