@@ -5,7 +5,7 @@
 
 ## Core Mods
 
-Wildlander is built around[ Requiem - the Roleplaying Overhaul](https://www.nexusmods.com/skyrim/mods/19281). Requiem completely retools all of Skyrim to create a challenging, deleveled world with plenty of meaningful choices. It can be a bit obtuse, so I highly recommend reading up on it. [Requiem - Minor Arcana SSE Convert](https://www.nexusmods.com/skyrimspecialedition/mods/25843) tweaks many aspects of the game to provide a more consistent experience. [Requiem - Dragonborn Patch](https://www.nexusmods.com/skyrimspecialedition/mods/34829) applies Requiem’s overhauls to the Dragonborn DLC.
+Wildlander is built around[ Requiem - the Roleplaying Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/60888). Requiem completely retools all of Skyrim to create a challenging, deleveled world with plenty of meaningful choices. It can be a bit obtuse, so I highly recommend reading up on it. [Requiem - Minor Arcana SSE Convert](https://www.nexusmods.com/skyrimspecialedition/mods/25843) tweaks many aspects of the game to provide a more consistent experience. [Requiem - Dragonborn Patch](https://www.nexusmods.com/skyrimspecialedition/mods/34829) applies Requiem’s overhauls to the Dragonborn DLC.
 
 [Skyrim Unbound Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/27962) skips the main quest up to right before you’re called by the Graybeards, and offers plenty of pre-start options (found under the Wildlander menu), such as where to start the game and whether or not your character is actually Dragonborn.
 
