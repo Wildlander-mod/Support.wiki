@@ -88,13 +88,18 @@ The first line of the Crash indicates the Crash code - and the process which cra
 * Unhandled native exception occurred at 0x7FFD09DC23A0 (atidxx64.dll+523A0) on thread 6944!
 * Unhandled native exception occurred at 0x7FF8DEA95E07 (nvwgf2umx.dll+265E07) on thread 27128!
 
-If your crash isnt listed here - you can raise a issue on this github attaching your crash log.
+![image](https://user-images.githubusercontent.com/26418143/184343479-0bbafd85-3e81-4411-8c0b-dff9620de663.png)
+
+
+If your crash isn't listed here - you can raise a issue on this github attaching your crash log.
 
 ## Any Crash related to atidxx64.dll Or nvwgf2umx.dll
 
 This crash is associated with your Graphics card drivers. Make sure they are up to date. If that doesn't work, try updating your windows drivers. Some have also said this can occur if you P.C doesn't fill out all the requirements needed to run Skyrim(P.C too weaksauce). Only assume this after trying out all stated options.
 
 ## Crash to Desktop on save when using the BitDefender Antivirus.
+
+Crashlogs usually start with Unhandled native exception occurred at 0x7FF8C00004FA on thread 16028!
 
 1) This is a settings issue with BitDefender
 2) BitDefender cannot work with mod organiser
