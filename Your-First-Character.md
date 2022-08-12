@@ -3,6 +3,8 @@
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/oAj-JtifNtY/0.jpg)](https://youtu.be/oAj-JtifNtY  "Character Creation Part 2: Background")
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/s5hfShYWp0Y/0.jpg)](https://youtu.be/s5hfShYWp0Y  "Character Creation Part 3: Birthsigns")
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/3iAHCzNgfYI/0.jpg)](https://youtu.be/3iAHCzNgfYI  "Character Creation Part 4: Finishing Up")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/78rNU9TUMRk/0.jpg)](https://youtu.be/78rNU9TUMRk  "Advanced Mechanics Part 1: Skills and Progression")
+
 
 
 # Character Creation
