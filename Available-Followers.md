@@ -101,6 +101,19 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 * Flurry II - One-handed and unarmed attacks are 25% faster.
 
 ### Valdimar 
+* Fortitude - He has a permanent bonus of 40 stamina and 20 carry weight.
+* Combat Training - Heavy armor power attacks require less stamina to execute, and his heavy gauntlets improve unarmed damage based on material.
+* Relentless Onslaught - He can sprint in heavy armor at no stamina penalty. Sprinting in a full set of heavy armor allows her to deflect 80% of all incoming melee damage
+* Conditioning - After some basic training, stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+* Power of the Combatant Once a day, he can use Power of the Combatant to restore 100 stamina instantly and 25 stamina per second for 30 seconds.
+* Combat Casting - Less affected by heavy armor, reducing penalties for Novice and Apprentice spells.
+* Improved Blocking His honed blocking technique mitigates 25% more damage.
+* Weapon Mastery II Improved fighting techniques bolster the damage and ease of his one-handed and unarmed attacks.[Damage x 1.4, -50% weapon weight penalties]
+* Experienced Blocking - He blocks 50% more damage with weapon or shield. Each successful block restores 12 points of stamina.
+* Ranged Combat Training - Basic ranged training enhances damage with bows and crossbows. [Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]
+* Novice Alteration - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Novice Destruction - Novice spells cost 55% less magicka, and improve 1% per skill level.
+* Novice Restoration - Novice spells cost 55% less magicka, and improve 1% per skill level.
 
 # Dark Brotherhood
 |Name|Location|Prerequisite|Class|Race|Marriage|Blades|Steward|Min Level|Max Level|Morality|Perks|
