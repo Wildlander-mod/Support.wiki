@@ -101,28 +101,6 @@
 ### 1.1 Crafting 
   * [1.1 Crafting system](https://github.com/Wildlander-mod/Support/wiki/1.1-Crafting-System)
 
-### 1.0 Crafting
-  * [Player Crafting - Basic (no skill required)](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting)
-  * [Player Crafting - Advanced](https://github.com/Wildlander-mod/Support/wiki/Player-Crafting---With-Perks-Required)
-  * [Tanning](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tanning-Rack)
-  * [Smelting](https://github.com/Wildlander-mod/Support/wiki/Crafting-Smelting)
-  * [Spinning Wheel](https://github.com/Wildlander-mod/Support/wiki/Spinning-Wheel)
-  * Weapons
-       * [Staff Enchanter](https://github.com/Wildlander-mod/Support/wiki/Staff-Enchanter)
-       * [SkyForge](https://github.com/Wildlander-mod/Support/wiki/SkyForged---Weapons)
-       * [Forge](https://github.com/Wildlander-mod/Support/wiki/Crafting---Weapons-(Forge))
-  * Armor
-       * [Skyforge](https://github.com/Wildlander-mod/Support/wiki/Skyforged---Armor)
-       * [Forged Armor and saddles](https://github.com/Wildlander-mod/Support/wiki/Forged-Armor-&-Saddles)
-  * [Jewellry, Cloaks, Hoods and Circlets(Forged)](https://github.com/Wildlander-mod/Support/wiki/Cloaks,-Jewellry,-Hoods,-Circlets-%5BForged%5D)
-  * [Tempering](https://github.com/Wildlander-mod/Support/wiki/Crafting---Tempering)
-  * [Cookpot Cooking](https://github.com/Wildlander-mod/Support/wiki/Crafting---Cookpot)
-  * Other (Portable crafting stations ect.)
-       * [Cooking](https://github.com/Wildlander-mod/Support/wiki/Cooking-Other)
-       * [Other Forge Crafting](https://github.com/Wildlander-mod/Support/wiki/Other-Forged-Crafting)
-
-
-
 ## Mod Deep Dives
 * [Immersive Equipment Display](https://github.com/Wildlander-mod/Support/wiki/Immersive-Equipment-Display)
 * [Properties Without Pestering](https://github.com/Wildlander-mod/Support/wiki/Properties-Without-Pestering)
