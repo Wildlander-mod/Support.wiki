@@ -167,7 +167,7 @@ This is caused by a conflict between consoleutil and Iequip. If you want to edit
 
 ---
 
-## Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread) 
+## Crash on save with crash code making no reference to skyrimSe.exe (e.g Unhandled native exception occurred at 0x0 on thread) AKA the coffin crash
 
 Caused by a City NPC dying while wearing cold weather gear (e.g cloaks, gloves, facemasks). 
 
