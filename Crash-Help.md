@@ -177,7 +177,7 @@ You will need to use a save cleaner and terminate the offending script (WIDeadBo
 
 - using ReSaver from FallrimTools: 
 - Loaded the savegame > Active Scripts > WIDeadBodyCleanupScript 
-- Located ScriptInstance: WIDeadBodyCleanupScript: *refID=DEFAULT: Followed by the NPC Reference id causing issues
+- Located ScriptInstance: WIDeadBodyCleanupScript: *refID=DEFAULT: Followed by the NPC Reference id causing issues (if you don't know which NPC - its safe to remove all WIDeadBodyCleanupScript)
 - terminate the script
 
 Possible relevant objects (5)
