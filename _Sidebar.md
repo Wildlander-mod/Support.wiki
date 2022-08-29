@@ -67,7 +67,6 @@
 ###  Skill Analysis
 * [Alchemy](https://github.com/Wildlander-mod/Support/wiki/Alchemy)
 * [Alteration](https://github.com/Wildlander-mod/Support/wiki/Alteration)
-* [Archery](https://github.com/Wildlander-mod/Support/wiki/Archery)
 * [Block](https://github.com/Wildlander-mod/Support/wiki/Block)
 * [Conjuration](https://github.com/Wildlander-mod/Support/wiki/Conjuration)
 * [Destruction](https://github.com/Wildlander-mod/Support/wiki/Destruction)
@@ -76,6 +75,7 @@
 * [Heavy Armor](https://github.com/Wildlander-mod/Support/wiki/Heavy-Armor)
 * [Illusion](https://github.com/Wildlander-mod/Support/wiki/Illusion)
 * [Lockpicking](https://github.com/Wildlander-mod/Support/wiki/Lockpicking)
+* [Marksman](https://github.com/Wildlander-mod/Support/wiki/Marksman)
 * [One-Handed](https://github.com/Wildlander-mod/Support/wiki/One-Hand)
 * [Pickpocket](https://github.com/Wildlander-mod/Support/wiki/Pickpocket)
 * [Restoration](https://github.com/Wildlander-mod/Support/wiki/Restoration)
