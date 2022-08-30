@@ -3,21 +3,23 @@
 <details>
 	<summary> Contents </summary>
 	
-[FAQ]()
+[FAQ](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#faq)
 
-[Housecarls]()
+[Housecarls](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#housecarls)
 
-[College of Winterhold]()
+[College of Winterhold](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#college-of-winterhold)
 
-[Companions]()
+[Companions](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#companions)
 
-[Dark Brotherhood]()
+[Dark Brotherhood](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#dark-brotherhood)
 
-[Dawnguard]()
+[Dawnguard](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#dawnguard)
 
-[Mercenaries, Sellswords, and other Misc Followers]()
+[Mercenaries, Sellswords, and other Misc Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mercenaries-sellswords-and-other-misc-followers)
 
-[Beyond Mer and Man]()
+[Modd Added Followers] (https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mod-added-followers)
+
+[Beyond Mer and Man](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#beyond-mer-and-man)
 
 </details>
 
