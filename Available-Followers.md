@@ -1,6 +1,6 @@
 # Available Followers
 
-<details>
+<details open>
 	<summary> Contents </summary>
 	
 [FAQ](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#faq)
