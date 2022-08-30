@@ -17,13 +17,13 @@
 
 [Mercenaries, Sellswords, and other Misc Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mercenaries-sellswords-and-other-misc-followers)
 
-[Modd Added Followers] (https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mod-added-followers)
+[Mod Added Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mod-added-followers)
 
 [Beyond Mer and Man](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#beyond-mer-and-man)
 
 </details>
 
-# FAQ
+### FAQ
 
 <details>
 	<summary> Q: My Follower is missing and I can't find them! What do I do? </summary>
@@ -52,7 +52,7 @@ A: By quirk of code or some other error, some followers lack either some of thei
 
 ***
 
-## Housecarls
+### Housecarls
 
 All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. A Housecarl's main skills are Heavy Armor, with variations in One-Handed, Archery and Blocking perks, again with the exception being Valdimar (Heavy Armor, One-Handed, Alteration, Destruction and Restoration). 
 
@@ -371,7 +371,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-## College of Winterhold
+### College of Winterhold
 
 <details>
 	<summary> Brelyna </summary>
@@ -570,7 +570,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-## Companions
+### Companions
 
 <details>
 	<summary> Aela the Huntress </summary>
@@ -954,7 +954,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-## Dark Brotherhood
+### Dark Brotherhood
 
 <details>
 	<summary> Cicero </summary>
@@ -1042,7 +1042,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-## Dawnguard
+### Dawnguard
 
 <details>
 	<summary> Ingjard </summary>
@@ -1416,7 +1416,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-## Mercenaries, Sellswords, and other Misc Followers
+### Mercenaries, Sellswords, and other Misc Followers
 
 <details>
 	<summary> Adelasia Vendicci </summary>
@@ -2723,7 +2723,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-## Mod Added Followers
+### Mod Added Followers
 
 <details>
 	<summary> Ralya </summary>
@@ -2978,7 +2978,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-## Beyond Mer and Man
+### Beyond Mer and Man
 
 <details>
 	<summary> Armored Troll / Armored Frost Troll </summary>
