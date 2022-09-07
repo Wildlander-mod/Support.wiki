@@ -1,4 +1,4 @@
-# V1.1.5 - release 07/09/22 
+# V1.1.6 - release 07/09/22 
 If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, 1.13, 1.14, 1.15 your saves are safe.
 
 * Full log of changes located [here](https://github.com/Wildlander-mod/Support/wiki/1.1.6-Release-Notes)
