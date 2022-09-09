@@ -1,3 +1,10 @@
+# V1.1.7 - release 08/09/22 
+If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, 1.13, 1.14, 1.15, 1.16 your saves are safe.
+
+* Restored some missing XPMSSE scripts
+* Enabled Improved Camera on all profiles
+* Nudged the Frostfall meters into place for ultrawide resolutions
+
 # V1.1.6 - release 07/09/22 
 If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, 1.13, 1.14, 1.15 your saves are safe.
 
