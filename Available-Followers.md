@@ -1,6 +1,6 @@
 # Available Followers
 
-<details open>
+<details>
 	<summary> Contents </summary>
 	
 [FAQ](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#faq)
@@ -17,13 +17,13 @@
 
 [Mercenaries, Sellswords, and other Misc Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mercenaries-sellswords-and-other-misc-followers)
 
-[Mod Added Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mod-added-followers)
+[Modd Added Followers] (https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mod-added-followers)
 
 [Beyond Mer and Man](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#beyond-mer-and-man)
 
 </details>
 
-### FAQ
+# FAQ
 
 <details>
 	<summary> Q: My Follower is missing and I can't find them! What do I do? </summary>
@@ -52,7 +52,7 @@ A: By quirk of code or some other error, some followers lack either some of thei
 
 ***
 
-### Housecarls
+## Housecarls
 
 All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. A Housecarl's main skills are Heavy Armor, with variations in One-Handed, Archery and Blocking perks, again with the exception being Valdimar (Heavy Armor, One-Handed, Alteration, Destruction and Restoration). 
 
@@ -305,7 +305,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	
 	One Handed
 	| Weapon Mastery II 			-	Damage x 1.4, -50% weapon weight penalties
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 ***
 </details>
 
@@ -371,20 +371,20 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-### College of Winterhold
+## College of Winterhold
 
 <details>
 	<summary> Brelyna </summary>
 
-	| Race/Class - Female Dunmer Mystic		| Location - Hall of Attainment             
+    | Race/Class - Female Dunmer Mystic		| Location - Hall of Attainment             
 	 
-	| Level Min/Max - 1/30				| Prerequisite - Brelyna's Practice    
+    | Level Min/Max - 1/30				| Prerequisite - Brelyna's Practice    
 
-	| Blades - Yes					| Marriage - Yes     
+    | Blades - Yes					| Marriage - Yes     
 
-	| Steward - Yes					| RefID - 0001C1A4
+    | Steward - Yes					| RefID - 0001C1A4
 
-	| Morality: 0 – Any crime, where the follower will commit any requested crime.
+    | Morality: 0 – Any crime, where the follower will commit any requested crime.
 
 #### Perks
 
@@ -402,7 +402,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	Destruction
 	| Novice Destruction			-	Novice spells cost 55% less magicka, and improve 1% per skill level.
 	| Apprentice Destruction		-	Apprentice spells cost 55% less magicka, and improve 2% per skill level.
-	| Pyromancy I				-	 All fire spells deal 15% more damage.
+	| Pyromancy I				-	All fire spells deal 15% more damage.
 	 
     Restoration
 	| Apprentice Restoration		-	Apprentice spells cost 55% less magicka, and improve 2% per skill level.
@@ -459,10 +459,10 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Novice Destruction			-	Novice spells cost 55% less magicka, and improve 1% per skill level.
 	| Apprentice Destruction		-	Apprentice spells cost 55% less magicka, and improve 2% per skill level.
 	| Empowered Elements			-	Can dual-cast Destruction spells to augment their power by 125% for double magicka cost.
-	| Electromancy I			-	All lightning spells deal 15% more damage.
+	| Electromancy
 	| Pyromancy I				-	All fire spells deal 15% more damage.
 
-	Heavy Armor
+    Heavy Armor
 	| Relentless Onslaught			-	Can sprint in heavy armor at no stamina penalty and allows you to deflect 80% of all incoming melee damage when doing so. Armor weight penalties are further reduced.
 	
 	Restoration
@@ -473,14 +473,14 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	
 #### Spells
 
-	Alteration
+    Alteration
 	| Magelight
 	| Paralyze (Rank I)
 	
 	Conjuration
 	| Soul Trap (Rank I)
 	
-	Destruction
+    Destruction
 	| Firesparks
 	| Firebolt
 	| Frostbite
@@ -513,7 +513,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 	| Steward - Yes					| RefID - 0001C1A2
 
-	| Morality: 0 – Any crime, where the follower will commit any requested crime.
+    | Morality: 0 – Any crime, where the follower will commit any requested crime.
 
 #### Perks
      
@@ -537,9 +537,9 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Expert Destruction			-	Expert spells cost 55% less magicka, and improve 4% per skill level.
 	| Empowered Elements			-	Can dual-cast Destruction spells to augment their power by 125% for double magicka cost.
 	| Impact				-	Dual-casted projectile Destruction spells have 25% chance of staggering your foes.
-	| Cryomancy I				-	 All frost spells deal 15% more damage.
-	| Electromancy I			-	 All lightning spells deal 15% more damage.
-	| Pyromancy I				-	 All fire spells deal 15% more damage.
+	| Cryomancy I				-	All frost spells deal 15% more damage.
+	| Electromancy I			-	All lightning spells deal 15% more damage.
+	| Pyromancy I				-	All fire spells deal 15% more damage.
 	
 	Restoration
 	| Novice Restoration			-	Novice spells cost 55% less magicka, and improve 1% per skill level.
@@ -570,7 +570,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-### Companions
+## Companions
 
 <details>
 	<summary> Aela the Huntress </summary>
@@ -615,20 +615,21 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	One-Handed
 	| Martial Arts				-	Unarmed power attacks deal 30 more damage and cost 66% less stamina.
 	| Weapon Mastery II 	 		-	Damage x 1.4, -50% weapon weight penalties
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 	| Penetrating Strikes			-	-50% power attack stamina cost, +5 armor penetration
 	| Dagger Focus II			-	Irresistible sneak attack damage x 1.55, +20 armor penetration
 	| Powerful Strike			-	Power attack damage x 1.2.
 	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
 	
 	Sneak
-	| Stealth II				-	Sneaking ability is 35% more effective. Heavy armor nullifies this bonus.
+	| Stealth II				-	Sneaking ability is 35% more effective. Heavy armor nullifies this bonus.			-	Sneaking ability is 35% more effective. Heavy armor nullifies this bonus.
 	| Muffled Movement			-	While not wearing any Heavy Armor, adjusts your skill to behave as if you had an extra 15 points in it. Stacks with similar effects.
 	| Light Steps				-	Will not trigger traps.
 	| Shadowrunner				-	While not wearing Heavy Armor, decreases your overall chance to be detected by 10%, adds another bonus to your Sneak skill as if you had an extra 10 points in it, and reduces fall damage by 25%.
 	| Deft Strike				-	Sneak attacks with Crossbows, Bows, Daggers, and Swords will gain 50% Armor penetration.
 	| Anatomical Lore			-	Against humanoid targets, Crossbows and Bows will deal 200% more damage in sneak attacks, while everything else will deal 500% more damage.
 
+	
 	Unique
 	| Resist Magic 75%
 	
@@ -672,7 +673,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 		
 	One-Handed
 	| Weapon Mastery II 	 		-	Damage x 1.4, -50% weapon weight penalties
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 	| Storm of Steel			-	Power attacks deal 25% more damage when dual-wielding one-handed weapons.
 	| Penetrating Strikes			-	-50% power attack stamina cost, +5 armor penetration
 	| Sword Focus II			-	+16% attack speed, +14 armor penetration with Swords.
@@ -954,7 +955,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-### Dark Brotherhood
+## Dark Brotherhood
 
 <details>
 	<summary> Cicero </summary>
@@ -977,7 +978,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Masterly Lockpicking			-	Gain 35 points of Lockpicking expertise. Expert locks are effortless for you, and you can now attempt Master locks.
 	
 	Unique
-	| Armsman				-	One-Handed weapons deal 140% damage.
+	| Armsman				-	One-Handed weapons do 140% damage.
 
 ***
 
@@ -1002,15 +1003,15 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Cheap Tricks				-	Gain 20 skill expertise. You can pick novice and apprentice locks without difficulty, and adept locks remain challenging but not impossible. With basic smithing techniques you can forge steel ingots into lockpicks.
 	| Locksmithing Lore			-	Boosts your expertise by 25 points. You can pick adept locks effortlessly, and you can attempt to open Expert Locks.
 
-	Marksman
+    Marksman
 	| Ranged Combat Training		-	Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration.
 	| Precise Aim				-	Damage x 1.2 with bow and crossbow attacks.
 	| Piercing Shot				-	+50% armor penetration from ammunition.
 	| Penetrating Shot			-	+100% armor penetration from ammunition.
 	
 	Unique
-	| Armsman				-	One-Handed weapons deal 140% damage.
-	| Overdraw				-	Bows deal 140% damage.
+	| Armsman				-	One-Handed weapons do 140% damage.
+	| Overdraw				-	Bows do 140% damage.
 
 ***
 	
@@ -1018,6 +1019,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 <details>
 	<summary> Female Dark Brotherhood Initiate </summary>
+	
 	| Race/Class - Female Nord Assassin		| Location - Hjerim, Windhelm               
 	
 	| Level Min/Max - None/100			| Prerequisite - Hail Sithis!    
@@ -1035,14 +1037,14 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Locksmithing Lore			-	Boosts your expertise by 25 points. You can pick adept locks effortlessly, and you can attempt to open Expert Locks.
 	
 	Unique
-	| Armsman				-	One-Handed weapons deal 140% damage.
-	| Overdraw				-	Bows deal 140% damage.
+	| Armsman				-	One-Handed weapons do 140% damage.
+	| Overdraw				-	Bows do 140% damage
 
 </details>
 
 ***
 
-### Dawnguard
+## Dawnguard
 
 <details>
 	<summary> Ingjard </summary>
@@ -1218,7 +1220,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Sword Focus II			-	+16% attack speed, +14 armor penetration with Swords.
 	| Powerful Strike			-	Power attack damage x 1.2.
 	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
-	| Flurry I				-	One-Handed and unarmed attacks are 10% faster.
+	| Flurry I				-	One-handed and unarmed attacks are 10% faster.
 	
 	Unique
 	| Magic Resist				-	Fortify Magic Resist by 75%.
@@ -1281,7 +1283,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| War Axe Focus III			-	+24% attack speed, +21 armor penetration with War Axes.
 	| Powerful Strike			-	Power attack damage x 1.2.
 	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 	| Storm of Steel			-	Power attacks deal 25% more damage when dual-wielding one-handed weapons.
 	
 	Unique
@@ -1338,7 +1340,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	
 	Restoration
 	| Novice Restoration			-	Novice spells cost 55% less magicka, and improve 1% per skill level.
-	| Apprentice Resotration
+	| Apprentice Resotration	-	Apprentice spells cost 55% less magicka, and improve 2% per skill level.
 	| Improved Healing			-	Healing spells are 25% more effective.
 	| Respite				-	Healing spells restore both health and stamina.
 	| Mysticism				-	Spells that affect the Undead and Daedra are 10% more effective and last 25% longer.
@@ -1416,7 +1418,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-### Mercenaries, Sellswords, and other Misc Followers
+## Mercenaries, Sellswords, and other Misc Followers
 
 <details>
 	<summary> Adelasia Vendicci </summary>
@@ -1600,24 +1602,24 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 #### Perks
 	
 	Destruction
-	| Cryomancy I				-	All frost spells deal 15% more damage.
+	| Cryomancy I			-	All frost spells deal 15% more damage.
 	
 	Evasion
-	| Finesse				-	Enhances power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+	| Finesse			-	Enhances power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
 	
 	Heavy Armor
-	| Conditioning				-	Stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
-	| Relentless Onslaught			-	Can sprint in heavy armor at no stamina penalty and allows you to deflect 80% of all incoming melee damage when doing so. Armor weight penalties are further reduced.
-	| Combat Training			-	Heavy armor power attacks require less stamina to execute, and your heavy gauntlets improve unarmed damage based on material. Armor weight penalties are further reduced.
-	| Fortitude				-	Receive a permanent bonus of 40 stamina and 20 carry weight. Armor weight penalties are further reduced.
+	| Conditioning			-	Stamina drain from wearing heavy armor is negated. Armor weight penalties are reduced.
+	| Relentless Onslight
+	| Combat Training		-	Heavy armor power attacks require less stamina to execute, and your heavy gauntlets improve unarmed damage based on material. Armor weight penalties are further reduced.
+	| Fortitude			-	Receive a permanent bonus of 40 stamina and 20 carry weight. Armor weight penalties are further reduced.
 	
 	One-Handed
-	| Penetrating Strikes			-	-50% power attack stamina cost, +5 armor penetration
-	| War Axe Focus I	 		-	Damage x 1.05, +10 Armor Penetration with War Axes.
+	| Penetrating Strikes		-	-50% power attack stamina cost, +5 armor penetration
+	| War Axe Focus I	 	-	Damage x 1.05, +10 Armor Penetration with War Axes.
 	
 	Restoration
-	| Improved Healing			-	Healing spells are 25% more effective.
-	| Focused Mind				-	Can keep your concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
+	| Improved Healing		-	Healing spells are 25% more effective.
+	| Focused Mind			-	Can keep your concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
 
 #### Spells
 	
@@ -1710,7 +1712,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Powerful Strike			-	Power attack damage x 1.2.
 	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
 	| Stunning Charge			-	Forward power attacks can knock down.
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 	| Storm of Steel			-	Power attacks deal 25% more damage when dual-wielding one-handed weapons.
 	
 	Sneak
@@ -1922,7 +1924,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Fortitude				-	Receive a permanent bonus of 40 stamina and 20 carry weight. Armor weight penalties are further reduced.
 	
 	Unique
-	| Armsman 				-	One-Handed weapons deal 140% damage.
+	| Armsman				-	One-Handed weapons do 140% damage.
 
 ***
 
@@ -1975,7 +1977,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| War Axe Focus III			-	+24% attack speed, +21 armor penetration with War Axes.
 	| Powerful Strike			-	Power attack damage x 1.2.
 	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 	| Storm of Steel			-	Power attacks deal 25% more damage when dual-wielding one-handed weapons.
 	
 	Restoration
@@ -2047,7 +2049,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Powerful Strike			-	Power attack damage x 1.2.
 	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
 	| Stunning Charge			-	Forward power attacks can knock down.
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 	| Storm of Steel			-	Power attacks deal 25% more damage when dual-wielding one-handed weapons.
 	
 	Sneak
@@ -2108,7 +2110,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Powerful Strike			-	Power attack damage x 1.2.
 	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
 	| Stunning Charge			-	Forward power attacks can knock down.
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 	
 	Sneak
 	| Light Steps				-	Will not trigger traps.
@@ -2215,7 +2217,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 #### Perks
 	
 	Alchemy
-	| Immunization				-	Changes disease resistance to be 50% greater and poison resistance to be 25% greater from your Race base.
+	| Immunization			-	 Gain +50% Disease Resist and +25% Poison Resist.
 	
 	Block
 	| Strong Grip				-	Blocking with shield or weapon is 40% more effective. Equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
@@ -2238,7 +2240,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	One-Handed
 	| Weapon Mastery I			-	Damage x 120%, -50% weapon weight penalties.
 	| Sword Focus I				-	+8% attack speed, +7 armor penetration with Swords.
-	| Flurry I				-	One-Handed and unarmed attacks are 10% faster.
+	| Flurry I				-	One-handed and unarmed attacks are 10% faster.
 	
 	
 	Sneak
@@ -2282,7 +2284,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| War Axe Focus I			-	Damage x 1.05, +10 Armor Penetration with War Axes.
 	| Mace Focus I				-	Power attack damage x 1.05, +15 armor penetration with Maces.
 	| Sword Focus I				-	+8% attack speed, +7 armor penetration with Swords.
-	| Flurry I				-	One-Handed and unarmed attacks are 10% faster.
+	| Flurry I				-	One-handed and unarmed attacks are 10% faster.
 	| Storm of Steel			-	Power attacks deal 25% more damage when dual-wielding one-handed weapons.
 
 ***
@@ -2449,7 +2451,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| War Axe Focus III			-	+24% attack speed, +21 armor penetration with War Axes.
 	| Powerful Strike			-	Power attack damage x 1.2.
 	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
-	| Flurry II				-	One-Handed and unarmed attacks are 25% faster.
+	| Flurry II				-	One-handed and unarmed attacks are 25% faster.
 
 ***
 
@@ -2723,74 +2725,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-### Mod Added Followers
-
-<details>
-	<summary> Ralya </summary>
-	
-	| Race/Class - Breton Assassin			| Location - Cidhna Mine
-		
-	| Level Min/Max - None(?)			| Prerequisite - None(?)
-
-	| Blades - ?					| Marriage - Yes(?)                                                        
-	
-	| Steward - ?					| RefID - 440073D0
-
-	| Morality: 0 – Any crime, where the follower will commit any requested crime.
-
-#### Perks
-	
-	Pickpocket
-	| Cutpurse				-	Ability to pickpocket gold is 40% easier, ability to pickpocket keys is doubled. Wearing heavy armor removes this effect.
-	
-	Sneak
-	| Light Steps				-	Will not trigger traps.
-	
-	Unique
-	| Backstab				-	You've learned to exploit weaknesses in your foes' armor 25pts when sneak attacking with daggers, swords and ranged weapons.
-	| Reduce Damage				-	Reduce incoming damage by 90% while escaping Cidhna Mine.
-	| Increase Damage			-	Increase damage dealt by 1000% while escaping Cidhna Mine.
-
-
-***
-
-</details>
-
-<details>
-	<summary> Runs-With-Sticks </summary>
-	
-	| Race/Class - Argonian Spellsword		| Location - Cidhna Mine
-		
-	| Level Min/Max - None(?)			| Prerequisite - None(?)
-
-	| Blades - ?					| Marriage - Yes(?)                                                        
-	
-	| Steward - ?					| RefID - 4400ED94
-
-	| Morality: 0 – Any crime, where the follower will commit any requested crime.
-
-#### Perks
-	
-	Conjuration
-	| Master Conjuration			-	Master spells cost 55% less magicka, and improve 5% per skill level.
-	
-	Evasion
-	| Finesse				-	Enhances power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
-	
-	One-Handed
-	| Sword Focus II			-	+16% attack speed, +14 armor penetration with Swords.
-	
-	Sneak
-	| Light Steps				-	Will not trigger traps.
-		
-#### Spells
-	
-	Conjuration
-	| Bound Sword
-
-***
-
-</details>
+## Mod Added Followers
 
 <details>
 	<summary> Amanra Solas </summary>
@@ -2825,7 +2760,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Expert Restoration			-	Expert spells cost 55% less magicka, and improve 4% per skill level.
 	| Master Restoration			-	Master spells cost 55% less magicka, and improve 5% per skill level.
 	| Respite				-	Healing spells restore both health and stamina.
-	| Mysticism				-	Spells that affect the Undead and Daedra are 10% more effective and last 25% longer.
+	| Myticism
 	| Focused Mind				-	Can keep your concentration when running or sustaining damage, thus all magicka penalties are nullified. Magicka regenerates 50% faster.
 	
 #### Spells
@@ -2848,6 +2783,145 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	| Sunfire
 	| Sunfire Cloak
 	| Turn Undead (Rank III)
+
+***
+
+</details>
+
+<details>
+	<summary> Brijitte </summary>
+
+	| Race/Class - Female Breton "Forsworn Missile"	| Location - Cidhna Mine
+		
+	| Level Min/Max - None(?)			| Prerequisite - None(?)
+
+	| Blades - ?					| Marriage - Yes                                                        
+	
+	| Steward - ?					| RefID - 440755A4
+
+	| Morality: 0 – Any crime, where the follower will commit any requested crime.
+	
+#### Perks
+
+	Marksman
+	| Ranged Combat Training		-	Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration.
+	| Precise Aim				-	Damage x 1.2 with bow and crossbow attacks.
+	| Piercing Shot				-	+50% armor penetration from ammunition.
+	| Penetrating Shot			-	+100% armor penetration from ammunition.
+	
+	Restoration
+	| Improved Healing			-	Healing spells are 25% more effective.
+	
+	Unique
+	| Overdraw				-	Bows do 140% damage
+		
+#### Spells
+
+	Restoration
+	| Heal Self (Rank I)
+
+***
+
+</details>
+	
+<details>
+	<summary> Jensen Honey-Hand </summary>
+
+	| Race/Class - Male Nord "Forsworn Missile"	| Location - Cidhna Mine
+		
+	| Level Min/Max - None(?)			| Prerequisite - None(?)
+
+	| Blades - ?					| Marriage - Yes                                                        
+	
+	| Steward - ?					| RefID - 4407D2A9
+
+	| Morality: 0 – Any crime, where the follower will commit any requested crime.
+
+#### Perks
+
+	Marksman
+	| Ranged Combat Training		-	Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration.
+	| Precise Aim				-	Damage x 1.2 with bow and crossbow attacks.
+	| Piercing Shot				-	+50% armor penetration from ammunition.
+	| Penetrating Shot			-	+100% armor penetration from ammunition.
+	
+	Restoration
+	| Improved Healing			-	Healing spells are 25% more effective.
+	
+	Unique
+	| Overdraw				-	Bows do 140% damage
+		
+#### Spells
+
+	Restoration
+	| Heal Self (Rank I)
+
+***
+
+</details>
+
+<details>
+	<summary> Ralya </summary>
+	
+	| Race/Class - Female Breton Assassin		| Location - Cidhna Mine
+		
+	| Level Min/Max - None(?)			| Prerequisite - None(?)
+
+	| Blades - ?					| Marriage - No                                                        
+	
+	| Steward - ?					| RefID - 440073D0
+
+	| Morality: 0 – Any crime, where the follower will commit any requested crime.
+
+#### Perks
+	
+	Pickpocket
+	| Cutpurse				-	Ability to pickpocket gold is 40% easier, ability to pickpocket keys is doubled. Wearing heavy armor removes this effect.
+	
+	Sneak
+	| Light Steps				-	Will not trigger traps.
+	
+	Unique
+	| Backstab				-	You've learned to exploit weaknesses in your foes' armor 25pts when sneak attacking with daggers, swords and ranged weapons.
+	| Reduce Damage				-	Reduce incoming damage by 90% while escaping Cidhna Mine.
+	| Increase Damage			-	Increase damage dealt by 1000% while escaping Cidhna Mine.
+
+
+***
+
+</details>
+
+<details>
+	<summary> Runs-With-Sticks </summary>
+	
+	| Race/Class - Argonian Spellsword		| Location - Cidhna Mine
+		
+	| Level Min/Max - None(?)			| Prerequisite - None(?)
+
+	| Blades - ?					| Marriage - No                                                        
+	
+	| Steward - ?					| RefID - 4400ED94
+
+	| Morality: 0 – Any crime, where the follower will commit any requested crime.
+
+#### Perks
+	
+	Conjuration
+	| Master Conjuration			-	Master spells cost 55% less magicka, and improve 5% per skill level.
+	
+	Evasion
+	| Finesse				-	Enhances power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+	
+	One-Handed
+	| Sword Focus II			-	+16% attack speed, +14 armor penetration with Swords.
+	
+	Sneak
+	| Light Steps				-	Will not trigger traps.
+		
+#### Spells
+	
+	Conjuration
+	| Bound Sword
 
 ***
 
@@ -2978,7 +3052,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 ***
 
-### Beyond Mer and Man
+## Beyond Mer and Man
 
 <details>
 	<summary> Armored Troll / Armored Frost Troll </summary>
