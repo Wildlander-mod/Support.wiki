@@ -1047,126 +1047,6 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 ## Dawnguard
 
 <details>
-	<summary> Ingjard </summary>
-	
-	| Race/Class - Nord Warrior			| Location - Fort Dawnguard
-		
-	| Level Min/Max - None				| Prerequisite - Prophet
-
-	| Blades - Yes					| Marriage - No                                                        
-	
-	| Steward - Yes					| RefID - 02015C17
-
-	| Morality: 3 – No crime, where the follower will refuse to commit crimes. However, they will not report crimes you commit even if they are witnesses, unless you steal items they own.
-
-#### Perks
-
-	Block
-	| Improved Blocking			-	Blocking technique mitigates 25% more damage.
-	| Experienced Blocking			-	Blocks 50% more damage with weapon or shield. Each successful block restores 12 points of stamina.
-	| Powerful Bashes			-	Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
-	| Defensive Stance			-	Blocking no longer slows you down.
-	
-	Evasion
-	| Agility 				-	Light armor weight penalties are reduced. Take 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
-	| Finesse				-	Enhances power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
-	| Dexterity				-	Lessens the stamina cost of power attacks by 6% for every piece of light armor or clothing equipped, up to 24% maximum reduction.
-	| Combat Reflexes			-	Can enter a combat trance, slowing the world around you by 50% for 30 seconds. The ability costs 90 stamina initially, and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
-	| Meteoric Reflexes			-	Lightning-fast reflexes grant a 50% chance to mitigate 95% of all incoming melee damage, provided you are not wearing any heavy armor.
-	
-	Marksman
-	| Ranged Combat Training		-	Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration.	
-	| Ranger				-	Allows running and strafing while attacking with light bows and crossbows.
-	| Rapid Reload				-	+10 armor penetration, +50% reload speed with crossbows.
-	| Precise Aim				-	Damage x 1.2 with bow and crossbow attacks.
-	| Piercing Shot				-	+50% armor penetration from ammunition.
-	| Penetrating Shot			-	+100% armor penetration from ammunition.
-	| Power Shot				-	70% chance to stagger targets (Exceptions are very large or tough enemies like giants, mammoths, Centurions, etc.).
-	
-	Two-Handed
-	| Great Weapon Mastery II		-	Damage +40%, -50% weapon weight penalties.
-	| Barbaric Might			-	-50% power attack stamina cost, +5 armor penetration.
-	| Battleaxe Focus I			-	Damage +5%, +10 armor penetration with Battleaxes.
-	| Greatsword Focus II			-	Attack speed +20%, +14 armor penetration with Greatswords.
-	| Warhammer Focus II			-	Power attack damage +10%, +30 armor penetration with Warhammers.
-	| Devastating Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
-	| Devastating Strike			-	Power attack damage +25%.
-	| Cleave				-	Sideways power attack can hit multiple targets.
-	| Devastating Cleave			-	Sideways power attacks can knock down.
-	| Mighty Strike				-	Damage +25%, +20 armor penetration.
-	
-	Unique
-	| Magic Resist				-	Fortify Magic Resist by 75%.
-	| Stendarr's Blessing			-	Fortify Health 50pts and renders you immune to almost all magical draining effects.
-	
-***
-
-</details>
-
-<details>
-	<summary> Durak </summary>
-	
-	| Race/Class - Orismer Ranger			| Location - Fort Dawnguard
-		
-	| Level Min/Max - None				| Prerequisite - Prophet
-
-	| Blades - Yes					| Marriage - No                                                        
-	
-	| Steward - Yes					| RefID - 02015C16
-
-	| Morality: 3 – No crime, where the follower will refuse to commit crimes. However, they will not report crimes you commit even if they are witnesses, unless you steal items they own.
-
-#### Perks
-	
-	Block
-	| Improved Blocking			-	Blocking technique mitigates 25% more damage.
-	| Experience Blocking
-	| Strong Grip				-	Blocking with shield or weapon is 40% more effective. Equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
-	| Elemental Protection			-	Raised shield negates 50% of all incoming elemental damage.
-	| Defensive Stance			-	Blocking no longer slows you down.
-	| Powerful Bashes			-	Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
-	| Overpowering Bashes			-	Power bashing with your shield will sometimes knock opponent over. Wearing heavier gear improves the chance of success.
-	| Disarming Bash			-	Chance to disarm opponents. 25% chance with a shield, 6% chance with a weapon.
-	| Unstoppable Charge			-	Can now sprint with shield raised, knocking down enemies in path. Wearing heavier gear increases the damage inflicted on the target.
-	
-	Evasion
-	| Agility 				-	Light armor weight penalties are reduced. Take 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
-	| Finesse				-	Enhances power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
-	| Dexterity				-	Lessens the stamina cost of power attacks by 6% for every piece of light armor or clothing equipped, up to 24% maximum reduction.
-	| Combat Reflexes			-	Can enter a combat trance, slowing the world around you by 50% for 30 seconds. The ability costs 90 stamina initially, and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
-	| Meteoric Reflexes			-	Lightning-fast reflexes grant a 50% chance to mitigate 95% of all incoming melee damage, provided you are not wearing any heavy armor.
-	
-	Lockpicking
-	| Cheap Tricks				-	Gain 20 skill expertise. You can pick novice and apprentice locks without difficulty, and adept locks remain challenging but not impossible. With basic smithing techniques you can forge steel ingots into lockpicks.
-	| Locksmithing Lore			-	Boosts your expertise by 25 points. You can pick adept locks effortlessly, and you can attempt to open Expert Locks.
-	
-	Marksman
-	| Ranged Combat Training		-	Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration.
-	| Ranger				-	Allows running and strafing while attacking with light bows and crossbows.
-	| Rapid Reload				-	+10 armor penetration, +50% reload speed with crossbows.
-	| Power Shot				-	70% chance to stagger targets (Exceptions are very large or tough enemies like giants, mammoths, Centurions, etc.).
-	| Precise Aim				-	Damage x 1.2 with bow and crossbow attacks.
-	| Piercing Shot				-	+50% armor penetration from ammunition.
-	| Penetrating Shot			-	+100% armor penetration from ammunition.
-	
-	One-Handed
-	| Weapon Mastery II 			-	Damage x 1.4, -50% weapon weight penalties
-	| Penetrating Strikes			-	-50% power attack stamina cost, +5 armor penetration
-	| War Axe Focus III			-	+24% attack speed, +21 armor penetration with War Axes.
-	| Mace Focus I				-	Power attack damage x 1.05, +15 armor penetration with Maces.
-	| Sword Focus I				-	+8% attack speed, +7 armor penetration with Swords.
-	| Powerful Strike			-	Power attack damage x 1.2.
-	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
-	
-	Unique
-	| Magic Resist				-	Fortify Magic Resist by 75%.
-	| Stendarr's Blessing			-	Fortify Health 50pts and renders you immune to almost all magical draining effects.
-	
-***
-
-</details>
-
-<details>
 	<summary> Agmaer </summary>
 	
 	| Race/Class - Nord Bandit			| Location - Fort Dawnguard
@@ -1368,6 +1248,126 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 ***
 
 </details>
+	
+<details>
+	<summary> Durak </summary>
+	
+	| Race/Class - Orismer Ranger			| Location - Fort Dawnguard
+		
+	| Level Min/Max - None				| Prerequisite - Prophet
+
+	| Blades - Yes					| Marriage - No                                                        
+	
+	| Steward - Yes					| RefID - 02015C16
+
+	| Morality: 3 – No crime, where the follower will refuse to commit crimes. However, they will not report crimes you commit even if they are witnesses, unless you steal items they own.
+
+#### Perks
+	
+	Block
+	| Improved Blocking			-	Blocking technique mitigates 25% more damage.
+	| Experience Blocking
+	| Strong Grip				-	Blocking with shield or weapon is 40% more effective. Equipped shield can deflect arrows, grants 10% more armor rating, and weighs 75% less.
+	| Elemental Protection			-	Raised shield negates 50% of all incoming elemental damage.
+	| Defensive Stance			-	Blocking no longer slows you down.
+	| Powerful Bashes			-	Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+	| Overpowering Bashes			-	Power bashing with your shield will sometimes knock opponent over. Wearing heavier gear improves the chance of success.
+	| Disarming Bash			-	Chance to disarm opponents. 25% chance with a shield, 6% chance with a weapon.
+	| Unstoppable Charge			-	Can now sprint with shield raised, knocking down enemies in path. Wearing heavier gear increases the damage inflicted on the target.
+	
+	Evasion
+	| Agility 				-	Light armor weight penalties are reduced. Take 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+	| Finesse				-	Enhances power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+	| Dexterity				-	Lessens the stamina cost of power attacks by 6% for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+	| Combat Reflexes			-	Can enter a combat trance, slowing the world around you by 50% for 30 seconds. The ability costs 90 stamina initially, and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
+	| Meteoric Reflexes			-	Lightning-fast reflexes grant a 50% chance to mitigate 95% of all incoming melee damage, provided you are not wearing any heavy armor.
+	
+	Lockpicking
+	| Cheap Tricks				-	Gain 20 skill expertise. You can pick novice and apprentice locks without difficulty, and adept locks remain challenging but not impossible. With basic smithing techniques you can forge steel ingots into lockpicks.
+	| Locksmithing Lore			-	Boosts your expertise by 25 points. You can pick adept locks effortlessly, and you can attempt to open Expert Locks.
+	
+	Marksman
+	| Ranged Combat Training		-	Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration.
+	| Ranger				-	Allows running and strafing while attacking with light bows and crossbows.
+	| Rapid Reload				-	+10 armor penetration, +50% reload speed with crossbows.
+	| Power Shot				-	70% chance to stagger targets (Exceptions are very large or tough enemies like giants, mammoths, Centurions, etc.).
+	| Precise Aim				-	Damage x 1.2 with bow and crossbow attacks.
+	| Piercing Shot				-	+50% armor penetration from ammunition.
+	| Penetrating Shot			-	+100% armor penetration from ammunition.
+	
+	One-Handed
+	| Weapon Mastery II 			-	Damage x 1.4, -50% weapon weight penalties
+	| Penetrating Strikes			-	-50% power attack stamina cost, +5 armor penetration
+	| War Axe Focus III			-	+24% attack speed, +21 armor penetration with War Axes.
+	| Mace Focus I				-	Power attack damage x 1.05, +15 armor penetration with Maces.
+	| Sword Focus I				-	+8% attack speed, +7 armor penetration with Swords.
+	| Powerful Strike			-	Power attack damage x 1.2.
+	| Powerful Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
+	
+	Unique
+	| Magic Resist				-	Fortify Magic Resist by 75%.
+	| Stendarr's Blessing			-	Fortify Health 50pts and renders you immune to almost all magical draining effects.
+	
+***
+
+</details>	
+	
+<details>
+	<summary> Ingjard </summary>
+	
+	| Race/Class - Nord Warrior			| Location - Fort Dawnguard
+		
+	| Level Min/Max - None				| Prerequisite - Prophet
+
+	| Blades - Yes					| Marriage - No                                                        
+	
+	| Steward - Yes					| RefID - 02015C17
+
+	| Morality: 3 – No crime, where the follower will refuse to commit crimes. However, they will not report crimes you commit even if they are witnesses, unless you steal items they own.
+
+#### Perks
+
+	Block
+	| Improved Blocking			-	Blocking technique mitigates 25% more damage.
+	| Experienced Blocking			-	Blocks 50% more damage with weapon or shield. Each successful block restores 12 points of stamina.
+	| Powerful Bashes			-	Unlocks Power Bashing with a weapon or shield. Successful Power Bashes stagger most foes, and cost additional stamina.
+	| Defensive Stance			-	Blocking no longer slows you down.
+	
+	Evasion
+	| Agility 				-	Light armor weight penalties are reduced. Take 25% less damage from falling. Wearing heavy armor negates all bonuses. Each Evasion perk grants: +25% skill XP when taking damage, and -2% reduction to incoming physical damage.
+	| Finesse				-	Enhances power attack damage by 3% for every piece of Evasion armor or clothing currently equipped, for a maximum of 12%.
+	| Dexterity				-	Lessens the stamina cost of power attacks by 6% for every piece of light armor or clothing equipped, up to 24% maximum reduction.
+	| Combat Reflexes			-	Can enter a combat trance, slowing the world around you by 50% for 30 seconds. The ability costs 90 stamina initially, and 5 stamina per second after. Wearing any Heavy Armor blocks this ability.
+	| Meteoric Reflexes			-	Lightning-fast reflexes grant a 50% chance to mitigate 95% of all incoming melee damage, provided you are not wearing any heavy armor.
+	
+	Marksman
+	| Ranged Combat Training		-	Damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration.	
+	| Ranger				-	Allows running and strafing while attacking with light bows and crossbows.
+	| Rapid Reload				-	+10 armor penetration, +50% reload speed with crossbows.
+	| Precise Aim				-	Damage x 1.2 with bow and crossbow attacks.
+	| Piercing Shot				-	+50% armor penetration from ammunition.
+	| Penetrating Shot			-	+100% armor penetration from ammunition.
+	| Power Shot				-	70% chance to stagger targets (Exceptions are very large or tough enemies like giants, mammoths, Centurions, etc.).
+	
+	Two-Handed
+	| Great Weapon Mastery II		-	Damage +40%, -50% weapon weight penalties.
+	| Barbaric Might			-	-50% power attack stamina cost, +5 armor penetration.
+	| Battleaxe Focus I			-	Damage +5%, +10 armor penetration with Battleaxes.
+	| Greatsword Focus II			-	Attack speed +20%, +14 armor penetration with Greatswords.
+	| Warhammer Focus II			-	Power attack damage +10%, +30 armor penetration with Warhammers.
+	| Devastating Charge			-	Unlocks sprinting power attack, -25% weapon weight penalties.
+	| Devastating Strike			-	Power attack damage +25%.
+	| Cleave				-	Sideways power attack can hit multiple targets.
+	| Devastating Cleave			-	Sideways power attacks can knock down.
+	| Mighty Strike				-	Damage +25%, +20 armor penetration.
+	
+	Unique
+	| Magic Resist				-	Fortify Magic Resist by 75%.
+	| Stendarr's Blessing			-	Fortify Health 50pts and renders you immune to almost all magical draining effects.
+	
+***
+
+</details>
 
 <details>
 	<summary> Serana </summary>
@@ -1416,7 +1416,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 
 </details>
 
-***
+***	
 
 ## Mercenaries, Sellswords, and other Misc Followers
 
@@ -2791,9 +2791,9 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 <details>
 	<summary> Brijitte </summary>
 
-	| Race/Class - Female Breton "Forsworn Missile"	| Location - Cidhna Mine
+	| Race/Class - Female Breton "Forsworn Missile"	| Location - Druadach Redoubt Cave
 		
-	| Level Min/Max - None(?)			| Prerequisite - None(?)
+	| Level Min/Max - 5/80  			| Prerequisite - None(?)
 
 	| Blades - ?					| Marriage - Yes                                                        
 	
@@ -2827,9 +2827,9 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 <details>
 	<summary> Jensen Honey-Hand </summary>
 
-	| Race/Class - Male Nord "Forsworn Missile"	| Location - Cidhna Mine
+	| Race/Class - Male Nord "Forsworn Missile"	| Location - Markarth Silverblood Inn
 		
-	| Level Min/Max - None(?)			| Prerequisite - None(?)
+	| Level Min/Max - 5/80  			| Prerequisite - None(?)
 
 	| Blades - ?					| Marriage - Yes                                                        
 	
