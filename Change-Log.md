@@ -1,3 +1,11 @@
+# V1.1.8 - release 13/09/22 
+If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6, or 1.1.7, your saves are safe.
+
+* Restored the missing carry weight bonus to beef stew
+* Hands are no longer invisible when fist fighting
+* Crosshair will show when bows and spells are drawn
+* Horse inventory key was rebound to U
+
 # V1.1.7 - release 08/09/22 
 If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, 1.13, 1.14, 1.15, 1.16 your saves are safe.
 
