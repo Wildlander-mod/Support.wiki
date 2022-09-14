@@ -16,6 +16,7 @@ This document will contain all of the known gameplay related issues. It excludes
   - [Bathing](#bathing)
   - [When I equip my Backpack I get a pouch/book/holder/carpet appearing at my feet](#when-i-equip-my-backpack-i-get-a-pouchbookholdercarpet-appearing-at-my-feet)
   - [Crossbow Infinitely reloads](#crossbow-infinitely-reloads)
+  - [Properties Without Pestering](#properties-without-pestering)
 - [Quests](#quests)
   - [* Talking to Ulfric Incorrect Travel Marker to Fort Kastav](#-talking-to-ulfric-incorrect-travel-marker-to-fort-kastav)
 - [Immersion issues](#immersion-issues)
@@ -157,6 +158,9 @@ You can possibly solve it by either dropping and buying a new item OR by droppin
 
 ![image](https://user-images.githubusercontent.com/26418143/175317923-9cdc1a68-4653-4e18-a274-d48cf8feeea0.png)
 
+## Properties Without Pestering
+
+After starting a new game dialogue to purchase player homes will not show at first. This can be fixed by saving the game and loading the save.
 
 ---
 # Quests
