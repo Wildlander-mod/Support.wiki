@@ -1,4 +1,41 @@
 # Wabbajack Installation Issues
+---------
+
+## Why is the list showing "in maintenance on wabbajack"
+
+### What does it mean?
+
+When a mod is updated, hidden or taken offline, any lists using that mod will automatically be put into maintenance mode to prevent users from downloading a uncompletable Wabbajack install.
+
+If Skyrim updates - this will also force the list into maintenance as it will need to be checked and recompiled using the new source files. 
+
+### How long does maintenance last?
+As long as necessary. No one can give you a ETA - It will take as long as it takes. Please dont give our support staff a migrane asking for a update.
+
+On discord, You can subscribe to the !notifyme bot command to be notified when it is released. On Reddit, dylan will post a official post to say when it is available.
+
+### Can I download the list anyway?
+
+No - Forcing the list into Maintenance mode is a last resort and will either resolve itself when the mod is unhidden, or for skyrim updates - need Dylan's intervention to resolve.
+
+### Can I download the other mods in the list?
+
+If you want to do it manually via the list manifest on the Wabbajack website, sure. Automatically, no.
+
+### My install was in progress, Can't someone just give me the missing file(s)?
+
+No, Wildlander respects all mod author permissions. If a mod or file has been taken down, and  has not allowed redistribution from another source, we will not provide you a link. 
+
+Asking for one anyway is a violation of rules. (Even if you ask staff in a private chat) Sharing a link "you found" or reuploading a file is strictly prohibited unless you can prove you have permission to do so.
+
+### Can't I just manually install / Is there a "Manual Installation" guide?
+
+Not any more - As wabbajack is a more reliable install method which requires little user interactions and produces a consistant install every time - the manual installation guide was removed.
+
+### Can I edit the Wabbajack file so it installs anyway?
+
+No. Wabbajack files are compiled and cannot be manually edited. 
+
 
 ---------
 
