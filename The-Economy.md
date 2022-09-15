@@ -11,7 +11,7 @@ In addition Pricing is now specialized by the type of merchant
 
 * Producers (Farmers and Hunters) - You save money when you buy directly from the source. These merchants have low overhead and can give you better deals on the goods you buy from them; however, they also can't afford to pay much for any goods you're trying to sell.
 
-* Crafters & Specialists (Blacksmiths, Felchers, Mages and Alchemists) - While their prices are higher than buying raw materials directly from farmers and hunters, they are still less expensive than purchasing from the general merchants who resell the finished goods. They also have the resources and knowledge to offer you more money for items you're trying to sell.
+* Crafters & Specialists (Blacksmiths, Fletchers, Mages and Alchemists) - While their prices are higher than buying raw materials directly from farmers and hunters, they are still less expensive than purchasing from the general merchants who resell the finished goods. They also have the resources and knowledge to offer you more money for items you're trying to sell.
 
 * General Goods - These traders buy low and sell high in order to turn a profit. Expect to pay more when buying goods from them, and don't expect them to pay you full value for the goods you sell.
 
