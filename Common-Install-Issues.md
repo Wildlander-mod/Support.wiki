@@ -5,18 +5,20 @@
 
 ### What does it mean?
 
-When a mod is updated, hidden or taken offline, any lists using that mod will automatically be put into maintenance mode to prevent users from downloading a uncompletable Wabbajack install.
+When a mod is updated, hidden or taken offline, any lists using that mod will automatically be put into maintenance mode to prevent users from downloading a incompletable Wabbajack install.
 
 If Skyrim updates - this will also force the list into maintenance as it will need to be checked and recompiled using the new source files. 
 
 ### How long does maintenance last?
-As long as necessary. No one can give you a ETA - It will take as long as it takes. Please dont give our support staff a migrane asking for a update.
+As long as necessary. No one can give you a ETA - It will take as long as it takes. Please don't give our support staff a migraine asking for a update.
 
-On discord, You can subscribe to the !notifyme bot command to be notified when it is released. On Reddit, dylan will post a official post to say when it is available.
+On discord, You can subscribe to the !notifyme bot command to be notified when it is released. On Reddit, Dylan will post a official post to say when it is available.
 
 ### Can I download the list anyway?
 
-No - Forcing the list into Maintenance mode is a last resort and will either resolve itself when the mod is unhidden, or for skyrim updates - need Dylan's intervention to resolve.
+No - Forcing the list into Maintenance mode is a last resort. 
+
+It will either resolve itself when the mod causing the issue is unhidden, or for Skyrim updates - need Dylan's intervention to resolve.
 
 ### Can I download the other mods in the list?
 
@@ -30,7 +32,7 @@ Asking for one anyway is a violation of rules. (Even if you ask staff in a priva
 
 ### Can't I just manually install / Is there a "Manual Installation" guide?
 
-Not any more - As wabbajack is a more reliable install method which requires little user interactions and produces a consistant install every time - the manual installation guide was removed.
+Not any more - As wabbajack is a more reliable install method which requires little user interactions and produces a consistent install every time - the manual installation guide was removed.
 
 ### Can I edit the Wabbajack file so it installs anyway?
 
@@ -41,7 +43,7 @@ No. Wabbajack files are compiled and cannot be manually edited.
 
 ## Do I have to install both game and downloads to same drive
 
-No, you can have them on seperate drives - just make sure you point your Download location to where you want the zip files it live.
+No, you can have them on separate drives - just make sure you point your Download location to where you want the zip files it live.
 
 ----------
 
@@ -87,7 +89,7 @@ If these files hang, manually download and add to your wabbajack specified downl
 
 **Dyndolod**
 
-This file is quite large - and on slower internet connections's may timeout.
+This file is quite large - and on slower internet connections' may timeout.
 
 in the event of this occuring for you you can try downloading Resources - Wildlander Full from nexus manually, and placing it in your downloads folder still zipped: https://www.nexusmods.com/skyrimspecialedition/mods/70016? 
 
@@ -110,7 +112,9 @@ If you get the following error - Make sure Steam is installed in English, valida
 ![image](https://user-images.githubusercontent.com/26418143/169777216-29de696c-b3bc-4829-9bf4-05a571a7aab7.png)
 
 
-Wildlander requires Anniversary edition, If you get any of the following - update your Skyrim. If you have used Halgari's downgrade patcher - you will need to validate your game fields from Steam > Right Click > Properties > Local files tab
+Wildlander requires Anniversary edition, If you get any of the following - update your Skyrim. If you have used Halgari's downgrade patcher - you will need to validate your game fields from Steam > Right Click > Properties > Local files tab.
+
+If Skyrim has updated recently - then it might require the list to be recompiled to cope with these changes. Staff will typically put the list into maintenance if this is the case.
 
 - Unable to download Skyrim.ccc 
 - Unable to download SkyrimSE.exe 
