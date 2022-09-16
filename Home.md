@@ -44,7 +44,7 @@ At least try to avoid saving during combat or other conditions of heavy script l
 
 ### When starting a new character
 
-If you have played a character, and then start a new character in the same Session. You can get various errors being thrown up by skyrim. Most commonly "Getting asked to restart for the economy" or "Honed Metal has crashed"
+If you have played a character already and then exit to the main menu, do not attempt to start a new character in the same session. Instead, quit entirely out of Skyrim and restart it from there. If you do not do so, the game will not operate properly and you will get errors such as 'please restart the economy,' or 'Honed Metal has crashed.'
 
 This *isn't* a bug with the list. Skyrim does not handle you playing one character, returning to the menu and starting a second. This is because skyrim doesn't unload all of the previous games scripts and can cause severe issues with your new playthrough (hotkeys not working, broken economy, merchants with no gold, or even your character leveling up when they shouldn't be).
 
