@@ -10,7 +10,7 @@ In general, any Requiem resources you find will be applicable to Wildlander. Som
 
 Wildlander can be overwhelming at first, so I highly recommend reading up on it. Start with The Recommended reading section on this wiki and work down from there.
 
-If Video's are more your speed - the Parz has turned the wiki introduction into a video - which you can access clicking the image below.
+If Videos are more your speed - then [Liam(Parz)](https://www.youtube.com/channel/UCnVgWmZbuZxl2QFVapKjd3w) has turned the wiki introduction into a video - which you can access clicking the image below.
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/vXRurA0h6NE/0.jpg)](http://www.youtube.com/watch?v=vXRurA0h6NE "Introduction to wildlander")
 
