@@ -1,3 +1,8 @@
+# V1.1.8 - release 16/09/22 
+If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6, 1.1.7, or 1.1.8, your saves are safe.
+
+* Compatibility with New skyrim update.
+
 # V1.1.8 - release 13/09/22 
 If updating from 1.0, you will need a new game. If updating from 1.1, 1.1.0.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6, or 1.1.7, your saves are safe.
 
