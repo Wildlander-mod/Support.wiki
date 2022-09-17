@@ -59,7 +59,7 @@ Should you want to turn them on against advice - they can be re-enabled in the i
 
 ## Edit the UI
 
-TH UI elements are controlled by a bunch of INI files
+The UI elements are controlled by a bunch of INI files
 
 for the main UI elements and positions
 * game-files\mods\Wildlander\interface\skyhud\Skyhud.txt
