@@ -12,6 +12,7 @@
 * Use the “L” to toggle off your lantern when sneaking - Enemies can see you in lantern light
 * Build campfire's regularly to check the skills menu, campfire perks are exceptionally useful! A max level campfire gives you a 5% XP gain increase
 * Make sure you always have a stew buff as it provides stamina over time - nothing will kill you quicker than being disarmed when you run out of Stamina.
+* Favourite items you dont want to disassemble. (Toolkits, lantern, Mortar and Pestle)
 
 ## Dont's
 * Don't rely on 1 save, you don't want to hit a game breaking bug due to skyrim being skyrim and lose all your progress. It's recommended to have a minimum of the 10 most recent saves (the more the better). 
