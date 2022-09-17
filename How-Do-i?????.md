@@ -47,3 +47,27 @@ Autosaves are not bad intrinsically (in and of themselves), it's that there are 
 TL;DR Autosaves are ok, but timing is what determines if they're safe or more likely to corrupt. Having multiple saves to use limits the amount of play lost to script-death.
 
 Should you want to turn them on against advice - they can be re-enabled in the ingame settings menu.
+
+--- 
+
+## Enable Fast travel
+
+1) edit game-files\mods\Disable Fast Travel SKSE - No Janky Map UI\SKSE\Plugins\DisableFastTravel.ini and change bFastTravelDisabled to 0.
+2) In game - make fure fast travel is enabled in Requiem, sunhelm, and frostfall MCM's
+
+---
+
+## Edit the UI
+
+TH UI elements are controlled by a bunch of INI files
+
+for the main UI elements and positions
+* game-files\mods\Wildlander\interface\skyhud\Skyhud.txt
+
+for the contextual crosshair 
+* game-files\mods\Wildlander\SKSE\Plugins\ContextualCrosshair.ini
+
+to edit the Item card on 16:10 moniters so it doesnt "clip" (set bEnableItemCardResize=0 )
+* game-files\mods\moreHUD Inventory Edition\SKSE\Plugins\AHZmoreHUDInventory.ini
+---
+
