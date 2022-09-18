@@ -15,7 +15,8 @@
 * Member of the Thieves guild (Completed "Taking care of Business")
 * Member of the Dark brotherhood (completed "With Friends Like These...")
 
-You Cannot get the 1000g Priest buff if you have done *any crimes* - but they will gladly take your 1000g donation. In addition attempting the priest buff as a vampire or werewolf character will cause the gods to smite you.
+You Cannot get the 1000g Priest buff if you have done *any crimes* - but they will gladly take your 1000g donation. In addition attempting the priest buff as a vampire or werewolf character will cause the gods to smite you. 
+Note: This functionality was removed in 1.1.6 in preperation for 1.2's religion overhaul due to it poor implementation.
 
 ## Divines
 **Akatosh**
