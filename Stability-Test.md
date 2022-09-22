@@ -25,7 +25,7 @@ _This guide has been created for new users in mind that want to stress test the 
           as fast as possible.
 
 11) Run to Solitude Docks
-12) Once at the end of the docks _boat on your right_, spin and generally move around erratically
+12) Once at the end of the docks (There is a _boat on your right_ ), spin and generally move around erratically
 13) If you do not experience any crashes throughout, your installation you should be fine to continue knowing you have a stable game - Make sure to Exit and Restart Skyrim COMPLETELY before creating your first character to prevent script contaimination from the stability test.
 
 
