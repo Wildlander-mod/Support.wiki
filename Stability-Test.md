@@ -29,15 +29,15 @@ _This guide has been created for new users in mind that want to stress test the 
 13) If you do not experience any crashes during this process, your installation should be fine and you have a stable game - Make sure to Exit and Restart Skyrim COMPLETELY before creating your first character to prevent script contaimination from the stability test.
 
 
-### I Crashed Jumping and Spinning at The Solitude Docks Now What!
+### I Crashed Jumping and Spinning at The Solitude Docks, Now What?
 If you make it to Solitude Docks **but** crashed while there/spinning
 
-     Test again lower ENB shader
+     Test again with a lower ENB shader
          
 ### I Crashed On The Way To Solitude!
 Your Wildlander graphics settings are too high!
 
-     Test again lower Graphics preset
+     Test again with a lower Graphics preset
 
 **Congratulations! You’ve finished the Stress Test!!** 🎉🎉🎉🎉
 
