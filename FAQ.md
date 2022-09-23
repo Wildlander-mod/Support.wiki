@@ -8,7 +8,7 @@
 - [What version of Special Edition is needed?](#what-version-of-special-edition-is-needed)
 - [Do I need to buy the The Elder Scrolls V: Skyrim Anniversary Upgrade DLC?](#do-i-need-to-buy-the-the-elder-scrolls-v-skyrim-anniversary-upgrade-dlc)
 - [Can I add the Creation Club content / Anniversary Edition DLC to my Wildlander install?](#can-i-add-the-creation-club-content--anniversary-edition-dlc-to-my-wildlander-install)
-- [I already have Legendary Edition of Skyrim, why do I need to buy Special Edition?](#i-already-have-legendary-edition-of-skyrim-why-do-i-need-to-buy-special-edition)
+- [I already have Legendary Edition of Skyrim, why do I need to buy Special Edition?](#i-already-have-skyrim-legendary-edition-why-do-i-need-to-buy-special-edition))
 - [When is Ultimate Skyrim returning?](#when-is-ultimate-skyrim-returning)
 - [How long to download without Nexus Premium?](#how-long-to-download-without-nexus-premium)
 - [Can I see the mod lists?](#can-i-see-the-mod-lists)
@@ -156,23 +156,23 @@ No, This content counts as customisation. It is Unsupported and Untested. Some o
 
 ----------
 
-# I already have Legendary Edition of Skyrim, why do I need to buy Special Edition?
+# I already have Skyrim: Legendary Edition, why do I need to buy Special Edition?
 
-Special edition is a completely different version of game engine (64 bit instead of 32 bit). This list requires the 64 bit game engine,  with mods which require the 64bit version of SKSE. Therefore cannot be installed on legendary edition.
+Special Edition is a completely different version of game engine (64 bit instead of 32 bit). Wildlander requires the 64 bit game engine, as it uses mods which require the 64bit version of SKSE. Therefore Wildlander cannot be installed on Legendary Edition.
 
 ----------
 
 # When is Ultimate Skyrim returning?
 
-It won't be returning to the wabbajack gallery. The wabbajack file, along with install instructions are currently pinned in the Ultsky Support channel on discord.
+It won't be returning to the Wabbajack gallery. The Wabbajack file, along with install instructions, are currently pinned in the Ultsky Support channel on Discord.
 
-I have no further information as to if it will be formally re-released on the wildlander website.
+I have no further information as to if it will be formally re-released on the Wildlander website.
 
 ----------
 
 # How long to download without Nexus Premium?
 
-Reports of anywhere from 4 hours to 4 days - depending on how much attention you are paying to the Wabbajack downloader, and the speeds you are getting and if you are downloading to a SSD or HDD 
+There have been reports of anywhere from 4 hours to 4 days, depending on how much attention you are paying to the Wabbajack downloader and the speeds you are getting from your ISP. Times may also differ based on whether you are downloading to an SSD or an HDD.
 
 ----------
 
@@ -197,7 +197,7 @@ No and if you try then SKSE crashes from Mod Organizer. You will need to install
 
 ----------
 
-# How do I update to the current version
+# How do I update to the current version?
 
 Backup any changes you have made to the modlist since your original install as these will be lost. If you want to keep any mods you've added to your personal install, rename those mods to start with `[NoDelete]` to force Wabbajack to skip those files. Note that support still won't be officially provided; use this feature at your own discretion. 
 
@@ -211,23 +211,23 @@ Please Note: Some updates will require a brand new game and are not save compati
 
 # Do I have to update
 
-No, All updates require you to manually run wabbajack to download and install the latest mods for the new build.
+No. All updates require you to manually run wabbajack to download and install the latest mods for the new build.
 
 ----------
 
-# How do I uninstall
+# How do I uninstall?
 
 We're sorry to see you leave!
 
 Uninstalling Wildlander is a simple matter of deleting the installation folder.
 
-Uninstalling the launcher requires you to use windows "Add / remove program" functionality.
+Uninstalling the launcher requires you to use Windows "Add / remove program" functionality.
 
 ----------
 
 # Can I remove the downloads folder
 
-Yes - But if you want to install a update, or repair your install - you would need to redownload all 500+ Mods. 
+Yes, but if you want to install a update, or repair your install you would need to redownload all 500+ mods.
 
 You can however safely move your download folder to another hard drive.
 
@@ -236,58 +236,57 @@ You can however safely move your download folder to another hard drive.
 
 # Wabbajack Installation Issues
 
-## Do I have to install both game and downloads to same drive
+## Do I have to install both game and downloads to same drive?
 
-No, you can have them on separate drives - just make sure you point your Download location to where you want the zip files it live.
-
-----------
-
-## How much drive space do I need
-
-Around 120gb
+No. You can have them on separate drives. Just make sure you point your Download location to where you want the zip files to live.
 
 ----------
 
-## How many mods
+## How much drive space do I need?
+
+Around 120gb.
+
+----------
+
+## How many mods?
 
 521
 
 ----------
 
-## Do I need to download everything if I plan on playing potato 
+## Do I need to download everything if I plan on playing potato?
 
-Yes - Wabbajack wont install unless it has all mods, creating a list for potato users only is not easy to do and would require a completely separate wabbajack installer.
+Yes. Wabbajack wont install unless it has all mods. Creating a list for potato users only is not easy to do and would require a completely separate Wabbajack installer.
 
 ----------
 
 
-## Can I just download the Graphics only
+## Can I just download the Graphics only?
 
-No, again this would be a completely separate list which would need its own separate wabbajack installer.
+No. Again this would be a completely separate list which would need its own separate Wabbajack installer.
 
 ----------
 
 ## Wabbajack fails to download mods or hangs for a long time.
 
-Check Task manager, if wabbajack is not using any network resources, its likely the download has failed/timed out - then please use the suggestions below.
+Check Task Manager. If Wabbajack is not using any network resources, it is likely the download has failed/timed out. If this is the case, then please use the suggestions below:
 
-1.  Close and restart Wabbajack - Start the Wildlander install process again, entering same criteria as originally. Wababjack will CRC check your existing files and should resume where it failed & complete the install without any further intervention.
+1.  Close and restart Wabbajack. Start the Wildlander install process again, entering same criteria as originally. Wababjack will CRC check your existing files and should resume where it failed and complete the install without any further intervention.
 2.  If you are experiencing issues with Wabbajack repeatedly failing to download one or more files (same files every time), try enabling the Network Workaround in Wabbajack settings.
 
 [![img](https://camo.githubusercontent.com/72d29a1cda8ff5fa29f42ff8232ea890764cbae1c17344c50a8deea51645cf3c/68747470733a2f2f696d616765732d6578742d322e646973636f72646170702e6e65742f65787465726e616c2f4f506f423576314f734e516c3749315f592d2d636a3967527567553759734f4655536b47633234345753632f68747470732f692e6962622e636f2f4644504472666b2f446973636f72642d56504e2e706e67)](https://camo.githubusercontent.com/72d29a1cda8ff5fa29f42ff8232ea890764cbae1c17344c50a8deea51645cf3c/68747470733a2f2f696d616765732d6578742d322e646973636f72646170702e6e65742f65787465726e616c2f4f506f423576314f734e516c3749315f592d2d636a3967527567553759734f4655536b47633234345753632f68747470732f692e6962622e636f2f4644504472666b2f446973636f72642d56504e2e706e67)
 
-3.  If that does not resolve the issue, try using a VPN service such as Cloudflare WARP or ProtonVPN. (Wildlander is not affiliated with and does not endorse any specific VPN service. We do not provide user support for VPN services. Use at your own discretion.)
-    
-4.  If above fails then manually download the file using the following procedure:-
-    
-If these files hang, manually download and add to your wabbajack specified download folder (still zipped)
+3) If that does not resolve the issue, try using a VPN service such as Cloudflare WARP or ProtonVPN. (Wildlander is not affiliated with and does not endorse any specific VPN service. We do not provide user support for VPN services. Use at your own discretion.)
 
-you may need to use a VPN and/or different browsers to download these files. We are not sure why nexus is blocking access. Premium users can try this 
+4) If the above suggestions fail then manually download the file using the following procedure:
+
+If these files hang, manually download that file, or files, and add them to your Wabbajack specified download folder while it is still zipped.
+
+You may need to use a VPN and/or different browsers to download these files. We are not sure why nexus is blocking access. Premium users can try this
+
 ![img](https://cdn.discordapp.com/attachments/881254575640838254/929341753885085738/unknown.png)
 
-Search this for the failing mod(s)
-https://github.com/wabbajack-tools/mod-lists/blob/master/reports/Wildlander/wildlander/status.md
-
+Search this for the failing mod(s) https://github.com/wabbajack-tools/mod-lists/blob/master/reports/Wildlander/wildlander/status.md  Manually download and copy the files, still zipped into your wildlander download folder. Once done - restart wabbajack install process one last time.
 
 ----------
 
