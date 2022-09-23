@@ -14,16 +14,16 @@
 - [Can I see the mod lists?](#can-i-see-the-mod-lists)
 - [Can I see the differences between Ultimate Skyrim and Wildlander?](#can-i-see-the-differences-between-ultimate-skyrim-and-wildlander)
 - [Does this mod pack support other languages?](#does-this-mod-pack-support-other-languages)
-- [How do I update to the current version](#how-do-i-update-to-the-current-version)
-- [Do I have to update](#do-i-have-to-update)
-- [How do I uninstall](#how-do-i-uninstall)
-- [Can I remove the downloads folder](#can-i-remove-the-downloads-folder)
+- [How do I update to the current version?](#how-do-i-update-to-the-current-version)
+- [Do I have to update?](#do-i-have-to-update)
+- [How do I uninstall?](#how-do-i-uninstall)
+- [Can I remove the downloads folder?](#can-i-remove-the-downloads-folder)
 - [Wabbajack Installation Issues](#wabbajack-installation-issues)
-  - [Do I have to install both game and downloads to same drive](#do-i-have-to-install-both-game-and-downloads-to-same-drive)
-  - [How much drive space do I need](#how-much-drive-space-do-i-need)
-  - [How many mods](#how-many-mods)
-  - [Do I need to download everything if I plan on playing potato](#do-i-need-to-download-everything-if-i-plan-on-playing-potato)
-  - [Can I just download the Graphics only](#can-i-just-download-the-graphics-only)
+  - [Do I have to install both game and downloads to same drive?](#do-i-have-to-install-both-game-and-downloads-to-same-drive)
+  - [How much drive space do I need?](#how-much-drive-space-do-i-need)
+  - [How many mods?](#how-many-mods)
+  - [Do I need to download everything if I plan on playing potato?](#do-i-need-to-download-everything-if-i-plan-on-playing-potato)
+  - [Can I just download the Graphics only?](#can-i-just-download-the-graphics-only)
   - [Wabbajack fails to download mods or hangs for a long time.](#wabbajack-fails-to-download-mods-or-hangs-for-a-long-time)
   - [Getting a download failed on Original Skyrim files](#getting-a-download-failed-on-original-skyrim-files)
 - [**Launcher Issues**](#launcher-issues)
@@ -209,7 +209,7 @@ Please Note: Some updates will require a brand new game and are not save compati
 
 ----------
 
-# Do I have to update
+# Do I have to update?
 
 No. All updates require you to manually run wabbajack to download and install the latest mods for the new build.
 
@@ -225,7 +225,7 @@ Uninstalling the launcher requires you to use Windows "Add / remove program" fun
 
 ----------
 
-# Can I remove the downloads folder
+# Can I remove the downloads folder?
 
 Yes, but if you want to install a update, or repair your install you would need to redownload all 500+ mods.
 
