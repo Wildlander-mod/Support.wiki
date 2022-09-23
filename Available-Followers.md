@@ -3199,3 +3199,228 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 </details>
 
 ***
+
+## Known Discrepancies
+
+<details>
+	<summary> Missing/Inappropriate Perks </summary>
+
+#### Housecarls
+
+	Valdimar
+	- Has "Focused Mind" w/o having the "Apprentice Restoration" perk.
+	- Has Apprentice level Destruction Spell "Ice Spike" (assuming this is Icy Shard) but not the "Apprentice Destruction" perk.
+	- Lacks the HA casting perks, making his magicka usage astronomical.
+
+#### Brotherhood
+	
+	Cicero
+	- Lacks any weapon perks outside of "Armsman", nor does he have any armor perks.
+	
+	Dark Brotherhood Initiate Female
+	- Has "Penetrating Shot" perk, but none of the pre-reqs including "Ranged Combat Training" perk.
+	- Lacks Armor perks.
+	
+	Dark Brotherhood Initiate Male
+	- Lacks Armor perks.
+	
+#### College
+	
+	J'zargo
+	- Has "Improved Mage Armor" with none of the pre-reqs, nor does he have any rank of the Mage Armor spell.
+	- Has "Paralyze (Rank I)" and "Magelight", but no Alteration casting perks, point-of-fact, he has no alteration perks whatsoever
+	- Has "Enraging Orb" and "Soul Trap (Rank I)" with no appropriate perks for either spell.
+	- J'zargo is a very confused magic cat man...
+	
+	Brelyna
+	- Doesn't have the "Novice Alteration" or "Apprentice Alteration" perks, but has ones beyond them.
+	- Doesn't have the "Novive Conjuration" perk, but has ones beyond it.
+	- Has the "Flames" spell, not Firesparks. Imagine it still does the same thing though.
+
+#### Companions
+	
+	Njada Stonearm
+	- Doesn't have "Power of the Combatant" like other HA Companions.
+	
+	Ria
+	- Has "Marksmans Focus" w/o having "Eagle Eye".
+	- Doesn't have "Ranger" like other companions.
+
+	Torvar
+	- Doesn't have "Power of the Combatant" like other HA Companions.
+	
+
+#### Dawnguard
+
+	Ingjard
+	- Don't know if they need "Vexing Flanker" to take "Combat Reflexes".
+	- Has "Rapid Reload" and "Power Shot" w/o "Eagle Eye".
+	- Has "Defensive Stance" w/o "Strong Grip" or "Elemental Protection".
+	- Has "Meteoric Reflexes" w/o "Windrunner".
+	
+	Durak
+	- Don't know if they need "Vexing Flanker" to take "Combat Reflexes".
+	- Has "Rapid Reload" and "Power Shot" w/o "Eagle Eye".
+	- Has "Meteoric Reflexes" w/o "Windrunner".
+	
+	Agmaer
+	- Don't know they also need the right side of the Block tree to get "Unstoppable Charge".
+	- Has "Finesse", "Dexterity", and "Combat Reflexes" w/o "Agility".
+	- Has "Rapid Reload" and "Quick Shot" w/o "Eagle Eye".
+	
+	Beleval
+	- Has "Rapid Reload", "Power Shot", "Quick Shot", and "Stunning Precision" w/o "Eagle Eye".
+	- Has "Dexterity" despite being specialized in HA and w/o pre-req perks.
+	
+	Celann
+	- Has "Meteoric Reflexes" w/o "Windrunner".
+	- Has "Barbaric Might" but no other 2H perks.
+	
+	Serana
+	- Has "Finesse" and no other Evasion perks.
+	- Has multiple 1H perks w/o "Weapon Mastery".
+	- Has multiple Destruction spells but only the "Cryomancy" perk.
+	- Has multiple Conjuration spells but only the "Necromancy" perk.
+	
+#### Misc Followers
+	
+	Adelasia Vendicci
+	- Lacks any perks, save the 4 they have in HA.
+	
+	Annekke Crag-Jumper
+	- Only possesses 4 perks in total, all are correct but maybe they need a few more?
+	
+	Aranea Lenith
+	- Has "Agility", "Agile Spellcasting", and "Windrunner" but no other perks between them.
+	- Has "Light Steps" but no other perks.
+	- Despite only being an Apprentice Conjurer, possesses multiple high-level spells, including the master-tier "Summon Storm Thrall".
+	- Same issue as above but with Destruction, lacking the appropriate perks for their expert-tier shock spell.
+	
+	Belrand
+	- Dude's a fuckin mess.
+	- Aside from "Cryomancy", lacks any Destruction perks whatsoever.
+	- Has no Alteration or Conjuration perks despite having spells in those schools.
+	- Randomly has "Finesse" w/o "Agility"
+	- Specializes in HA and magic, but lacks any of the HA Casting perks.
+	- Has "Penetrating Strikes" and "War Axe Focus I" but not "Weapon Mastery".
+	
+	Benor
+	- Lacks weapon perks, only has HA perks.
+	
+	Borgakh the Steel Heart
+	- Has "Light Steps" w/o any pre-req perks.
+	
+	Derkeethus
+	- Has multiple perks w/o their pre-reqs and in-fact lacks the first perk in any tree they have perks in. (O_o)
+	
+	Eola
+	- Same problem, lacks many pre-req perks.
+	- Has no cost-reduction perks despite possessing a few powerful spells.
+	
+	Erandur
+	- These mages' be fuckin cheatin!
+	- Has "Magic Resistance III" w/o any pre-reqs.
+	- Has "Agile Spellcasting" and "Windrunner" w/o "Finesse" and "Dexterity".
+	- Has "Light Steps" w/o any pre-reqs.
+	- Has Destruction spells w/o cost-reduction perks.
+	- Has Expert-tier Conjuration spells w/o the appropriate cost-reduction perks.
+	
+	Erik The Slayer
+	- Lacks any weapons perks save for the unique "Armsman".
+	
+	Frea
+	- Lacks cost-reduction perks for Alteration (Expert) and Restoration (Adept) despite having spells in those schools.
+	- Same as above, has many Alteration and Restoration perks w/o their pre-reqs.
+	
+	Ghorbash the Iron Hand
+	- Has "Power Shot" w/o "Eagle Eye".
+	
+	Golldir
+	- Has "Power Shot" and "Quick Shot" w/o "Eagle Eye".
+	
+	Illia
+	- Has "Windrunner" and "Agile Spellcasting" w/o "Dexterity" and "Finesse".
+	- Has "Light Steps" w/o any pre-reqs.
+	- Has Expert-tier Restoration spells w/o cost-reduction perks.
+	- Has Adept-tier Conjuration spell w/o cost-reduction perks.
+	
+	Jenassa
+	- Has "Strong Grip" but w/o "Improved Blocking".
+	- Has "Power Shot" and "Piercing Shot" w/o "Eagle Eye" and "Precise Aim" respectively.
+	- Has "Combat Reflexes" w/o "Vexing Flanker".
+	- Has "Light Steps" w/o "Muffled Movement".
+	- Has "Immunization" w/o any pre-reqs.
+	
+	Kharjo
+	- Has "Combat Meditation" w/o pre-reqs and despite having no spells at all... Must have been a career change?
+	- Has "Defensive Stance" w/o any other block perks.
+	- Lacks the "Weapon Mastery" and "Penetrating Strikes" perks for One-Handed.
+	
+	Marcurio
+	- Missing a swathe of perks.
+	- Has Adept-tier Alteration spells but missing ALL cost-reduction perks, also lacks pre-reqs for the two Alteration perks they have.
+	- He forgot to grab "Adept Destruction" for Chain Lighting.
+	- Skipped over "Novice Restoration".
+	
+	Mjoll the Lioness
+	- Skipped over "Great Weapon Mastery" to grab other 2H perks.
+	
+	Ralis Sedarys
+	- "Dexterity" on the way to "Windrunner".
+	- Must be one cold, heartless bitch cause she's got "Cryomancy I" but no spells.
+	
+	Stenvar
+	- Lacks any weapon perks.
+	
+	Talvas Fathryon
+	- Has "Muffled Movement" and "Light Steps" w/o pre-reqs.
+	- Lacks any cost-reduction perks for their spells.
+	- Has "Magic Resistance II" and "Stability" w/o any other Alteration perks.
+	- Has "Impact" w/o "Empowered Elements"
+	
+	Teldryn Sero
+	- SO close. Has Destruction spells but no Destruction perks.
+	
+	Ugor
+	- Has no weapon perks.
+	
+	Uthgerd the Unbroken
+	- Has "Power Shot" w/o "Eagle Eye".
+	- Has "Light Steps" w/o any pre-reqs.
+	
+#### Mod-added Followers
+
+	Ralya
+	- Has "Cutpurse" w/o "Nimble Fingers". How's she succeeding w/o the first perk? Can followers even pickpocket?
+	
+	Runs-With-Sticks
+	- Has "Light Steps" w/o any pre-reqs.
+	- Has "Finesse" w/o "Agillity".
+	- Has "Master Conjuration" but only a single, novice-tier spell (Bound Sword).
+	- Has "Sword Focus II" w/o "Weapon Mastery".
+	
+	Amanra Solas
+	- Has "Respite" w/o "Improved Healing".
+	
+	Soh'ja Zahan
+	- Has "Light Steps" w/o any pre-reqs.
+	- Lacks any other perks.
+	
+	Tae-Ja
+	- Has "Light Steps" w/o any pre-reqs.
+	- Lacks any other perks.
+	
+## HAS NO PERKS AT ALL
+	
+#### Misc Followers
+	
+	Ahtar the Jailer
+	Lob
+	Ogol
+	Roggi Knot-Beard
+	Vorstag
+	Sameth
+
+</details>
+
+***
