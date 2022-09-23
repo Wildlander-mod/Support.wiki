@@ -84,9 +84,9 @@ You can download and install from [here](https://www.wildlandermod.com/download)
 ----
 # How do I donate to the project?
 
-if you would like to buy your friendly neighbourhood support person a drink: https://ko-fi.com/wildlanderteam
+If you would like to buy your friendly neighbourhood support person a drink: https://ko-fi.com/wildlanderteam
 
-Or Support Dylan Himself on Patreon: https://www.patreon.com/dylanbperry 
+Or support Dylan himself on Patreon: https://www.patreon.com/dylanbperry 
 
 ----------
 # Wildlander and Antiviruses
@@ -121,7 +121,8 @@ Several Antivirus programs are known to cause issues with the list.
 
 4) Norton
 
-if using Norton and it blocks the launcher for intrusive activity (During start up - while its checking for updates) you may want to configure these settings https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/ to Exclude a URL or domain from monitoring URL: https://github.com/Wildlander-mod/Launcher/releases
+If using Norton and it blocks the launcher for intrusive activity (During start up - while its checking for updates) you may want to configure these settings: https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/ to exclude a URL or domain from monitoring URL: https://github.com/Wildlander-mod/Launcher/releases
+
 
 ----------
 
@@ -133,7 +134,7 @@ Not unless your short of hard drive space - Ultsky uses Oldrim, Wildlander uses 
 
 # What version of Special Edition is needed?
 
-The Steam version of Elder Scrolls V: Skyrim Special Edition - Update 1.6.353 (AKA the free Anniversary update) installed in English (https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/). You do **not** need Elder Scrolls V: Skyrim Anniversary Upgrade which is a DLC made available at the same time
+The Steam version of Elder Scrolls V: Skyrim Special Edition - Update 1.6.629 (AKA the free Anniversary update) installed in English (https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/). You do **not** need Elder Scrolls V: Skyrim Anniversary Upgrade which is a DLC made available at the same time
 
 If you have downgraded back to Special edition version 1.5.97, you will need to verify game files.
 
@@ -147,7 +148,7 @@ No, Its is not required to play, if you already have it, you can still install, 
 
 # Can I add the Creation Club content / Anniversary Edition DLC to my Wildlander install?
 
-No, This content counts as customisation. It is Unsupported and Untested.
+No, This content counts as customisation. It is Unsupported and Untested. Some of them are known to conflict and cause CTD's with other mods in the list.
 
 ----------
 
@@ -159,13 +160,15 @@ Special edition is a completely different version of game engine (64 bit instead
 
 # When is Ultimate Skyrim returning?
 
-A installer will be available exclusively from the website with the launch of Wildlander 1.1. It won't be returning to the wabbajack gallery.
+It won't be returning to the wabbajack gallery. The wabbajack file, along with install instructions are currently pinned in the Ultsky Support channel on discord.
+
+I have no further information as to if it will be formally re-released on the wildlander website.
 
 ----------
 
 # How long to download without Nexus Premium?
 
-Reports of anywhere from 8 hours to 4 days - depending on how much attention you are paying to the Wabbajack downloader, and the speeds you are getting and if you are downloading to a SSD or HDD 
+Reports of anywhere from 4 hours to 4 days - depending on how much attention you are paying to the Wabbajack downloader, and the speeds you are getting and if you are downloading to a SSD or HDD 
 
 ----------
 
