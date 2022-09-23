@@ -75,10 +75,9 @@
 
 Wildlander is the new name for "Ultimate Skyrim SE". We chose to rebrand the project to separate it from the Ultimate Skyrim list and reduce confusion.
 
-The Modlist is a complete rebuild from the ground up, so some of the features you maybe used to are not available, either because they haven't been converted to SE (and were too complex to be done so by us) Examples of this - Atronoch crossing, easy wheel. Because the versions available for SE have major changes which would require rebalancing (Hejarchen farm) Or simply don't work (Dark dungeons, Locked city gates, Full version of ESF).
+The Wildlander modlist is a complete rebuild from the ground up so some of the features you maybe used to are not available because they haven't been converted to SE and/or it was too complex for us to do so. An example of this is "Atronoch Crossing" Additionally, some of the mods which ARE available for SE have major changes which would require rebalancing, such as "Hejarchen Farm," or simply don't work such as in the case of "Dark Dungeons," "Locked City Gates," and the full version of "Enhanced Skyrim Factions: The Companions."
 
 This isn't to say some of these features won't return in some fashion in the next few builds, just that they didn't make the deadline for compatibility for this one. 
-
 
 You can download and install from [here](https://www.wildlandermod.com/download)
 
