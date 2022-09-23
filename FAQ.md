@@ -142,7 +142,11 @@ If you have downgraded back to Special edition version 1.5.97, you will need to 
 
 # Do I need to buy the The Elder Scrolls V: Skyrim Anniversary Upgrade DLC?
 
-No, Its is not required to play, if you already have it, you can still install, we will just ignore it.
+No. It is is not required to play Wildlander. 
+
+We use a install method called stock game which copies the skyrim files we need to the wildlander directory. This method allows you to have wildlander, and a seperate steam install of skyrim.
+
+If you already have the DLC you can still install the content as we will simply ignore it during the install process and not copy it over. 
 
 ----------
 
