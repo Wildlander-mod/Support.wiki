@@ -1,6 +1,6 @@
 # Available Followers
 
-<details>
+<details open>
 	<summary> Contents </summary>
 	
 [FAQ](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#faq)
@@ -17,9 +17,11 @@
 
 [Mercenaries, Sellswords, and other Misc Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mercenaries-sellswords-and-other-misc-followers)
 
-[Modd Added Followers] (https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mod-added-followers)
+[Mod Added Followers](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#mod-added-followers)
 
 [Beyond Mer and Man](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#beyond-mer-and-man)
+
+[Known Discrepancies](https://github.com/Wildlander-mod/Support/wiki/Available-Followers#known-discrepancies)
 
 </details>
 
