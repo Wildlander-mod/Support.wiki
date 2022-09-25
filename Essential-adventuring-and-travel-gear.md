@@ -3,36 +3,35 @@ It's a big scary world out there beyond Riverwood or wherever your character is 
 ## On your person
     * Primary weapon (2H weapon, 1H + shield, Bow, Staff etc.)
     * Backup weapon (Just in case)
-    * Hunting knife
+    * Hunting knife - Purpose for processsing animal carcasses into its parts / pelt / meat.
     * Main armor pieces / Clothing
     * Enchanted jewelry
     * 1 full waterskin
     * Fur backpack 
     * 500 Septims
     * Cold-weather clothing (generally fur cloak + fur-lined hood, the ones that give +42 warmth)
+    * Iron lantern (for lighting in dark places - use L to toggle on and off as needed)
 
 ## On your Horse
-    * Pickaxe
-    * Woodcutter's Axe
+    * Pickaxe (for mining)
+    * Woodcutter's Axe (if you dont use a war axe as primary weapon, for chopping trees to get wood in case you need a fire)
     * 8 pieces of wood + 2 crude tinder + 16 kindling (optional for starting fires; chop/forage instead if weight is an issue)
     * 3 days of food: you can always hunt or forage more later (add passive stamina regen dishes)
-    * 4 full waterskins / 16 bottles of waer
-    * Bedroll or fur/leather tent
+    * 4 full waterskins / 16 bottles of water
+    * Bedroll or fur/leather tent (to sleep and keep warm while doing so)
     * Cooking pot (I mostly use primitive cooking to heat raw meat, but I like the aesthetic of the pot on the pack plus setting it up at camp)
-    * 1-2 Healing Poltice, or the materials to make one
-    * Wooden Chest 
+    * 1-2 Healing Poultice, or the materials to make one
+    * Wooden Chest / barrel (for additional storage)
     * 1-2 Cure Disease Potions
 
 ## Warrior/thief 
     * Ranged weapon + 30 arrows/bolts
     * 10 potions (mix of healing, stamina, magicka for mage characters, and some utility potions
-    * Inkwell + Quill (for Spell Research or just to journal in Take Notes)
+    * Inkwell + Quill (for Spell Research or just to RP journal in Take Notes)
     * Cold-weather armor (generally fur armor feet/hands/chest; also good if you're a HA character who needs to sneak)
     * 15 lockpicks (or scrolls of knock if you aren't lockpick proficient)
     * 1-2 skill books for late night reading
     * 2-3 soap bars (especially plain soap if I plan on sneaking)
-    * 2-3 torches
-    * Iron lantern + 3 spare flammable oils for making Emergency torches 
     * Amulet of Harvest Moon (for wilderness trips if you plan to forage food)
     * Handful of engraved bones (Hircine most important; optional if your character would know this magical item)
     * "Oh shit" ace-in-the-hole (invis potion to run, storm atronach scroll for muscle, paralysis potion for single target kills, etc.)
