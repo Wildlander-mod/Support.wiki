@@ -117,6 +117,8 @@ You need to do 5 Radient quests between each quest.
 
 ## Thieves Guild
 
+Thieves guild has some issues...... As a general rule - save Before handing in a quest to Brynjolf - so if you have issues you dont have to redo it.
+
 ### Quest XYZ isnt starting
 You need to do Radiant quests before the next quest will start - these settings can be seen in the MCM
 
@@ -126,12 +128,32 @@ You need to do Radiant quests before the next quest will start - these settings 
 
 Only fix is to reload a save before it starts, and avoid him until he is at his market stall (during the day).
 
+Failing that:
+1) Meet the requirements to start the thieves guild (250 items stolen, 25 items pickpocketed, Sneak Skill at 25).
+2) Open a save before you have met Brynjolf.
+3) Be inside a cell that is not where the marketplace OR Brynjolf is, aka, not Riften. (the stables work fine for this purpose)
+4) Get to 10am gametime outside.
+5) Save your game.
+6) Exit Wildlander and re-initialize using the Wildlander Launcher.
+7) Load your game.
+8) Go to the riften marketplace and allow Brynjolf to come up to you and start the conversation.
+9) Complete the marketplace quest by planting the ring on Brand-Shei.
+10) Talk to Brynjolf once that is complete.
+
+Note: If Brynjolf is not at the ragged flagon when you get there for the second quest, then save your game, open up a prior save where you can select Brynjolf's body using the console, then reload your game in the ragged flagon and enter this, without quotation marks, into the console: "moveto player"
+
 
 ### Dampened Spirits doesn't start
 
 Occurs if you have *any* other thieves guild quests active when Brynjolf directs you to maven. 
 
 Make sure you finish (or quit) any jobs you have active for Vex, Delvin or Tonika before handing in a Loud and Clear.
+
+Failing that - After complateing, but before handing in a Loud and Clear - wait 24 hours in game.
+
+### Brynjolf is stalking me!
+
+Enter in console: completequest TG03
 
 ---
 # Mod Issues.
