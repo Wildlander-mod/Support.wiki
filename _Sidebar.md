@@ -1,4 +1,4 @@
-* [To DO list](https://github.com/Wildlander-mod/Support/wiki/toDO)
+* [To-DO list](https://github.com/Wildlander-mod/Support/wiki/toDO)
 * [Submitting a page/Correction](https://github.com/Wildlander-mod/Support/wiki/Pages)
 
 ## Support
@@ -39,7 +39,7 @@
  
 ### Hints and Tips
 * [Before Moving your character](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks)
-* [Do's & Dont's](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#dos-and-donts)
+* [Do's & Don't's](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#dos-and-donts)
 * [Hints & Tricks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#hints--tips)
 * [Horses](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#horses)
 * [Opening locks](https://github.com/Wildlander-mod/Support/wiki/Tips-and-Tricks#how-to-open-locks)
@@ -112,11 +112,11 @@
 
 ## Cheat Sheets
 * [Alchemy Recipes (cheat sheet)](https://github.com/Wildlander-mod/Support/wiki/Alchemy-Recipes)
-* [Alchemy Ingridient Effect List](https://github.com/Wildlander-mod/Support/wiki/Alchemy-Ingridient-Effect-List)
-* [Spell Research Cheat Sheet (Artefact)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Artefact))
+* [Alchemy Ingredient Effect List](https://github.com/Wildlander-mod/Support/wiki/Alchemy-Ingridient-Effect-List)
+* [Spell Research Cheat Sheet (Artifact)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Artefact))
 * [Spell Research Cheat Sheet (Alchemy)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research---Cheat-Sheet-(Alchemy))
 * [Spell Research Cheat Sheet (Spells)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Spells))
-* [Spell Research Cheat Sheet (Elixers)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Elixers))
+* [Spell Research Cheat Sheet (Elixirs)](https://github.com/Wildlander-mod/Support/wiki/Spell-Research-Cheat-Sheet-(Elixers))
 * [Smithing Book Locations](https://github.com/Wildlander-mod/Support/wiki/Smithing-Book-Locations)
 * [UESP Skill Book locations](https://en.uesp.net/wiki/Skyrim:Skill_Books)
 * [Mine Locations & Contents](https://github.com/Wildlander-mod/Support/wiki/Mine-locations-and-contents.)
@@ -129,7 +129,7 @@
 * [Launcher Change log](https://github.com/Wildlander-mod/Launcher/blob/main/CHANGELOG.md)
 * [Requiem WIKI](https://www.reddit.com/r/skyrimrequiem/wiki/index)
 * [UESP Interactive Skyrim Map](https://srmap.uesp.net/)
-* [UESP Interactive Solsthiem Map](https://dbmap.uesp.net/)
+* [UESP Interactive Solstheim Map](https://dbmap.uesp.net/)
 
 ## Community
 * [Challenges](https://github.com/Wildlander-mod/Support/wiki/Challenges)
@@ -137,3 +137,4 @@
 ## Modlists
 * [V1.0.0](https://github.com/Wildlander-mod/Support/wiki/V1.0.0)
 * [V1.1.0 - V1.1.5](https://github.com/Wildlander-mod/Support/wiki/V1.1.0)
+* [V1.1.6 - current](https://github.com/Wildlander-mod/Support/wiki/1.1.6)
