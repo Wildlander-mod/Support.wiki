@@ -1,14 +1,15 @@
-![image](https://user-images.githubusercontent.com/26418143/144291957-c00567fb-bc21-44e7-b36d-6e8453d277d7.png)
+![Image](https://user-images.githubusercontent.com/26418143/144291957-c00567fb-bc21-44e7-b36d-6e8453d277d7.png)
 
 ------
+
 - [What is Wildlander?](#what-is-wildlander)
 - [How do I donate to the project?](#how-do-i-donate-to-the-project)
 - [Wildlander and Antiviruses](#wildlander-and-antiviruses)
 - [Do I need to uninstall Ultsky?](#do-i-need-to-uninstall-ultsky)
 - [What version of Special Edition is needed?](#what-version-of-special-edition-is-needed)
-- [Do I need to buy the The Elder Scrolls V: Skyrim Anniversary Upgrade DLC?](#do-i-need-to-buy-the-the-elder-scrolls-v-skyrim-anniversary-upgrade-dlc)
+- [Do I need to buy The Elder Scrolls V: Skyrim Anniversary Upgrade DLC?](#do-i-need-to-buy-the-elder-scrolls-v-skyrim-anniversary-upgrade-dlc)
 - [Can I add the Creation Club content / Anniversary Edition DLC to my Wildlander install?](#can-i-add-the-creation-club-content--anniversary-edition-dlc-to-my-wildlander-install)
-- [I already have Legendary Edition of Skyrim, why do I need to buy Special Edition?](#i-already-have-skyrim-legendary-edition-why-do-i-need-to-buy-special-edition))
+- [I already have Skyrim: Legendary Edition, why do I need to buy Special Edition?](#i-already-have-skyrim-legendary-edition-why-do-i-need-to-buy-special-edition)
 - [When is Ultimate Skyrim returning?](#when-is-ultimate-skyrim-returning)
 - [How long to download without Nexus Premium?](#how-long-to-download-without-nexus-premium)
 - [Can I see the mod lists?](#can-i-see-the-mod-lists)
@@ -17,7 +18,7 @@
 - [How do I update to the current version?](#how-do-i-update-to-the-current-version)
 - [Do I have to update?](#do-i-have-to-update)
 - [How do I uninstall?](#how-do-i-uninstall)
-- [Can I remove the downloads folder?](#can-i-remove-the-downloads-folder)
+- [Can I remove the downloads' folder?](#can-i-remove-the-downloads-folder)
 - [Wabbajack Installation Issues](#wabbajack-installation-issues)
   - [Do I have to install both game and downloads to same drive?](#do-i-have-to-install-both-game-and-downloads-to-same-drive)
   - [How much drive space do I need?](#how-much-drive-space-do-i-need)
@@ -54,18 +55,19 @@
   - [Why can't I Fast Travel](#why-cant-i-fast-travel)
   - [My game freezes during loading screens.](#my-game-freezes-during-loading-screens)
   - [How do I change the difficulty](#how-do-i-change-the-difficulty)
-  - [I contracted Sanguinare Vampiris and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-cant-sleep)
+  - [I contracted Sanguinare Vampiris, and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-cant-sleep)
   - [Can I remove Block/Parry from control](#can-i-remove-blockparry-from-control)
-  - [How do i put my shield on my back](#how-do-i-put-my-shield-on-my-back)
-  - [Nighteye is too dark](#nighteye-is-too-dark)
+  - [How do I put my shield on my back](#how-do-i-put-my-shield-on-my-back)
+- [Add 'Player' or 'NPC' flags to enable.](#add-player-or-npc-flags-to-enable)
+  - [Night eye is too dark](#night-eye-is-too-dark)
   - [How Do I Enable Permadeath](#how-do-i-enable-permadeath)
-  - [Why are Killmoves disabled?](#why-are-killmoves-disabled)
+  - [Why are Kill moves disabled?](#why-are-kill-moves-disabled)
 - [**Questing Questions**](#questing-questions)
   - [How do I start the main quest](#how-do-i-start-the-main-quest)
   - [Why can't I obtain the Dragonstone](#why-cant-i-obtain-the-dragonstone)
   - [How do I Become Thane of Whiterun](#how-do-i-become-thane-of-whiterun)
   - [I can't start the Thieves Guild through Brynjolf](#i-cant-start-the-thieves-guild-through-brynjolf)
-  - [How do I start the Dragonborn questline](#how-do-i-start-the-dragonborn-questline)
+  - [How do I start the Dragonborn quest line](#how-do-i-start-the-dragonborn-quest-line)
   - [How do I progress the companions storyline](#how-do-i-progress-the-companions-storyline)
 - [**Crafting Questions**](#crafting-questions)
   - [How do I craft Snowberry Extract](#how-do-i-craft-snowberry-extract)
@@ -75,7 +77,7 @@
 
 Wildlander is the new name for "Ultimate Skyrim SE". We chose to rebrand the project to separate it from the Ultimate Skyrim list and reduce confusion.
 
-The Wildlander modlist is a complete rebuild from the ground up so some of the features you maybe used to are not available because they haven't been converted to SE and/or it was too complex for us to do so. An example of this is "Atronoch Crossing" Additionally, some of the mods which ARE available for SE have major changes which would require rebalancing, such as "Hejarchen Farm," or simply don't work such as in the case of "Dark Dungeons," "Locked City Gates," and the full version of "Enhanced Skyrim Factions: The Companions."
+The Wildlander mod list is a complete rebuild from the ground up so some of the features you maybe used to are not available because they haven't been converted to SE and/or it was too complex for us to do so. An example of this is "Atronoch Crossing" Additionally, some of the mods which ARE available for SE have major changes which would require rebalancing, such as "Hjarchen Farm," or simply don't work such as in the case of "Dark Dungeons," "Locked City Gates," and the full version of "Enhanced Skyrim Factions: The Companions."
 
 This isn't to say some of these features won't return in some fashion in the next few builds, just that they didn't make the deadline for compatibility for this one. 
 
@@ -84,7 +86,7 @@ You can download and install from [here](https://www.wildlandermod.com/download)
 ----
 # How do I donate to the project?
 
-If you would like to buy your friendly neighbourhood support person a drink: https://ko-fi.com/wildlanderteam
+If you would like to buy your friendly neighborhood support person a drink: https://ko-fi.com/wildlanderteam
 
 Or support Dylan himself on Patreon: https://www.patreon.com/dylanbperry 
 
@@ -93,13 +95,13 @@ Or support Dylan himself on Patreon: https://www.patreon.com/dylanbperry
 
 Several Antivirus programs are known to cause issues with the list.
 
-1) BitDefender
+1) Bitdefender
 
-        * Does not like Wabbajack's Downgrading routine and can cause corruption preventing the game to launch.
+        * Does not like Wabbajack's Downgrading routine and can cause corruption, preventing the game to launch.
         * Causes crashes while saving.
 
-        Recommendations: Disable BitDefender during wabbajack install. Apply the following fixes after install to prevent crash on save
-              a) Easy solution - Turn off Advance Threat Defence when playing wildlander
+        Recommendations: Disable Bitdefender during Wabbajack install. Apply the following fixes after install to prevent crash on save
+              a) Easy solution - Turn off Advance Threat Defense when playing Wildlander
               b) proper Solutions Add a ADT exception for Wildlander\game-files\Stock Game\SkyrimSE.exe
 
               If you also have "Ransomware Remediation" on Add Wildlander\game-files\ModOrganizer.exe       
@@ -107,58 +109,60 @@ Several Antivirus programs are known to cause issues with the list.
 2) Webroot
 
         *  Webroot Antivirus is completely incompatible with the .net Crash logging mod we use in the pack. It will cause a crash on Startup. 
-           To Play you need to shut down the antivirus completely from the system tray. 
+           To play, you need to shut down the antivirus completely from the system tray. 
            There are no options you can tick, and no exclusions you can apply to make this antivirus play nice.
 
 ![img](https://media.discordapp.net/attachments/881254575640838254/937500500360851466/unknown.png) 
 
-3) Mcaffee Antivirus is known to cause a corruption in the Skyrim downgrade during installation.
+3) McAfee Antivirus is known to cause a corruption in the Skyrim downgrade during installation.
 
-         1) Disable Mcaffee 
+         1) Disable McAfee 
          2) Delete game-files\Stock game
-         3) Rerun Step 2 - Wildlander.wabbajack, choosing Overwrite installation and wait for install to complete.
+         3) Rerun Step 2 - Wildlander.Wabbajack, choosing Overwrite installation and wait for install to complete.
          4) you should now be able to launch.
 
 4) Norton
 
-If using Norton and it blocks the launcher for intrusive activity (During start up - while its checking for updates) you may want to configure these settings: https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/ to exclude a URL or domain from monitoring URL: https://github.com/Wildlander-mod/Launcher/releases
+If using Norton, and it blocks the launcher for intrusive activity (During start up - while it's checking for updates) you may want to configure these settings: https://support.norton.com/sp/en/uk/home/current/solutions/v15471442/ to exclude a URL or domain from monitoring URL: https://github.com/Wildlander-mod/Launcher/releases
 
 
 ----------
 
 # Do I need to uninstall Ultsky?
 
-Not unless your short of hard drive space - Ultsky uses Oldrim, Wildlander uses new.
+Not unless you're short of hard drive space - Ultsky uses Oldrim, Wildlander uses new.
 
 ----------
 
 # What version of Special Edition is needed?
 
-The Steam version of Elder Scrolls V: Skyrim Special Edition - Update 1.6.629 (AKA the free Anniversary update) installed in English (https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/). You do **not** need Elder Scrolls V: Skyrim Anniversary Upgrade which is a DLC made available at the same time
+The Steam version of Elder Scrolls V: Skyrim Special Edition - Update 1.6.629 (AKA the free Anniversary update) installed in English (https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/). You do **not** need Elder Scrolls V: Skyrim Anniversary Upgrade, which is a DLC made available at the same time
 
 If you have downgraded back to Special edition version 1.5.97, you will need to verify game files.
 
+
+
 ----------
 
-# Do I need to buy the The Elder Scrolls V: Skyrim Anniversary Upgrade DLC?
+# Do I need to buy The Elder Scrolls V: Skyrim Anniversary Upgrade DLC?
 
-No. It is is not required to play Wildlander. 
+No. It is not required to play Wildlander. 
 
-We use a install method called stock game which copies the skyrim files we need to the wildlander directory. This method allows you to have wildlander, and a seperate steam install of skyrim.
+We use an installation method called stock game, which copies the Skyrim files we need to the Wildlander directory. This method allows you to have Wildlander, and a separate steam installation of Skyrim.
 
-If you already have the DLC you can still install the content as we will simply ignore it during the install process and not copy it over. 
+If you already have the DLC, you can still install the content, as we will simply ignore it during the installation process and not copy it over. 
 
 ----------
 
 # Can I add the Creation Club content / Anniversary Edition DLC to my Wildlander install?
 
-No, This content counts as customisation. It is Unsupported and Untested. Some of them are known to conflict and cause CTD's with other mods in the list.
+No, This content counts as customization. It is Unsupported and Untested. Some of them are known to conflict and cause CTD's with other mods in the list.
 
 ----------
 
 # I already have Skyrim: Legendary Edition, why do I need to buy Special Edition?
 
-Special Edition is a completely different version of game engine (64 bit instead of 32 bit). Wildlander requires the 64 bit game engine, as it uses mods which require the 64bit version of SKSE. Therefore Wildlander cannot be installed on Legendary Edition.
+Special Edition is a completely different version of game engine (64 bit instead of 32 bit). Wildlander requires the 64-bit game engine, as it uses mods which require the 64bit version of SKSE. Therefore, Wildlander cannot be installed on Legendary Edition.
 
 ----------
 
@@ -193,25 +197,27 @@ Yes - Click [Here](https://github.com/Wildlander-mod/Support/wiki/Changes-From-U
 
 # Does this mod pack support other languages?
 
-No and if you try then SKSE crashes from Mod Organizer. You will need to install English Skyrim - Special Edition to play this modpack.
+No, and if you try, then SKSE crashes from Mod Organizer. You will need to install English Skyrim - Special Edition to play this modpack.
 
 ----------
 
 # How do I update to the current version?
 
-Backup any changes you have made to the modlist since your original install as these will be lost. If you want to keep any mods you've added to your personal install, rename those mods to start with `[NoDelete]` to force Wabbajack to skip those files. Note that support still won't be officially provided; use this feature at your own discretion. 
+Backup any changes you have made to the modpack since your original install, as these will be lost. If you want to keep any mods you've added to your personal install, rename those mods to start with `[NoDelete]` to force Wabbajack to skip those files. Note that support still won't be officially provided; use this feature at your own discretion. 
 
 Then follow the instructions [here](https://github.com/Wildlander-mod/Support/wiki/How-to-update)
 
 The latest version will always be available [here](https://www.wildlandermod.com/download) for clean installations
 
-Please Note: Some updates will require a brand new game and are not save compatible.
+Please Note: Some updates will require a brand-new game and are not save compatible.
 
 ----------
 
 # Do I have to update?
 
-No. All updates require you to manually run wabbajack to download and install the latest mods for the new build.
+No. All updates require you to manually run Wabbajack to download and install the latest mods for the new build.
+
+
 
 ----------
 
@@ -221,13 +227,13 @@ We're sorry to see you leave!
 
 Uninstalling Wildlander is a simple matter of deleting the installation folder.
 
-Uninstalling the launcher requires you to use Windows "Add / remove program" functionality.
+Uninstalling the launcher requires you to use Windows “Add / remove program” functionality.
 
 ----------
 
-# Can I remove the downloads folder?
+# Can I remove the downloads' folder?
 
-Yes, but if you want to install a update, or repair your install you would need to redownload all 500+ mods.
+Yes, but if you want to install an update, or repair your install, you would need to redownload all 500+ mods.
 
 You can however safely move your download folder to another hard drive.
 
@@ -256,14 +262,14 @@ Around 120gb.
 
 ## Do I need to download everything if I plan on playing potato?
 
-Yes. Wabbajack wont install unless it has all mods. Creating a list for potato users only is not easy to do and would require a completely separate Wabbajack installer.
+Yes. Wabbajack won't install unless it has all mods. Creating a list for potato users only is not easy to do and would require a completely separate Wabbajack installer.
 
 ----------
 
 
 ## Can I just download the Graphics only?
 
-No. Again this would be a completely separate list which would need its own separate Wabbajack installer.
+No. Again, this would be a completely separate list which would need its own separate Wabbajack installer.
 
 ----------
 
@@ -271,14 +277,14 @@ No. Again this would be a completely separate list which would need its own sepa
 
 Check Task Manager. If Wabbajack is not using any network resources, it is likely the download has failed/timed out. If this is the case, then please use the suggestions below:
 
-1.  Close and restart Wabbajack. Start the Wildlander install process again, entering same criteria as originally. Wababjack will CRC check your existing files and should resume where it failed and complete the install without any further intervention.
+1.  Close and restart Wabbajack. Start the Wildlander install process again, entering the same criteria as originally. Wababjack will CRC check your existing files and should resume where it failed and complete the installation without any further intervention.
 2.  If you are experiencing issues with Wabbajack repeatedly failing to download one or more files (same files every time), try enabling the Network Workaround in Wabbajack settings.
 
 [![img](https://camo.githubusercontent.com/72d29a1cda8ff5fa29f42ff8232ea890764cbae1c17344c50a8deea51645cf3c/68747470733a2f2f696d616765732d6578742d322e646973636f72646170702e6e65742f65787465726e616c2f4f506f423576314f734e516c3749315f592d2d636a3967527567553759734f4655536b47633234345753632f68747470732f692e6962622e636f2f4644504472666b2f446973636f72642d56504e2e706e67)](https://camo.githubusercontent.com/72d29a1cda8ff5fa29f42ff8232ea890764cbae1c17344c50a8deea51645cf3c/68747470733a2f2f696d616765732d6578742d322e646973636f72646170702e6e65742f65787465726e616c2f4f506f423576314f734e516c3749315f592d2d636a3967527567553759734f4655536b47633234345753632f68747470732f692e6962622e636f2f4644504472666b2f446973636f72642d56504e2e706e67)
 
 3) If that does not resolve the issue, try using a VPN service such as Cloudflare WARP or ProtonVPN. (Wildlander is not affiliated with and does not endorse any specific VPN service. We do not provide user support for VPN services. Use at your own discretion.)
 
-4) If the above suggestions fail then manually download the file using the following procedure:
+4) If the above suggestions fail, then manually download the file using the following procedure:
 
 If these files hang, manually download that file, or files, and add them to your Wabbajack specified download folder while it is still zipped.
 
@@ -286,18 +292,18 @@ You may need to use a VPN and/or different browsers to download these files. We 
 
 ![img](https://cdn.discordapp.com/attachments/881254575640838254/929341753885085738/unknown.png)
 
-Search this for the failing mod(s) https://github.com/wabbajack-tools/mod-lists/blob/master/reports/Wildlander/wildlander/status.md  Manually download and copy the files, still zipped into your wildlander download folder. Once done - restart wabbajack install process one last time.
+Search this for the failing mod(s) https://github.com/wabbajack-tools/mod-lists/blob/master/reports/Wildlander/wildlander/status.md  Manually download and copy the files, still zipped into your Wildlander download folder. Once done—restart Wabbajack install process one last time.
 
 ----------
 
 ## Getting a download failed on Original Skyrim files
 
-If you get the following error - Make sure Steam is installed in English, validate your game files in Steam. Steam > Right Click > Properties > Local files tab
-- Unable to download Skyrim_Default.ini
+If you get the following error—Make sure Steam is installed in English, validate your game files in Steam. Steam > Right Click > Properties > Local files tab
+ - Unable to download Skyrim_Default.ini
 
-Wildlander requires an up to date steam install of special edition (also known as the Anniversary Edition - Update 1.6.353) , If you get any of the following - update your Skyrim (or verify your install).
+Wildlander requires an up-to-date steam installation of special edition (also known as the Anniversary Edition - Update 1.6.353), If you get any of the following—update your Skyrim (or verify your install).
 
-- Unable to download Skyrim.ccc 
+- Unable to download Skyrim.ccc
 - Unable to download SkyrimSE.exe 
 - Unable to download Data_Dawnguard.esm 
 - Unable to download Data_Dragonborn.esm 
@@ -328,15 +334,15 @@ Quality Drop down
 
 These are your standard Skyrim parameters. The Graphics dropdown determines the quality of basic graphical elements, such as the draw distance of grass and shadows, the number of effects visible at once, and the quality of distant objects. These elements use a mix of CPU and GPU.
 
-- Ultra  - Everything on, All the bells and whistles - For "beast" PC's
+- Ultra  - Everything on, All the bells and whistles—For “beast” PC's
 - High   - Reduced Draw distances compared to Ultra, but still the full mod package.
 - Medium - Reduced Draw distances compared to High, but still the full mod package.
 - Low    - No grass, no shadows, but still the full mod package.
-- Potato - Stripped down lists for PC's which were build when oldrim was first released. 
+- Potato - Stripped down lists for PCs which were build when oldrim was first released. 
 
 Shaders Drop down
 
-These control the level of ENB Shaders being applied. The Shaders dropdown determines the quality of post-processing effects, such as environment lighting, particle lighting, ambient occlusion, sun rays, and water effects. These elements are very heavy on the GPU.
+These control the level of ENB Shaders being applied. The Shaders' dropdown determines the quality of post-processing effects, such as environment lighting, particle lighting, ambient occlusion, sun rays, and water effects. These elements are very heavy on the GPU.
 
 - High   - Default Zangdar's ENB Everything on, All the bells and whistles 
 - Low    - Zangdar ENB Performance pre-set W/o Ambient Occlusion 
@@ -346,7 +352,7 @@ These control the level of ENB Shaders being applied. The Shaders dropdown deter
 ## Get-cimInstance Error on launch of game
 ![image](https://user-images.githubusercontent.com/26418143/162614762-bc1ea263-2e61-4e68-9669-c580f157dac8.png)
 
-This error occurs when the winmgmt service is corrupt or crashed. it can be simply repaired by
+This error occurs when the winmgmt service is corrupt or crashed. It can be simply repaired by
 
 Open Command prompt and typing the following 3 commands
 
@@ -361,13 +367,13 @@ Winmgmt /verifyrepository should say it's consistent.
 
 ![image](https://user-images.githubusercontent.com/26418143/166228493-43f26798-a7d4-4d04-84e1-e1a8a5ce0c47.png)
 
-Generally this is caused by a Environment variable fault with powershell not in the "System Variables" 'PSmodulePath' or the 'Path' Environment variables (it needs to be in both).
+Generally this is caused by an Environment variable fault with PowerShell not in the “System Variables” 'PSmodulePath' or the 'Path' Environment variables (it needs to be in both).
 
-type "envir" in the "Search the web and Windows" box and selected "Edit environment variables for your account" under the "Best Match".
+Type “envir” in the “Search the web and Windows” box and selected “Edit environment variables for your account” under the “Best Match”.
 
-Path should contain a entry for your equivalent of "C:\windows\System32\WindowsPowerShell\v1.0\"
+Path should contain an entry for your equivalent of “C:\windows\System32\WindowsPowerShell\v1.0\”
 
-PSmodulePath should contain a entry for "%SystemRoot%\system32\WindowsPowerShell\v1.0\Modules" and "%ProgramFiles%\WindowsPowerShell\Modules"
+PSmodulePath should contain an entry for “%SystemRoot%\system32\WindowsPowerShell\v1.0\Modules” and “%ProgramFiles%\WindowsPowerShell\Modules”
 
 ----------
 ## Game doesn't boot when launching SKSE / Cannot Start SKSE_Loader Error
@@ -376,9 +382,9 @@ PSmodulePath should contain a entry for "%SystemRoot%\system32\WindowsPowerShell
 
 Ensure the following:
 
-1.  Check that your Antivirus is not flagging SKSE or any Skyrim related files (best Solution is to add Antivirus exceptions to the Wildlander Directory and subdirectories.
+1.  Check that your Antivirus is not flagging SKSE or any Skyrim related files, the best Solution is to add Antivirus exceptions to the Wildlander Directory and subdirectories.
     
-2.  Make sure you content folder contains usvfs_proxy_x64.exe & usvfs_proxy_x86.exe. If these files are missing its likely your anti-virus has moved them to the virus vault.
+2.  Make sure your content folder contains usvfs_proxy_x64.exe & usvfs_proxy_x86.exe. If these files are missing, it's likely your antivirus has moved them to the virus vault.
     
 3.  Restore missing files from Mod Organiser Zip file in your Wildlander\download directory if you cannot find them in the virus vault
 
@@ -387,11 +393,11 @@ Ensure the following:
 
 V1.0 issue only.
 
-You may see a dialog popup saying preparing VFS and/or a command window.
+You may see a dialog pop-up saying preparing VFS and/or a command window.
 
 Firstly - Make sure you are logged into the steam account which owns Skyrim.
 
-If you are - You are missing a prerequisite from the install guide. https://www.wildlandermod.com/download#before-we-begin
+If you are - You are missing a prerequisite from the installation guide. https://www.wildlandermod.com/download#before-we-begin
 
 Download https://aka.ms/vs/16/release/vc_redist.x64.exe
 
@@ -401,13 +407,14 @@ AND https://download.visualstudio.microsoft.com/download/pr/fccf43d2-3e62-4ede-b
 
 Install ALL THREE. Yes, even the one which says consoles. Yes, we are SURE you need it. 
 
-if you have them - repair them anyway. Make sure you reboot.
+If you have them - repair them anyway. Make sure you reboot.
+
 
 ----
 
 ## Update/Install of launcher is Hanging  
 
-Firstly - try a PC reboot, its possible that one of the files we use is locked by a crashed session of Wildlander.
+Firstly—try a PC reboot, it's possible that one of the files we use is locked by a crashed session of Wildlander.
 
 Uninstall the launcher from Add-remove programs, then download and manually install the most recent from https://github.com/Wildlander-mod/Launcher/releases/ 
 
@@ -417,24 +424,24 @@ Uninstall the launcher from Add-remove programs, then download and manually inst
 
 ## I'm nosey, There are Errors in mod organizer, why is this stuff disabled
 
-    1) Reporting files in the overwrite - these are your crash logs
-    2) All the Npc overhauls are disabled - They are supposed to be - they are just Dummy files to ensure the authors get download credit - Hence "DEV RESOURCES" label.
-    3) There are mods with Red X's - these are merged into the wildlander ESP - its perfectly normal
-    4) Mod XXX is out of date - Perfectly normal for modlists to have older versions of mods, Some mods update several times a month and the list wont ever be able to keep up.
+    1) Reporting files in overwrite folder—these are your crash logs
+    2) All the NPC overhauls are disabled—They are supposed to be—they are just dummy files to ensure the authors get download credit—Hence “DEV RESOURCES” label.
+    3) There are mods with Red X's—these are merged into the Wildlander ESP—it's perfectly normal
+    4) Mod XXX is out of date—Perfectly normal for mod lists to have older versions of mods, Some mods update several times a month and the list won't ever be able to keep up.
 
-Finally - your should be using the launcher to play - entering mod organizer is unnecessary unless you are running Window 7. 
+Finally, you should be using the launcher to play—entering mod organizer is unnecessary unless you are running Window 7. 
 
 ---------
 
 ## Mod X has been updated, can I install that
 
-No, For stability reasons - only the versions installed by wabbajack are supported.
+No, For stability reasons—only the versions installed by Wabbajack are supported.
 
 ----------
 
 ## Can I remove/disable mod X
 
-Many mods have a Mod Configuration Menu (MCM) where they can be turned off. You cannot disable anything completely from Mod Organiser - this will deny you access to support.
+Many mods have a Mod Configuration Menu (MCM) where they can be turned off. You cannot disable anything completely from Mod Organizer—this will deny you access to support.
 
 ----------
 
@@ -443,68 +450,68 @@ Currently, we are not supporting any form of modification of Wildlander.
 
 Any modifications are done at your own risk and will deny you access to support.
 
-Changing the mod list - even simple changes can break mod lists in surprising ways.  Requiem touches all parts of Skyrim and generally requires patches to add anything. 
+Changing the mod list—even simple changes can break mod lists in surprising ways.  Requiem touches all parts of Skyrim and generally requires patches to add anything. 
 
-If you want to do it anyway - I will give this free advise - don't run LOOT, it will break the modlist any mods should be added and ordered manually..
+If you want to do it anyway—I will give this free advice—don't run LOOT, it will break the mod list any mods should be added and ordered manually.
 
 ---
 ##  But I want CBBE/UNP nudes
-Answer is still no - go straight to horny jail, do not pass go, do not collect 200 septims.
+Answer is still no—go straight to horny jail, do not pass go, do not collect 200 septims.
 
 ---
 # **Gameplay Questions**
 
 ## Can I see a list of Known issues
 
-Sure - Here's a [link](https://github.com/Wildlander-mod/Support/wiki/Known-Issues)
+Sure—Here's a [link](https://github.com/Wildlander-mod/Support/wiki/Known-Issues)
 
 ----------
 
 ## How can I see the keybindings
 
-The in-game hotkey F11 will bring up a Gamepad / keyboard layout of all key bindings. F11 again will hide it.
+The in-game hotkey F11 will bring up a Game pad / keyboard layout of all key bindings. F11 again will hide it.
 
 ----------
 
 ## My keybindings don't work
 
-Dylan is based in the US - so the key bindings were based on a standard QWERTY US keyboard.
+Dylan is based in the US—so the key bindings were based on a standard QWERTY US keyboard.
 
-For any other types of keyboards you will need to rebind the keys yourself from the mcm menus.
+For any other types of keyboards, you will need to rebind the keys yourself from the MCM menus.
 
 There is an appropriate guide [here](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
 
 ----------
 
-### How Do I do a customised start (vampire, werewolf, no perks)
+### How Do I do a customized start (vampire, werewolf, no perks)
 
-When you get the message that its finalising Wildlander and have clicked OK - hit F10.
+When you get the message that it's finalizing Wildlander and have clicked OK—hit F10.
 
 Wildlander will then go into manual configuration mode.
 
-once you get the message warning you that you hit f10. Hit ok then escape
+Once you get the message warning you that you hit f10. Hit ok, then escape.
 
-Then go to mod configuration menu and Skyrim unbound and customise how you want to start exactly.
+Then go to mod configuration menu and Skyrim unbound and customize how you want to start exactly.
 
 ----------
 ## Some sounds aren't playing, how do I Fix?
 
 If you can not hear most of the combat sounds such as swings a sword, use a spell (ex: flame, heal, etc.), opens a container, footsteps, etc. However, talking to NPCs, drawing or sheathing a sword and wolves in the background sounds do work. 
 
-Apparently, if you install Steam on an alternate drive other then C:, this was a known issue. If you do not want to reinstall the game and list on you C: drive, a quick fix originally posted by Kepache is as follows:
+Apparently, if you install Steam on an alternate drive other than C:, this was a known issue. If you do not want to reinstall the game and list on your C: drive, a quick fix originally posted by Kepache is as follows:
 
-1. First download and install Link Shell Extension which can be found here: http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html.
+1. First download and install Link Shell Extension, which can be found here: http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html.
 2. Navigate to your Skyrim/Data folder and look for a file named Skyrim - Sounds.bsa. Copy this file and paste it somewhere on your main drive (I suggest creating a folder for this purpose).
 3. Delete Skyrim - Sounds.bsa from the Data folder.
-4. Go back to where you copied Skyrim - Sounds.bsa on your main drive. Right click on it and you should see an option that says "Pick Link Source". Click that.
-5. Go back to your Skyrim/Data folder. Right click anywhere and choose "Drop As" and then "Symbolic Link". You will see your sounds file with a shortcut symbol.
+4. Go back to where you copied Skyrim - Sounds.bsa on your main drive. Right click on it, and you should see an option that says “Pick Link Source”. Click that.
+5. Go back to your Skyrim/Data folder. Right click anywhere and choose “Drop As” and then “Symbolic Link”. You will see your sounds file with a shortcut symbol.
 
 You also need to do the above for Skyrim - Voices_en0.bsa also found in the Skyrim Data folder
 
-You may need to do it for the following 3 folders - Some people do, some dont
-1) Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE - All files in sound subdirectory
-2) Immersive Sound - Compendium sound folder found in Game-files\mods\Immersive Sounds - Compendium - All Files in sound subdirectory
-3) Unofficial High Definition Audio Project - all BSA files in all three folders found in Game-files\mods
+You may need to do it for the following 3 folders—Some people do, some don't
+1) Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE—All files in sound subdirectory
+2) Immersive Sound – Compendium sound folder found in Game-files\mods\Immersive Sounds – Compendium – All Files in sound subdirectory
+3) Unofficial High Definition Audio Project – all BSA files in all three folders found in Game-files\mods
 
 ----------
 
@@ -512,17 +519,17 @@ You may need to do it for the following 3 folders - Some people do, some dont
 
 Only affects version 1.0.
 
-You need a book called The Craftsman's Manual in your inventory. It can be purchased from most blacksmiths. Most of the Requiem crafting perks require their own books, some of which can be bought while others must be found in the world.
+You need a book called The Craftsman's Manual in your inventory. It can be purchased from most blacksmiths. Most of the Requiem crafting perks require their own books, some of which can be bought, while others must be found in the world.
 
-for 1.1 onwards - if you want to re-enable the functionality, then you can do so from the Requiem MCM.
+For 1.1 onwards—if you want to re-enable the functionality, then you can do so from the Requiem MCM.
 
 ----------
 
 ## Why can't I run or Why is my stamina going down for no reason
 
-Requiem applies a Stamina draining effect when you run, and when you wear Armor without the first perk in the heavy/evasion Armor tree. Running is the normal speed you move at if you aren't sprinting or specifically holding down the “walk” button. To combat this, make sure to buy food with a “Regenerate 1 stamina per second for X seconds” effect and keep that buff up at all times.
+Requiem applies a Stamina draining effect when you run, and when you wear Armor without the first perk in the heavy/evasion Armor tree. Running is the normal speed you move as if you aren't sprinting or specifically holding down the “walk” button. To combat this, make sure to buy food with a “Regenerate 1 stamina per second for X seconds” effect and keep that buff up at all times.
 
-**NO YOU CANNOT DISABLE IT, PLEASE DON'T ASK!**
+**NO, YOU CANNOT DISABLE IT, PLEASE DON'T ASK!**
 
 ----------
 
@@ -534,21 +541,21 @@ Requiem's Gods are unforgiving of crime. Too much crime and they will no longer 
 
 ## Why am I not healing
 
-Requiem disables passive health regeneration, you will need to obtain a healing poltice or a potion to regenerate health.
+Requiem disables passive health regeneration, you will need to obtain a healing poultice or a potion to regenerate health.
 
 ----------
 
 ## Lights are flickering on and off
 
-Most noticeable in Breezehome but can happen everywhere.
+Most noticeable in Breezehome, but can happen everywhere.
 
-This is caused by Skyrim's engine limitation of 4 light sources in a area. when you look in a area with more than 4 light sources they alternate/cycle and turn on and off.
+This is caused by Skyrim's engine limitation of 4 light sources in an area. When you look in an area with more than 4 light sources, they alternate/cycle and turn on and off.
 
 ----------
 
 ## Why is everything so expensive in shops
 
-You're Naked - Put some clothes on ya filthy animal!
+You're Naked—Put some clothes on, ya filthy animal!
 
 ----------
 
@@ -563,28 +570,31 @@ SetPlayerAIDriven 0
 ```
 
 ----
+
+
+
 ## Why can't I Fast Travel
 
-in 1.1 - a SKSE mod disables fast travel around the map. (as do the below MCM settings). This can be configured in DisableFastTravel.ini Inside of the mod itself.
+in 1.1 – a SKSE mod disables fast travel around the map. (as do the below MCM settings). This can be configured in DisableFastTravel.ini Inside the mod itself.
 
-In 1.0 Requiem and sunhelm both disables Fast travel. There are multiple methods of moving around the map quickly without using this - There are boats near most large area of water, and Carriage drivers at the cities.
+In 1.0 Requiem and Sunhelm both disables Fast travel. There are multiple methods of moving around the map quickly without using this – There are boats near most large area of water, and Carriage drivers at the cities.
 
 ----------
 ## My game freezes during loading screens.
 
-The game will pause if you are alt-tabbed out - including load screens. Make sure skyrim window has focus.
+The game will pause if you are alt-tabbed out – including load screens. Make sure Skyrim window has focus.
 
 Can also be caused by :-
--   Your PC being below the minimum requirements to play the pack as shown on the install Readme. You can try running without a ENB from the launcher.
--   Wildlander folders(or subfolders) being read-only.
--   Wildlander being on a different drive to skyrim - Only resolution to this is to move Wildlander to same hard drive.
--   Wildlander being installed inside of program files - Move the Wildlander folder outside of program files.
--   Additional mods in skyrim\data folder from previous modding or workshop subscriptions are causing a conflict.
--   Conflict between AMD drivers and the ENB - only resolution to this is to either roll back until you find working AMD drivers or disable ENB graphics until a working driver is available.
--   A Corrupt Skyrim installation (to check, launch skyrim from steam and see if it crashes on loading screen)
--   Antivirus real-time scanning your Wildlander folders - add it to your exceptions.
--   You have lost permissions to write to "my documents\My Games\Skyrim" or Wildlander install folder
--   Onedrive and/or dropbox is Syncing your "my documents\My Games\Skyrim" or Wildlander install folder
+-   Your PC being below the minimum requirements to play the pack as shown on the installation README. You can try running without a ENB from the launcher.
+-   Wildlander folders (or subfolders) being read-only.
+-   Wildlander being on a different drive to Skyrim – Only resolution to this is to move Wildlander to the same hard drive.
+-   Wildlander being installed inside of program files – Move the Wildlander folder outside of program files.
+-   Additional mods in Skyrim\data folder from previous modding or workshop subscriptions are causing a conflict.
+-   Conflict between AMD drivers and the ENB – only resolution to this is to either roll back until you find working AMD drivers or disable ENB graphics until a working driver is available.
+-   A Corrupt Skyrim installation (to check, launch Skyrim from steam and see if it crashes on loading screen)
+-   Antivirus real-time scanning your Wildlander folders – add it to your exceptions.
+-   You have lost permissions to write to “my documents\My Games\Skyrim” or Wildlander install folder
+-   OneDrive and/or Dropbox is Syncing your “my documents\My Games\Skyrim” or Wildlander install folder
 -   Can be caused by a corrupt save, you can try using a previous save or start a new game.
 
 ----------
@@ -595,7 +605,7 @@ The in-game difficulty sliders do not work with Wildlander. Please use the Chang
 
 ----------
 
-## I contracted Sanguinare Vampiris and now I can't sleep!
+## I contracted Sanguinare Vampiris, and now I can't sleep!
 
 This is a 'Minor Arcana' change that prevents weak characters from acquiring Vampirism. You must survive for 3 days while Sanguinare Vampiris slowly drains health and negates natural healing, at which point you will become a Vampire.
 
@@ -603,11 +613,11 @@ This is a 'Minor Arcana' change that prevents weak characters from acquiring Vam
 
 ## Can I remove Block/Parry from control
 
-Yes - The keybinding for this is in Dual Wield Block. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default keybind.
+Yes – The keybinding for this is in Dual Wield Block. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default key bind.
 
 ----------
 
-## How do i put my shield on my back
+## How do I put my shield on my back
 
 Go to game-files\mods\Simple Dual Sheath\SKSE\Plugins\SimpleDualSheath.ini and edit the flags on the below section
 
@@ -618,40 +628,40 @@ Go to game-files\mods\Simple Dual Sheath\SKSE\Plugins\SimpleDualSheath.ini and e
 Save and next time you boot the game, your shield will be on your back.
 
 ----------
-## Nighteye is too dark
+## Night eye is too dark
 
-Hit Shift+Enter to bring up the ENB, in the centre panel expand ENB effect and scroll down until you find the below section
+Hit Shift+Enter to bring up the ENB, in the center panel expand ENB effect and scroll down until you find the below section
 
 ![image](https://user-images.githubusercontent.com/26418143/175901531-69ed7701-e295-4a8f-933a-5cbb85dc85c4.png)
 
 These are the settings which control the brightness. It is my personal preference to change only Technique to CW variant 3
 
-One you are happy with the settings, in the top right section click on "save configuration" then hit shift+enter again to hide the ENB window.
+Once you are happy with the settings, in the top right section click on “save configuration” then hit shift+enter again to hide the ENB window.
 
 ----------
 
 ## How Do I Enable Permadeath
 
-In short - there is no permadeath in Wildlander as they are all known to cause issues. 
+In short – there is no permadeath in Wildlander, as they are all known to cause issues. 
 
-Instead of a 'permadeath mod' the player, upon dying is presented with the Requiem death dialog telling you to load a save. If you wish to be permadeath, then you should exit and restart skyrim at this point then create a new character.
+Instead of a 'permadeath mod' the player, upon dying, is presented with the Requiem death dialog telling you to load a save. If you wish to be permadeath, then you should exit and restart Skyrim at this point, then create a new character.
 
-NOTE: Creating a new character without restarting skyrim is known to cause script issues in several mods, several options during character creation maybe missing, spells and gear during the start-up will not be correctly assigned and you may get pop-up's from Trade and Barter due to it not initialising correctly.
+NOTE: Creating a new character without restarting Skyrim is known to cause script issues in several mods. Many options during character creation maybe missing. Spells and gear during the start-up will not be correctly assigned, and you may get pop-up's from Trade and Barter due to it not initializing correctly.
 
 ------
 ---
-## Why are Killmoves disabled?
+## Why are Kill moves disabled?
 
 Requiem kill moves have been edited from vanilla settings. 
 
 To name a few problems:
 
-* You are attacked by a melee opponent. You plan to block the attack and will survive it, but the game engine decides otherwise and plays a kill move - as under requiem, killmoves can be performed on the player. The result:- you are dead. (the same if you plan to evade the attack)
+* You are attacked by a melee opponent. You plan to block the attack and will survive it, but the game engine decides otherwise and plays a kill move – as under requiem, kill moves can be performed on the player. The result:- you are dead. (the same if you plan to evade the attack)
 * You are sneaking and aim an arrow on a mage. This will one-shot the mage. The kill move plays, the mage becomes aware of you, suddenly it's no longer a sneak attack, the mage lives and kills you.
-* You sneak behind a bandit, you plan to one-shot him with a dagger attack. The attack succeeds, the kill move plays, nobody detects you but the bandit didn't die, is still full health turns around and kills you 
-* You are sniping with a bow. Every arrow will kill a bandit. Every time you loose the arrow, a kill-move plays. But thanks to the kill move, every arrow lands on the ground before it reaches the bandit, therefore the bandit didn't die.
-* You are attacking a group of enemies with a 2-handed Axe and mid fight a kill move fires (as in requiem they can happen on any enemy) - his friends kill you while the cinematic plays
-* You are on a ridge and shoot arrows to something below you. All arrows hit, except the one from the kill move, which collides with the invisible barrier of the ridge
+* You sneak behind a bandit, you plan to one-shot him with a dagger attack. The attack succeeds, the kill move plays, nobody detects you, but the bandit didn't die, is still full health turns around and kills you 
+* You are sniping with a bow. Every arrow will kill a bandit. Every time you release the arrow, a kill-move plays. But thanks to the kill move, every arrow lands on the ground before it reaches the bandit, therefore the bandit didn't die.
+* You are attacking a group of enemies with a 2-handed Axe and mid-fight a kill move fires (as in requiem they can happen on any enemy) – his friends kill you while the cinematic plays
+* You are on a ridge and shoot arrows to something below you. All arrows hit, except the one from the kill move, which collides with the invisible barrier of the ridge.
 
 Kill moves literally mean that when such a move plays, 90% of the time it kills you, the other 10% of the time nothing happens.
 
@@ -673,7 +683,7 @@ This quest is auto completed when you kill a dragon.
 
 ## How do I Become Thane of Whiterun
 
-There is a new way of becoming a Thane of Whiterun. Complete "The Blessings of Nature" quest (Danica by the Gildrergreen tree to start) and talk to Jarl Balgruuf when the Gildergreen tree is repaired\the sapling blooms (note: this requires you to complete any other quest to simulate the passing of time). He'll thank you and allow you to do the standard thaneship quest (help the people of the hold).
+There is a new way of becoming a Thane of Whiterun. Complete “The Blessings of Nature” quest (Danica by the Gildrergreen tree to start) and talk to Jarl Balgruuf when the Gildergreen tree is repaired\the sapling blooms (note: this requires you to complete any other quest to simulate the passing of time). He'll thank you and allow you to do the standard thane quest (help the people of the hold).
 
 Note: You can buy Breezehome before this at a much more expensive price, but unless you are thane you do not get the housecarl.
 
@@ -681,18 +691,18 @@ Note: You can buy Breezehome before this at a much more expensive price, but unl
 
 ## I can't start the Thieves Guild through Brynjolf
 
-**Thieves Guild Requirements** is included in the list, which requires 25 pockets picked and 250 items stolen.
+Thieves Guild Requirements is included in the list, which requires 25 pockets picked and 250 items stolen.
 
 ----------
 
-## How do I start the Dragonborn questline
+## How do I start the Dragonborn quest line
 
-Dragonborn content is available after completing "A Blade in the Dark" during the Main Quest.
+Dragonborn content is available after completing “A Blade in the Dark” during the Main Quest.
 
 ----------
 ## How do I progress the companions storyline
 
-You need to do 5 radient quests for members of the circle in between each faction Quest
+You need to do 5 radiant quests for members of the circle in between each faction Quest
 
 
 # **Crafting Questions**
@@ -705,11 +715,12 @@ At the forge. Requires Alchemy Lore Perk.
 
 ## How do I craft Healing Poultice
 
-From the "Shift" craft menu.
+From the “Shift” craft menu.
 
-Requires 5 "Medicinal Salve" and 1 "Bandage". Requires Alchemy Lore Perk or Craftmanship Perk. 
+Requires 5 “Medicinal Salve” and 1 “Bandage”. Requires Alchemy Lore Perk or Craftmanship Perk. 
 
-"Medicinal Salve" can be crafted from Blue Mountain Flower, or any ingredient with Restore Health. Requires Alchemy Lore Perk or Craftmanship Perk.
+“Medicinal Salve” can be crafted from Blue Mountain Flower, or any ingredient with Restore Health. Requires Alchemy Lore Perk or Craftmanship Perk.
 
 Bandage are the Linen Wrap item from Vanilla. They can be crafted from any cotton or linen cloth.
+
 
