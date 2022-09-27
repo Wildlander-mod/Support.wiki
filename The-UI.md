@@ -36,16 +36,16 @@ The **thin blue bar at the bottom** is the wetness meter. As you get wetter, it 
 
 ## Sunhelm needs icons
 
-Next to frostfall indicators are 3 icons which appear “more solid” the more Hungry/Tired/Thirsty you are.
+Next to Frostfall indicators are 3 icons which appear “more solid” the more Hungry/Tired/Thirsty you are.
 
 
 
 
 ## Iequip Current equipment and enchantment charge status 
 
-Rightside – Contains the Currently Equipped  main-hand weapon, Its tempering (Exquisite) its durability (fades from White, to red when low durability) and the charge – The Circle around the icon.
+Right side – Contains the Currently Equipped main-hand weapon, Its tempering (Exquisite) its durability (fades from White, to red when low durability) and the charge – The Circle around the icon.
 
-![image](https://user-images.githubusercontent.com/26418143/156928380-4b6c1d22-d476-4fb3-9655-7e993734066c.png)
+![Image](https://user-images.githubusercontent.com/26418143/156928380-4b6c1d22-d476-4fb3-9655-7e993734066c.png)
 
 
 Left Side – If using bow Contains Ammo currently equipped, count of arrows in your inventory. If using a shield or second sword, same as the right side
