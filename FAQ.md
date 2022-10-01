@@ -502,69 +502,85 @@ If you are unable to hear most of the combat sounds such as sword swings, spell 
 
 Check first to see if your Skyrim install is in the 'C' drive (C:). Installing Skyrim outside the C: has been known to cause this issue. If you do not want to reinstall the game to C:, a quick fix originally posted by Kepache may be attempted:
 
-    * First download and install Link Shell Extension, which can be found here: http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html.
-    * Navigate to your Skyrim/Data folder and look for a file named Skyrim - Sounds.bsa. Copy this file and paste it somewhere on your main drive (I suggest creating a folder for this purpose).
-    * Delete Skyrim - Sounds.bsa from the Data folder.
-    * Go back to where you copied Skyrim - Sounds.bsa on your main drive. Right click on it, and you should see an option that says “Pick Link Source”. Click that.
-    * Go back to your Skyrim/Data folder. Right click anywhere and choose “Drop As” and then “Symbolic Link”. You will see your sounds file with a shortcut symbol.
+1) First download and install Link Shell Extension, which can be found here: http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html.
+2) Navigate to your Skyrim/Data folder and look for a file named Skyrim - Sounds.bsa. Copy this file and paste it somewhere on your main drive (I suggest creating a folder for this purpose).
+3) Delete Skyrim - Sounds.bsa from the Data folder.
+4) Go back to where you copied Skyrim - Sounds.bsa on your main drive. Right click on it, and you should see an option that says “Pick Link Source”. Click that.
+5) Go back to your Skyrim/Data folder. Right click anywhere and choose “Drop As” and then “Symbolic Link”. You will see your sounds file with a shortcut symbol.
 
 You also need to do the above for Skyrim - Voices_en0.bsa also found in the Skyrim Data folder
 
 You may need to do it for the following 3 folders. Some people do, some don't:
 
-    * Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE—All files in sound subdirectory
-    * Immersive Sound – Compendium sound folder found in Game-files\mods\Immersive Sounds – Compendium – All Files in sound subdirectory
-    * Unofficial High Definition Audio Project – all BSA files in all three folders found in Game-files\mods
+1) Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE—All files in sound subdirectory
+2) Immersive Sound – Compendium sound folder found in Game-files\mods\Immersive Sounds – Compendium – All Files in sound subdirectory
+3) Unofficial High Definition Audio Project – all BSA files in all three folders found in Game-files\mods
 
 ----------
 
-## Why can't I Learn the first crafting perk
+## Why can't I learn the first crafting perk?
 
-Only affects version 1.0.
+This only affects version 1.0.
 
-You need a book called The Craftsman's Manual in your inventory. It can be purchased from most blacksmiths. Most of the Requiem crafting perks require their own books, some of which can be bought, while others must be found in the world.
+You need a book called The Craftsman's Manual in your inventory. It can be purchased from most blacksmiths. Most of the Requiem crafting perks require their own books, some of which can be bought while others must be found in the world.
 
-For 1.1 onwards—if you want to re-enable the functionality, then you can do so from the Requiem MCM.
+For 1.1 onwards: If you want to re-enable this functionality, then you can do so from the Requiem MCM.
 
 ----------
 
-## Why can't I run or Why is my stamina going down for no reason
+## Why can't I run or Why is my stamina going down for no reason?
 
-Requiem applies a Stamina draining effect when you run, and when you wear Armor without the first perk in the heavy/evasion Armor tree. Running is the normal speed you move as if you aren't sprinting or specifically holding down the “walk” button. To combat this, make sure to buy food with a “Regenerate 1 stamina per second for X seconds” effect and keep that buff up at all times.
+Requiem applies a stamina draining effect when you run, and when you wear armor without the first perk in the Heavy Armor/Evasion tree. Running is the normal speed you move as if you aren't sprinting or specifically holding down the “walk” button. To combat this, make sure to buy food with a “Regenerate 1 stamina per second for 'X' seconds” effect and keep that buff up at all times. The wiki page [Stamina Management](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#stamina-management) provides more detailed information.
 
 **NO, YOU CANNOT DISABLE IT, PLEASE DON'T ASK!**
 
 ----------
 
-## Why can't I get a blessing at a shrine
+## Why can't I get a blessing at a shrine?
 
-Requiem's Gods are unforgiving of crime. Too much crime and they will no longer bless you or heal you!
-
-----------
-
-## Why am I not healing
-
-Requiem disables passive health regeneration, you will need to obtain a healing poultice or a potion to regenerate health.
+Requiem's gods are unforgiving of crime. Too much crime, or an outstanding bounty and they will no longer bless you or heal you! Please see the wiki page [Religion & The Divines](https://github.com/Wildlander-mod/Support/wiki/The-Divines) for more information.
 
 ----------
 
-## Lights are flickering on and off
+## Why am I not healing?
 
-Most noticeable in Breezehome, but can happen everywhere.
+Wildlander has no passive health regeneration. You will not heal from your wounds by "sleeping it off".
 
-This is caused by Skyrim's engine limitation of 4 light sources in an area. When you look in an area with more than 4 light sources, they alternate/cycle and turn on and off.
+When you get hurt fighting - the only ways to heal are :-
+
+    * Restoration spells (for the living)
+    * Conjuration spells (for the undead)
+    * Health potions
+    * Healing Poultice
+    * Alchemy Perk
+    * Raw Ingredients
+    * Enchantments
+
 
 ----------
 
-## Why is everything so expensive in shops
+## Lights are flickering on and off?
 
-You're Naked—Put some clothes on, ya filthy animal!
+It's most noticeable in Breezehome and the entrance to Riverwood at night, but this can happen everywhere.
+
+This is caused by Skyrim's engine limitation of 4 "shadow casting" light sources in an area. When you look in an area with more than 4 light sources, they alternate/cycle and turn on and off. Turn off your lantern or put away your torch to potentially alleviate this to some degree.
 
 ----------
 
-## My character's animations are stuck.
+## Why is everything so expensive in shops?
 
-This is a vanilla Skyrim bug, exacerbated by the scripted mods in Wildlander If jumping doesn't fix the animation, try the following console commands:
+There are several possible reasons:
+ 
+1) You're NAKED! Put some clothes on, ya filthy animal!
+2) You're covered in BLOOD and/or MUD!  Honestly! Traipsing mud over my clean floors! I am gonna charge you a cleaning fee! Go take a BATH!
+3) You may also be hated by the community or the shopkeeper for... reasons you likely remember, but won't tell anyone about! Grease those palms with the Speechcraft menu and give that shopkeeper a little gift, such as gems or coin off the cuff! That should help lower the prices...
+4) You may also just suck at talking. Level your Speechcraft so you're not tripping over your words like a milkdrinker fresh to the local inn. You can't honestly expect to sell your wares for a decent price when your best sales pitch is 'Unga-bunga!' 
+
+----------
+
+## My character's animations are stuck!
+
+This is a vanilla Skyrim bug, which is exacerbated by the scripted mods in Wildlander. If jumping doesn't fix the animation, try the following console commands:
 
 ```
 Pushactoraway 14 1
@@ -574,15 +590,19 @@ SetPlayerAIDriven 0
 
 ----
 
+## Why can't I 'Fast Travel' ?
 
+Because we disable it :) There are multiple methods of moving around the map quickly without editing these settings – There are boats near most large area of water, and Carriage drivers at the cities.
 
-## Why can't I Fast Travel
+You will need to edit the in game MCM settings to reenabled fast travel
+1) Frostfall
+2) Requiem 
+3) Sunhelm 
 
-in 1.1 – a SKSE mod disables fast travel around the map. (as do the below MCM settings). This can be configured in DisableFastTravel.ini Inside the mod itself.
-
-In 1.0 Requiem and Sunhelm both disables Fast travel. There are multiple methods of moving around the map quickly without using this – There are boats near most large area of water, and Carriage drivers at the cities.
+In addition in 1.1.X – A SKSE mod disables fast travel around the map. This can be turned off in game-files\mods\Disable Fast Travel SKSE - No Janky Map UI\SKSE\Plugins\DisableFastTravel.ini. 
 
 ----------
+
 ## My game freezes during loading screens.
 
 The game will pause if you are alt-tabbed out – including load screens. Make sure Skyrim window has focus.
@@ -608,9 +628,23 @@ The in-game difficulty sliders do not work with Wildlander. Please use the Chang
 
 ----------
 
+## I'm being attacked by 2 NPC's in whiterun (Anorath & Uthgard the unbroken)
+
+You have somehow picked up a bounty in whiterun hold which doesnt show on the UI. (Hidden bounty)
+
+The following console command will clear it 
+
+```
+paycrimegold 0 0
+
+```
+----------
+
 ## I contracted Sanguinare Vampiris, and now I can't sleep!
 
-This is a 'Minor Arcana' change that prevents weak characters from acquiring Vampirism. You must survive for 3 days while Sanguinare Vampiris slowly drains health and negates natural healing, at which point you will become a Vampire.
+This is a 'Requiem' change that prevents weak characters from acquiring Vampirism. You must survive for 3 days while Sanguinare Vampiris slowly drains health and negates natural healing, at which point you will become a Vampire.
+
+You cannot Wait or Sleep to pass the time, however spell research and training do work.
 
 ----------
 
@@ -624,9 +658,11 @@ Yes – The keybinding for this is in Dual Wield Block. Lizzy (being the sensibl
 
 Go to game-files\mods\Simple Dual Sheath\SKSE\Plugins\SimpleDualSheath.ini and edit the flags on the below section
 
+```
     [ShieldOnBack]
     # Add 'Player' or 'NPC' flags to enable.
     Flags=
+```
 
 Save and next time you boot the game, your shield will be on your back.
 
@@ -645,7 +681,7 @@ Once you are happy with the settings, in the top right section click on “save 
 
 ## How Do I Enable Permadeath
 
-In short – there is no permadeath in Wildlander, as they are all known to cause issues. 
+In short – there is no 'Enforced' permadeath in Wildlander, as these mods are all known to cause issues. 
 
 Instead of a 'permadeath mod' the player, upon dying, is presented with the Requiem death dialog telling you to load a save. If you wish to be permadeath, then you should exit and restart Skyrim at this point, then create a new character.
 
@@ -678,13 +714,13 @@ Kill a dragon.
 
 ----------
 
-## Why can't I obtain the Dragonstone
+## Why can't I obtain the Dragonstone?
 
 This quest is auto completed when you kill a dragon.
 
 ----------
 
-## How do I Become Thane of Whiterun
+## How do I Become Thane of Whiterun?
 
 There is a new way of becoming a Thane of Whiterun. Complete “The Blessings of Nature” quest (Danica by the Gildrergreen tree to start) and talk to Jarl Balgruuf when the Gildergreen tree is repaired\the sapling blooms (note: this requires you to complete any other quest to simulate the passing of time). He'll thank you and allow you to do the standard thane quest (help the people of the hold).
 
@@ -692,18 +728,18 @@ Note: You can buy Breezehome before this at a much more expensive price, but unl
 
 ----------
 
-## I can't start the Thieves Guild through Brynjolf
+## I can't start the Thieves Guild through Brynjolf?
 
 Thieves Guild Requirements is included in the list, which requires 25 pockets picked and 250 items stolen.
 
 ----------
 
-## How do I start the Dragonborn quest line
+## How do I start the Dragonborn quest line?
 
 Dragonborn content is available after completing “A Blade in the Dark” during the Main Quest.
 
 ----------
-## How do I progress the companions storyline
+## How do I progress the companions storyline?
 
 You need to do 5 radiant quests for members of the circle in between each faction Quest
 
@@ -716,14 +752,19 @@ At the forge. Requires Alchemy Lore Perk.
 
 ----------
 
-## How do I craft Healing Poultice
+## How do I craft Healing Poultice?
 
-From the “Shift” craft menu.
+Requirements:-
+* Alchemy Lore Perk
+* Craftmanship Perk.
+* 5 Medicinal Salve.
+* 1 Bandage.
+* Survivalists toolkit.
 
-Requires 5 “Medicinal Salve” and 1 “Bandage”. Requires Alchemy Lore Perk or Craftmanship Perk. 
+All items are crafted From the “Right Shift” craft menu.
 
-“Medicinal Salve” can be crafted from Blue Mountain Flower, or any ingredient with Restore Health. Requires Alchemy Lore Perk or Craftmanship Perk.
+Medicinal Salve can be crafted from any ingredient with Restore Health (e.g  Blue Mountain Flower). Requires Alchemy Lore Perk and Craftmanship Perk and Survivalists toolkit.
 
-Bandage are the Linen Wrap item from Vanilla. They can be crafted from any cotton or linen cloth.
+Bandages can be crafted from any cotton or linen cloth using a Survivalists toolkit. You can also breakdown cotton/linen Cloth items into Bandages from the breakdown menu.
 
 
