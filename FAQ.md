@@ -422,52 +422,54 @@ Uninstall the launcher from Add-remove programs, then download and manually inst
 
 # **Customization Questions**
 
-## I'm nosey, There are Errors in mod organizer, why is this stuff disabled
+## I'm nosey, There are Errors in mod organizer, why is this stuff disabled?
 
-    1) Reporting files in overwrite folder—these are your crash logs
-    2) All the NPC overhauls are disabled—They are supposed to be—they are just dummy files to ensure the authors get download credit—Hence “DEV RESOURCES” label.
-    3) There are mods with Red X's—these are merged into the Wildlander ESP—it's perfectly normal
-    4) Mod XXX is out of date—Perfectly normal for mod lists to have older versions of mods, Some mods update several times a month and the list won't ever be able to keep up.
+1) Reporting files in overwrite folder: These are your crash logs.
+2) All the NPC overhauls are disabled: They are supposed to be, as they are just dummy files to ensure the authors get download credit. Hence “DEV RESOURCES” label.
+3) There are mods with Red X's: These are merged into the Wildlander ESP. It is perfectly normal.
+4) Mod XXX is out of date: Perfectly normal for mod lists to have older versions of mods. Some mods update several times a month and the list won't ever be able to keep up.
 
-Finally, you should be using the launcher to play—entering mod organizer is unnecessary unless you are running Window 7. 
+Finally, you should be using the launcher to play. Entering mod organizer is NOT NECESSARY unless you are running Window 7.
 
 ---------
 
-## Mod X has been updated, can I install that
+## Mod X has been updated, can I install that?
 
-No, For stability reasons—only the versions installed by Wabbajack are supported.
+No. For stability reasons, only the versions installed by Wabbajack are supported.
 
 ----------
 
 ## Can I remove/disable mod X
 
-Many mods have a Mod Configuration Menu (MCM) where they can be turned off. You cannot disable anything completely from Mod Organizer—this will deny you access to support.
+Many mods have a Mod Configuration Menu (MCM) where they can be turned off. You cannot disable anything completely from Mod Organizer, and doing so will deny you access to support.
 
 ----------
 
-## Can I add additional mods
-Currently, we are not supporting any form of modification of Wildlander. 
+## Can I add additional mods?
+
+Currently, we are not supporting any form of modification of Wildlander.
 
 Any modifications are done at your own risk and will deny you access to support.
 
-Changing the mod list—even simple changes can break mod lists in surprising ways.  Requiem touches all parts of Skyrim and generally requires patches to add anything. 
+Changing the mod list (Even simple changes) can break mod lists in surprising ways. Requiem touches all parts of Skyrim and generally requires patches to add anything.
 
-If you want to do it anyway—I will give this free advice—don't run LOOT, it will break the mod list any mods should be added and ordered manually.
+If you want to do it anyway: I will give this free advice DO NOT run LOOT, it will break the mod list any mods should be added and ordered manually. Remember that, again, this WILL deny you access to support.
 
 ---
 ##  But I want CBBE/UNP nudes
-Answer is still no—go straight to horny jail, do not pass go, do not collect 200 septims.
+
+Answer is still no. Go straight to horny jail. Do not pass go. Do not collect 200 Septims.
 
 ---
 # **Gameplay Questions**
 
 ## Can I see a list of Known issues
 
-Sure—Here's a [link](https://github.com/Wildlander-mod/Support/wiki/Known-Issues)
+Sure. Here's a [link](https://github.com/Wildlander-mod/Support/wiki/Known-Issues)
 
 ----------
 
-## How can I see the keybindings
+## How can I see the keybindings?
 
 The in-game hotkey F11 will bring up a Game pad / keyboard layout of all key bindings. F11 again will hide it.
 
@@ -475,23 +477,23 @@ The in-game hotkey F11 will bring up a Game pad / keyboard layout of all key bin
 
 ## My keybindings don't work
 
-Dylan is based in the US—so the key bindings were based on a standard QWERTY US keyboard.
+Dylan is based in the US, so the key bindings were based on a standard QWERTY US keyboard.
 
-For any other types of keyboards, you will need to rebind the keys yourself from the MCM menus.
+For any other types of keyboards you will need to rebind the keys yourself from the MCM menus.
 
-There is an appropriate guide [here](https://github.com/Wildlander-mod/Support/wiki/Keybindings)
+There is an appropriate guide [here](https://github.com/Wildlander-mod/Support/wiki/Keybindings) 
 
 ----------
 
 ### How Do I do a customized start (vampire, werewolf, no perks)
 
-When you get the message that it's finalizing Wildlander and have clicked OK—hit F10.
+When you get the message that Wildlander is finalizing and have clicked OK, hit F10.
 
 Wildlander will then go into manual configuration mode.
 
-Once you get the message warning you that you hit f10. Hit ok, then escape.
+Once you get the message warning you that you hit F10. Hit 'OK', then 'escape.'
 
-Then go to mod configuration menu and Skyrim unbound and customize how you want to start exactly.
+Then go to Mod Configuration Menu and Skyrim. From there you can use 'Skyrim Unbound Reborn' MCM and customize how you want to start exactly.
 
 ----------
 ## Some sounds aren't playing, how do I Fix?
