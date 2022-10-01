@@ -556,7 +556,6 @@ When you get hurt fighting - the only ways to heal are :-
 * Raw Ingredients
 * Enchantments
 
-
 ----------
 
 ## Lights are flickering on and off?
@@ -585,27 +584,26 @@ This is a vanilla Skyrim bug, which is exacerbated by the scripted mods in Wildl
 ```
 Pushactoraway 14 1
 SetPlayerAIDriven 0
-
 ```
 
 ----
 
 ## Why can't I 'Fast Travel' ?
 
-Because we disable it :) There are multiple methods of moving around the map quickly without editing these settings – There are boats near most large area of water, and Carriage drivers at the cities.
+Because we disable it 🙂 There are multiple methods of moving around the map quickly without editing these settings – There are boats near most large area of water, and Carriage drivers at the cities.
 
-You will need to edit the in game MCM settings to reenabled fast travel
+You will need to edit the following in-game MCM settings to reenabled fast travel:
 1) Frostfall
 2) Requiem 
 3) Sunhelm 
 
-In addition in 1.1.X – A SKSE mod disables fast travel around the map. This can be turned off in game-files\mods\Disable Fast Travel SKSE - No Janky Map UI\SKSE\Plugins\DisableFastTravel.ini. 
+In addition in 1.1.X – A SKSE mod disables fast travel around the map. This can be turned off in game-files\mods\Disable Fast Travel SKSE - No Janky Map UI\SKSE\Plugins\DisableFastTravel.ini
 
 ----------
 
 ## My game freezes during loading screens.
 
-The game will pause if you are alt-tabbed out – including load screens. Make sure Skyrim window has focus.
+The game will pause if you are alt-tabbed out – including some load screens. Make sure Skyrim window has focus.
 
 Can also be caused by :-
 -   Your PC being below the minimum requirements to play the pack as shown on the installation README. You can try running without a ENB from the launcher.
@@ -755,8 +753,7 @@ At the forge. Requires Alchemy Lore Perk.
 ## How do I craft Healing Poultice?
 
 Requirements:-
-* Alchemy Lore Perk
-* Craftmanship Perk.
+* Alchemy Lore Perk or Craftmanship Perk.
 * 5 Medicinal Salve.
 * 1 Bandage.
 * Survivalists toolkit.
