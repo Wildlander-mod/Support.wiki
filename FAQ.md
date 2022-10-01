@@ -603,34 +603,34 @@ In addition in 1.1.X – A SKSE mod disables fast travel around the map. This ca
 
 ## My game freezes during loading screens.
 
-The game will pause if you are alt-tabbed out – including some load screens. Make sure Skyrim window has focus.
+The game will pause if you are alt-tabbed out, including some load screens. Make sure Skyrim window has focus!
 
-Can also be caused by :-
--   Your PC being below the minimum requirements to play the pack as shown on the installation README. You can try running without a ENB from the launcher.
--   Wildlander folders (or subfolders) being read-only.
--   Wildlander being on a different drive to Skyrim – Only resolution to this is to move Wildlander to the same hard drive.
--   Wildlander being installed inside of program files – Move the Wildlander folder outside of program files.
--   Additional mods in Skyrim\data folder from previous modding or workshop subscriptions are causing a conflict.
--   Conflict between AMD drivers and the ENB – only resolution to this is to either roll back until you find working AMD drivers or disable ENB graphics until a working driver is available.
--   A Corrupt Skyrim installation (to check, launch Skyrim from steam and see if it crashes on loading screen)
--   Antivirus real-time scanning your Wildlander folders – add it to your exceptions.
--   You have lost permissions to write to “my documents\My Games\Skyrim” or Wildlander install folder
--   OneDrive and/or Dropbox is Syncing your “my documents\My Games\Skyrim” or Wildlander install folder
--   Can be caused by a corrupt save, you can try using a previous save or start a new game.
-
-----------
-
-## How do I change the difficulty
-
-The in-game difficulty sliders do not work with Wildlander. Please use the Change Difficulty hotkey instead. 
+Can also be caused by :
+- Your PC being below the minimum requirements to play the pack as shown on the installation README. You can try running without a ENB from the launcher.
+- Wildlander folders (or subfolders) being read-only.
+- Wildlander being on a different drive to Skyrim: It is recommended that you have Wildlander and Skyrim on the same drive. 
+- Wildlander being installed inside of program files: Move the Wildlander folder outside of program files.
+- Additional mods in Skyrim/data folder from previous modding or workshop subscriptions are causing a conflict.
+- Conflict between AMD drivers and the ENB: The only resolution to this is to either roll back until you find working AMD drivers or disable ENB graphics until a working driver is available.
+- A corrupt Skyrim installation: To check, launch Skyrim from steam and see if it crashes on loading screen. If it crashes, the installation is corrupted.
+- Antivirus real-time scanning your Wildlander folders: Make sure you add it to your exceptions.
+- You have lost permissions to write to “My Documents\My Games\Skyrim” or Wildlander install folder
+- OneDrive and/or Dropbox is Syncing your “my documents\My Games\Skyrim” or Wildlander install folder
+- Can be caused by a corrupt save. You can try using a previous save or start a new game.
 
 ----------
 
-## I'm being attacked by 2 NPC's in whiterun (Anorath & Uthgard the unbroken)
+## How do I change the difficulty?
 
-You have somehow picked up a bounty in whiterun hold which doesnt show on the UI. (Hidden bounty)
+The in-game difficulty sliders do not work with Wildlander. Please use the Change Difficulty hotkey instead (Right-CTRL).
 
-The following console command will clear it 
+----------
+
+## Help! I'm being attacked by Anorath & Uthgard the Unbroken in Whiterun for no reason!
+
+You have somehow picked up a bounty in Whiterun hold which does not show on the UI, also known as a 'Hidden Bounty.' What have you been doing in secret, HMMM?
+
+No matter. The following console command will clear it:
 
 ```
 paycrimegold 0 0
@@ -640,7 +640,7 @@ paycrimegold 0 0
 
 ## I contracted Sanguinare Vampiris, and now I can't sleep!
 
-This is a 'Requiem' change that prevents weak characters from acquiring Vampirism. You must survive for 3 days while Sanguinare Vampiris slowly drains health and negates natural healing, at which point you will become a Vampire.
+This is a 'Requiem' change that prevents weak characters from acquiring Vampirism. You must survive for 3 days while Sanguinare Vampiris slowly drains health and negates natural healing, at which point you will become a Vampire. You better hope you can afford healing potions or haven't made enemies of temple healers!
 
 You cannot Wait or Sleep to pass the time, however spell research and training do work.
 
@@ -648,13 +648,13 @@ You cannot Wait or Sleep to pass the time, however spell research and training d
 
 ## Can I remove Block/Parry from control
 
-Yes – The keybinding for this is in Dual Wield Block. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default key bind.
+Yes! The keybinding for this is in Dual Wield Block. Lizzy (being the sensible player that she is) switches it to 'C' and moves crouch using the Skyrim standard controls back to the default key bind.
 
 ----------
 
 ## How do I put my shield on my back
 
-Go to game-files\mods\Simple Dual Sheath\SKSE\Plugins\SimpleDualSheath.ini and edit the flags on the below section
+Go to game-files\mods\Simple Dual Sheath\SKSE\Plugins\SimpleDualSheath.ini and edit the flags on the below section:
 
 ```
     [ShieldOnBack]
@@ -662,45 +662,48 @@ Go to game-files\mods\Simple Dual Sheath\SKSE\Plugins\SimpleDualSheath.ini and e
     Flags=
 ```
 
-Save and next time you boot the game, your shield will be on your back.
+Save and next time you boot the game. Your shield will now be on your back, you 🐢 cosplayer! 
 
 ----------
 ## Night eye is too dark
 
-Hit Shift+Enter to bring up the ENB, in the center panel expand ENB effect and scroll down until you find the below section
+Hit Shift+Enter to bring up the ENB, in the center panel expand ENB effect and scroll down until you find the below section:
 
 ![image](https://user-images.githubusercontent.com/26418143/175901531-69ed7701-e295-4a8f-933a-5cbb85dc85c4.png)
 
-These are the settings which control the brightness. It is my personal preference to change only Technique to CW variant 3
+These are the settings which control the brightness. It is my personal preference to change only 'Technique' to 'CW variant 3.'
 
-Once you are happy with the settings, in the top right section click on “save configuration” then hit shift+enter again to hide the ENB window.
+Once you are happy with the settings, in the top right section click on “save configuration,” then hit shift+enter again to hide the ENB window.
 
 ----------
 
 ## How Do I Enable Permadeath
 
-In short – there is no 'Enforced' permadeath in Wildlander, as these mods are all known to cause issues. 
+Are you MAD? Skyrim will kill you just for sneezing on a rock wrong and you want...?
 
-Instead of a 'permadeath mod' the player, upon dying, is presented with the Requiem death dialog telling you to load a save. If you wish to be permadeath, then you should exit and restart Skyrim at this point, then create a new character.
+No, but there is a serious, technical reason! There is no enforced permadeath mode because all mods pertaining to this feature are known to cause issues. So, instead of a 'permadeath mod' the player, upon dying, is presented with the Requiem death dialog telling you to load a save. If you wish to be permadeath, then you should exit and restart Skyrim at this point, then create a new character.
 
-NOTE: Creating a new character without restarting Skyrim is known to cause script issues in several mods. Many options during character creation maybe missing. Spells and gear during the start-up will not be correctly assigned, and you may get pop-up's from Trade and Barter due to it not initializing correctly.
+Think of it as... an exercise in self-discipline, if you like!
+
+NOTE: Creating a new character without restarting Skyrim is known to cause script issues in several mods. Many options during character creation may be missing! Spells and gear during the start-up will not be correctly assigned, and you may get pop-up's from Trade and Barter due to it not initializing correctly, so make sure you restart Skyrim COMPLETELY, through the launcher, before attempting to create a new character!
 
 ------
 ---
-## Why are Kill moves disabled?
+## Why are kill-moves disabled?
 
-Requiem kill moves have been edited from vanilla settings. 
+Requiem kill moves have been edited from vanilla settings.
 
-To name a few problems:
+Below are a few reasons why:
 
-* You are attacked by a melee opponent. You plan to block the attack and will survive it, but the game engine decides otherwise and plays a kill move – as under requiem, kill moves can be performed on the player. The result:- you are dead. (the same if you plan to evade the attack)
-* You are sneaking and aim an arrow on a mage. This will one-shot the mage. The kill move plays, the mage becomes aware of you, suddenly it's no longer a sneak attack, the mage lives and kills you.
-* You sneak behind a bandit, you plan to one-shot him with a dagger attack. The attack succeeds, the kill move plays, nobody detects you, but the bandit didn't die, is still full health turns around and kills you 
-* You are sniping with a bow. Every arrow will kill a bandit. Every time you release the arrow, a kill-move plays. But thanks to the kill move, every arrow lands on the ground before it reaches the bandit, therefore the bandit didn't die.
-* You are attacking a group of enemies with a 2-handed Axe and mid-fight a kill move fires (as in requiem they can happen on any enemy) – his friends kill you while the cinematic plays
-* You are on a ridge and shoot arrows to something below you. All arrows hit, except the one from the kill move, which collides with the invisible barrier of the ridge.
+- You are attacked by a melee opponent. You plan to 🛡️ the attack and will survive it, but the game engine decides otherwise and plays a kill move. Under standard Requiem, kill moves can be performed on the player. The result is now you are eating dirt when you should be bashing skulls! (the same if you plan to evade the attack).
+- You are sneaking and aim an arrow on a mage. This will one-shot the mage. The kill move plays, the mage becomes aware of you, suddenly it's no longer a sneak attack, the mage lives and turns you into one of three elemental flavors of magically prepared rump roast. 
+- You sneak behind a bandit, you plan to one-shot him with a dagger attack. The attack succeeds, the kill move plays, nobody detects you, but the bandit didn't die, is still full health turns around, says ~~"Omae wa, mou shindaeru..."~~ and kills you.
+- You are sniping with a bow. Every arrow will kill a bandit. Every time you release the arrow, a kill-move plays. But thanks to the kill move, every arrow lands on the ground before it reaches the bandit, therefore the bandit didn't die, and now instead of being 'Legolas' you have become 'Legless' thanks to that big bandit with the greatsword.
+- You are attacking a group of enemies with a 2-handed Axe and mid-fight a kill move fires (as in Requiem they can happen on any enemy), and his friends kill you while the cinematic plays, because you are not in fact Neo from blockbuster hit 'The Matrix.'
+- You are sneaking on a ridge above Valheim Towers and shoot arrows to the bandits below you. All arrows hit and one-shot, except the one from the kill move, which collides with the invisible barrier of the ridge. You are now detected. You proceed to beat your keyboard into a fine pulp, then craft it into a sword because archery is now for pansies.
+- You are shooting ⚡ from your fingertips like some kind of unspecified villain in a space opera. It has been an intense battle, and you are about to win. You channel your last reserves of magic at your foe, and the kill camera activates, missing your target and attacking the aggressive invisible ant which threatens to nibble your toes. The vampire mage you almost slew then summons a Storm Atronach, which proceeds to turn you into an ad-hoc Christmas tree in approximately three seconds. As a reward for your heroism, Todd Howard grants you the sight of another kill cam, this time of the aformentioned Storm Atronach putting little a wreathe around your neck while the vampire dances on your twitching, electrified corpse.
 
-Kill moves literally mean that when such a move plays, 90% of the time it kills you, the other 10% of the time nothing happens.
+Kill moves literally mean that when such a move plays, 90% of the time it kills you, the other 10% of the time nothing happens. 
 
 ---
 
@@ -708,27 +711,29 @@ Kill moves literally mean that when such a move plays, 90% of the time it kills 
 
 ## How do I start the main quest
 
-Kill a dragon. 
+Kill a dragon. It's not as simple as it sounds. In Wildlander, Dragons are the heavily armored flying tanks with elemental shouts or worse, such as those which drain vitality or other attributes. This turns them into the legitimate threat they should have always been, so stack magic resistances, enchants, and maybe even a good shield! Good luck in not becoming a crispy-critter~!
 
 ----------
 
 ## Why can't I obtain the Dragonstone?
 
-This quest is auto completed when you kill a dragon.
+This quest is auto completed when you kill a dragon. Also, there will be a book on 'Racial Phylogeny' inside the crypt, so make sure you bring that to Farengar. He needs it for... research.
 
 ----------
 
 ## How do I Become Thane of Whiterun?
 
-There is a new way of becoming a Thane of Whiterun. Complete “The Blessings of Nature” quest (Danica by the Gildrergreen tree to start) and talk to Jarl Balgruuf when the Gildergreen tree is repaired\the sapling blooms (note: this requires you to complete any other quest to simulate the passing of time). He'll thank you and allow you to do the standard thane quest (help the people of the hold).
+There is a new way of becoming a Thane of Whiterun:
 
-Note: You can buy Breezehome before this at a much more expensive price, but unless you are thane you do not get the housecarl.
+Complete “The Blessings of Nature” quest (Danica by the Gildrergreen tree to start) and talk to Jarl Balgruuf when the Gildergreen tree is repaired or the sapling blooms (note: this requires you to complete any other quest outside of whiterun itself to simulate the passing of time). He'll thank you and allow you to do the standard thane quest (help the people of the hold).
+
+Note: You can buy Breezehome before this at a much more expensive price, but unless you are thane you do not get a housecarl.
 
 ----------
 
 ## I can't start the Thieves Guild through Brynjolf?
 
-Thieves Guild Requirements is included in the list, which requires 25 pockets picked and 250 items stolen.
+Thieves Guild Requirements is included in the list, which requires 25 pockets picked and 250 items stolen. So get to it, Robin Hood! They don't just let ANYBODY into the Thieves Guild these days (Even though attendance is low and they aren't exactly in a spot to BE picky...)!
 
 ----------
 
@@ -737,31 +742,28 @@ Thieves Guild Requirements is included in the list, which requires 25 pockets pi
 Dragonborn content is available after completing “A Blade in the Dark” during the Main Quest.
 
 ----------
-## How do I progress the companions storyline?
+## How do I progress The Companions storyline?
 
-You need to do 5 radiant quests for members of the circle in between each faction Quest
+You need to do 5 radiant quests for members of the Circle in between each faction quest.
 
 
 # **Crafting Questions**
 
 ## How do I craft Snowberry Extract
 
-At the forge. Requires Alchemy Lore Perk.
+Snowberry Extract is made directly from a cookpot, or by using the player crafting menu when in proximity to a cookpot
+
+The extract requires the following items/tools:
+
+    - A survivalist's or alchemist's toolkit
+    - Alchemical Lore 1 (perk)
+    - 20 Snowberries
 
 ----------
 
 ## How do I craft Healing Poultice?
 
-Requirements:-
-* Alchemy Lore Perk or Craftmanship Perk.
-* 5 Medicinal Salve.
-* 1 Bandage.
-* Survivalists toolkit.
+The Healing poultice [Guide](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#healing-poultice) explains the crafting method and requirements.
 
-All items are crafted From the “Right Shift” craft menu.
-
-Medicinal Salve can be crafted from any ingredient with Restore Health (e.g  Blue Mountain Flower). Requires Alchemy Lore Perk and Craftmanship Perk and Survivalists toolkit.
-
-Bandages can be crafted from any cotton or linen cloth using a Survivalists toolkit. You can also breakdown cotton/linen Cloth items into Bandages from the breakdown menu.
 
 
