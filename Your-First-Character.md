@@ -259,15 +259,14 @@ Healing poultices are SLOW action healers, but heal for a lot. If you engage in 
 To Craft:- 
 
 Requirements:-
-* Alchemy Lore Perk
-* Craftmanship Perk.
+* Alchemy Lore (Rank 1) Perk or Craftmanship Perk.
 * 5 Medicinal Salve.
 * 1 Bandage.
 * Survivalists toolkit.
 
 All items are crafted From the “Right Shift” craft menu.
 
-Medicinal Salve can be crafted from any ingredient with Restore Health (e.g  Blue Mountain Flower). Requires Alchemy Lore Perk and Craftmanship Perk and Survivalists toolkit.
+Medicinal Salve can be crafted from any ingredient with Restore Health (e.g  Blue Mountain Flower). Requires Alchemy Lore Perk (Rank 1) or Craftmanship Perk and Survivalists toolkit.
 
 Bandages can be crafted from any cotton or linen cloth using a Survivalists toolkit. You can also breakdown cotton/linen Cloth items into Bandages from the breakdown menu.
 
