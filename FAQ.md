@@ -548,13 +548,13 @@ Wildlander has no passive health regeneration. You will not heal from your wound
 
 When you get hurt fighting - the only ways to heal are :-
 
-    * Restoration spells (for the living)
-    * Conjuration spells (for the undead)
-    * Health potions (For undead, only max level healing potions (superlative) will work.)
-    * [Healing Poultice](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#healing-poultice)
-    * Alchemy Perk
-    * Raw Ingredients
-    * Enchantments
+* Restoration spells (for the living)
+* Conjuration spells (for the undead)
+* Health potions (For undead, only max level healing potions (superlative) will work.)
+* [Healing Poultice](https://github.com/Wildlander-mod/Support/wiki/Your-First-Character#healing-poultice)
+* Alchemy Perk
+* Raw Ingredients
+* Enchantments
 
 
 ----------
