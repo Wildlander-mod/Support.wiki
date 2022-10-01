@@ -44,7 +44,7 @@
   - [Can I see a list of Known issues](#can-i-see-a-list-of-known-issues)
   - [How can I see the keybindings](#how-can-i-see-the-keybindings)
   - [My keybindings don't work](#my-keybindings-dont-work)
-  - [Some sounds aren't playing, how do I Fix?](#some-sounds-arent-playing-how-do-i-fix)
+  - [Some sounds aren't playing! How do I fix this??](#some-sounds-arent-playing-how-do-i-fix-this)
   - [Why can't I Learn the first crafting perk](#why-cant-i-learn-the-first-crafting-perk)
   - [Why can't I run or Why is my stamina going down for no reason](#why-cant-i-run-or-why-is-my-stamina-going-down-for-no-reason)
   - [Why can't I get a blessing at a shrine](#why-cant-i-get-a-blessing-at-a-shrine)
@@ -496,24 +496,25 @@ Once you get the message warning you that you hit F10. Hit 'OK', then 'escape.'
 Then go to Mod Configuration Menu and Skyrim. From there you can use 'Skyrim Unbound Reborn' MCM and customize how you want to start exactly.
 
 ----------
-## Some sounds aren't playing, how do I Fix?
+## Some sounds aren't playing! How do I fix this?
 
-If you can not hear most of the combat sounds such as swings a sword, use a spell (ex: flame, heal, etc.), opens a container, footsteps, etc. However, talking to NPCs, drawing or sheathing a sword and wolves in the background sounds do work. 
+If you are unable to hear most of the combat sounds such as sword swings, spell useage (ex: flame, heal, etc.), opening a container, footsteps, etc but are able to hear NPC dialogue, drawing or sheathing a sword and wolves in the distance:
 
-Apparently, if you install Steam on an alternate drive other than C:, this was a known issue. If you do not want to reinstall the game and list on your C: drive, a quick fix originally posted by Kepache is as follows:
+Check first to see if your Skyrim install is in the 'C' drive (C:). Installing Skyrim outside the C: has been known to cause this issue. If you do not want to reinstall the game to C:, a quick fix originally posted by Kepache may be attempted:
 
-1. First download and install Link Shell Extension, which can be found here: http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html.
-2. Navigate to your Skyrim/Data folder and look for a file named Skyrim - Sounds.bsa. Copy this file and paste it somewhere on your main drive (I suggest creating a folder for this purpose).
-3. Delete Skyrim - Sounds.bsa from the Data folder.
-4. Go back to where you copied Skyrim - Sounds.bsa on your main drive. Right click on it, and you should see an option that says “Pick Link Source”. Click that.
-5. Go back to your Skyrim/Data folder. Right click anywhere and choose “Drop As” and then “Symbolic Link”. You will see your sounds file with a shortcut symbol.
+    * First download and install Link Shell Extension, which can be found here: http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html.
+    * Navigate to your Skyrim/Data folder and look for a file named Skyrim - Sounds.bsa. Copy this file and paste it somewhere on your main drive (I suggest creating a folder for this purpose).
+    * Delete Skyrim - Sounds.bsa from the Data folder.
+    * Go back to where you copied Skyrim - Sounds.bsa on your main drive. Right click on it, and you should see an option that says “Pick Link Source”. Click that.
+    * Go back to your Skyrim/Data folder. Right click anywhere and choose “Drop As” and then “Symbolic Link”. You will see your sounds file with a shortcut symbol.
 
 You also need to do the above for Skyrim - Voices_en0.bsa also found in the Skyrim Data folder
 
-You may need to do it for the following 3 folders—Some people do, some don't
-1) Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE—All files in sound subdirectory
-2) Immersive Sound – Compendium sound folder found in Game-files\mods\Immersive Sounds – Compendium – All Files in sound subdirectory
-3) Unofficial High Definition Audio Project – all BSA files in all three folders found in Game-files\mods
+You may need to do it for the following 3 folders. Some people do, some don't:
+
+    * Audio Overhaul Skyrim for SE sound folder found in Game-files\mods\Audio Overhaul for Skyrim SE—All files in sound subdirectory
+    * Immersive Sound – Compendium sound folder found in Game-files\mods\Immersive Sounds – Compendium – All Files in sound subdirectory
+    * Unofficial High Definition Audio Project – all BSA files in all three folders found in Game-files\mods
 
 ----------
 
