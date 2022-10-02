@@ -16,15 +16,15 @@ Wildlander SE – The one mod which ties everything together.
 
 ## Combat Mods
 
-Requiem already makes significant changes to enemies and combat, and Wildlander ups that ante by adding[ Wildcat - Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1368) and[ Mortal Enemies SE](https://www.nexusmods.com/skyrimspecialedition/mods/4881). Enemies are smarter, more aggressive, and more dangerous, but also fairer, as they no longer have undodgeable aimbot attacks or a suicidal drive to kill you at all costs.
+Requiem already makes significant changes to enemies and combat, and Wildlander ups that ante by adding [Wildcat - Combat of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1368) and [Mortal Enemies SE](https://www.nexusmods.com/skyrimspecialedition/mods/4881). Enemies are smarter, more aggressive, and more dangerous, but also fairer, as they no longer have undodgeable aimbot attacks or a suicidal drive to kill you at all costs.
 
-[Realistic AI Detection](https://www.nexusmods.com/skyrimspecialedition/mods/2345) improves the balance and realism of sneaking and[ Suspicious city guards](https://www.nexusmods.com/skyrimspecialedition/mods/38762) mean guards will become suspicious and follow you when they see you sneaking around.
+[Realistic AI Detection](https://www.nexusmods.com/skyrimspecialedition/mods/2345) improves the balance and realism of sneaking and [Suspicious City Guards](https://www.nexusmods.com/skyrimspecialedition/mods/38762) mean guards will become suspicious and follow you when they see you sneaking around.
 
-To get a few levels at the start of the game you can use[ Train and Study](https://www.nexusmods.com/skyrim/mods/83432) – Hit dummies and read some books to train yourself over several hours of fast-wait time.
+To get a few levels at the start of the game you can use [Train and Study](https://www.nexusmods.com/skyrim/mods/83432) – Hit dummies and read some books to train yourself over several hours of fast-wait time.
 
 [Pumping Iron](https://www.nexusmods.com/skyrimspecialedition/mods/13434) gives your character more muscles over time as your character’s combat- and crafting-related skills increase.
 
-[Non-Exploitable Crossbow Reloading SE](https://www.nexusmods.com/skyrimspecialedition/mods/29869) prevents the player from using the old “switch weapons to instantly reload” trick. [Make Non-Exploitable Crossbow Slow Again For Requiem SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33140) makes the corrected crossbows match Requiem crossbow reload speed.	
+[Non-Exploitable Crossbow Reloading SE](https://www.nexusmods.com/skyrimspecialedition/mods/29869) prevents the player from using the old “switch weapons to instantly reload” trick. [Make Non-Exploitable Crossbow Slow Again For Requiem SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33140) makes the corrected crossbows match Requiem crossbow reload speed. 
 
 [zxlice hitStop SSE - Script Free](https://www.nexusmods.com/skyrimspecialedition/mods/42811) makes you feel like you really hit something when the enemy gets hit.
 
