@@ -1,18 +1,18 @@
 # Before moving your character
-* Make sure you set up the “Q” Favorites menu with your weapon sets to make switching spells or ranged/melee weapons quickly. You can do this by Favoriting your spells/weapons and then, open the Q menu. Click the weapon and assign it a hotkey.
-* Make sure to rebind your drink key in sunhelm, and setup keybindings to your liking.
-* Review the f11 keybindings.
+- Make sure you set up the “Q” Favorites menu with your weapon sets to make switching spells or ranged/melee weapons quickly. You can do this by Favoriting your spells/weapons and then, open the Q menu. Click the weapon and assign it a hotkey by pressing any number key up to '8'.
+- Make sure to rebind your drink key in Sunhelm, and setup keybindings to your liking.
+- Review the F11 keybindings.
 
 # Do's and Dont's
 ## Do's
-* Do check the Missive board for quests ranging from simple deliveries to clear caves. For beginners, the delivery quests are a good source of gold. Picking up the vampire quests will allow you to claim the reward even if the guards killed it.
-* Do plan what you want your character to be, and allocate your perks accordingly. Perks are precious - don't use them for the sake of using them. 
-* Make sure you are clean and clothed before you try to buy from or sell to shop-keepers as they will severely overcharge you if you're dirty and/or naked. In addition, certain soaps also give skill bonuses, so make sure you use the correct soap for what you want to do.
-* Craft yourself a chest or barrel. If you're setting up a permanent camp, give yourself somewhere to store excess stuff you don't need to carry with you while exploring.
-* Use the “L” to toggle off your lantern when sneaking - Enemies can see you in lantern light
-* Build campfire's regularly to check the skills menu, campfire perks are exceptionally useful! A max level campfire gives you a 5% XP gain increase
-* Make sure you always have a stew buff as it provides stamina over time - nothing will kill you quicker than being disarmed when you run out of Stamina.
-* Favourite items you dont want to disassemble. (Toolkits, lantern, Mortar and Pestle)
+- Do check the Missive Board for quests ranging from simple deliveries to clearing caves. For beginners, the delivery quests are a good source of gold. Picking up the vampire quests will allow you to claim the reward even if the guards killed it, though you may have to travel to The Pale in order to deliver the missive to a Vigilant of Stendarr in order to collect it.
+- Do plan what you want your character to be, and allocate your perks accordingly. Perks are precious - don't use them for the sake of using them. If you can't get a perk you want right now, save that perk point, especially if there's nothing else WORTH getting for your build at the time.
+- Make sure you are clean and clothed before you try to buy from or sell to shop-keepers as they will severely overcharge you if you're dirty and/or naked. In addition, certain soaps also give skill bonuses, so make sure you use the correct soap for what you want to do.
+- Craft yourself a chest or barrel. If you're setting up a permanent camp, give yourself somewhere to store excess stuff you don't need to carry with you while exploring. This is also recommended if your horse dies while you're in a cave or adventuring, just in case you're storing all your things in saddlebags. You never know if a body will remain where it is, so a box is a safer bet until you can acquire a new mount.
+- Use the “L” to toggle off your lantern when sneaking. Enemies can see you in lantern light!
+- Build campfires regularly to check the skills menu. Campfire perks are exceptionally useful! A max level campfire gives you a 5% XP gain increase, and some skills can make swimming in glacial waters less deadly, especially helpful in the Sea of Ghosts.
+- Make sure you always have a stew buff as it provides stamina over time. Nothing will kill you quicker than being disarmed when you run out of Stamina.
+- Favourite items you don't want to disassemble, such as Toolkits, lantern, Mortar and Pestle, and weapons. 
 
 ## Dont's
 * Don't rely on 1 save, you don't want to hit a game breaking bug due to skyrim being skyrim and lose all your progress. It's recommended to have a minimum of the 10 most recent saves (the more the better). 
@@ -24,18 +24,18 @@
 
 # Hints & Tips
 ## Hints
-* Mudcrabs on both north and south shores of lake Ilinalta are where I usually train block to 20, be careful swimming near the Lady Stone in the center as there's a giant slaughterfish nearby. 
-* Any damage you take will not heal on its own so having a way to heal yourself reliably is HUGE in Wildlander. I use the alchemy perk that allows constant healing over time - it basically functions as a (slower) always-on healing aura (though both work just fine). Other options are health drain weapons (very reliable) or potions (generally not fast enough unless you can make sure you're not taking much damage through heavy armor or the like). You can also use a Poultice and wait for an hour which will heal you when not in combat.
-* Most sewers have lootable boxes which contain food for free, as well as ruined books which can be crafted into paper rolls for mages.
-* For the first few bandit camps you clear - Take everything. Clutter - such as Wooden plates and tankards can be processed at the forge into charcoal and metal fragments if you have craftsmanship, or else can be sold for some coins.
-* Wildlander has completely reworked skill books, while they still give you an immediate 1-up in a skill you can also study them you can study the book over and over for the experience.
-* Skills in Archery will allow you to hunt more effectively, which is a great source of food and cash, selling pelts and reagents to vendors is great early game money. With the Craftsman skill, you can even fashion hides into armor and clothing. This is also a great way to practice marksmanship and gain experience if you are short of a skill you need to level.
-* The Bestiary of Skyrim is your best friend, it describes in detail ways of effectively dealing with some creatures which require specific methods of killing.
-* As a stealth character, you should use shadows to your advantage and bathe regularly, this will ensure NPCs have a harder time detecting you - it’s not hard to find someone who smells like a bag of day-old slaughter fish standing beside a brazier.
-* As a mage, the more “weight” you are wearing the more your spells cost until you get enchantments, wear as little as possible. 
-* If you pick up a disease, alchemists offer a potion of cure disease (you can also use shrines), If you get cursed by grime covered items alchemists offer a potion of cleansing. 
-* There are also hidden hideouts in locations all around Skyrim which you can use for safe storage - sleeping and some even have alchemy/cooking stations if you can find them.
-* Don’t try to go into Windhelm if you are a beast race without some bribe money or high speechcraft or you won’t be let in. This can lead you to freeze to death!
+- Mudcrabs on both north and south shores of lake Ilinalta are a good place to train Block to 20. Be careful swimming near the Lady Stone in the center as there's a giant slaughterfish nearby.
+- Any damage you take will not heal on its own so having a way to heal yourself reliably is HUGE in Wildlander. You can use the alchemy perk that allows constant healing over time, as it basically functions as a slower, always-on Healing Aura spell (Both healing aura and perk function the same way, but Aura is time limited). Other options are health drain weapons, which is very reliable, or potions. However, potions are generally not fast enough unless you can make sure you're not taking much damage through heavy armor or the like. You can also use a Poultice and wait for an hour which will heal you when not in combat.
+- Most sewers have lootable boxes which contain food for free, as well as ruined books which can be crafted into paper rolls for mages.
+- For the first few bandit camps you clear: Take EVERYTHING. Clutter, such as Wooden plates and tankards can be processed at the forge into charcoal and metal fragments if you have craftsmanship, or else can be sold for some coins.
+- Wildlander has completely reworked skill books. While they still give you an immediate 1-up in a skill you can also study them you can study the book over and over for the experience. 
+- Skills in Archery (Now Marskmanship in the skill menu) will allow you to hunt more effectively, which is a great source of food and cash as selling pelts and reagents to vendors is great early game money. With the Craftsman skill, you can even fashion hides into armor and clothing. This is also a great way to practice Marksmanship and gain experience if you are short of a skill you need to level.
+- The "Bestiary of Skyrim" book is your best friend, it describes in detail ways of effectively dealing with some creatures which require specific methods of killing.
+- As a stealth character, you should use shadows to your advantage and bathe regularly, this will ensure NPCs have a harder time detecting you. It’s not hard to find someone who smells like a bag of day-old slaughter fish standing beside a brazier.
+- As a mage, the more “weight” you are wearing the more your spells cost until you get enchantments, so wear as little as possible. No, this does not give you an excuse to run around naked, shooting fireballs (As fun as that sounds).
+- If you pick up a disease, alchemists offer a potion of cure disease, but you can also use shrines. If you get cursed by grime covered items, alchemists offer a potion of cleansing.
+- There are also hidden hideouts in locations all around Skyrim which you can use for safe storage, sleeping, and some even have alchemy/cooking stations if you can find them.
+- Don’t try to go into Windhelm if you are a beast race without some bribe money or high speechcraft or you won’t be let in. This can lead you to freezing to death! However, there ARE sewers that lead into the city...
 
 ## Tips
 * The main quest cannot be started until you have killed a dragon and absorbed its soul - depending on your MCM settings this will either be time-delayed or when you reach a certain level. Do note however you can still travel to Solstheim but you cannot complete the ‘main quest’ there, Dawnguard can be done as per normal.
