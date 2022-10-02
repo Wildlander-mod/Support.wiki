@@ -2,6 +2,7 @@
 
 ------
 
+
 - [What is Wildlander?](#what-is-wildlander)
 - [How do I donate to the project?](#how-do-i-donate-to-the-project)
 - [Wildlander and Antiviruses](#wildlander-and-antiviruses)
@@ -35,43 +36,45 @@
   - [Launcher locks for Skyrimse.exe and immediately unlocks (game doesn't start)](#launcher-locks-for-skyrimseexe-and-immediately-unlocks-game-doesnt-start)
   - [Update/Install of launcher is Hanging](#updateinstall-of-launcher-is-hanging)
 - [**Customization Questions**](#customization-questions)
-  - [I'm nosey, There are Errors in mod organizer, why is this stuff disabled](#im-nosey-there-are-errors-in-mod-organizer-why-is-this-stuff-disabled)
-  - [Mod X has been updated, can I install that](#mod-x-has-been-updated-can-i-install-that)
+  - [I'm nosey, There are Errors in mod organizer, why is this stuff disabled?](#im-nosey-there-are-errors-in-mod-organizer-why-is-this-stuff-disabled)
+  - [Mod X has been updated, can I install that?](#mod-x-has-been-updated-can-i-install-that)
+  - [Can i edit MCM settings?](#can-i-edit-mcm-settings)
   - [Can I remove/disable mod X](#can-i-removedisable-mod-x)
-  - [Can I add additional mods](#can-i-add-additional-mods)
+  - [Can I add additional mods?](#can-i-add-additional-mods)
   - [But I want CBBE/UNP nudes](#but-i-want-cbbeunp-nudes)
 - [**Gameplay Questions**](#gameplay-questions)
   - [Can I see a list of Known issues](#can-i-see-a-list-of-known-issues)
-  - [How can I see the keybindings](#how-can-i-see-the-keybindings)
+  - [How can I see the keybindings?](#how-can-i-see-the-keybindings)
   - [My keybindings don't work](#my-keybindings-dont-work)
-  - [Some sounds aren't playing! How do I fix this??](#some-sounds-arent-playing-how-do-i-fix-this)
-  - [Why can't I Learn the first crafting perk](#why-cant-i-learn-the-first-crafting-perk)
-  - [Why can't I run or Why is my stamina going down for no reason](#why-cant-i-run-or-why-is-my-stamina-going-down-for-no-reason)
-  - [Why can't I get a blessing at a shrine](#why-cant-i-get-a-blessing-at-a-shrine)
-  - [Why am I not healing](#why-am-i-not-healing)
-  - [Lights are flickering on and off](#lights-are-flickering-on-and-off)
-  - [Why is everything so expensive in shops](#why-is-everything-so-expensive-in-shops)
-  - [My character's animations are stuck.](#my-characters-animations-are-stuck)
-  - [Why can't I Fast Travel](#why-cant-i-fast-travel)
+  - [Some sounds aren't playing! How do I fix this?](#some-sounds-arent-playing-how-do-i-fix-this)
+  - [Why can't I learn the first crafting perk?](#why-cant-i-learn-the-first-crafting-perk)
+  - [Why can't I run or Why is my stamina going down for no reason?](#why-cant-i-run-or-why-is-my-stamina-going-down-for-no-reason)
+  - [Why can't I get a blessing at a shrine?](#why-cant-i-get-a-blessing-at-a-shrine)
+  - [Why am I not healing?](#why-am-i-not-healing)
+  - [Lights are flickering on and off?](#lights-are-flickering-on-and-off)
+  - [Why is everything so expensive in shops?](#why-is-everything-so-expensive-in-shops)
+  - [My character's animations are stuck!](#my-characters-animations-are-stuck)
+  - [Why can't I 'Fast Travel' ?](#why-cant-i-fast-travel-)
   - [My game freezes during loading screens.](#my-game-freezes-during-loading-screens)
-  - [How do I change the difficulty](#how-do-i-change-the-difficulty)
+  - [How do I change the difficulty?](#how-do-i-change-the-difficulty)
+  - [Help! I'm being attacked by Anorath & Uthgard the Unbroken in Whiterun for no reason!](#help-im-being-attacked-by-anorath--uthgard-the-unbroken-in-whiterun-for-no-reason)
+  - [```](#)
   - [I contracted Sanguinare Vampiris, and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-cant-sleep)
   - [Can I remove Block/Parry from control](#can-i-remove-blockparry-from-control)
   - [How do I put my shield on my back](#how-do-i-put-my-shield-on-my-back)
-- [Add 'Player' or 'NPC' flags to enable.](#add-player-or-npc-flags-to-enable)
   - [Night eye is too dark](#night-eye-is-too-dark)
   - [How Do I Enable Permadeath](#how-do-i-enable-permadeath)
-  - [Why are Kill moves disabled?](#why-are-kill-moves-disabled)
+  - [Why are kill-moves disabled?](#why-are-kill-moves-disabled)
 - [**Questing Questions**](#questing-questions)
   - [How do I start the main quest](#how-do-i-start-the-main-quest)
-  - [Why can't I obtain the Dragonstone](#why-cant-i-obtain-the-dragonstone)
-  - [How do I Become Thane of Whiterun](#how-do-i-become-thane-of-whiterun)
-  - [I can't start the Thieves Guild through Brynjolf](#i-cant-start-the-thieves-guild-through-brynjolf)
-  - [How do I start the Dragonborn quest line](#how-do-i-start-the-dragonborn-quest-line)
-  - [How do I progress the companions storyline](#how-do-i-progress-the-companions-storyline)
+  - [Why can't I obtain the Dragonstone?](#why-cant-i-obtain-the-dragonstone)
+  - [How do I Become Thane of Whiterun?](#how-do-i-become-thane-of-whiterun)
+  - [I can't start the Thieves Guild through Brynjolf?](#i-cant-start-the-thieves-guild-through-brynjolf)
+  - [How do I start the Dragonborn quest line?](#how-do-i-start-the-dragonborn-quest-line)
+  - [How do I progress The Companions storyline?](#how-do-i-progress-the-companions-storyline)
 - [**Crafting Questions**](#crafting-questions)
   - [How do I craft Snowberry Extract](#how-do-i-craft-snowberry-extract)
-  - [How do I craft Healing Poultice](#how-do-i-craft-healing-poultice)
+  - [How do I craft Healing Poultice?](#how-do-i-craft-healing-poultice)
 ------
 # What is Wildlander?
 
@@ -436,6 +439,16 @@ Finally, you should be using the launcher to play. Entering mod organizer is NOT
 ## Mod X has been updated, can I install that?
 
 No. For stability reasons, only the versions installed by Wabbajack are supported.
+
+----------
+
+## Can i edit MCM settings?
+
+The answer to this is support strongly recommend that you leave them alone.  Everything is setup how it is intended to play. We didn't "accidentally" forgot to turn on some settings (Wildcat only exists for its AI not for all the other features). 
+
+We are not responsible for any errors or bugs which occur if you edit them.
+
+FLP MCM should be treated as though it doesn't exist - No seriously -  Touch nothing in here unless you enjoy for followers picking up random shit and running around in circles while you are fighting for your life.
 
 ----------
 
