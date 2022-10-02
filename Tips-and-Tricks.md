@@ -15,12 +15,12 @@
 - Favourite items you don't want to disassemble, such as Toolkits, lantern, Mortar and Pestle, and weapons. 
 
 ## Dont's
-* Don't rely on 1 save, you don't want to hit a game breaking bug due to skyrim being skyrim and lose all your progress. It's recommended to have a minimum of the 10 most recent saves (the more the better). 
-* Don’t expect to be tackling bleak falls barrow at level 1 - you wouldn't expect to be killing a bandit horde within 5 minutes of picking up a sword for the first time in real life. You need to train up first.
-* Don't expect to be good at a skill if you don't invest perk points in it - This is best illustrated by the heavy armor skill. You can have 100 in heavy armor, but without perks, all that does is give your armor rating a minimal increase (with a full set of legendary steel plate armor it has 505 armor at (skill) level 6 and 550 at level 100). Without spending points on heavy armor skills, you lose stamina even while standing completely still, and when you are moving it’s at a snail’s pace! With the right perks, however, you can regenerate stamina while walking and move at normal speeds.
-* Dont run around like a madman if you dont need to - you can toggle between walking and running using the “Caps lock” key.
-* Don't be afraid to run if you're outnumbered - but be aware, some enemies can use doors just as well as you can!
-* **Never** go north without some way to keep warm in case of snowstorm. A tent, kindling, tinder, and wood should always be in your backpack/horse.
+- Don't rely on a SINGLE save. You don't want to hit a game breaking bug due to Skyrim being Skyrim and lose all your progress. It's recommended to have a minimum of the 10 most recent saves (the more the better).
+- Don’t expect to be tackling Bleak Falls Barrow at level 1. You wouldn't expect to be killing a bandit horde within 5 minutes of picking up a sword for the first time in real life. You need to train up first.
+- Don't expect to be good at a skill if you don't invest perk points in it - This is best illustrated by the heavy armor skill. You can have 100 in heavy armor, but without perks, all that does is give your armor rating a minimal increase (with a full set of legendary steel plate armor it has 505 armor at (skill) level 6 and 550 at level 100). Without spending points on heavy armor skills, you lose stamina even while standing completely still, and when you are moving it’s at a snail’s pace! With the right perks, however, you can regenerate stamina while walking and move at normal speeds.
+- Don't run around like a madman if you don't need to. You can toggle between walking and running using the “Caps Lock” key.
+- Don't be afraid to run if you're outnumbered, but be aware some enemies can use doors just as well as you can!
+- Never go north without some way to keep warm in case of snowstorm. A tent, kindling, tinder, and wood should always be in your backpack/horse.
 
 # Hints & Tips
 ## Hints
