@@ -58,7 +58,6 @@
   - [My game freezes during loading screens.](#my-game-freezes-during-loading-screens)
   - [How do I change the difficulty?](#how-do-i-change-the-difficulty)
   - [Help! I'm being attacked by Anorath & Uthgard the Unbroken in Whiterun for no reason!](#help-im-being-attacked-by-anorath--uthgard-the-unbroken-in-whiterun-for-no-reason)
-  - [```](#)
   - [I contracted Sanguinare Vampiris, and now I can't sleep!](#i-contracted-sanguinare-vampiris-and-now-i-cant-sleep)
   - [Can I remove Block/Parry from control](#can-i-remove-blockparry-from-control)
   - [How do I put my shield on my back](#how-do-i-put-my-shield-on-my-back)
