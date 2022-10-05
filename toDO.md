@@ -1,6 +1,6 @@
 Vampire lord - check and verify
 
-To each perk page - Any "none vanilla" mechanics, Standardise Format
+To each perk page - Any "none vanilla" mechanics, Standardise Format (mostly done)
 
 Summons guide - kinda like the enemy guide but for player cast summons (or NPC cast summons)
 
@@ -12,4 +12,4 @@ Deep Dives
 
 Class build Guides?
 
-Campfire Skills - How they work - what you can learn ect
+Add more pictures for clarification and/or ease of identification where appropriate.
