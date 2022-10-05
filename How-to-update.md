@@ -1,7 +1,20 @@
-### **To ensure you perform a clean install - Delete your Game-files\Mods folder before continuing.**  Make sure that Mod Organizer is closed, Skyrim is closed, Wabbajack is closed, and the launcher is closed.
+### **To ensure you perform a clean install - Delete your Game-files\Mods folder before continuing (the folder circled in the example below).**  
+![image](https://user-images.githubusercontent.com/26418143/194085051-7e3ffb22-3a21-44e6-8e5d-c4ffa587ac53.png)
 
-----
-If you previously installed version 1.0 - find and delete Step 2 - Wildlander.wabbajack. 
+
+### Make sure that Mod Organizer is closed, Skyrim is closed, Wabbajack is closed, and the launcher is closed.
+
+-----
+
+If you previously installed version 1.0 - installed before June 2022
+
+Find and delete Step 2 - Wildlander.wabbajack.
+
+This should be in the same folder as Game-files and Step 1 - Wabbajack launcher.exe
+
+-----
+
+### Update Process
 
 1) Open Wabbajack and wait for it to update. (This maybe called step 1 - Wabbajack.exe)
 
