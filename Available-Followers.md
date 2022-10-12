@@ -2652,7 +2652,7 @@ All Housecarls are warriors, with the exception of Valdimar, who is a sorcerer. 
 	
 	| Race/Class - Female Nord Warrior		| Location - Whiterun
 		
-	| Level Min/Max - 1/30				| Prerequisite - Defeat in a Brawl
+	| Level Min/Max - 1/30				| Prerequisite - Defeat in a Brawl, Character Lv15
 
 	| Blades - Yes					| Marriage - Yes                                                        
 	
