@@ -197,6 +197,14 @@ This crash is caused by a random roadside spawn of a NPC with a bodyguard. The N
 Fix: none, however avoiding the area where the crash occurred for 24 hours normally "rerolls" the encounter.
 
 ---
+### Honed Metal Random Crash (SkyrimSE.exe+DDB796)
+
+This we believe to be caused by scrolling though the honed metal blacksmith menu too quickly, causing skyrim to fail to load item previews.
+
+This typically happens around the Saddle's - we are not sure if this is the cause or just a co-incidence.
+
+
+---
 
 ### Unidentified Random Crash (SkyrimSE.exe+C2A5F3)
 
