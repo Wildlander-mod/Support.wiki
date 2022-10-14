@@ -703,7 +703,7 @@ NOTE: Creating a new character without restarting Skyrim is known to cause scrip
 ---
 ## Why are kill-moves disabled?
 
-Requiem kill moves have been edited from vanilla settings.
+Requiem kill moves have been edited from vanilla settings. They can now be performed on the Player, by enemies. and they can now be performed on any enemy - not just the last.
 
 Below are a few reasons why:
 
