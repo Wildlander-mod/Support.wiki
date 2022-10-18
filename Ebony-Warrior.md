@@ -6,13 +6,13 @@
 |Magicka| 3070 |
 |Stamina| 3160 |
 |Movement Speed| 138 |
-|Melee Damage| 54 Unarmed, 78 from sword |
+|Melee Damage| 54 Unarmed, 78 from sword  Sword is enchanted with 15 fire/s for 5 seconds. Turn undead up to level 100, Banish Daedra (unsummon) up to level 100 - Per hit (effects stack)|
 |Ranged Damage| 75 from bow, 90 from arrows + shock damage from both  |
 |Magical Damage| Warriors Fireball - The caster evokes a flaming projectile that deals 80 points of damage to everything in its impact radius. Targets on fire take extra damage. Targets standing in the impact radius takes 114 damage for 5 seconds and a stagger effect of 0.25|
 ||Warrior Ice Sphere - A freezing whirlwind that does 80 points of frost damage per second to Health and Stamina. 35% slow for 5 seconds and a stagger effect of 0.25  |
 ||Warriors Conjour - Summions a [Potent Storm Thrall](https://github.com/Wildlander-mod/Support/wiki/Daedra#potent-thrall-1) |
 ||Drain Vitality Shout (3 words) 5 points of damage per second to stamina, magicka, and health for 60 seconds, and a stagger effect of 0.8 |
-|Standard AR| 1290 |
+|Standard AR| 1290 - Shield is enchanted with fortify Block (35)|
 |Magical AR| 80% |
 |AP| See perks |
 |Health Regeneration| 5/s  |
