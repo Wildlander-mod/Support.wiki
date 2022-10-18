@@ -6,7 +6,7 @@
 |Magicka| 3070 |
 |Stamina| 3160 |
 |Movement Speed| 138 |
-|Melee Damage| 54 Unarmed, 78 from sword  Sword is enchanted with 15 fire/s for 5 seconds. Turn undead up to level 100, Banish Daedra (unsummon) up to level 100 - Per hit (effects stack)|
+|Melee Damage| 54 Unarmed, 78 base from sword.  Sword is enchanted with 15 fire/s for 5 seconds. Turn undead up to level 100, Banish Daedra (unsummon) up to level 100 - Per hit (effects stack)|
 |Ranged Damage| 75 from bow, 90 from arrows + shock damage from both  |
 |Magical Damage| Warriors Fireball - The caster evokes a flaming projectile that deals 80 points of damage to everything in its impact radius. Targets on fire take extra damage. Targets standing in the impact radius takes 114 damage for 5 seconds and a stagger effect of 0.25|
 ||Warrior Ice Sphere - A freezing whirlwind that does 80 points of frost damage per second to Health and Stamina. 35% slow for 5 seconds and a stagger effect of 0.25  |
