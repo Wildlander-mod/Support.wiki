@@ -512,7 +512,9 @@ Then go to Mod Configuration Menu and Skyrim. From there you can use 'Skyrim Unb
 
 If you are unable to hear most of the combat sounds such as sword swings, spell useage (ex: flame, heal, etc.), opening a container, footsteps, etc but are able to hear NPC dialogue, drawing or sheathing a sword and wolves in the distance:
 
-Check first to see if your Skyrim install is in the 'C' drive (C:). Installing Skyrim outside the C: has been known to cause this issue. If you do not want to reinstall the game to C:, a quick fix originally posted by Kepache may be attempted:
+If you are willing to customise (and know how to use mod organiser to install mods) https://www.nexusmods.com/skyrimspecialedition/mods/71567?tab=description may fix the issue.
+
+If not check first to see if your Skyrim install is in the 'C' drive (C:). Installing Skyrim outside the C: has been known to cause this issue. If you do not want to reinstall the game to C:, a quick fix originally posted by Kepache may be attempted:
 
 1) First download and install Link Shell Extension, which can be found here: http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html.
 2) Navigate to your Skyrim/Data folder and look for a file named Skyrim - Sounds.bsa. Copy this file and paste it somewhere on your main drive (I suggest creating a folder for this purpose).
