@@ -91,11 +91,18 @@ There is nothing we can do to correct this, bug reports on this topic will be de
 * The Nightmother's Coffin can be searched and is Empty While helping Cicero 
 * Alessandra says Anders is located in Windhelm instead of Whiterun
 * Users report every time they sleep they get deer pelt and 2 charcoal drop into inventory
-* Horses occasionally forget to spawn with armor, despite having it in their inventory. 
 
 
 With workarounds
 * when weapons are pulled out and you alt-tab, in third person the pc goes into block animation and moves really slowly but in first person the issues goes away Workaround: hit Alt. Note: This happens if you have moved Duel wield block to the Alt key and then alt+tab out. Its strongly recommended that nothing be bound to the alt key. 
+
+* Horses occasionally forget to spawn with armor, despite having it in their inventory. 
+You can force the horse to equip armor by the following process.
+
+1) Drop the armor on the floor
+2) open console, Click on it and make a note of the base id for the horse armor.
+3) close console, Pick it up and place it in the horse's inventory.
+4) In console again click the horse and use equipitem baseID 1 replacing "baseid" with the number you made note of.
 
 
 ---
