@@ -687,6 +687,11 @@ Hit Shift+Enter to bring up the ENB, in the center panel expand ENB effect and s
 
 These are the settings which control the brightness. It is my personal preference to change only 'Technique' to 'CW variant 3.'
 
+then to scroll down and adjust the following settings 
+
+![image](https://user-images.githubusercontent.com/26418143/197895203-bf895835-7dbc-44e8-ae8e-dae5e650e3d1.png)
+
+
 Once you are happy with the settings, in the top right section click on “save configuration,” then hit shift+enter again to hide the ENB window.
 
 ----------
