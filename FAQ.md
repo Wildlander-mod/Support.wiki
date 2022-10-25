@@ -681,6 +681,8 @@ Save and next time you boot the game. Your shield will now be on your back, you 
 ----------
 ## Night eye is too dark
 
+Note: performance modlist does not allow the ENB to show Nightvision correctly. Should you wish to use nightvision, you must either use "standard modlist" or No shaders (to apply vanilla nightvision)
+
 Hit Shift+Enter to bring up the ENB, in the center panel expand ENB effect and scroll down until you find the below section:
 
 ![image](https://user-images.githubusercontent.com/26418143/175901531-69ed7701-e295-4a8f-933a-5cbb85dc85c4.png)
