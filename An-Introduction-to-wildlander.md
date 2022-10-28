@@ -25,7 +25,7 @@ First step before trying any dungeon.... killing mudcrab and wolf pack without g
 
 Wildlander contains mods which require you to eat, drink and keep warm. Failing to do so will result in negative active effects and eventually death.
 
-## Training / Perks
+## Skills / Perks
 
 Without skills and perks in a tree, they are useless - you cannot expect to start the game in clothing and switch to heavy armor without training in the skill - you will be penalized for doing so. No perk = no stamina = No move. It's best to decide before starting what type of character you want to make.
 
@@ -62,4 +62,12 @@ A specific example would be Embershard Mine Near Riverwood - regardless of what 
 With a small amount of weapons skill, armor skill or magic skill - Easily do-able at low levels. 
 
 In comparison - Valheim towers near Whiterun, while containing the (generally) same levels of bandits - also contains greater numbers and also contains a higher level bandit boss which always carries steel armor and a steel battle staff - not so easy to do at lower levels.
+
+## Religion and Blessings
+
+Detailed information: https://github.com/Wildlander-mod/Support/wiki/The-Divines
+
+Your crime record affects your ability to use shrines. Too much crime and you are locked out permanently from taking blessings, and only with a perk will you be able to use them to cure disease.
+
+Crime is defined as :- Having a current bounty, being part of the "naughty" guilds, murder, excessive theft, or a large lifetime bounty.
 
