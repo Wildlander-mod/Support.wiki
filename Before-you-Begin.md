@@ -1,8 +1,13 @@
 
 
-You should not be starting skyrim from steam, you should not be running SKSE, you should not be running mod organizer.  Instead you should be using our dedicated launcher which allows you to customize the Screen resolution, Graphics settings and ENB shaders.
+You should not be starting Skyrim from steam, you should not be running SKSE, you should not be running mod organizer.  Instead, you should be using our dedicated launcher which allows you to customize the Screen resolution, Graphics settings and ENB shaders.
 
 ![image](https://user-images.githubusercontent.com/26418143/156929221-ffad3b5a-3ff2-4ce8-ab34-051760b33e50.png)
+
+## Modlist Drop down
+
+* Standard- Everything on.
+* Performance - All graphics mods turned off.
 
 
 ## Graphics Drop down
@@ -13,15 +18,16 @@ These are your standard Skyrim parameters. The Graphics dropdown determines the 
 * High - Reduced Draw distances compared to Ultra, but still the full mod package.
 * Medium - Reduced Draw distances compared to High, but still the full mod package.
 * Low - No grass, no shadows, but still the full mod package.
-* Potato - Stripped down lists for PC's which were built when oldrim was first released.
+* Potato - Stripped down graphics for PC's which were built when oldrim was first released.
 
 
 ## Shaders Drop down
 
 These control the level of ENB Shaders being applied. The Shaders dropdown determines the quality of post-processing effects, such as environment lighting, particle lighting, ambient occlusion, sun rays, and water effects. These elements are very heavy on the GPU.
 
-* Ultra - Default Zangdar's ENB Everything on, All the bells and whistles
-* Low - Zangdar ENB Performance preset W/o Ambient Occlusion
+* Ultra - Default Zangdar's ENB Everything on, All the bells and whistles plus grass collision
+* High  - Default Zangdar's ENB Everything on, All the bells and whistles
+* Low   - Zangdar ENB Performance preset 
 * No ENB - Run without shaders at all
 
 
@@ -32,15 +38,15 @@ GEFORCE® GTX 9 SERIES or Equivalent cards, potato/low Graphics No shaders. Depe
 
 GEFORCE® GTX 10 SERIES or Equivalent cards, Medium graphics, No shaders. Depending on Ram and CPU Can push this to a high graphics.
 
-GEFORCE® GTX 20 SERIES or Equivalent cards, High Graphics, Low shaders.
+GEFORCE® GTX 20 SERIES or Equivalent cards, High Graphics, Low shaders. Depending on Ram and CPU Can push this to high shaders.
 
-GEFORCE® GTX 30 SERIES up to 3060 GTX or Equivalent cards, Ultra Graphics, Low shaders.  Depending on Ram and CPU Can push this to a high shaders.
+GEFORCE® GTX 30 SERIES up to 3060 GTX or Equivalent cards, Ultra Graphics, high shaders.  Depending on Ram and CPU Can push this to ultra shaders.
 
 Anything better than a 3060 GTX - Knock yourself out with whatever takes your fancy.
 
 ## Page Files
 
-Bigger Skyrim modlists need a lot of memory, and when there is not enough available it may fail allocating more causing a crash, or when running low cause Stutters. To fix this, you'll want to have a bigger pagefile.
+Bigger Skyrim modlists need a lot of memory, and when there is not enough available it may fail allocating more causing a crash, or when running low cause Stutters. To fix this, you'll want to have a bigger page file.
 
 A pagefile is a file on your disk Windows will use when there is not enough memory available.
 
