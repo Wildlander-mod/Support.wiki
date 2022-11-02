@@ -1,9 +1,9 @@
 ## Things which are not currently in release build
 
-* Dungeon darkness  is not compatible with lighting mod so has been removed.
+* Dungeon darkness is not compatible with lighting mod so has been removed.
 * You cannot build your own home with Atronoch’s crossing - it hasn't been ported to SE, and this is beyond our abilities to port ourselves sadly
 * Skyrim souls has been removed - no more unpaused menus
-* Fishing is currently very broken
+* Fishing is currently very broken (In terms of gold able to be earned from fished up junk)
 * Spell sword / Smart cast aren’t in SE.
 * Locked City Gates is broken on SE so has been removed.
 * Undeath is not in the build
@@ -11,9 +11,8 @@
 * There isn't a way of carrying large sums of coin around - Imperial mail and Merchant notes aren't in this build.
 * Paper world map has gone - replaced with Quality world map which is less….. Tetchy
 * Easy wheel is gone.
-* First person camera(being able to see your body while in first person mode) is temporarily disabled until Dylan finds a workaround.
 * Immersive COW has been replaced with Obscures - which no longer has the “classes” feature.
-* Heljarchen Farm was removed due to being unable to balance patch the mod in time for release
+* Hejarchen Farm was removed due to being unable to balance patch the mod in time for release
 
 ## Functionality changes
 
@@ -38,8 +37,7 @@
 
 ## Crafting Changes
 * Flutes can no longer be spammed to give masses of gold and blacksmithing XP, now require Milk and a cooking pot to craft and grant no XP - Sorry folks this exploit has been fixed.
-* Crafting at forge now has filters
+* Crafting now has a toolkit mechanic, which are required to craft recipes (and act as filters for the large amount of items that are in game to craft)
 * You can now craft chests and place those.
-* There's a new crafting key bind to break down items into components.
-* Toolkits have been introduced to assist in filtering a large pool of crafts
+* There's a new crafting keybind to break down items into components.
 
