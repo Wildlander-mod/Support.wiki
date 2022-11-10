@@ -1,3 +1,5 @@
+
+
 Fishing is a completely new mechanic in Skyrim Anniversary Edition update that adds a Fishing mini-game, dozens of new quests, and even places to display your prized catches in player homes. It's easy to start Fishing, and there's a surprisingly high number of new fish and unique items that can only be acquired through this new minigame.
 
 ## How to Fish
@@ -196,87 +198,88 @@ There are 6 biomes that you can fish in. These are Freezing Waters, Underground,
 [‡](https://en.uesp.net/wiki/Skyrim:Fishing_(activity)#note_Alik.27ri_Rod)These fish require an [Alik'ri Fishing Rod](https://en.uesp.net/wiki/Skyrim:Alik%27ri_Fishing_Rod) to be caught.
 
 
+##INFORMATION BELOW HERE IS PLACEHOLDER AND NEEDS VERFICATION
+
 ## Fishing Items
 
 <html><body>
 <!--StartFragment--><h2><span class="mw-headline" id="Apparel">Apparel</span></h2>
 
-| Name (ID) | Weight | Value
+Name (ID) | Weight | Value
 | -- | -- | --
-| Crabber's Charm (xx1D8FF2) | 1 | 8
-| Fishing Boots (xx0008E1) | 1 | 2
-| Fishing Clothes (xx0008E2) | 1 | 2
-| Fishing Hat (xx0008E4) | 0.5 | 1
-| Vagrant Boots (xx000E4C) | 2 | 1
-| Vagrant Hood (xx000E4B) | 1 | 1
-| Vagrant Robes (xx000E4A) | 1 | 5
+Crabber's Charm (xx1D8FF2) | 1 | 8
+Fishing Boots (xx0008E1) | 1 | 2
+Fishing Clothes (xx0008E2) | 1 | 2
+Fishing Hat (xx0008E4) | 0.5 | 1
+Vagrant Boots (xx000E4C) | 2 | 1
+Vagrant Hood (xx000E4B) | 1 | 1
+Vagrant Robes (xx000E4A) | 1 | 5
 
 <!--EndFragment-->
 
 <!--StartFragment--><h3><span class="mw-headline" id="Unique_Apparel">Unique Apparel</span></h3>
 
-  | Name (ID) | Weight | Value | Enchantment / Notes
--- | -- | -- | -- | --
-  | Denstagmer's Ring (xx000B2B) | 0.25 | 1254 | Resistance against fire, frost, and shock is improved by 20%.
-  | Lynea's Amulet of Dibella (xx000C66) | 1 | 475 | Increases Speech skill by 15 points. Increases your Stamina by 40 points.
-  | Lynea's Amulet of Dibella (xx000E61) | 1 | 475 | Increases Speech skill by 15 points. Increases your Stamina by 40 points. This version is worn by Lynea and otherwise cannot be worn or obtained.
-  | Lucky Fishing Hat (xx000A6F) | 0.5 | 1 | When worn, rainstorms occur whilst fishing at temperate lakes and streams.
-  | Mentor's Ring (xx000B29) | 0.25 | 2092 | All spells cost 10% less magicka to cast.
-  | Ring of Khajiit (xx000B94) | 0.25 | 650 | You move 10% faster. Allows you to cast the spell Hide.
-  | Ring of Kynareth (xx0EA5CC) | 0.25 | 320 | When worn, rainstorms occur whilst fishing at temperate lakes and streams.
-  | Ring of Phynaster (xx0008E3) | 0.25 | 1347 | Resistance to magic, shock, and poison is improved by 20%.
-  | Ring of Surroundings (xx000BC0) | 0.25 | 1554 | You are 20% harder to detect.
-  | Ring of the Wind (xx000BA0) | 0.25 | 650 | You move 15% faster.
-  | Vampiric Ring (xx000C07) | 0.25 | 400 | Allows you to cast the spell Drain Life.
-  | Viriya's Charm (xx000F07) | 0.5 | 944 | Can swim underwater without drowning. Increases Light Armor skill by 22 points. Increases Heavy Armor skill by 22 points.
-  | Warlock's Ring (xx000B2A) | 0.25 | 1392 | While blocking, creates a ward that protects against spells for  up to 25 points. Health regenerates 30% faster. You move 5% faster.
+Name (ID) | Weight | Value | Enchantment / Notes
+-- | -- | -- | -- | 
+ Denstagmer's Ring (xx000B2B) | 0.25 | 1254 | Resistance against fire, frost, and shock is improved by 20%.
+ Lynea's Amulet of Dibella (xx000C66) | 1 | 475 | Increases Speech skill by 15 points. Increases your Stamina by 40 points.
+ Lucky Fishing Hat (xx000A6F) | 0.5 | 1 | When worn, rainstorms occur whilst fishing at temperate lakes and streams.
+ Mentor's Ring (xx000B29) | 0.25 | 2092 | All spells cost 10% less magicka to cast.
+ Ring of Khajiit (xx000B94) | 0.25 | 650 | You move 10% faster. Allows you to cast the spell Hide.
+ Ring of Kynareth (xx0EA5CC) | 0.25 | 320 | When worn, rainstorms occur whilst fishing at temperate lakes and streams.
+ Ring of Phynaster (xx0008E3) | 0.25 | 1347 | Resistance to magic, shock, and poison is improved by 20%.
+ Ring of Surroundings (xx000BC0) | 0.25 | 1554 | You are 20% harder to detect.
+ Ring of the Wind (xx000BA0) | 0.25 | 650 | You move 15% faster.
+ Vampiric Ring (xx000C07) | 0.25 | 400 | Allows you to cast the spell Drain Life.
+ Viriya's Charm (xx000F07) | 0.5 | 944 | Can swim underwater without drowning. Increases Light Armor skill by 22 points. Increases Heavy Armor skill by 22 points.
+ Warlock's Ring (xx000B2A) | 0.25 | 1392 | While blocking, creates a ward that protects against spells for  up to 25 points. Health regenerates 30% faster. You move 5% faster.
 
 <!--EndFragment-->
 
 <!--StartFragment--><h2><span class="mw-headline" id="Weapons">Weapons</span></h2>
 
-  | Name (ID) | Type | Tempering | Weight | Value | Damage | Description
--- | -- | -- | -- | -- | -- | -- | --
-  | Alik'ri Fishing Rod (xx00084D) | 1 Hand Sword | N/A | 2 | 75 | 4 | Greatly improves the chance of catching small fish when fishing.
-  | Argonian Fishing Rod (xx000850) | 1 Hand Sword | N/A | 3.5 | 55 | 4 | Greatly improves the chance of catching large fish when fishing.
-  | Ancient Nord Dagger (xx000E44) | 1 Hand Dagger | Steel Ingot; Perk: Steel | 3.5 | 5 | 5
-  | Ancient Nord Mace (xx000E46) | 1 Hand Mace | Steel Ingot; Perk: Steel | 16 | 17 | 10
-  | Ancient Nord Warhammer (xx000E47) | 2 Hand Warhammer | Steel Ingot; Perk: Steel | 26 | 42 | 20
-  | Dwarven Fishing Rod (xx00084E) | 1 Hand Sword | N/A | 6 | 110 | 5 | Greatly improves the chance of catching items when fishing.
-  | Fang of Haynekhtnamet (xx000ED3) | 1 Hand Dagger | Dragon Bone; Perk: Dragon | 6.5 | 1446 | 13 | Target takes 25 points of shock damage, and half as much Magicka damage.
-  | Fishing Rod (xx00084F) | 1 Hand Sword | N/A | 3 | 10 | 3
-  | Honed Ancient Nord Dagger (xx08A1ED) | 1 Hand Dagger | Steel Ingot; Perk: Dwarven | 4.5 | 9 | 8
-  | Honed Ancient Nord Mace (xx08A1EE) | 1 Hand Mace | Steel Ingot; Perk: Dwarven | 18 | 31 | 13
-  | Honed Ancient Nord Warhammer (xx08A1EF) | 2 Hand Warhammer | Steel Ingot; Perk: Dwarven | 29 | 76 | 23
-  | Irkngthand War Axe (xx07AED6) | 1 Hand War Axe | Dwarven Metal Ingot; Perk: Dwarven | 16 | 265 | 13
-  | Irkngthand War Axe of Fire (xx0009D9) | 1 Hand War Axe | Dwarven Metal Ingot; Perk: Dwarven | 16 | 699 | 13 | Burns the target for 20 points. Targets on fire take extra damage.
-  | Irkngthand War Axe of Freezing (xx04D05E) | 1 Hand War Axe | Dwarven Metal Ingot; Perk: Dwarven | 16 | 742 | 13 | Target takes 20 points of frost damage to Health and Stamina.
-  | Nord Hero Dagger (xx08A1E4) | 1 Hand Dagger | Steel Ingot; Perk: Steel | 2 | 55 | 8
-  | Nord Hero Mace (xx08A1E5) | 1 Hand Mace | Steel Ingot; Perk: Steel | 13 | 195 | 13
-  | Nord Hero Warhammer (xx08A1E6) | 2 Hand Warhammer | Steel Ingot; Perk: Steel | 24 | 350 | 23
+ Name (ID) | Type | Tempering | Weight | Value | Damage | Description
+-- | -- | -- | -- | -- | -- | -- | 
+Alik'ri Fishing Rod (xx00084D) | 1 Hand Sword | N/A | 2 | 75 | 4 | Greatly improves the chance of catching small fish when fishing.
+Argonian Fishing Rod (xx000850) | 1 Hand Sword | N/A | 3.5 | 55 | 4 | Greatly improves the chance of catching large fish when fishing.
+Ancient Nord Dagger (xx000E44) | 1 Hand Dagger | Steel Ingot; Perk: Steel | 3.5 | 5 | 5
+Ancient Nord Mace (xx000E46) | 1 Hand Mace | Steel Ingot; Perk: Steel | 16 | 17 | 10
+Ancient Nord Warhammer (xx000E47) | 2 Hand Warhammer | Steel Ingot; Perk: Steel | 26 | 42 | 20
+Dwarven Fishing Rod (xx00084E) | 1 Hand Sword | N/A | 6 | 110 | 5 | Greatly improves the chance of catching items when fishing.
+Fang of Haynekhtnamet (xx000ED3) | 1 Hand Dagger | Dragon Bone; Perk: Dragon | 6.5 | 1446 | 13 | Target takes 25 points of shock damage, and half as much Magicka damage.
+Fishing Rod (xx00084F) | 1 Hand Sword | N/A | 3 | 10 | 3
+Honed Ancient Nord Dagger (xx08A1ED) | 1 Hand Dagger | Steel Ingot; Perk: Dwarven | 4.5 | 9 | 8
+Honed Ancient Nord Mace (xx08A1EE) | 1 Hand Mace | Steel Ingot; Perk: Dwarven | 18 | 31 | 13
+Honed Ancient Nord Warhammer (xx08A1EF) | 2 Hand Warhammer | Steel Ingot; Perk: Dwarven | 29 | 76 | 23
+Irkngthand War Axe (xx07AED6) | 1 Hand War Axe | Dwarven Metal Ingot; Perk: Dwarven | 16 | 265 | 13
+Irkngthand War Axe of Fire (xx0009D9) | 1 Hand War Axe | Dwarven Metal Ingot; Perk: Dwarven | 16 | 699 | 13 | Burns the target for 20 points. Targets on fire take extra damage.
+Irkngthand War Axe of Freezing (xx04D05E) | 1 Hand War Axe | Dwarven Metal Ingot; Perk: Dwarven | 16 | 742 | 13 | Target takes 20 points of frost damage to Health and Stamina.
+Nord Hero Dagger (xx08A1E4) | 1 Hand Dagger | Steel Ingot; Perk: Steel | 2 | 55 | 8
+Nord Hero Mace (xx08A1E5) | 1 Hand Mace | Steel Ingot; Perk: Steel | 13 | 195 | 13
+Nord Hero Warhammer (xx08A1E6) | 2 Hand Warhammer | Steel Ingot; Perk: Steel | 24 | 350 | 23
 
 <!--EndFragment-->
 
 <!--StartFragment--><h2><span class="mw-headline" id="Food">Food</span></h2><h3><span class="mw-headline" id="Raw_Food">Raw Food</span></h3>
 
-  | Name (ID) | Weight | Value | HungerCC | Effect(s) | Notes
--- | -- | -- | -- | -- | -- | --
-  | Angler (xx000890) | 2 | 30 | Very Small | Restore Health, 2 pts | Details:  Large Fish, common  Sources:  Freezing waters only while using the Argonian Fishing Rod. Pilgrim's Trench, small cavern on the ocean floor
-  | Arctic Char (xx0008A4) | 1 | 10 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Uncommon, Any Weather  Sources:  Freezing waters Hela's Folly Orphan's Tear (within the sunken deck) Pilgrim's Trench
-  | Arctic Grayling (xx0008A3) | 0.5 | 5 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Freezing waters; e.g. Dawnstar fishing spot near the boat.
-  | Brook Bass (xx00089C) | 0.5 | 1 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Outside Mixwater Mill Temperate Lakes and Rivers
-  | Carp (xx000898) | 0.5 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Outside East Empire Company Warehouse Under Dragonsreach bridge. Temperate Lakes
-  | Catfish (xx000897) | 1 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Rainy Weather  Sources:  Temperate Lakes; e.g. Near Geirmund's Hall, Riften, or Falkreath
-  | Cod (xx0008A2) | 1 | 15 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Freezing waters Outside Anga's Mill Outside Bronze Water Cave
-  | Direfish (xx000896) | 1 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common  Sources:  Underground fishing spots Inside Broken Oar Grotto Embershard Mine
-  | Glass Catfish (xx0008A0) | 0.5 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common  Sources:  Underground fishing spots Blackreach Lost Knife Hideout Inside Reachwater Rock
-  | Pogfish (xx000891) | 1 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Uncommon, Any Weather  Sources:  Riverwood fishing spot Temperate Rivers
-  | Salmon (xx00089B) | 0.5 | 3 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Very Common, Any Weather Can also be used to make Salmon Steak  Sources:  Everywhere
-  | Scorpion Fish (xx0008A1) | 1 | 30 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Rare  Sources:  Eleven underground fishing spots only while using the Argonian Fishing Rod. Darkfall Cave One (which respawns rarely) to catch by hand.
-  | Slaughterfish (xx000F25) | 0.5 | 5 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Temperate Lakes and Streams
-  | Tripod Spiderfish (xx00089E) | 0.5 | 10 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Uncommon  Sources:  Underground fishing spots Blackreach Inside Broken Oar Grotto - 19 in total. Embershard Mine Inside Reachwater Rock Lost Prospect Mine Shadowgreen Cavern, under a rock in the pool of water
-  | Vampire Fish (xx00088B) | 1 | 10 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Uncommon  Sources:  Underground fishing spots Castle Volkihar - 10 can be found in the surrounding waters. Lost Knife Hideout Inside Reachwater Rock Dead Drop Falls Dimhollow Crypt - 5 can be found in the water surrounding Serana's coffin.
-  | Crab Meat (xx000EFE) | 0.1 | 2 | Very Small | Restore Health, 2 pts | Sources:  Mudcrabs Fish Barrels; e.g. Outside the Riften Fishery on the docks.
+Name (ID) | Weight | Value | HungerCC | Effect(s) | Notes
+-- | -- | -- | -- | -- | -- | 
+Angler (xx000890) | 2 | 30 | Very Small | Restore Health, 2 pts | Details:  Large Fish, common  Sources:  Freezing waters only while using the Argonian Fishing Rod. Pilgrim's Trench, small cavern on the ocean floor
+Arctic Char (xx0008A4) | 1 | 10 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Uncommon, Any Weather  Sources:  Freezing waters Hela's Folly Orphan's Tear (within the sunken deck) Pilgrim's Trench
+Arctic Grayling (xx0008A3) | 0.5 | 5 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Freezing waters; e.g. Dawnstar fishing spot near the boat.
+Brook Bass (xx00089C) | 0.5 | 1 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Outside Mixwater Mill Temperate Lakes and Rivers
+Carp (xx000898) | 0.5 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Outside East Empire Company Warehouse Under Dragonsreach bridge. Temperate Lakes
+Catfish (xx000897) | 1 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Rainy Weather  Sources:  Temperate Lakes; e.g. Near Geirmund's Hall, Riften, or Falkreath
+Cod (xx0008A2) | 1 | 15 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Freezing waters Outside Anga's Mill Outside Bronze Water Cave
+Direfish (xx000896) | 1 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common  Sources:  Underground fishing spots Inside Broken Oar Grotto Embershard Mine
+Glass Catfish (xx0008A0) | 0.5 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common  Sources:  Underground fishing spots Blackreach Lost Knife Hideout Inside Reachwater Rock
+Pogfish (xx000891) | 1 | 2 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Uncommon, Any Weather  Sources:  Riverwood fishing spot Temperate Rivers
+Salmon (xx00089B) | 0.5 | 3 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Very Common, Any Weather Can also be used to make Salmon Steak  Sources:  Everywhere
+Scorpion Fish (xx0008A1) | 1 | 30 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Rare  Sources:  Eleven underground fishing spots only while using the Argonian Fishing Rod. Darkfall Cave One (which respawns rarely) to catch by hand.
+Slaughterfish (xx000F25) | 0.5 | 5 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Common, Any Weather  Sources:  Temperate Lakes and Streams
+Tripod Spiderfish (xx00089E) | 0.5 | 10 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Uncommon  Sources:  Underground fishing spots Blackreach Inside Broken Oar Grotto - 19 in total. Embershard Mine Inside Reachwater Rock Lost Prospect Mine Shadowgreen Cavern, under a rock in the pool of water
+Vampire Fish (xx00088B) | 1 | 10 | Very Small | Restore Health, 2 pts | Details:  Large Fish, Uncommon  Sources:  Underground fishing spots Castle Volkihar - 10 can be found in the surrounding waters. Lost Knife Hideout Inside Reachwater Rock Dead Drop Falls Dimhollow Crypt - 5 can be found in the water surrounding Serana's coffin.
+Crab Meat (xx000EFE) | 0.1 | 2 | Very Small | Restore Health, 2 pts | Sources:  Mudcrabs Fish Barrels; e.g. Outside the Riften Fishery on the docks.
 
 <!--EndFragment-->
 <html><body>
@@ -290,46 +293,45 @@ There are 6 biomes that you can fish in. These are Freezing Waters, Underground,
 <html><body>
 <!--StartFragment--><h3><span class="mw-headline" id="Cooked_Food">Cooked Food</span></h3>
 
-  | Name (ID) | Weight | Value | HungerCC | Effect(s) | Ingredients
--- | -- | -- | -- | -- | -- | --
-  | Cooked Cod (xx00087A) | 1 | 18 | Medium | Restore Health, 5 pts | Salt Pile Cod
-  | Cooked Pearlfish (xx00087B) | 0.2 | 18 | Medium | Restore Health, 5 pts | Salt Pile Pearlfish
-  | Cooked Brook Bass (xx00087C) | 0.5 | 2 | Medium | Restore Health, 5 pts | Salt Pile Brook Bass
-  | Cooked Scorpion Fish (xx00087D) | 1 | 40 | Medium | Restore Health, 5 pts | Salt Pile Scorpion Fish
-  | Cooked Carp (xx00087E) | 0.5 | 5 | Medium | Restore Health, 5 pts | Salt Pile Carp
-  | Cooked Catfish (xx00087F) | 1 | 5 | Medium | Restore Health, 5 pts | Salt Pile Catfish
-  | Cooked Direfish (xx000880) | 1 | 5 | Medium | Restore Health, 5 pts | Salt Pile Direfish
-  | Cooked Angelfish (xx000881) | 0.2 | 40 | Medium | Restore Health, 5 pts | Salt Pile Angelfish
-  | Cooked Glass Catfish (xx000882) | 0.5 | 5 | Medium | Restore Health, 5 pts | Salt Pile Glass Catfish
-  | Cooked Goldfish (xx000883) | 0.2 | 15 | Medium | Restore Health, 5 pts | Salt Pile Goldfish
-  | Cooked Lyretail Anthias (xx000884) | 0.2 | 40 | Medium | Restore Health, 5 pts | Salt Pile Lyretail Anthias
-  | Cooked Pygmy Sunfish (xx000885) | 0.2 | 5 | Medium | Restore Health, 5 pts | Salt Pile Pygmy Sunfish
-  | Cooked Spadefish (xx000886) | 0.2 | 18 | Medium | Restore Health, 5 pts | Salt Pile Spadefish
-  | Cooked Tripod Spiderfish (xx000887) | 0.5 | 15 | Medium | Restore Health, 5 pts | Salt Pile Tripod Spiderfish
-  | Cooked Vampire Fish (xx000888) | 1 | 18 | Medium | Restore Health, 5 pts | Salt Pile Vampire Fish
-  | Cooked Pogfish (xx00088A) | 1 | 5 | Medium | Restore Health, 5 pts | Salt Pile Pogfish
-  | Cooked Arctic Grayling (xx00088C) | 0.5 | 8 | Medium | Restore Health, 5 pts | Salt Pile Arctic Grayling
-  | Cooked Arctic Char (xx00088D) | 1 | 15 | Medium | Restore Health, 5 pts | Salt Pile Arctic Char
-  | Cooked Angler Larvae (xx00088E) | 0.2 | 2 | Medium | Restore Health, 5 pts | Salt Pile Angler Larvae
-  | Cooked Glassfish (xx00088F) | 0.2 | 2 | Medium | Restore Health, 5 pts | Salt Pile Glassfish
-  | Cooked Juvenile Mudcrab (xx00089A) | 0.2 | 15 | Medium | Restore Health, 5 pts | Salt Pile Juvenile Mudcrab
-  | Cooked Angler (xx0008A5) | 2 | 40 | Medium | Restore Health, 5 pts | Salt Pile Angler
-  | Creamy Crab Bisque (xx000F02) | 0.5 | 8 | Large | Fortify Stamina, 25 pts for 720 seconds Restore Stamina, 2 pts for 720 seconds | Salt Pile Sack of Flour Butter Crab Meat
-  | Roasted Tomato Crab Bisque (xx000F04) | 0.5 | 5 | Large | Restore Health, 15 pts Restore Health, 1 pt for 720 seconds | Salt Pile Tomato Butter Crab Meat
-  | Potato Crab Chowder (xx000F06) | 0.5 | 8 | Large | Restore Health, 15 pts Restore Stamina, 5 pts | Potato Jug of Milk Butter Crab Meat
-  | Hot Creamy Crab Bisque (xx000F0A) | 0.5 | 8 | Large | Fortify Stamina, 25 pts for 720 seconds Restore Stamina, 2 pts for 720 seconds Fortify Warmth, 25 pts for 300 seconds Restore Cold, 200 pts | Fire Salts Sack of Flour Butter Crab Meat
-  | Hot Potato Crab Chowder (xx000F0B) | 0.5 | 8 | Large | Restore Health, 15 pts Restore Stamina, 5 pts Fortify Warmth, 25 pts for 300 seconds Restore Cold, 200 pts | Fire Salts Potato Jug of Milk Butter Crab Meat
-  | Hot Roasted Tomato Crab Bisque (xx000F0C) | 0.5 | 5 | Large | Restore Health, 15 pts Restore Health, 1 pt for 720 seconds Fortify Warmth, 25 pts for 300 seconds Restore Cold, 200 pts | Fire Salts Tomato Butter Crab Meat
-  | Crab Stew (xx000F76) | 0.5 | 5 | Large | Restore Health, 1 pt for 720 seconds Restore Stamina, 2 pts for 720 seconds | Garlic Potato Leek Crab Meat
-  | Hot Crab Stew (xx000F77) | 0.5 | 5 | Large | Restore Health, 1 pt for 720 seconds Restore Stamina, 2 pts for 720 seconds Fortify Warmth, 25 pts for 300 seconds Restore Cold, 200 pts | Garlic Fire Salts Potato Leek Crab Meat
-
+Name (ID) | Weight | Value | HungerCC | Effect(s) | Ingredients
+-- | -- | -- | -- | -- | -- | 
+   Cooked Cod (xx00087A) | 1 | 18 | Medium | Restore Health, 5 pts | Salt Pile Cod
+   Cooked Pearlfish (xx00087B) | 0.2 | 18 | Medium | Restore Health, 5 pts | Salt Pile Pearlfish
+   Cooked Brook Bass (xx00087C) | 0.5 | 2 | Medium | Restore Health, 5 pts | Salt Pile Brook Bass
+   Cooked Scorpion Fish (xx00087D) | 1 | 40 | Medium | Restore Health, 5 pts | Salt Pile Scorpion Fish
+   Cooked Carp (xx00087E) | 0.5 | 5 | Medium | Restore Health, 5 pts | Salt Pile Carp
+   Cooked Catfish (xx00087F) | 1 | 5 | Medium | Restore Health, 5 pts | Salt Pile Catfish
+   Cooked Direfish (xx000880) | 1 | 5 | Medium | Restore Health, 5 pts | Salt Pile Direfish
+   Cooked Angelfish (xx000881) | 0.2 | 40 | Medium | Restore Health, 5 pts | Salt Pile Angelfish
+   Cooked Glass Catfish (xx000882) | 0.5 | 5 | Medium | Restore Health, 5 pts | Salt Pile Glass Catfish
+   Cooked Goldfish (xx000883) | 0.2 | 15 | Medium | Restore Health, 5 pts | Salt Pile Goldfish
+   Cooked Lyretail Anthias (xx000884) | 0.2 | 40 | Medium | Restore Health, 5 pts | Salt Pile Lyretail Anthias
+   Cooked Pygmy Sunfish (xx000885) | 0.2 | 5 | Medium | Restore Health, 5 pts | Salt Pile Pygmy Sunfish
+   Cooked Spadefish (xx000886) | 0.2 | 18 | Medium | Restore Health, 5 pts | Salt Pile Spadefish
+   Cooked Tripod Spiderfish (xx000887) | 0.5 | 15 | Medium | Restore Health, 5 pts | Salt Pile Tripod Spiderfish
+   Cooked Vampire Fish (xx000888) | 1 | 18 | Medium | Restore Health, 5 pts | Salt Pile Vampire Fish
+   Cooked Pogfish (xx00088A) | 1 | 5 | Medium | Restore Health, 5 pts | Salt Pile Pogfish
+   Cooked Arctic Grayling (xx00088C) | 0.5 | 8 | Medium | Restore Health, 5 pts | Salt Pile Arctic Grayling
+   Cooked Arctic Char (xx00088D) | 1 | 15 | Medium | Restore Health, 5 pts | Salt Pile Arctic Char
+   Cooked Angler Larvae (xx00088E) | 0.2 | 2 | Medium | Restore Health, 5 pts | Salt Pile Angler Larvae
+   Cooked Glassfish (xx00088F) | 0.2 | 2 | Medium | Restore Health, 5 pts | Salt Pile Glassfish
+   Cooked Juvenile Mudcrab (xx00089A) | 0.2 | 15 | Medium | Restore Health, 5 pts | Salt Pile Juvenile Mudcrab
+   Cooked Angler (xx0008A5) | 2 | 40 | Medium | Restore Health, 5 pts | Salt Pile Angler
+   Creamy Crab Bisque (xx000F02) | 0.5 | 8 | Large | Fortify Stamina, 25 pts for 720 seconds Restore Stamina, 2 pts for 720 seconds | Salt Pile Sack of Flour Butter Crab Meat
+   Roasted Tomato Crab Bisque (xx000F04) | 0.5 | 5 | Large | Restore Health, 15 pts Restore Health, 1 pt for 720 seconds | Salt Pile Tomato Butter Crab Meat
+   Potato Crab Chowder (xx000F06) | 0.5 | 8 | Large | Restore Health, 15 pts Restore Stamina, 5 pts | Potato Jug of Milk Butter Crab Meat
+   Hot Creamy Crab Bisque (xx000F0A) | 0.5 | 8 | Large | Fortify Stamina, 25 pts for 720 seconds Restore Stamina, 2 pts for 720 seconds Fortify Warmth, 25 pts for 300 seconds Restore Cold, 200 pts | Fire Salts Sack of Flour Butter Crab Meat
+   Hot Potato Crab Chowder (xx000F0B) | 0.5 | 8 | Large | Restore Health, 15 pts Restore Stamina, 5 pts Fortify Warmth, 25 pts for 300 seconds Restore Cold, 200 pts | Fire Salts Potato Jug of Milk Butter Crab Meat
+   Hot Roasted Tomato Crab Bisque (xx000F0C) | 0.5 | 5 | Large | Restore Health, 15 pts Restore Health, 1 pt for 720 seconds Fortify Warmth, 25 pts for 300 seconds Restore Cold, 200 pts | Fire Salts Tomato Butter Crab Meat
+   Crab Stew (xx000F76) | 0.5 | 5 | Large | Restore Health, 1 pt for 720 seconds Restore Stamina, 2 pts for 720 seconds | Garlic Potato Leek Crab Meat
+   Hot Crab Stew (xx000F77) | 0.5 | 5 | Large | Restore Health, 1 pt for 720 seconds Restore Stamina, 2 pts for 720 seconds Fortify Warmth, 25 pts for 300 seconds Restore Cold, 200 pts | Garlic Fire Salts Potato Leek Crab Meat
 <!--EndFragment-->
 
 <!--StartFragment--><h3><span class="mw-headline" id="Beverages">Beverages</span></h3>
 
-  | Name (ID) | Weight | Value | Effect(s) | Notes
+   Name (ID) | Weight | Value | Effect(s) | Notes
 -- | -- | -- | -- | -- | --
-  | Aged Flin (xx000C2D) | 0.5 | 180 | Restore Stamina, 40 pts Damage Stamina Regen, 40 pts for 120 seconds | Sources:  Quest items for Spirits Away.
+   Aged Flin (xx000C2D) | 0.5 | 180 | Restore Stamina, 40 pts Damage Stamina Regen, 40 pts for 120 seconds | Sources:  Quest items for Spirits Away.
 
 <!--EndFragment-->
 
@@ -338,15 +340,15 @@ There are 6 biomes that you can fish in. These are Freezing Waters, Underground,
 
 Ingredient Name (ID) | Primary Effect | Secondary Effect | Tertiary Effect | Quaternary Effect |   |  
 -- | -- | -- | -- | -- | -- | --
-  | Angelfish xx0008EB |  Regenerate Health | Resist Fire | Fortify Marksman | Waterbreathing | 30 | 0.25
-  | Angler Larvae xx0008F0 |  Lingering Damage Health | Regenerate Stamina | Waterbreathing | Fortify Two-handed | 1 | 0.25
-  | Glassfish xx0008EE |  Restore Magicka | Invisibility | Fortify Illusion (0.25×,0.21×) | Fortify Persuasion | 1 | 0.25
-  | Goldfish xx0008EF |  Restore Stamina | Fortify Heavy Armor | Waterbreathing | Resist Frost | 10 | 0.25
-  | Juvenile Mudcrab xx0008F2 |  Regenerate Stamina | Fortify Carry Weight | Cure Disease | Fortify Two-handed | 10 | 0.25
-  | Lyretail Anthias xx0008F1 |  Restore Magicka | Fortify Alteration | Fortify Conjuration | Fortify Carry Weight | 30 | 0.25
-  | Pearlfish xx0008EC |  Restore Stamina | Resist Frost | Fortify Smithing | Fortify One-handed | 15 | 0.25
-  | Pygmy Sunfish xx0008ED |  Restore Stamina | Lingering Damage Magicka | Damage Magicka Regen | Fortify Restoration | 2 | 0.25
-  | Spadefish xx0008F3 | Restore Health | Fortify Lockpicking | Fortify Pickpocket | Cure Disease | 15 | 0.25
+   Angelfish xx0008EB |  Regenerate Health | Resist Fire | Fortify Marksman | Waterbreathing | 30 | 0.25
+   Angler Larvae xx0008F0 |  Lingering Damage Health | Regenerate Stamina | Waterbreathing | Fortify Two-handed | 1 | 0.25
+   Glassfish xx0008EE |  Restore Magicka | Invisibility | Fortify Illusion (0.25×,0.21×) | Fortify Persuasion | 1 | 0.25
+   Goldfish xx0008EF |  Restore Stamina | Fortify Heavy Armor | Waterbreathing | Resist Frost | 10 | 0.25
+   Juvenile Mudcrab xx0008F2 |  Regenerate Stamina | Fortify Carry Weight | Cure Disease | Fortify Two-handed | 10 | 0.25
+   Lyretail Anthias xx0008F1 |  Restore Magicka | Fortify Alteration | Fortify Conjuration | Fortify Carry Weight | 30 | 0.25
+   Pearlfish xx0008EC |  Restore Stamina | Resist Frost | Fortify Smithing | Fortify One-handed | 15 | 0.25
+   Pygmy Sunfish xx0008ED |  Restore Stamina | Lingering Damage Magicka | Damage Magicka Regen | Fortify Restoration | 2 | 0.25
+   Spadefish xx0008F3 | Restore Health | Fortify Lockpicking | Fortify Pickpocket | Cure Disease | 15 | 0.25
 
 <!--EndFragment-->
 
