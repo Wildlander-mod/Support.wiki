@@ -329,9 +329,9 @@ Name (ID) | Weight | Value | HungerCC | Effect(s) | Ingredients
 
 <!--StartFragment--><h3><span class="mw-headline" id="Beverages">Beverages</span></h3>
 
-   Name (ID) | Weight | Value | Effect(s) | Notes
--- | -- | -- | -- | -- | --
-   Aged Flin (xx000C2D) | 0.5 | 180 | Restore Stamina, 40 pts Damage Stamina Regen, 40 pts for 120 seconds | Sources:  Quest items for Spirits Away.
+Name (ID) | Weight | Value | Effect(s) | Notes
+-- | -- | -- | -- | -- | 
+Aged Flin (xx000C2D) | 0.5 | 180 | Restore Stamina, 40 pts Damage Stamina Regen, 40 pts for 120 seconds | Sources:  Quest items for Spirits Away.
 
 <!--EndFragment-->
 
