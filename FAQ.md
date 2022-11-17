@@ -726,6 +726,10 @@ Below are a few reasons why:
 
 Kill moves literally mean that when such a move plays, 90% of the time it kills you, the other 10% of the time nothing happens. 
 
+**Will it break anything if I turn them on anyway**
+
+Possibly your mouse, controller or keyboard when you throw them from frustration from the 5th time one of the above events happens to you?
+
 ---
 
 # **Questing Questions**
