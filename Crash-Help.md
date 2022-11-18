@@ -99,7 +99,21 @@ This crash is associated with your Graphics card drivers. Make sure they are up 
 
 ## Crash to Desktop on save when using the BitDefender Antivirus.
 
-Crashlogs usually start with Unhandled native exception occurred at 0x7FF8C00004FA on thread 16028!
+Crashlogs usually start with Unhandled native exception occurred at 0x7FF8C00004FA (other numbers may occur) ! But no "Skyrim.exe Crash code"
+
+The clue for this crash is the below.
+
+>Possible relevant objects (2)
+>
+>{
+>
+>  [ 161]    BGSProjectile(FormId: 0007326E, File: `Skyrim.esm`)
+>
+>  [ 161]    GrenadeProjectile(FormId: 851F0CEC, File: `Fozars_Dragonborn_-_Requiem_Patch.esp`, BaseForm: BGSProjectile(FormId: 0007326E, File: `Skyrim.esm`))
+>
+>}
+
+
 
 1) This is a settings issue with BitDefender
 2) BitDefender cannot work with mod organiser
