@@ -4,9 +4,17 @@ Vampires are pretty infamous if you've been playing Requiem, and god forbid you 
 
 Requiem is hard to analyze due to the scope of the mod, but I'll do my best to completely detail how vampirism and vampires are different. I think I've covered nearly everything. A lot of this stuff needs verification.
 
+## --Becoming a vampire--
+
+There are two ways, you can either consume vampire dust, which has a chance of giving you the disease, or you can take damage from a vampiric Drain life. If you are a Altmer, the Drain life varient is resisted using the Altmer's disease resistance perk, so dust is the safer option.
+
+Once infected it takes 3 days to turn into a vampire. During this time you are taking consistant damage and cannot sleep. To pass a time, you can train at a dummy, study a book, spell research or kill and harvest animals.
+
+When you get converted to a vampire, you are *instantly* in [stage 4](#Stage-4). It is recommended that you make sure that you are inside (out of sunlight), and have dead bodies nearby that you can feed on.
+
 ## --Minor Knockdown Immunity--
 
-All vampires in Requiem are tagged with having Minor Knockdown Immunity, this immunity is found in a lot of other creatures as well. Having this immunity prevents you from being staggered by Werewolf Howling, Spell Impacts, Shield Bash Disarms, and possibly other effects.
+All vampires in Requiem are tagged with having Minor Knockdown Immunity, this immunity is found in a lot of other creatures as well. Having this immunity prevents you from being staggered by Werewolf Howling, Spell Impacts, Shield Bash Disarms, and possibly other effects..
 
 ## --Vampire Feeding--
 
