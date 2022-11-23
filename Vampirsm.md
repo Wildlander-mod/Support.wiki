@@ -53,7 +53,10 @@ In Requiem some areas are deemed 'holy' and will penalize you with a visual shad
 
 ## --Searing Sun--
 
-In Requiem if you find yourself in sunlight you will cease to regenerate Health, Magicka, and Stamina while suffering penalties to each of them depending on your stage of Vampirism. To walk in the sunlight you would need to have at least 401 hp as stage 1 vampire, and a extra hundred for every stage of hungry afterwards.
+In Requiem if you find yourself in sunlight you will cease to regenerate Health, Magicka, and Stamina while suffering penalties to each of them depending on your stage of Vampirism. To walk in the sunlight you would need to have at least 101 hp as stage 1 vampire, and an extra hundred for every stage of Hunger afterwards.
+
+Sunrise: 5am
+Sunset: 7pm
 
 ## --Recovering Health--
 
@@ -130,7 +133,7 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     [Vampire Strength] - Unarmed damage increased by 25
 
-    [Vampire Strength] - Health increased by 100 between 5PM-7AM or in areas where you would not take Sun Damage.
+    [Vampire Strength] - Health increased by 100 between 7PM-5AM or in areas where you would not take Sun Damage.
 
     Illusion magic is 25% stronger
 
@@ -140,7 +143,7 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     95% Frost Resistance
 
-    100 Damage to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+    100 Damage to Health, Stamina, and Magicka while in outdoor cells between 5AM-7PM.
 
 ### Stage 2
 
@@ -152,13 +155,13 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     [Vampire Strength] - Unarmed damage increased by 20
 
-    [Vampire Strength] - Health increased by 50 between 5PM-7AM or in areas where you would not take Sun Damage.
+    [Vampire Strength] - Health increased by 50 between 7PM-5AM or in areas where you would not take Sun Damage.
 
     85% Fire Weakness
 
     85% Frost Resistance
 
-    200 Damage to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+    200 Damage to Health, Stamina, and Magicka while in outdoor cells between 5AM-7PM.
 
 ### Stage 3
 
@@ -170,13 +173,13 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     [Vampire Strength] - Unarmed damage increased by 15
 
-    [Vampire Strength] - Health increased by 25 between 5PM-7AM or in areas where you would not take Sun Damage.
+    [Vampire Strength] - Health increased by 25 between 7PM-5AM or in areas where you would not take Sun Damage.
 
     100% Fire Weakness
 
     75% Frost Resistance
 
-    300 Damage to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+    300 Damage to Health, Stamina, and Magicka while in outdoor cells between 5AM-7PM.
 
 ### Stage 4
 
@@ -198,7 +201,7 @@ In Requiem, you start at Stage 4 instead of Stage 1, which means you will be wea
 
     50% Frost Resistance
 
-    400 Damage to Health, Stamina, and Magicka while in outdoor cells between 7AM-5PM.
+    400 Damage to Health, Stamina, and Magicka while in outdoor cells between 5AM-7PM.
 
 ### Well Rested (Slept in a coffin)
 
