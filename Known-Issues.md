@@ -52,6 +52,7 @@ Please *DO NOT* report bugs relating to this topic as its a flaw with skyrim its
 2) All the Npc overhauls are disabled - They are supposed to be - they are for Dylan's use only - Hence "DEV RESOURCES" label.
 3) There are mods with Red X's - these are merged into the wildlander ESP - its perfectly normal
 4) Mod XXX is out of date - Perfectly normal for modlists to have older versions of mods, Some mods update several times a month and the list wont ever be able to keep up.
+5) aLL Graphics profiles are currently identical. This willm be fixed when Dylan returns from vacation.
 
                                                                                                                                                
 ---
