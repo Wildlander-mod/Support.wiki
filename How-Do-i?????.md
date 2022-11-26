@@ -54,8 +54,13 @@ Please note: Turning them on from in game will only apply for that session and w
 
 ## Enable Fast travel
 
-1) edit game-files\mods\Disable Fast Travel SKSE - No Janky Map UI\SKSE\Plugins\DisableFastTravel.ini and change bFastTravelDisabled to 0.
-2) In game - make fure fast travel is enabled in Requiem, sunhelm, and frostfall MCM's
+You will need to edit the following in-game MCM settings to re-enable fast travel:
+
+1. Frostfall
+1. Requiem
+1. Sunhelm
+
+In addition, in 1.1.0 onwards – A SKSE mod disables fast travel around the map. This can be turned off in game-files\mods\Disable Fast Travel SKSE - No Janky Map UI\SKSE\Plugins\DisableFastTravel.ini
 
 ---
 
