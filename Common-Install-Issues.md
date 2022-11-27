@@ -71,6 +71,33 @@ Yes - Wabbajack wont install unless it has all mods, creating a list for potato 
 No, again this would be a completely separate list which would need its own separate wabbajack installer.
 
 ----------
+## Wabbajack fails to start with a "Unknown Error".
+
+Delete Wabbajack.exe, Redownload from http:\\Wabbajack.org.
+
+----
+## Wabbajack fails to start "You Cannot run as a Admin".
+
+Wabbajack cannot be run as an Admin. 
+
+If you are not manually running the game as an Admin, check your windows UAC settings and make sure that UAC is not "off" as this will run everything as an admin.
+
+[![img](https://cdn.discordapp.com/attachments/666599178788536331/1041355863832678500/image.png)
+
+Reboot your PC after making this change.
+
+Note: If you have installed a custom version of windows and cannot turn on UAC (or you have and it doesnt work)
+
+Create a basic user account (Accounts -> Other users then add other user, click on Users, more actions and create new user.
+
+login to that account - start Skyrim to add the registry entries for that user.
+
+Log back into your primary account.
+
+Then Holding shift, right click the .exe which will give a "Run as different user" command, select your created basic user and if that user is not administrator it should work
+
+
+----------
 
 ## Wabbajack fails to download mods or hangs for a long time.
 
