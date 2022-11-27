@@ -380,7 +380,7 @@ These control the level of ENB Shaders being applied. The Shaders' dropdown dete
 ----------
 ## Trampoline Error
 
-![image](..\Assets\TrampolineError.png)
+![image](https://cdn.discordapp.com/attachments/881254575640838254/1044918006867824640/image.png)
 
 This error is caused by your "My documents" folder being managed by OneDrive.
 
