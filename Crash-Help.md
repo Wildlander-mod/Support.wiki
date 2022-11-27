@@ -1,4 +1,20 @@
 # Launcher Issues
+## Trampoline Error
+
+![image](https://cdn.discordapp.com/attachments/881254575640838254/1044918006867824640/image.png)
+
+This error is caused by your "My documents" folder being managed by OneDrive.
+
+The only fix for this issue is to sever the link between OneDrive and your "my documents" folder. Adding the folder to the exceptions simply doesn't work, neither does disabling OneDrive.
+
+The following guide will assist you in the method to do so. https://steamcommunity.com/app/489830/discussions/0/2263565217515804221/
+
+----------
+## Error launching game Error: Unsupported type of line: [1] Error
+
+This means that Mod Organizer Crashed during Boot up and wiped its files. a reinstall (overwrite) using wabbajack of the list will resolve this issue.
+
+----------
 
 ##  Update/startup of launcher is Hanging  
 
