@@ -275,6 +275,33 @@ No. Again, this would be a completely separate list which would need its own sep
 
 ----------
 
+## Wabbajack fails to start with a "Unknown Error".
+
+Delete Wabbajack.exe, Redownload from http:\\Wabbajack.org.
+
+----
+## Wabbajack fails to start "You Cannot run as a Admin".
+
+Wabbajack cannot be run as an Admin. 
+
+If you are not manually running the game as an Admin, check your windows UAC settings and make sure that UAC is not "off" as this will run everything as an admin.
+
+[![img](https://cdn.discordapp.com/attachments/666599178788536331/1041355863832678500/image.png)
+
+Reboot your PC after making this change.
+
+Note: If you have installed a custom version of windows and cannot turn on UAC (or you have and it doesnt work)
+
+Create a basic user account (Accounts -> Other users then add other user, click on Users, more actions and create new user.
+
+login to that account - start Skyrim to add the registry entries for that user.
+
+Log back into your primary account.
+
+Then Holding shift, right click the .exe which will give a "Run as different user" command, select your created basic user and if that user is not administrator it should work
+
+----------
+
 ## Wabbajack fails to download mods or hangs for a long time.
 
 Check Task Manager. If Wabbajack is not using any network resources, it is likely the download has failed/timed out. If this is the case, then please use the suggestions below:
@@ -349,6 +376,22 @@ These control the level of ENB Shaders being applied. The Shaders' dropdown dete
 - High   - Default Zangdar's ENB Everything on, All the bells and whistles 
 - Low    - Zangdar ENB Performance pre-set W/o Ambient Occlusion 
 - No ENB - Run without shaders at all
+
+----------
+## Trampoline Error
+
+![image](..\Assets\TrampolineError.png)
+
+This error is caused by your "My documents" folder being managed by OneDrive.
+
+The only fix for this issue is to sever the link between OneDrive and your "my documents" folder. Adding the folder to the exceptions simply doesn't work, neither does disabling OneDrive.
+
+The following guide will assist you in the method to do so. https://steamcommunity.com/app/489830/discussions/0/2263565217515804221/
+
+----------
+## Error launching game Error: Unsupported type of line: [1] Error
+
+This means that Mod Organizer Crashed during Boot up and wiped its files. a reinstall (overwrite) using wabbajack of the list will resolve this issue.
 
 ----------
 ## Get-cimInstance Error on launch of game
