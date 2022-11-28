@@ -38,9 +38,13 @@ To report a bug – First query with support, as it might have already been repo
 
 ## Important Information 
 
-When you load your savefile, wait at least thirty seconds before saving again. Some scripts will break if you save too soon after loading.
-    
-At least try to avoid saving during combat or other conditions of heavy script load.
+> When you load your save file, wait at least a minute before saving again. Some scripts will break if you save too soon after loading.
+>  
+> Avoid saving during combat or other conditions of heavy script load. 
+>
+> Never save more than once a minute.
+>
+> Never save within 30 seconds of entering a building / cell / dungeon.
 
 ### When starting a new character
 
