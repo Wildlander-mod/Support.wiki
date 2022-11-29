@@ -69,7 +69,7 @@ Perk Required : Cutpurse
 
 _Effect_ :
 
-Increases Pickpocket chance on sleeping targets to 100%. Wearing heavy armor removes this effect.
+Increases Pickpocket chance on sleeping targets to 95%. Wearing heavy armor removes this effect.
 
 ---
 
