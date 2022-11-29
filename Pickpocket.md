@@ -97,7 +97,7 @@ Perk Required : Misdirection
 
 _Effect_ :
 
-Increases pickpocket chance to 100% provided player remains undetected.
+Increases pickpocket chance to 95% provided player remains undetected.
 
 _Note_: No penalty for wearing heavy armor.
 
