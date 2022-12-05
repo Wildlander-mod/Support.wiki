@@ -74,7 +74,7 @@ Iron-Breaker Mine — A small iron mine in Dawnstar with a smelter near the entr
 * Occupied by Civilians
 * Iron
 * The Pale.
-* Response to Bero's Speech - Destructions Skillbook
+* Response to Bero's Speech - Destruction Skillbook
 
 Kolskeggr Mine — A medium-sized gold mine east-northeast of Markarth with a smelter near the entrance. 
 
@@ -123,7 +123,7 @@ Raven Rock Mine — A mine located in the settlement of Raven Rock.
 Redbelly Mine — Shor's Stone with a smelter near the entrance. 
 
 * Occupied by Frostbite Spiders.
-* Ebony
+* Iron
 * Shor's Stone, The Rift.
 
 Rockwallow Mine — A small iron mine in Stonehills with a smelter near the entrance. It is owned by Thane Bryling of Solitude. 
