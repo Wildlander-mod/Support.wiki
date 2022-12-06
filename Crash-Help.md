@@ -140,9 +140,13 @@ The clue for this crash is the below.
 If you also have "Ransomware Remediation" on Add Wildlander\game-files\ModOrganizer.exe
 
 ---
-## Crash to Desktop when entering a building or on "finalising setup" Error code fiss.dll+4481 or SkyrimSE.exe+D6DDDA (Stack: BSResource::anonymous_namespace::LooseFileStream* OR BSResource::ArchiveStream* OR BSResource::CompressedArchiveStream** mentioned somewhere)
+## Crash to Desktop when entering a building or on "finalising setup" Error code fiss.dll+4481 or SkyrimSE.exe+D6DDDA 
 
-Generally caused by your Pagefile running out.
+(Stack: BSResource::anonymous_namespace::LooseFileStream* OR BSResource::ArchiveStream* OR BSResource::CompressedArchiveStream** mentioned somewhere)
+
+There are two causes for this issue
+
+1. Generally caused by your Pagefile running out.
 
 Bigger Skyrim modlists need a lot of memory, and when there is not enough available it may fail allocating more. To fix this, you'll want to have a bigger pagefile.
 
@@ -158,6 +162,10 @@ If you've never touched the pagefile, try performing the following steps:
 5. a) If you have more than one drive, try enabling it for at least one more drive as a backup (make sure it has a decent bit of free space, like 15GB). Set the size to 'System managed size'.
 
    b) Otherwise, set a custom size for the drive it's currently on and increase the maximum size to be at least 20GB.
+
+2. Caused by a corrupt texture somewhere in your install.
+
+This Error can also be caused by a corrupt nif/DDS file. If adding a page file doesn't resolve, then look through the logfils' stack section for Meshes or textures. Search your PC for that file. Delete the Mod that texture is located in *and* the zip file for the mod that the file came from. Then reinstall from wabbajack.
 
 ---
 
