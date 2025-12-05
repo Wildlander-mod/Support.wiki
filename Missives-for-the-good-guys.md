@@ -31,9 +31,9 @@ Plus a New game. Seriously. Don't add this to a existing playthrough.
 * NPC exclusions have been moved to SKSE\Plugins\Skypatcher\npc\ExcludedNPCS.ini  to allow for easier exclusions from all quests using Skypatcher.
 
 ## Mod(list) Support
-Optional Wildlander =skypatch.
-Optional [Keyword Item Distributor (KID)](https://www.nexusmods.com/skyrimspecialedition/mods/55728) to distribute Keywords for use with [B.O.O.B.I.E.S (aka Immersive Icons)](https://www.nexusmods.com/skyrimspecialedition/mods/89241), [Object Categorization Framework](https://www.nexusmods.com/skyrimspecialedition/mods/81469) and [Inventory Interface Information Injector](https://www.nexusmods.com/skyrimspecialedition/mods/85702)                          
-Skypatched support for  [Missives Quests Raise Disposition - For Harder Thaneships](https://www.nexusmods.com/skyrimspecialedition/mods/61934) .
+* Optional Wildlander Skypatch.
+* Optional [Keyword Item Distributor (KID)](https://www.nexusmods.com/skyrimspecialedition/mods/55728) to distribute Keywords for use with [B.O.O.B.I.E.S (aka Immersive Icons)](https://www.nexusmods.com/skyrimspecialedition/mods/89241), [Object Categorization Framework](https://www.nexusmods.com/skyrimspecialedition/mods/81469) and [Inventory Interface Information Injector](https://www.nexusmods.com/skyrimspecialedition/mods/85702)                          
+* Skypatched support for  [Missives Quests Raise Disposition - For Harder Thaneships](https://www.nexusmods.com/skyrimspecialedition/mods/61934) .
 
 ## New Missives Types
 * Inn's now ask for Fish or veggies (in addition to existing meat quest)
