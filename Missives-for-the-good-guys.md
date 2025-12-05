@@ -82,8 +82,6 @@ Recommended Load order for my Missives Overhaul mods.
 * MissivesForTheBadGuys.esp
 * MissivesForTheBadGuysDeadDrops.esp
 * MissivesForTheBadGuysTowns.esp
-.
-.
-.
-Wildlander (If using - then its patches)
+* Other stuff
+* Wildlander (If using - then its patches)
 * MissivesForTheBadGuysWildlanderPatch.esp
