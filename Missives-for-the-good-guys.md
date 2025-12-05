@@ -1,0 +1,89 @@
+## Introduction
+
+This is a patch for Missives ([SE](https://www.nexusmods.com/skyrimspecialedition/mods/17576)) developed primarily for the Jobs expansions for the Wildlander modpack, however we decided to make it available for the entire community to enjoy.
+
+This includes several bugfixes along with missive boards inside of towns as well as cities.
+
+It significantly expands the quests available so many that in order to keep it ESP-FE - It now has 2 quest plugins, plus a optional one for adding boards in the minor towns and villages.
+
+## Requirements
+
+[Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576)
+[Missives - Solstheim Worldspace Additons](https://www.nexusmods.com/skyrimspecialedition/mods/26788) 
+Creation Kit Fishing
+[MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000) (for MCM)
+[SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
+[powerofthree's Papyrus Extender for SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22854)﻿ 
+
+Plus a New game. Seriously. Don't add this to a existing playthrough.
+
+## Included Bugfixes
+* Fix the vampire quest so that guards don't kill them for you
+* Fix the rewards so the value of the item is taken into account.
+* Fix the bounties  so the value of the item is taken into account.
+* Notify the player when they have a bounty from a failed missive - along with its value
+* Skypatched NPC groups so that the correct groups of NPC's are selected for quest givers instead of relying on quest Conditions.
+
+## Added Features
+* Addition of missive boards inside of minor towns (with optional mod)
+* Show tracking marker to fugitives / Thieves and vampires once you are in the same hold 
+* The missive board give more details on the quests in the missive note.
+* NPC exclusions have been moved to SKSE\Plugins\Skypatcher\npc\ExcludedNPCS.ini  to allow for easier exclusions from all quests using Skypatcher.
+
+## Mod(list) Support
+Optional Wildlander =skypatch.
+Optional [Keyword Item Distributor (KID)](https://www.nexusmods.com/skyrimspecialedition/mods/55728) to distribute Keywords for use with [B.O.O.B.I.E.S (aka Immersive Icons)](https://www.nexusmods.com/skyrimspecialedition/mods/89241), [Object Categorization Framework](https://www.nexusmods.com/skyrimspecialedition/mods/81469) and [Inventory Interface Information Injector](https://www.nexusmods.com/skyrimspecialedition/mods/85702)                          
+Skypatched support for  [Missives Quests Raise Disposition - For Harder Thaneships](https://www.nexusmods.com/skyrimspecialedition/mods/61934) .
+
+## New Missives Types
+* Inn's now ask for Fish or veggies (in addition to existing meat quest)
+* Armor Set and Weapon Required - NPC will request a full set of Armor and a weapon to be crafted
+* Looking for book for my Library
+* Smith required to outfit the guards
+* Smith Required to outfit the army
+* Clear Draugr Tomb
+* Clear a Mage Dungeon
+* Cook required to produce food/drink for Jarl's Feast
+* Hunter Required to Gather pelts
+* Scribe Required to Produce Scrolls
+* Researcher Required to Produce SpellBooks
+* Smith Required to Craft Armor or weapons in bulk
+* Shopper Required - gather 4 different items for a NPC
+* Restock Required - gather 4 different items for a a general merchant
+* Meal Delivery to a NPC (think Ubereats for skyrim)
+* Harvest Delivery.
+* Temper my equipment
+* Enchant my equipment
+* Craft Alchemy potions for a alchemist
+* Collect Gemstones for a Noble
+* Collect Firewood for a Inn
+* Rush Orders (gathering/crafting orders with a time limit)
+
+Wildlander Skypatch
+* Add all of the Requiem / Hunterborn Materials to the appropriate existing missive lists via Skypatcher
+* Tailor Required to Produce Items missive via Skypatcher
+* Alchemist Required to Produce Alchemy Solutions from spell research via Skypatcher
+* Fixed the nobles Facegen's 
+* Set Mod added NPC's to have correct keywords so they are picked up by missives. via Skypatcher
+
+Compatibilities
+
+This is not compatible with any missive mods which edit the original missives quests such as [Missives are in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/82753) or edit the Notice board activation script such as [Missives - Great White North SE](https://www.nexusmods.com/skyrimspecialedition/mods/147434). 
+
+[Missives - Unique Weapons For Quests ](https://www.nexusmods.com/skyrimspecialedition/mods/106917)& [Missives - Don't Use Normal Potions](https://www.nexusmods.com/skyrimspecialedition/mods/105674) are compatible. [Missives Quests Raise Disposition - For Harder Thaneships](https://www.nexusmods.com/skyrimspecialedition/mods/61934) is compatible and has a included Skypatcher file to add the new quests to its formlists.
+
+Recommended Load order for my Missives Overhaul mods.
+* Missives.esp
+* Missives - Solstheim.esp
+* Other Missives patches
+* MissivesforTheGoodGuys.esp
+* MissivesforTheGoodGuysPart2.esp
+* Missives - Towns and Villiages.esp
+* MissivesForTheBadGuys.esp
+* MissivesForTheBadGuysDeadDrops.esp
+* MissivesForTheBadGuysTowns.esp
+.
+.
+.
+Wildlander (If using - then its patches)
+* MissivesForTheBadGuysWildlanderPatch.esp
