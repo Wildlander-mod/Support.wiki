@@ -59,20 +59,20 @@ Plus a New game. Seriously. Don't add this to a existing playthrough.
 * Collect Firewood for a Inn
 * Rush Orders (gathering/crafting orders with a time limit)
 
-Wildlander Skypatch
+## Wildlander Skypatch
 * Add all of the Requiem / Hunterborn Materials to the appropriate existing missive lists via Skypatcher
 * Tailor Required to Produce Items missive via Skypatcher
 * Alchemist Required to Produce Alchemy Solutions from spell research via Skypatcher
 * Fixed the nobles Facegen's 
 * Set Mod added NPC's to have correct keywords so they are picked up by missives. via Skypatcher
 
-Compatibilities
+## Compatibilities
 
 This is not compatible with any missive mods which edit the original missives quests such as [Missives are in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/82753) or edit the Notice board activation script such as [Missives - Great White North SE](https://www.nexusmods.com/skyrimspecialedition/mods/147434). 
 
 [Missives - Unique Weapons For Quests ](https://www.nexusmods.com/skyrimspecialedition/mods/106917)& [Missives - Don't Use Normal Potions](https://www.nexusmods.com/skyrimspecialedition/mods/105674) are compatible. [Missives Quests Raise Disposition - For Harder Thaneships](https://www.nexusmods.com/skyrimspecialedition/mods/61934) is compatible and has a included Skypatcher file to add the new quests to its formlists.
 
-Recommended Load order for my Missives Overhaul mods.
+## Recommended Load order for my Missives Overhaul mods.
 * Missives.esp
 * Missives - Solstheim.esp
 * Other Missives patches
