@@ -98,6 +98,6 @@ Mods load order
 
 
 ## Downloads
-* [Missives for the Good Guys - Main.zip](https://github.com/user-attachments/files/23981373/Missives.for.the.Good.Guys.-.Main.zip)
+* [Missives for the Good Guys - Main.zip](https://github.com/user-attachments/files/23988546/Missives.for.the.Good.Guys.-.Main.zip)
 * [Missives - Towns and Villages.zip](https://github.com/user-attachments/files/23982665/Missives.-.Towns.and.Villages.zip)
 * [Wildlander SkyPatch.zip](https://github.com/user-attachments/files/23981386/Wildlander.SkyPatch.zip)
