@@ -87,6 +87,6 @@ This is not compatible with any missive mods which edit the original missives qu
 * MissivesForTheBadGuysWildlanderPatch.esp
 
 ## Downloads
-[Missives for the Good Guys - Main.zip](https://github.com/user-attachments/files/23981373/Missives.for.the.Good.Guys.-.Main.zip)
-[Missives - Towns and Villiages.zip](https://github.com/user-attachments/files/23981383/Missives.-.Towns.and.Villiages.zip)
-[Wildlander SkyPatch.zip](https://github.com/user-attachments/files/23981386/Wildlander.SkyPatch.zip)
+* [Missives for the Good Guys - Main.zip](https://github.com/user-attachments/files/23981373/Missives.for.the.Good.Guys.-.Main.zip)
+* [Missives - Towns and Villiages.zip](https://github.com/user-attachments/files/23981383/Missives.-.Towns.and.Villiages.zip)
+* [Wildlander SkyPatch.zip](https://github.com/user-attachments/files/23981386/Wildlander.SkyPatch.zip)
