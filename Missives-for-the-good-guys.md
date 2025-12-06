@@ -72,7 +72,7 @@ This is not compatible with any missive mods which edit the original missives qu
 
 [Missives - Unique Weapons For Quests ](https://www.nexusmods.com/skyrimspecialedition/mods/106917)& [Missives - Don't Use Normal Potions](https://www.nexusmods.com/skyrimspecialedition/mods/105674) are compatible. [Missives Quests Raise Disposition - For Harder Thaneships](https://www.nexusmods.com/skyrimspecialedition/mods/61934) is compatible and has a included Skypatcher file to add the new quests to its formlists.
 
-## Recommended Load order for my Missives Overhaul mods.
+## Recommended Plugin Load order for my Missives Overhaul mods.
 * Missives.esp
 * Missives - Solstheim.esp
 * Other Missives patches
@@ -85,6 +85,13 @@ This is not compatible with any missive mods which edit the original missives qu
 * Other stuff
 * Wildlander (If using - then its patches)
 * MissivesForTheBadGuysWildlanderPatch.esp
+
+Mods load order
+* Existing Missives mods
+* Missives for the Good Guys - Main
+* Missives - Towns and Villages
+* Wildlander SkyPatch
+
 
 ## Downloads
 * [Missives for the Good Guys - Main.zip](https://github.com/user-attachments/files/23981373/Missives.for.the.Good.Guys.-.Main.zip)
