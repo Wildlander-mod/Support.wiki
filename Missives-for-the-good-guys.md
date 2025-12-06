@@ -70,7 +70,10 @@ Plus a New game. Seriously. Don't add this to a existing playthrough.
 
 This is not compatible with any missive mods which edit the original missives quests such as [Missives are in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/82753) or edit the Notice board activation script such as [Missives - Great White North SE](https://www.nexusmods.com/skyrimspecialedition/mods/147434). 
 
-[Missives - Unique Weapons For Quests ](https://www.nexusmods.com/skyrimspecialedition/mods/106917)& [Missives - Don't Use Normal Potions](https://www.nexusmods.com/skyrimspecialedition/mods/105674) are compatible. [Missives Quests Raise Disposition - For Harder Thaneships](https://www.nexusmods.com/skyrimspecialedition/mods/61934) is compatible and has a included Skypatcher file to add the new quests to its formlists.
+The following however have been checked and at the time of writing are compatible.
+* [Missives - Voice and Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/166094) is compatible. 
+[* Missives - Unique Weapons For Quests ](https://www.nexusmods.com/skyrimspecialedition/mods/106917)& [Missives - Don't Use Normal Potions](https://www.nexusmods.com/skyrimspecialedition/mods/105674) are compatible.
+[* Missives Quests Raise Disposition - For Harder Thaneships](https://www.nexusmods.com/skyrimspecialedition/mods/61934) is compatible and has a included Skypatcher file to add the new quests to its formlists.
 
 ## Recommended Plugin Load order for my Missives Overhaul mods.
 * Missives.esp
