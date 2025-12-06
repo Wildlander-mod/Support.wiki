@@ -113,4 +113,4 @@ Mods load order
 
 ## Known issues
 * Soul gem quests are confusing because you dont know if it needs full or empty ones. 
- - This is because Dylan changed the name of soul gems from vanilla, both full and empty have the same name. Its already fixed in R4.
+> This is because Dylan changed the name of soul gems from vanilla, both full and empty have the same name. Its already fixed in R4.
