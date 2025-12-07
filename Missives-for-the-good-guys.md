@@ -98,9 +98,10 @@ Mods load order
 
 
 ## Downloads
-* [Missives for the Good Guys Main.zip](https://github.com/user-attachments/files/24003485/Missives.for.the.Good.Guys.Main.zip) Version 1.1
-* [Missives - Towns and Villages.zip](https://github.com/user-attachments/files/24003488/Missives.-.Towns.and.Villages.zip) Version 1.1
-* [Wildlander SkyPatch.zip](https://github.com/user-attachments/files/23981386/Wildlander.SkyPatch.zip) Version 1.0
+* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.3
+* [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
+* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.3
+* [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.0
 
 ## Changelog 
 06/12 @ 22:30 - Version 1.1
@@ -111,6 +112,18 @@ Mods load order
 * Amended wording on the Harvest quest to Duckling's suggestions
 * Corrected Activation board script to handle Jayserpa's new dynamic quests
 
+07/12 @ 22:30 - Version 1.2
+* Fixed issues with Enchant quest and Alchemy quests not remembering their Enchant/Potions
+* Refactored missive quest board descriptions.
+* Moved alchemy missives to Misc quests.
+* Increased reward from Shopping quests
+
+07/12 @ 15:00 - Version 1.3
+* Corrected reload of missives boards from a new Skyrim session>
+* Added New Restock Reward to the MCM. 
+* Fixed Shopping missives failing to start on some occasions.
+* Added a Addition mod to convert Misc. quests to Side quests
+
 ## Known issues
-* Soul gem quests are confusing because you dont know if it needs full or empty ones. 
+* Soul gem quests are confusing because you don't know if it needs full or empty ones. 
 > This is because Dylan changed the name of soul gems from vanilla, both full and empty have the same name. Its already fixed in R4.
