@@ -125,7 +125,7 @@ Mods load order
 * Added a Addition mod to convert Misc. quests to Side quests
 
 08/12 @ 22:00 - Version 1.4 
-Corrected Wood and Jarl quests so that the script fragments matches the script.
+* Corrected Wood and Jarl quests so that the script fragments matches the script.
 
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
