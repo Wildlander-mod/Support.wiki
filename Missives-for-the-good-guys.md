@@ -130,6 +130,9 @@ Mods load order
 09/12 @ 19:30 - Version 1.5
 * Corrected Armor for the guards quest never appearing in the quest log. 
 
+09/12 @ 22:00 - Version 1.6
+* Corrected Missive description to rush orders
+
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
 > This is because Dylan changed the name of soul gems from vanilla, both full and empty have the same name. Its already fixed in R4.
