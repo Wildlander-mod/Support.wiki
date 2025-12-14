@@ -63,7 +63,6 @@ Plus a New game. Seriously. Don't add this to a existing playthrough.
 * Add all of the Requiem / Hunterborn Materials to the appropriate existing missive lists via Skypatcher
 * Tailor Required to Produce Items missive via Skypatcher
 * Alchemist Required to Produce Alchemy Solutions from spell research via Skypatcher
-* Fixed the nobles Facegen's 
 * Set Mod added NPC's to have correct keywords so they are picked up by missives. via Skypatcher
 
 ## Compatibilities
@@ -98,7 +97,7 @@ Mods load order
 
 
 ## Downloads
-* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.7
+* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.8
 * [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
 * [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.6
 * [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.0
@@ -135,6 +134,10 @@ Mods load order
 
 12/12 @ 23:50 - Version 1.7
 * Corrected Missives Autocompletion when you have the amount required in your inventory when you pick the missive up
+
+14/12 @ 00:30 - Version 1.8
+* Further refinement missive board potion quest descriptions
+* reduced rewards for Jewellery missives.
 
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
