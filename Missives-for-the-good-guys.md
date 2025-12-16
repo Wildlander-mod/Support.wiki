@@ -140,7 +140,7 @@ Mods load order
 * Further refinement missive board potion quest descriptions
 * reduced rewards for Jewellery missives.
 
-16/12 @ 18:88 - Version 1.9
+16/12 @ 18:00 - Version 1.9
 * Corrected Wood gathering MCM
 * Refactored missive notes to include the quantity so you know what you are getting into before picking the missive up.
 * Attempted a fix to the Multiple potions quest to prevent the item count going negative.
