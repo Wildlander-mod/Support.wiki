@@ -79,6 +79,7 @@ The following however have been checked and at the time of writing are compatibl
 * Missives.esp
 * Missives - Solstheim.esp
 * Other Missives patches
+* MissivesSharedResources.esp
 * MissivesforTheGoodGuys.esp
 * MissivesforTheGoodGuysPart2.esp
 * Missives - Towns and Villiages.esp
@@ -97,9 +98,9 @@ Mods load order
 
 
 ## Downloads
-* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.8
+* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.9
 * [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
-* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.6
+* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.9
 * [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.0
 
 ## Changelog 
@@ -138,6 +139,12 @@ Mods load order
 14/12 @ 00:30 - Version 1.8
 * Further refinement missive board potion quest descriptions
 * reduced rewards for Jewellery missives.
+
+16/12 @ 18:88 - Version 1.9
+* Corrected Wood gathering MCM
+* Refactored missive notes to include the quantity so you know what you are getting into before picking the missive up.
+* Attempted a fix to the Multiple potions quest to prevent the item count going negative.
+Note: This update requires a new game, and introduces a new shared ESP that should be loaded before missive for the good guys in the plugins.
 
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
