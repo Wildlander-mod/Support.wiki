@@ -98,9 +98,9 @@ Mods load order
 
 
 ## Downloads
-* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.9
+* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.10
 * [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
-* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.9
+* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.10
 * [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.0
 
 ## Changelog 
@@ -145,6 +145,9 @@ Mods load order
 * Refactored missive notes to include the quantity so you know what you are getting into before picking the missive up.
 * Attempted a fix to the Multiple potions quest to prevent the item count going negative.
 Note: This update requires a new game, and introduces a new shared ESP that should be loaded before missive for the good guys in the plugins.
+
+17/12 21:00 Version 1.10 
+* fixed the broken objective description for windhelm's fish missive
 
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
