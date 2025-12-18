@@ -155,6 +155,9 @@ Note: This update requires a new game, and introduces a new shared ESP that shou
 18/12 20:20 Version 1.12
 Added missing reload script call to rush quests
 
+18/12 21:00 Version 1.13
+* corrected alchemy restock missive notes
+
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
 > This is because Dylan changed the name of soul gems from vanilla, both full and empty have the same name. Its already fixed in R4.
