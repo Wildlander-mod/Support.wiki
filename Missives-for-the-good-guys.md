@@ -149,8 +149,11 @@ Note: This update requires a new game, and introduces a new shared ESP that shou
 17/12 21:00 Version 1.10 
 * fixed the broken objective description for windhelm's fish missive
 
-18/12 20:00 Version1.11 
+18/12 20:00 Version 1.11 
 * added missing scripts to the main zip file
+
+18/12 20:20 Version 1.12
+Added missing reload script call to rush quests
 
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
