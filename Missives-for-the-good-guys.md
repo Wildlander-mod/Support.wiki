@@ -96,13 +96,6 @@ Mods load order
 * Missives - Towns and Villages
 * Wildlander SkyPatch
 
-
-## Downloads
-* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.15
-* [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
-* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.14
-* [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.15
-
 ## Changelog 
 06/12 @ 22:30 - Version 1.1
 * Fixed quest item counts on Fish for Inn, Meat for Inn, Wizard Robes
@@ -169,6 +162,13 @@ Added missing reload script call to rush quests
 
 20/12 22:00 Version 1.16
 Further fix to the enchantment script so it doesn't always pick the same enchant.
+
+## Downloads
+* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.16
+* [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
+* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.14
+* [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.15
+
 
 
 ## Known issues
