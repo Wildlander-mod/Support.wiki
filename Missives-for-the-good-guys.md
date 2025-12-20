@@ -165,7 +165,11 @@ Added missing reload script call to rush quests
 
 20/12 19:00 Version 1.15
 * Fixed Times shown on enchanting missives Objectives
-* reduced alchemy solutions rewards from 3 to 1,
+* reduced alchemy solutions rewards from 3 to 1
+
+20/12 22:00 Version 1.16
+Further fix to the enchantment script so it doesn't always pick the same enchant.
+
 
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
