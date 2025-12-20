@@ -98,10 +98,10 @@ Mods load order
 
 
 ## Downloads
-* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.11
+* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.15
 * [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
-* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.10
-* [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.0
+* [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.14
+* [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.15
 
 ## Changelog 
 06/12 @ 22:30 - Version 1.1
@@ -157,6 +157,15 @@ Added missing reload script call to rush quests
 
 18/12 21:00 Version 1.13
 * corrected alchemy restock missive notes
+
+20/12 14:15 Version 1.14
+* Prevented Single potion delivery missive renaming the potion selected to be handed in.
+* Corrected rename of enchant missives when the enchant in position 0 is selected.
+* Corrected Gemstone missive in the reach having a blank field.
+
+20/12 19:00 Version 1.15
+* Fixed Times shown on enchanting missives Objectives
+* reduced alchemy solutions rewards from 3 to 1,
 
 ## Known issues
 * Soul gem quests are confusing because you don't know if it needs full or empty ones. 
