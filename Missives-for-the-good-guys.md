@@ -161,7 +161,7 @@ Added missing reload script call to rush quests
 * reduced alchemy solutions rewards from 3 to 1
 
 20/12 22:00 Version 1.16
-Further fix to the enchantment script so it doesn't always pick the same enchant.
+* Further fix to the enchantment script so it doesn't always pick the same enchant.
 
 ## Downloads
 * [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.16
