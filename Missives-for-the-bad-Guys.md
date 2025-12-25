@@ -30,12 +30,13 @@ Unfortunately, the size of this mod makes it unsuitable for ESP-FE.
 
 ## Requirements
 
-[Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576)
-[Outlaw Refuges](https://www.nexusmods.com/skyrimspecialedition/mods/8445)
-[powerofthree's Papyrus Extender for SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22854)﻿ 
-[MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000) (for MCM)
-[SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
-[The Notice Board Redefined](https://www.nexusmods.com/skyrimspecialedition/mods/55034) (for the missive board textures)
+* [Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576)
+* [Outlaw Refuges](https://www.nexusmods.com/skyrimspecialedition/mods/8445)
+* [powerofthree's Papyrus Extender for SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22854)﻿ 
+* [MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000) (for MCM)
+* [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
+* [The Notice Board Redefined](https://www.nexusmods.com/skyrimspecialedition/mods/55034) (for the missive board textures)
+
 Plus a New game. Seriously. Don't add this to an existing playthrough.
 
 ## Recommended
