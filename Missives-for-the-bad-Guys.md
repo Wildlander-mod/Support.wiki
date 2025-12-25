@@ -1,0 +1,68 @@
+# Introduction
+
+This is a patch for Missives ([SE](https://www.nexusmods.com/skyrimspecialedition/mods/17576)) developed primarily for the Jobs expansions for the Wildlander modpack.
+
+This includes a whole new series of quests driven out of the Outlaw refuges for characters of a more... Naughty nature.
+
+Adds a Missive board to each outlaw refuge to start the various quests.
+
+Optionally adds of several new locations to steal from and Ledgers (which are tied into thieves guild) (don't enable if you use Thieves' Night On the Town else you will have overlapping objects).
+
+## New Missives Types
+* Deliveries of contraband / Necromatic materials
+* Collection and delivery to dead drops
+* Skooma trafficking 
+* Theft
+* Murder
+* Pickpocking
+* Collecting intelligence from various stores
+* Debt Collection
+* Corpse robbery
+* Gathering missives for ingredients of a more.... controversial nature.
+
+Unfortunately, the size of this mod makes it unsuitable for ESP-FE.
+
+## Mod(list) Support
+* Optional Wildlander patch for Worldspace edits / Lighting fixes and other things which can't be distributed via skypatcher
+* Optional [Keyword Item Distributor (KID)](https://www.nexusmods.com/skyrimspecialedition/mods/55728) to distribute Keywords for use with [B.O.O.B.I.E.S (aka Immersive Icons)](https://www.nexusmods.com/skyrimspecialedition/mods/89241), [Object Categorization Framework](https://www.nexusmods.com/skyrimspecialedition/mods/81469) and [Inventory Interface Information Injector](https://www.nexusmods.com/skyrimspecialedition/mods/85702)
+    
+
+
+## Requirements
+
+[Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576)
+[Outlaw Refuges](https://www.nexusmods.com/skyrimspecialedition/mods/8445)
+[powerofthree's Papyrus Extender for SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22854)﻿ 
+[MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000) (for MCM)
+[SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
+[The Notice Board Redefined](https://www.nexusmods.com/skyrimspecialedition/mods/55034) (for the missive board textures)
+Plus a New game. Seriously. Don't add this to an existing playthrough.
+
+## Recommended
+[Brewer - Skooma Crafting](https://www.nexusmods.com/skyrimspecialedition/mods/127411) and its master [Brewer - An Alcohol Brewing Mod](https://www.nexusmods.com/skyrimspecialedition/mods/83542) (so you can craft the skooma required for the trafficking missives) 
+
+
+## Recommended Load order for my Missives Overhaul mods.
+* Missives.esp
+* Missives - Solstheim.esp
+* Other Missives patches
+* MissivesSharedResources.esp
+* MissivesforTheGoodGuys.esp
+* MissivesforTheGoodGuysPart2.esp
+* Missives - Towns and Villages.esp
+* MissivesForTheBadGuys.esp
+* MissivesForTheBadGuysTowns.esp
+
+* Other stuff
+
+* Wildlander (If using - then its patches)
+
+* MissivesForTheBadGuysWildlanderPatch.esp
+
+Note: On the left side - Missives for the bad Guys wildlander folder Must be loaded after wildlander's so my occusion.esp can overwrite
+
+## CHangeLog
+1.0 Initial release
+
+## Downloads
+
