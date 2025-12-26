@@ -62,7 +62,7 @@ Plus a New game. Seriously. Don't add this to an existing playthrough.
 
 Note: On the left side - Missives for the bad Guys wildlander folder Must be loaded after wildlander's so my occusion.esp can overwrite
 
-## CHangeLog
+## ChangeLog
 1.0 Initial release
 
 ## Downloads
