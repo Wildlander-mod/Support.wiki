@@ -69,6 +69,6 @@ Note: On the left side - Missives for the bad Guys Wildlander folder Must be loa
 1.1 Corrected Rush order Missives to match MFTGG format 
 
 ## Downloads
-[Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.1
-[Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
-(Wildlander Patch) [https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip] V1.0
+* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.1
+* [Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
+* [Wildlander Patch](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip) V1.0
