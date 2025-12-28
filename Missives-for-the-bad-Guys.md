@@ -60,10 +60,15 @@ Plus a New game. Seriously. Don't add this to an existing playthrough.
 
 * MissivesForTheBadGuysWildlanderPatch.esp
 
-Note: On the left side - Missives for the bad Guys wildlander folder Must be loaded after wildlander's so my occusion.esp can overwrite
+Note: On the left side - Missives for the bad Guys Wildlander folder Must be loaded after wildlander's so my occusion.esp can overwrite
 
 ## ChangeLog
+
 1.0 Initial release
 
-## Downloads
+1.1 Corrected Rush order Missives to match MFTGG format 
 
+## Downloads
+[Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.1
+[Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
+(Wildlander Patch) [https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip] V1.0
