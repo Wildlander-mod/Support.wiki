@@ -23,10 +23,18 @@ Optionally adds of several new locations to steal from and Ledgers (which are ti
 Unfortunately, the size of this mod makes it unsuitable for ESP-FE.
 
 ## Mod(list) Support
-* Optional Wildlander patch for Worldspace edits / Lighting fixes and other things which can't be distributed via skypatcher
+* Optional Wildlander Patch.
 * Optional [Keyword Item Distributor (KID)](https://www.nexusmods.com/skyrimspecialedition/mods/55728) to distribute Keywords for use with [B.O.O.B.I.E.S (aka Immersive Icons)](https://www.nexusmods.com/skyrimspecialedition/mods/89241), [Object Categorization Framework](https://www.nexusmods.com/skyrimspecialedition/mods/81469) and [Inventory Interface Information Injector](https://www.nexusmods.com/skyrimspecialedition/mods/85702)
     
-
+## Wildlander Patch
+* Optional Wildlander patch for Worldspace edits / Lighting fixes and other things which can't be distributed via skypatcher
+* Updated added NPC's to use High poly head
+* Added a Knock off version of redwater skooma for crafting.
+* Distrubutes Crimefactionsto NPC's in the outlaws refuges via skypatcher
+* Facegen's for new NPC's using High ploy Head.
+* Adds requiem Soul tomato's to soulgem quest, Spell research solutions to alchemy rewards via Skypatcher
+* Adds Names to houses from ETAC via Skypatcher
+* Adds Fences and Skooma dealers from Inconcequental NPC's to relevant factions via Skypatcher
 
 ## Requirements
 
