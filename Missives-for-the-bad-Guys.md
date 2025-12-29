@@ -72,11 +72,17 @@ Note: On the left side - Missives for the bad Guys Wildlander folder Must be loa
 
 ## ChangeLog
 
-1.0 Initial release
+1.0 
+* Initial release
 
-1.1 Corrected Rush order Missives to match MFTGG format 
+1.1 
+* Corrected Rush order Missives to match MFTGG format 
+
+1.2 
+* Changed Deliver to Plant on the Framejob missive
+* Corrected Medium and Long Debt collection missives to have the correct global for the Delivery date
 
 ## Downloads
-* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.1
+* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.2
 * [Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
 * [Wildlander Patch](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip) V1.0
