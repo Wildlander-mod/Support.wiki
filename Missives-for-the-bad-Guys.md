@@ -90,7 +90,11 @@ Corrected Scroll and Skooma Dead drop collection missives to have the correct gl
 * Adjusted missive rewards for quests which require B&E to 150 (from 50)
 * made sure MCM defaults are correct.
 
+1.5
+* Prevent potions spam when missive has not been picked up yet
+
 ## Downloads
-* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.4
+* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.5
 * [Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
 * [Wildlander Patch](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip) V1.0
+
