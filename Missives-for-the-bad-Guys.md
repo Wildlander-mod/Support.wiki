@@ -93,6 +93,10 @@ Corrected Scroll and Skooma Dead drop collection missives to have the correct gl
 1.5
 * Prevent potions spam when missive has not been picked up yet
 
+1.6
+* corrected collect gem from runners body to complete objective when picking up the gem. 
+* Changed shady priest from warlock to use bandit Wizard so that it should have a voice.
+
 ## Downloads
 * [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.5
 * [Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
