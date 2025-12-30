@@ -85,7 +85,12 @@ Note: On the left side - Missives for the bad Guys Wildlander folder Must be loa
 1.3 
 Corrected Scroll and Skooma Dead drop collection missives to have the correct global for the Delivery date
 
+1.4 
+* Fixed crimeFaction on the delivery/collection missives 
+* Adjusted missive rewards for quests which require B&E to 150 (from 50)
+* made sure MCM defaults are correct.
+
 ## Downloads
-* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.3
+* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.4
 * [Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
 * [Wildlander Patch](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip) V1.0
