@@ -160,17 +160,24 @@ Added missing reload script call to rush quests
 * Fixed Times shown on enchanting missives Objectives
 * reduced alchemy solutions rewards from 3 to 1
 
-20/12 22:00 Version 1.16
+20/12 1.16
 * Further fix to the enchantment script so it doesn't always pick the same enchant.
 
-30/12 
+30/12 1.17 
 * Prevent potions spam when missive has not been picked up yet
 
+31/12 1.18 
+* prevent temper and enchant items from spawning inside the NPC (to stop them being for sale) instead spawn it disabled at their feet.
+
+01/01 1.19 
+* Corrected Typo on wood Missives
+* Added Old Rigurt to the skypatched Ignore List
+
 ## Downloads
-* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.17
+* [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.19
 * [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
 * [Missives For the Good Guys- Side Quest](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Side%20Quest%20-%20MissivesFortheGoodguys%20.zip) Version 1.14
-* [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.15
+* [Wildlander SkyPatch.zip](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Wildlander%20SkyPatch.zip) Version 1.19
 
 
 
