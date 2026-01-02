@@ -97,8 +97,12 @@ Corrected Scroll and Skooma Dead drop collection missives to have the correct gl
 * corrected collect gem from runners body to complete objective when picking up the gem. 
 * Changed shady priest from warlock to use bandit Wizard so that it should have a voice.
 
+1.7 
+* Corrected Date on Skooma Other hold Dead drop Missive
+* Corrected Delivery location on Debt collection
+
 ## Downloads
-* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.5
+* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.7
 * [Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
 * [Wildlander Patch](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip) V1.0
 
