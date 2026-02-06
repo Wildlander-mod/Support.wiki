@@ -179,6 +179,9 @@ Added missing reload script call to rush quests
 04/01 1.21
 * Reset Quest description when it completes to the default name so the next time it starts it can update correctly.
 
+06/02 1.22
+* Stopped Shopping lists being created in the inventory of NPC's
+
 ## Downloads
 * [Missives For the Good Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20for%20the%20Good%20Guys%20-%20Main.zip) Version 1.21
 * [Missives - Towns and Villages](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/Missives%20-%20Towns%20and%20Villages.zip) Version 1.3
