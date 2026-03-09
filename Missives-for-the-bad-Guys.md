@@ -107,8 +107,11 @@ Corrected Scroll and Skooma Dead drop collection missives to have the correct gl
 1.9
 * Reset Quest description when it completes to the default name so the next time it starts it can update correctly.
 
+1.10
+* Optimised Skypatch
+
 ## Downloads
-* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.9
+* [Missives for the bad Guys](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesfortheBG.zip) V1.10
 * [Missives for the Bad Guys - Town changes](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MissivesForTheBadGuysTowns.zip) V1.0
-* [Wildlander Patch](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip) V1.0
+* [Wildlander Patch](https://github.com/Wildlander-mod/Support/raw/refs/heads/master/Dev%20Work/MFTBG%20-%20Wildlander.zip) V1.10
 
