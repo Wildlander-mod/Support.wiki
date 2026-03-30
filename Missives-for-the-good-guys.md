@@ -13,7 +13,8 @@ It significantly expands the quests available so many that in order to keep it E
 * Creation Kit Fishing
 * [MCM Helper](https://www.nexusmods.com/skyrimspecialedition/mods/53000) (for MCM)
 * [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)
-* [powerofthree's Papyrus Extender for SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22854)﻿ 
+* [Backported Extended ESL Support](https://www.nexusmods.com/skyrimspecialedition/mods/106441)
+* [powerofthree's Papyrus Extender for SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22854)﻿ Latest version, and its dependancy updating as well
 
 Plus a New game. Seriously. Don't add this to a existing playthrough.
 
